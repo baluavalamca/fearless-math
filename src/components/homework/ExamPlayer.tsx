@@ -1,12 +1,11 @@
-import { useState } from "react";
-import { api, HwCatalog, HwExam, HwQuestion, HwSet, HwSubject, HwType } from "../../api";
+import { useEffect, useRef, useState } from "react";
+import { api, HwAttempt, HwCatalog, HwExam, HwMark, HwQuestion, HwSet, HwSubject, HwType } from "../../api";
 import { SayButton } from "../../homework/voice";
 import { examDocument } from "../../homework/pdfDoc";
 import { PdfButton } from "./PdfButton";
 import { LocalAnswer } from "./LocalAnswer";
 import { bigCheer, cheer } from "../../celebrate";
-
-type Mark = { score: number; feedback?: string; by: "robo" | "me" };
+import { AskFocus } from "./AskRobo";
 
 /**
  * Take a test like a paper: answer everything (in the chapter's language — typed in English
@@ -14,84 +13,101 @@ type Mark = { score: number; feedback?: string; by: "robo" | "me" };
  * Fill-in and multiple choice are marked automatically (spelling that sounds right counts).
  * Short / long answers are marked by Robo against the model answer, with one line of
  * feedback; the child can change Robo's mark (Got it / Partly / Not yet). No red crosses.
+ *
+ * Every checked attempt is saved in full (answers, marks, feedback) and re-saved when the
+ * child changes a mark. With `review`, a past attempt is shown read-only.
  */
-export function ExamPlayer({ set, subject, cat, exam, onExit }: {
-  set: HwSet; subject: HwSubject; cat: HwCatalog; exam: HwExam; onExit: () => void;
+export function ExamPlayer({ set, subject, cat, exam, onExit, review, onAsk, onRunning }: {
+  set: HwSet; subject: HwSubject; cat: HwCatalog; exam: HwExam; onExit: () => void; review?: HwAttempt;
+  onAsk?: (f: AskFocus) => void; onRunning?: (running: boolean) => void;
 }) {
-  const [given, setGiven] = useState<Record<string, string>>({});
-  const [checked, setChecked] = useState(false);
+  const [given, setGiven] = useState<Record<string, string>>(() => review?.answers || {});
+  const [checked, setChecked] = useState(!!review);
   const [checking, setChecking] = useState(false);
-  const [auto, setAuto] = useState<Record<string, boolean>>({});
-  const [marks, setMarks] = useState<Record<string, Mark>>({});
-  const [saved, setSaved] = useState(false);
+  const [marks, setMarks] = useState<Record<string, HwMark>>(() => review?.marks || {});
+  const [savedAt, setSavedAt] = useState<string | null>(review ? review.at : null);
   const [note, setNote] = useState<string | null>(null);
+  const attemptId = useRef<string>(review?.id || crypto.randomUUID());
+  const cheered = useRef(!!review);
+  const readOnly = !!review;
   const qLang = exam.questionLang;
   const qBcp = cat.langs[qLang]?.bcp || "en-IN";
   // Answers are written in the language of the questions (Sanskrit is spoken / read as hi-IN).
   const ansBcp = qLang === "te" ? "te-IN" : qLang === "en" ? "en-IN" : "hi-IN";
   const totalMarks = exam.questions.reduce((n, q) => n + q.marks, 0);
-  const written = exam.questions.filter((q) => q.type === "short" || q.type === "long");
-  const allMarked = written.every((q) => marks[q.id] !== undefined);
+  const allMarked = exam.questions.every((q) => marks[q.id] !== undefined);
+  const score = exam.questions.reduce((n, q) => n + (marks[q.id]?.score ?? 0), 0);
+  const pct = totalMarks ? Math.round((score / totalMarks) * 100) : 0;
+
+  async function save(m: Record<string, HwMark>) {
+    const r = await api.hw.saveAttempt({ id: set.id, examId: exam.id, attempt: { id: attemptId.current, answers: given, marks: m } });
+    if (r.ok) setSavedAt(new Date().toISOString());
+  }
 
   async function check() {
     setChecking(true); setNote(null);
-    const res: Record<string, boolean> = {};
+    const m: Record<string, HwMark> = {};
     for (const q of exam.questions) {
-      if (q.type === "mcq") res[q.id] = given[q.id] === q.answer;
-      if (q.type === "fill") res[q.id] = await api.hw.checkFill({ given: given[q.id] || "", expected: q.answer });
+      if (q.type === "mcq") m[q.id] = { score: given[q.id] === q.answer ? q.marks : 0, by: "auto" };
+      if (q.type === "fill") m[q.id] = { score: (await api.hw.checkFill({ given: given[q.id] || "", expected: q.answer })) ? q.marks : 0, by: "auto" };
     }
-    setAuto(res);
     // Written answers: blank = 0; the rest marked by Robo when the AI helper is on.
-    const m: Record<string, Mark> = {};
-    const toMark = written.filter((q) => (given[q.id] || "").trim());
+    const written = exam.questions.filter((q) => q.type === "short" || q.type === "long");
     written.filter((q) => !(given[q.id] || "").trim()).forEach((q) => { m[q.id] = { score: 0, by: "robo", feedback: "No answer yet. Read the model answer below." }; });
+    const toMark = written.filter((q) => (given[q.id] || "").trim());
     if (toMark.length && cat.ai) {
       const r = await api.hw.markWritten({ id: set.id, items: toMark.map((q) => ({ q: q.q, answer: q.answer, marks: q.marks, given: given[q.id] })) });
       if (r.ok && r.marks) r.marks.forEach((x, i) => { if (x) m[toMark[i].id] = { score: x.score, feedback: x.feedback, by: "robo" }; });
-      else setNote("Robo couldn't mark the written answers this time. Compare with the model answers and mark them yourself.");
+      if (!r.ok || !r.marks || r.marks.some((x) => !x)) setNote("Robo couldn't mark every written answer. Compare those with the model answer and mark them yourself.");
+    } else if (toMark.length) {
+      setNote("Compare your written answers with the model answers and mark them yourself.");
     }
     setMarks(m);
     setChecked(true); setChecking(false);
+    await save(m);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  const score = exam.questions.reduce((n, q) => {
-    if (q.type === "mcq" || q.type === "fill") return n + (auto[q.id] ? q.marks : 0);
-    return n + (marks[q.id]?.score ?? 0);
-  }, 0);
-
-  async function finish() {
-    if (saved) return;
-    await api.hw.saveAttempt({ id: set.id, examId: exam.id, score, total: totalMarks });
-    setSaved(true);
-    if (score / totalMarks >= 0.8) bigCheer(); else if (score / totalMarks >= 0.5) cheer();
+  /** The child changes a mark: keep Robo's feedback, re-save the same attempt. */
+  function setMine(q: HwQuestion, v: number) {
+    const m = { ...marks, [q.id]: { score: v, by: "me" as const, feedback: marks[q.id]?.feedback } };
+    setMarks(m);
+    void save(m);
   }
+
+  // While the test is being answered, Ask Robo is hidden (no help with answers).
+  useEffect(() => { onRunning?.(!checked); return () => onRunning?.(false); }, [checked]);
+
+  useEffect(() => {
+    if (!checked || !allMarked || cheered.current) return;
+    cheered.current = true;
+    if (pct >= 80) bigCheer(); else if (pct >= 50) cheer();
+  }, [checked, allMarked, pct]);
 
   let lastType: HwType | null = null;
   let n = 0;
-  const pct = totalMarks ? Math.round((score / totalMarks) * 100) : 0;
+  const when = (iso: string) => new Date(iso).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 
   return (
     <div className="fm-sh-player">
       <div className="fm-sh-row between">
         <button className="fm-secondary" onClick={onExit}>← Back to tests</button>
-        <span className="fm-sh-meta">{exam.questions.length} questions · {totalMarks} marks</span>
+        <span className="fm-sh-meta">{readOnly ? `Attempt of ${when(review!.at)} · ` : ""}{exam.questions.length} questions · {totalMarks} marks</span>
         <PdfButton label="Download PDF" fileName={`${set.title} - test`} build={() => examDocument(set, subject, exam, cat.typeLabel, checked)} />
       </div>
 
       {checked && (
-        <div className={"fm-sh-score" + (saved ? " saved" : "")}>
+        <div className="fm-sh-score saved">
           <b>{allMarked ? `${score} / ${totalMarks}` : `${score} / ${totalMarks} so far`}</b>
           <span>
             {!allMarked
-              ? "Now compare your written answers with the model answers and mark them: Got it, Partly or Not yet."
+              ? "Compare your written answers with the model answers and mark them: Got it, Partly or Not yet."
               : pct >= 80 ? "Superstar! You really know this chapter. 🌟" : pct >= 50 ? "Good work! Read the notes for the ones you missed and try again. 💪" : "Every try makes you stronger. Read the notes once more and try again. 🌱"}
           </span>
-          {allMarked && !saved && <button className="fm-primary" onClick={finish}>Save my score</button>}
-          {saved && <span className="fm-sh-dim">Score saved ✓</span>}
+          {savedAt && <span className="fm-sh-dim">{readOnly ? "📜 From your history" : "✓ Saved in your history"}</span>}
         </div>
       )}
-      {note && <div className="fm-sh-note">{note}</div>}
+      {note && !readOnly && <div className="fm-sh-note">{note}</div>}
 
       {exam.questions.map((q: HwQuestion) => {
         const head = q.type !== lastType ? (
@@ -101,15 +117,17 @@ export function ExamPlayer({ set, subject, cat, exam, onExit }: {
         ) : null;
         lastType = q.type;
         n++;
-        const ok = auto[q.id];
+        const num = n; // fixed per question (the click handler runs after the loop)
         const mk = marks[q.id];
+        const ok = !!mk && mk.score >= q.marks;
+        const objective = q.type === "mcq" || q.type === "fill";
         const setAns = (v: string) => setGiven((g) => ({ ...g, [q.id]: v }));
         return (
           <div key={q.id}>
             {head}
-            <div className={"fm-sh-q" + (checked && (q.type === "mcq" || q.type === "fill") ? (ok ? " good" : " again") : "")}>
+            <div className={"fm-sh-q" + (checked && objective && mk ? (ok ? " good" : " again") : "")}>
               <div className="fm-sh-q-top">
-                <span className="fm-sh-q-n">{n}</span>
+                <span className="fm-sh-q-n">{num}</span>
                 <p className="fm-sh-q-text" lang={qLang}>{q.q}</p>
                 <SayButton text={q.q + (q.options ? ". " + q.options.join(". ") : "")} bcp={qBcp} small />
               </div>
@@ -120,8 +138,7 @@ export function ExamPlayer({ set, subject, cat, exam, onExit }: {
                     const picked = given[q.id] === o;
                     const cls = checked ? (o === q.answer ? " right" : picked ? " picked-wrong" : "") : picked ? " picked" : "";
                     return (
-                      <button key={i} className={"fm-sh-opt" + cls} disabled={checked} lang={qLang}
-                        onClick={() => setAns(o)}>
+                      <button key={i} className={"fm-sh-opt" + cls} disabled={checked} lang={qLang} onClick={() => setAns(o)}>
                         <span>{"abcd"[i]}</span> {o}
                       </button>
                     );
@@ -141,10 +158,16 @@ export function ExamPlayer({ set, subject, cat, exam, onExit }: {
 
               {checked && (
                 <div className="fm-sh-answer">
-                  {(q.type === "mcq" || q.type === "fill") && (
+                  {onAsk && (
+                    <button className="fm-sh-asklink small askq" onClick={() => onAsk({
+                      kind: "question", label: `Test question ${num}`,
+                      text: `Question (${cat.typeLabel[q.type]}, ${q.marks} mark${q.marks > 1 ? "s" : ""}): ${q.q}${q.options ? "\nOptions: " + q.options.join(" / ") : ""}\nCorrect / model answer: ${q.answer}\nThe child answered: ${given[q.id] || "(nothing)"}${mk ? `\nMark: ${mk.score}/${q.marks}${mk.feedback ? " — " + mk.feedback : ""}` : ""}`,
+                    })}>🤖 Ask Robo why</button>
+                  )}
+                  {objective && (
                     <p>{ok ? "✅ Correct!" : "🔎 Let's look again — the answer is:"} {!ok && <b lang={qLang}>{q.answer}</b>}</p>
                   )}
-                  {(q.type === "short" || q.type === "long") && (
+                  {!objective && (
                     <>
                       {mk && (
                         <p className="fm-sh-robomark">
@@ -154,18 +177,15 @@ export function ExamPlayer({ set, subject, cat, exam, onExit }: {
                       )}
                       <p className="fm-sh-lab">Model answer <SayButton text={q.answer} bcp={qBcp} small /></p>
                       <p lang={qLang} className="fm-sh-model">{q.answer}</p>
-                      <div className="fm-sh-chips">
-                        {([[1, "🌟 Got it"], [0.5, "🙂 Partly"], [0, "🌱 Not yet"]] as [number, string][]).map(([f, l]) => {
-                          const v = Math.round(q.marks * f * 2) / 2;
-                          const on = mk?.by === "me" && mk.score === v;
-                          return (
-                            <button key={l} disabled={saved} className={"fm-chip" + (on ? " on" : "")}
-                              onClick={() => setMarks((s) => ({ ...s, [q.id]: { score: v, by: "me", feedback: s[q.id]?.feedback } }))}>
-                              {l}
-                            </button>
-                          );
-                        })}
-                      </div>
+                      {!readOnly && (
+                        <div className="fm-sh-chips">
+                          {([[1, "🌟 Got it"], [0.5, "🙂 Partly"], [0, "🌱 Not yet"]] as [number, string][]).map(([f, l]) => {
+                            const v = Math.round(q.marks * f * 2) / 2;
+                            const on = mk?.by === "me" && mk.score === v;
+                            return <button key={l} className={"fm-chip" + (on ? " on" : "")} onClick={() => setMine(q, v)}>{l}</button>;
+                          })}
+                        </div>
+                      )}
                     </>
                   )}
                 </div>

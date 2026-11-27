@@ -102,6 +102,21 @@ pages: photos, screenshots (Ctrl+V works) or a PDF (first 40 pages).
   answer (one request per answer, half marks, one line of feedback), and the child
   can change the mark.
 - **Download PDF**: study notes, question paper, or paper with answer key (A4).
+- **History**: every checked test is saved in full (answers, each mark, Robo's feedback;
+  last 20 per test) and re-saved if the child changes a mark. **📜 History** on a test
+  card lists the tries with progress since the first, and **Review answers** reopens
+  one read-only. Parents' Corner → **📚 Homework** shows totals, each subject's
+  average, recent tests and the questions worth practising together.
+- **🤖 Ask Robo** (`src/components/homework/AskRobo.tsx`): a study chat that knows the
+  chapter. Ask about the whole homework, one page, one stanza, or (after checking) one
+  test question ("Why is this the answer?"). Answers come from the chapter's notes first;
+  anything extra (the poet, history, real-life examples) is marked "Beyond the book".
+  Quick asks (explain simply, main message, memory trick, quiz me…), answers in English
+  or the chapter's language with 🔊, questions typed / typed in English letters / spoken.
+  The conversation is kept per homework (last 60 messages). Hidden while a test is
+  being answered, so it can't give answers away.
+- **Cache**: a page is read once (notes stored, never re-sent unless ↻); Sarvam voice
+  audio is cached on disk per text + language.
 - **Text size** A / A+ / A++ in the top bar scales the whole app (remembered).
 
 Why this design (tested on real pages): chat vision models misread Telugu print

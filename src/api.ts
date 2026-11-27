@@ -357,9 +357,22 @@ export interface HwPage { id: string; file: string; mime: string; name: string; 
 export interface HwQuestion { id: string; type: HwType; q: string; options?: string[]; answer: string; marks: number; page: number | null }
 export interface HwExam {
   id: string; createdAt: string; pageIds: string[]; counts: Record<HwType, number>; questionLang: HwLang;
-  questions: HwQuestion[]; attempts: { score: number; total: number; at: string }[];
+  questions: HwQuestion[]; attempts: HwAttempt[];
 }
-export interface HwSet { id: string; cls: string; subject: string; title: string; createdAt: string; updatedAt: string; pages: HwPage[]; exams: HwExam[] }
+export interface HwMark { score: number; by: "robo" | "me" | "auto"; feedback?: string }
+/** One sitting of a test. Older attempts (before history) have only score / total / at. */
+export interface HwAttempt {
+  id?: string; at: string; score: number; total: number;
+  answers?: Record<string, string>; marks?: Record<string, HwMark>; complete?: boolean;
+}
+export interface HwSummary {
+  totals: { homework: number; pages: number; pagesRead: number; tests: number; attempts: number };
+  subjects: { cls: string; subject: string; name: string; icon: string; homework: number; pagesRead: number; attempts: number; average: number | null; last: string | null }[];
+  recent: { setId: string; examId: string; attemptId: string | null; title: string; subject: string; icon: string; cls: string; at: string; score: number; total: number }[];
+  weak: { title: string; subject: string; q: string; type: HwType; answer: string; given: string; feedback: string; at: string }[];
+}
+export interface HwChatMsg { role: "child" | "bot"; text: string; at: string; focus?: string; lang?: "en" | "chapter" }
+export interface HwSet { id: string; cls: string; subject: string; title: string; createdAt: string; updatedAt: string; pages: HwPage[]; exams: HwExam[]; chat?: HwChatMsg[] }
 export interface HwSetSummary { id: string; title: string; cls: string; subject: string; createdAt: string; updatedAt: string; pages: number; done: number; exams: number }
 type R<T> = Promise<{ ok: boolean; reason?: string } & Partial<T>>;
 export interface HwBridge {
@@ -377,7 +390,10 @@ export interface HwBridge {
   analyzePage(p: { id: string; pageId: string }): R<{ page: HwPage }>;
   makeExam(p: { id: string; pageIds: string[]; counts: Record<HwType, number>; questionLang: "chapter" | "en" }): R<{ exam: HwExam }>;
   deleteExam(p: { id: string; examId: string }): R<{ set: HwSet }>;
-  saveAttempt(p: { id: string; examId: string; score: number; total: number }): R<{ exam: HwExam }>;
+  saveAttempt(p: { id: string; examId: string; attempt: { id: string; answers: Record<string, string>; marks: Record<string, HwMark> } }): R<{ exam: HwExam }>;
+  summary(): Promise<HwSummary>;
+  chat(p: { id: string; pageIds: string[]; focus?: string; focusLabel?: string; message: string; answerLang: "en" | "chapter" }): R<{ reply: string; suggestions: string[]; chat: HwChatMsg[] }>;
+  clearChat(id: string): R<{ chat: HwChatMsg[] }>;
   checkFill(p: { given: string; expected: string }): Promise<boolean>;
   speak(p: { text: string; language: string }): Promise<TtsResult>;
   transcribe(p: { audioBase64: string; mime: string; language: string }): Promise<{ ok: boolean; transcript?: string; error?: string }>;

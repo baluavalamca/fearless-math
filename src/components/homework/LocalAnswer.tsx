@@ -18,9 +18,13 @@ const NAME: Record<string, string> = { hi: "Hindi", te: "Telugu", sa: "Sanskrit"
 const SAMPLE: Record<TypeLang, string> = { hi: "namaste → नमस्ते", te: "pustakam → పుస్తకం", sa: "dharma → धर्म" };
 const MAX_REC_MS = 28000; // Sarvam's quick speech-to-text takes about 30 seconds per piece
 
-export function LocalAnswer({ lang, bcp, value, onChange, multiline, rows, placeholder, disabled, sarvam }: {
+export function LocalAnswer({ lang, bcp, value, onChange, multiline, rows, placeholder, disabled, sarvam, onEnter, compact }: {
   lang: string; bcp: string; value: string; onChange: (v: string) => void;
   multiline?: boolean; rows?: number; placeholder?: string; disabled?: boolean; sarvam: boolean;
+  /** Single-line boxes: Enter sends (after converting the last typed word). */
+  onEnter?: (v: string) => void;
+  /** Hide the photo / letters tools (chat box). */
+  compact?: boolean;
 }) {
   const indic = lang === "hi" || lang === "te" || lang === "sa";
   const tl = (indic ? lang : "hi") as TypeLang;
@@ -72,6 +76,16 @@ export function LocalAnswer({ lang, bcp, value, onChange, multiline, rows, place
   }
 
   function onKeyDown(e: React.KeyboardEvent<HTMLInputElement | HTMLTextAreaElement>) {
+    if (e.key === "Enter" && !multiline && onEnter) {
+      e.preventDefault();
+      const el = e.currentTarget;
+      let v = el.value;
+      const r = indic && phonetic ? latinBefore(v, v.length) : null;
+      if (r) { v = v.slice(0, r[0]) + convertText(v.slice(r[0]), tl); onChange(v); }
+      setPreview(null);
+      onEnter(v);
+      return;
+    }
     if (!indic || !phonetic) return;
     const k = e.key;
     const boundary = k === " " || k === "Enter" || k === "Tab" || /^[.,;:!?)\]]$/.test(k);
@@ -165,10 +179,10 @@ export function LocalAnswer({ lang, bcp, value, onChange, multiline, rows, place
               {rec ? "⏹ Stop" : `🎤 Speak${indic ? " in " + NAME[lang] : ""}`}
             </button>
           )}
-          {sarvam && (
+          {sarvam && !compact && (
             <button type="button" className="fm-sh-tool" onClick={() => fileRef.current?.click()} disabled={!!busy}>📷 Photo of written answer</button>
           )}
-          {indic && (
+          {indic && !compact && (
             <button type="button" className={"fm-sh-tool" + (pad ? " on" : "")} onClick={() => setPad(!pad)}>🔤 Letters</button>
           )}
           {indic && <button type="button" className="fm-sh-tool ghost" onClick={() => setHelp(!help)} aria-expanded={help}>? How to type</button>}

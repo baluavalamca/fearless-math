@@ -6,6 +6,7 @@ import { NotesTab } from "./NotesTab";
 import { ExamTab } from "./ExamTab";
 import { friendly } from "../../homework/messages";
 import { stopHwVoice } from "../../homework/voice";
+import { AskFocus, AskRobo } from "./AskRobo";
 
 type Tab = "pages" | "notes" | "exam";
 
@@ -19,6 +20,10 @@ export function SetView({ id, cat, onBack }: { id: string; cat: HwCatalog; onBac
   const [editing, setEditing] = useState(false);
   const [title, setTitle] = useState("");
   const alive = useRef(true);
+  const [askOpen, setAskOpen] = useState(false);
+  const [focus, setFocus] = useState<AskFocus | null>(null);
+  const [testRunning, setTestRunning] = useState(false);
+  function ask(f: AskFocus | null) { setFocus(f); setAskOpen(true); }
 
   async function reload() {
     const r = await api.hw.get(id);
@@ -100,8 +105,17 @@ export function SetView({ id, cat, onBack }: { id: string; cat: HwCatalog; onBac
       {msg && <div className="fm-sh-note err" onClick={() => setMsg(null)}>{msg}</div>}
 
       {tab === "pages" && <PagesTab set={set} cat={cat} queue={queue} reading={reading} onChanged={reload} onRead={readPages} onOpenNotes={() => setTab("notes")} />}
-      {tab === "notes" && <NotesTab set={set} subject={subject} cat={cat} onGoPages={() => setTab("pages")} />}
-      {tab === "exam" && <ExamTab set={set} subject={subject} cat={cat} onChanged={reload} onGoPages={() => setTab("pages")} />}
+      {tab === "notes" && <NotesTab set={set} subject={subject} cat={cat} onGoPages={() => setTab("pages")} onAsk={ask} />}
+      {tab === "exam" && <ExamTab set={set} subject={subject} cat={cat} onChanged={reload} onGoPages={() => setTab("pages")} onAsk={ask} onTestRunning={setTestRunning} />}
+
+      {/* Ask Robo: hidden while a test is being answered, so it can't give answers away. */}
+      {!testRunning && !askOpen && (
+        <button className="fm-sh-askfab" onClick={() => ask(null)} title="Ask Robo about this homework">🤖 Ask Robo</button>
+      )}
+      {askOpen && !testRunning && (
+        <AskRobo set={set} subject={subject} cat={cat} focus={focus} onClearFocus={() => setFocus(null)}
+          onClose={() => setAskOpen(false)} onChat={(chat) => setSet((s) => (s ? { ...s, chat } : s))} />
+      )}
     </div>
   );
 }

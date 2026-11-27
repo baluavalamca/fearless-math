@@ -532,7 +532,22 @@ function registerIpc() {
     return { ok: true, exam: hwStore.addExam(owner, id, r.exam) };
   }));
   ipcMain.handle("hw:deleteExam", safe((_e, { id, examId }) => ({ ok: true, set: hwStore.removeExam(pid(), id, examId) })));
-  ipcMain.handle("hw:saveAttempt", safe((_e, { id, examId, score, total }) => ({ ok: true, exam: hwStore.saveAttempt(pid(), id, examId, { score, total }) })));
+  ipcMain.handle("hw:saveAttempt", safe((_e, { id, examId, attempt }) => ({ ok: true, exam: hwStore.saveAttempt(pid(), id, examId, attempt) })));
+  ipcMain.handle("hw:summary", () => hwStore.summary(pid()));
+  // Ask Robo about the homework: grounded on the chosen pages' notes; the conversation is
+  // kept with the homework (on this computer). Only notes text + the question are sent.
+  ipcMain.handle("hw:chat", safe(async (_e, { id, pageIds, focus, focusLabel, message, answerLang }) => {
+    const owner = pid();
+    const set = hwStore.get(owner, id);
+    const r = await homework.chat({ set, pageIds, focus, history: set.chat || [], message, answerLang, ai });
+    if (!r.ok) return r;
+    const chat = hwStore.addChat(owner, id, [
+      { role: "child", text: String(message), focus: focusLabel, lang: answerLang },
+      { role: "bot", text: r.reply, lang: answerLang },
+    ]);
+    return { ok: true, reply: r.reply, suggestions: r.suggestions, chat };
+  }));
+  ipcMain.handle("hw:clearChat", safe((_e, id) => ({ ok: true, chat: hwStore.clearChat(pid(), id) })));
   ipcMain.handle("hw:checkFill", (_e, { given, expected }) => homework.sameAnswer(given, expected));
   // Answering in Hindi / Telugu: speak it (Sarvam speech-to-text in that language), or
   // write on paper and photograph it (Sarvam Vision, handwriting). Nothing is stored.

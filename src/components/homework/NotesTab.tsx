@@ -5,9 +5,10 @@ import { notesDocument } from "../../homework/pdfDoc";
 import { PdfButton } from "./PdfButton";
 import { PageThumb } from "./PagesTab";
 import { HardWord } from "./HardWord";
+import { AskFocus } from "./AskRobo";
 
 /** Study notes, stanza by stanza: original + 🔊, pronunciation, English meaning, hard words. */
-export function NotesTab({ set, subject, cat, onGoPages }: { set: HwSet; subject: HwSubject; cat: HwCatalog; onGoPages: () => void }) {
+export function NotesTab({ set, subject, cat, onGoPages, onAsk }: { set: HwSet; subject: HwSubject; cat: HwCatalog; onGoPages: () => void; onAsk: (f: AskFocus) => void }) {
   const read = set.pages.filter((p) => p.notes);
   const [pick, setPick] = useState<string>("all");
   const [showPron, setShowPron] = useState(true);
@@ -57,6 +58,7 @@ export function NotesTab({ set, subject, cat, onGoPages }: { set: HwSet; subject
             <header className="fm-sh-notehead">
               <h2>Page {pageNo(p.id)} · {n.title}</h2>
               <SayButton text={whole} bcp={lang.bcp} label={`Read page in ${lang.name}`} />
+              <button className="fm-sh-asklink" onClick={() => onAsk({ kind: "page", label: `Page ${pageNo(p.id)} · ${n.title}`, text: whole, pageId: p.id })}>🤖 Ask about this page</button>
               {indic && (
                 <small className="fm-sh-dim">
                   {n.readBy === "sarvam" ? "Text read by Sarvam Vision" : "Text read by Robo — check it against your book"}
@@ -70,6 +72,7 @@ export function NotesTab({ set, subject, cat, onGoPages }: { set: HwSet; subject
                 <div className="fm-sh-orig-row">
                   <span className="fm-sh-secno">{n.kind === "poem" ? `Stanza ${i + 1}` : `Part ${i + 1}`}</span>
                   <SayButton text={s.original} bcp={lang.bcp} label={`Say in ${lang.name}`} small />
+                  <button className="fm-sh-asklink small" onClick={() => onAsk({ kind: "part", label: `Page ${pageNo(p.id)} · ${n.kind === "poem" ? "Stanza" : "Part"} ${i + 1}`, text: s.original + (s.meaning ? "\n(Meaning: " + s.meaning + ")" : ""), pageId: p.id })}>🤖 Ask</button>
                 </div>
                 <p className="fm-sh-orig" lang={htmlLang}>{s.original}</p>
                 {indic && showPron && s.pronunciation && (

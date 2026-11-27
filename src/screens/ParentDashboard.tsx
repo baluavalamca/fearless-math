@@ -4,6 +4,7 @@
  * PINs). Parent-dashboard PIN default 1234; per-child login PINs are set here too.
  */
 import { useEffect, useState, type ReactNode } from "react";
+import { ParentHomework } from "../components/homework/ParentHomework";
 import { Check } from "lucide-react";
 import { AiStatus, DashboardData, DashboardTrend, MediaStatus, MediaConfig, MistakePatternsResult, Profile, ProviderInfo, api } from "../api";
 import { refreshVoiceStatus } from "../speech";
@@ -23,10 +24,11 @@ const kidClassLabel = (g: number) => (g <= 2 ? ["PP1", "Class 1", "Class 2"][g] 
 const PIN_KEY = "fm_parent_pin";
 const getPin = () => localStorage.getItem(PIN_KEY) || "1234";
 
-type Tab = "overview" | "progress" | "create" | "tutor" | "settings";
+type Tab = "overview" | "progress" | "homework" | "create" | "tutor" | "settings";
 const TABS: { id: Tab; label: string }[] = [
   { id: "overview", label: "📊 Overview" },
   { id: "progress", label: "🗺️ Progress" },
+  { id: "homework", label: "📚 Homework" },
   { id: "create", label: "✏️ Create" },
   { id: "tutor", label: "🤖 AI & Media" },
   { id: "settings", label: "⚙️ Settings" },
@@ -479,6 +481,13 @@ export function ParentDashboard({ autoUnlock = false }: { autoUnlock?: boolean }
             );
           })}
           <p className="fm-dash-note">Hints are GOOD — they mean your child asked for help instead of giving up. Never scold hint usage.</p>
+        </Section>
+      )}
+
+      {/* -------- HOMEWORK -------- */}
+      {tab === "homework" && (
+        <Section id="homework" icon="📚" title="Homework" sub="Subjects studied from the textbook, practice tests and where to help.">
+          <ParentHomework name={data.profile.name} />
         </Section>
       )}
 
