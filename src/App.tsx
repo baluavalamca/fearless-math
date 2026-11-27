@@ -6,6 +6,7 @@ import { LessonPlayer } from "./screens/LessonPlayer";
 import { MistakeClinic } from "./screens/MistakeClinic";
 import { AskRobo } from "./screens/AskRobo";
 import { HomeworkSolver } from "./screens/HomeworkSolver";
+import { Homework } from "./screens/Homework";
 import { FunFacts } from "./screens/FunFacts";
 import { Dictionary } from "./screens/Dictionary";
 import { Algorithms } from "./screens/Algorithms";
@@ -22,7 +23,7 @@ import { Emoji3D } from "./components/ObjectIcon";
 import { RoboAvatar } from "./components/RoboAvatar";
 import { isAutoRead, setAutoRead, stopSpeaking, setSpeechLang } from "./speech";
 
-type Screen = "map" | "clinic" | "ask" | "homework" | "facts" | "tricks" | "formulas" | "algos" | "dict" | "parent";
+type Screen = "map" | "clinic" | "study" | "ask" | "homework" | "facts" | "tricks" | "formulas" | "algos" | "dict" | "parent";
 
 /* Navigation is split in two:
  *  TOP  — the two everyday destinations a learner uses constantly.
@@ -31,10 +32,11 @@ type Screen = "map" | "clinic" | "ask" | "homework" | "facts" | "tricks" | "form
 const TOP_NAV: { id: Screen; icon: string; label: string }[] = [
   { id: "map", icon: "🌳", label: "Ganita Grove" },
   { id: "clinic", icon: "🏥", label: "Mistake Clinic" },
+  { id: "study", icon: "📚", label: "Homework" },
 ];
 const MENU_NAV: { id: Screen; icon: string; label: string; sub: string }[] = [
   { id: "ask", icon: "🤖", label: "Ask Robo", sub: "Your AI maths tutor" },
-  { id: "homework", icon: "📸", label: "Homework Helper", sub: "Photo → solve or coach" },
+  { id: "homework", icon: "📸", label: "Maths Photo Help", sub: "Photo of a sum → solve or coach" },
   { id: "facts", icon: "💡", label: "Fun Facts", sub: "200 maths wonders" },
   { id: "tricks", icon: "🪄", label: "Tips & Tricks", sub: "Fast mental maths" },
   { id: "formulas", icon: "📐", label: "Formula Book", sub: "Every formula, one place" },
@@ -52,6 +54,18 @@ const LANGS: { id: LangId; label: string; native: string; bcp: string }[] = [
   { id: "hi", label: "हिं", native: "हिंदी", bcp: "hi-IN" },
   { id: "te", label: "తె", native: "తెలుగు", bcp: "te-IN" },
 ];
+/* Text size for the whole app (A / A+ / A++), like a browser's zoom: everything grows
+ * together so layouts stay intact. Remembered on this computer. */
+const SIZES = [
+  { id: "a", label: "A", zoom: 1, title: "Normal text" },
+  { id: "a1", label: "A+", zoom: 1.15, title: "Bigger text" },
+  { id: "a2", label: "A++", zoom: 1.3, title: "Biggest text" },
+] as const;
+type SizeId = (typeof SIZES)[number]["id"];
+function readSize(): SizeId {
+  try { const s = localStorage.getItem("fm_textsize"); return (SIZES.find((x) => x.id === s)?.id) ?? "a"; } catch { return "a"; }
+}
+
 type ThemeId = "rainbow" | "space" | "unicorn" | "ocean" | "dino" | "candy" | "fairy" | "jungle" | "racing"
   | "light" | "dark";
 
@@ -84,6 +98,13 @@ export default function App() {
     const s = localStorage.getItem("fm_theme");
     return (THEMES.find((t) => t.id === s)?.id) ?? "light";
   });
+
+  const [size, setSize] = useState<SizeId>(readSize);
+  useEffect(() => {
+    const z = SIZES.find((x) => x.id === size)?.zoom ?? 1;
+    (document.documentElement.style as CSSStyleDeclaration & { zoom: string }).zoom = String(z);
+    try { localStorage.setItem("fm_textsize", size); } catch { /* preference only */ }
+  }, [size]);
 
   const [lang, setLang] = useState<LangId>(() => {
     const s = localStorage.getItem("fm_lang");
@@ -242,6 +263,13 @@ export default function App() {
             {n.icon} {n.label}
           </button>
         ))}
+        <div className="fm-nav-size" role="radiogroup" aria-label="Text size">
+          {SIZES.map((x) => (
+            <button key={x.id} role="radio" aria-checked={size === x.id} title={x.title}
+              className={"fm-nav-size-chip s-" + x.id + (size === x.id ? " on" : "")}
+              onClick={() => setSize(x.id)}>{x.label}</button>
+          ))}
+        </div>
         <div className="fm-nav-lang" role="radiogroup" aria-label="Choose a language">
           {LANGS.filter((l) => l.id === "en" || enabledLangs?.includes(l.id)).map((l) => (
             <button key={l.id} role="radio" aria-checked={lang === l.id} title={l.native}
@@ -254,6 +282,7 @@ export default function App() {
       {screen === "map" && concepts && <WorldMap concepts={concepts} profile={profile} onOpen={openConcept} onDeepDive={deepDive} onFacts={() => setScreen("facts")} lang={lang} onChangeLanguage={changeLanguage} enabledLangs={enabledLangs} />}
       {screen === "map" && !concepts && <div className="fm-loading">Loading…</div>}
       {screen === "clinic" && <MistakeClinic />}
+      {screen === "study" && <Homework profile={profile} />}
       {screen === "ask" && <AskRobo profile={profile} concepts={concepts ?? []} onOpen={openConcept} seed={askSeed} onSeedConsumed={() => setAskSeed(null)} />}
       {screen === "homework" && <HomeworkSolver profile={profile} concepts={concepts ?? []} onOpenConcept={openConcept} />}
       {screen === "facts" && <FunFacts lang={lang} />}

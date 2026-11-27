@@ -8,6 +8,7 @@ const ai = require("./aiService");
 const media = require("./mediaService");
 const video = require("./videoService");
 const mistakeFamilies = require("./mistakeFamilies");
+const homework = require("./homeworkService");
 
 // Some Windows GPU driver / virtual-display combinations leave the Chromium
 // compositor unable to flush a frame to the actual window surface — the DOM
@@ -17,7 +18,9 @@ const mistakeFamilies = require("./mistakeFamilies");
 // app.whenReady()/app ready.
 app.disableHardwareAcceleration();
 
-let store, content, userConceptsDir;
+let store, content, userConceptsDir, hwStore;
+// PDFs this run saved: only these may be opened again from the renderer.
+const savedPdfs = new Set();
 
 /* User-authored concepts (from the "Create a Lesson" feature) live in a writable
  * dir and are merged into the in-memory concept map so they behave exactly like
@@ -489,6 +492,99 @@ function registerIpc() {
   // ---- Extend the syllabus: create a concept from a topic (parent/teacher) ----
   ipcMain.handle("stt:sarvam", async (_e, p) => media.sarvamTranscribe(p));
 
+  /* ---- Homework: study notes + exams from the child's own textbook pages ----
+   * Everything is per active profile; only page images + class + subject reach
+   * the AI provider (see electron/homeworkService.js). */
+  const pid = () => (profile ? profile.id : 0);
+  const safe = (fn) => async (...args) => {
+    try { return await fn(...args); } catch (e) { return { ok: false, reason: String(e?.message || e) }; }
+  };
+  ipcMain.handle("hw:catalog", () => ({
+    classes: homework.CLASSES,
+    subjects: Object.fromEntries(homework.CLASSES.map((c) => [c, homework.subjectsFor(c)])),
+    langs: homework.LANGS, marks: homework.MARKS, typeLabel: homework.TYPE_LABEL, maxPerType: homework.MAX_PER_TYPE,
+    cls: hwStore.getClass(pid()),
+    ai: ai.isUsable(), sarvam: media.hasSarvamKey(),
+  }));
+  ipcMain.handle("hw:setClass", safe((_e, cls) => ({ ok: true, cls: hwStore.setClass(pid(), cls) })));
+  ipcMain.handle("hw:list", () => hwStore.list(pid()));
+  ipcMain.handle("hw:get", safe((_e, id) => ({ ok: true, set: hwStore.get(pid(), id) })));
+  ipcMain.handle("hw:create", safe((_e, p) => ({ ok: true, set: hwStore.create(pid(), p) })));
+  ipcMain.handle("hw:rename", safe((_e, { id, title }) => ({ ok: true, set: hwStore.rename(pid(), id, title) })));
+  ipcMain.handle("hw:delete", safe((_e, id) => ({ ok: hwStore.remove(pid(), id) })));
+  ipcMain.handle("hw:addPage", safe((_e, { id, imageBase64, mime, name }) => ({ ok: true, page: hwStore.addPage(pid(), id, { imageBase64, mime, name }) })));
+  ipcMain.handle("hw:removePage", safe((_e, { id, pageId }) => ({ ok: true, set: hwStore.removePage(pid(), id, pageId) })));
+  ipcMain.handle("hw:movePage", safe((_e, { id, pageId, delta }) => ({ ok: true, set: hwStore.movePage(pid(), id, pageId, delta) })));
+  ipcMain.handle("hw:pageImage", safe((_e, { id, pageId }) => ({ ok: true, ...hwStore.readImage(pid(), id, pageId) })));
+  ipcMain.handle("hw:analyzePage", safe(async (_e, { id, pageId }) => {
+    const owner = pid();
+    const set = hwStore.get(owner, id);
+    const image = hwStore.readImage(owner, id, pageId);
+    const r = await homework.analyzePage({ set, image, ai, media });
+    const page = hwStore.setPageResult(owner, id, pageId, r.ok ? { notes: r.notes } : { error: r.reason });
+    return { ok: r.ok, reason: r.reason, page };
+  }));
+  ipcMain.handle("hw:makeExam", safe(async (_e, { id, pageIds, counts, questionLang }) => {
+    const owner = pid();
+    const set = hwStore.get(owner, id);
+    const r = await homework.generateExam({ set, pageIds, counts, questionLang, ai });
+    if (!r.ok) return r;
+    return { ok: true, exam: hwStore.addExam(owner, id, r.exam) };
+  }));
+  ipcMain.handle("hw:deleteExam", safe((_e, { id, examId }) => ({ ok: true, set: hwStore.removeExam(pid(), id, examId) })));
+  ipcMain.handle("hw:saveAttempt", safe((_e, { id, examId, score, total }) => ({ ok: true, exam: hwStore.saveAttempt(pid(), id, examId, { score, total }) })));
+  ipcMain.handle("hw:checkFill", (_e, { given, expected }) => homework.sameAnswer(given, expected));
+  // Answering in Hindi / Telugu: speak it (Sarvam speech-to-text in that language), or
+  // write on paper and photograph it (Sarvam Vision, handwriting). Nothing is stored.
+  const HW_STT = { "hi-IN": "hi-IN", "te-IN": "te-IN", "en-IN": "en-IN" };
+  ipcMain.handle("hw:transcribe", (_e, { audioBase64, mime, language }) =>
+    media.sarvamTranscribe({ audioBase64, mime, language: HW_STT[language] || "unknown", anyProvider: true }));
+  ipcMain.handle("hw:readWriting", async (_e, { imageBase64, mime, language }) => {
+    if (!media.hasSarvamKey()) return { ok: false, error: "no-voice-key" };
+    if (String(imageBase64 || "").length > 12_000_000) return { ok: false, error: "image-too-large" };
+    return media.sarvamOcr({ imageBase64, mime, language, handwritten: true, timeoutMs: 90000 });
+  });
+  ipcMain.handle("hw:markWritten", safe(async (_e, { id, items }) =>
+    homework.markWritten({ set: hwStore.get(pid(), id), items, ai })));
+  // Pronunciation voice: Sarvam in the text's own language (hi-IN / te-IN / en-IN).
+  ipcMain.handle("hw:speak", (_e, { text, language }) => media.sarvamTTS({ text, language, anyProvider: true, pace: 0.85 }));
+
+  /* ---- Save a renderer-built HTML document as a PDF (A4) ---- */
+  ipcMain.handle("pdf:save", safe(async (e, { html, fileName }) => {
+    if (typeof html !== "string" || html.length > 20_000_000) return { ok: false, reason: "bad-html" };
+    const tmp = path.join(app.getPath("temp"), `fearlessmath-${Date.now()}.html`);
+    fs.writeFileSync(tmp, html, "utf8");
+    const w = new BrowserWindow({ show: false, webPreferences: { sandbox: true, javascript: false } });
+    let pdf;
+    try {
+      await w.loadFile(tmp);
+      pdf = await w.webContents.printToPDF({
+        pageSize: "A4", printBackground: true,
+        margins: { top: 0.55, bottom: 0.6, left: 0.55, right: 0.55 },
+        displayHeaderFooter: true, headerTemplate: "<span></span>",
+        footerTemplate: '<div style="font-size:8px;width:100%;text-align:center;color:#888;font-family:sans-serif">FearlessMath · <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
+      });
+    } finally {
+      w.destroy();
+      try { fs.unlinkSync(tmp); } catch { /* temp file already gone */ }
+    }
+    const name = String(fileName || "FearlessMath").replace(/[\\/:*?"<>|]+/g, " ").trim().slice(0, 100) || "FearlessMath";
+    const parent = BrowserWindow.fromWebContents(e.sender);
+    const { canceled, filePath } = await dialog.showSaveDialog(parent, {
+      title: "Save as PDF", defaultPath: path.join(app.getPath("documents"), name + ".pdf"),
+      filters: [{ name: "PDF", extensions: ["pdf"] }],
+    });
+    if (canceled || !filePath) return { ok: false, reason: "cancelled" };
+    fs.writeFileSync(filePath, pdf);
+    savedPdfs.add(filePath);
+    return { ok: true, path: filePath };
+  }));
+  ipcMain.handle("pdf:open", async (_e, p) => {
+    if (!savedPdfs.has(p)) return { ok: false };
+    const err = await shell.openPath(p);
+    return { ok: !err };
+  });
+
   ipcMain.handle("concept:create", async (_e, { topic, grade, language, ground, verify }) => {
     if (!profile || profile.role === "student") return { ok: false, reason: "not-allowed" };
     const res = await ai.generateConcept({ topic, grade: Number.isInteger(grade) ? grade : profile.grade, language, ground: ground !== false, verify: verify !== false });
@@ -557,6 +653,7 @@ app.whenReady().then(() => {
   ai.init(path.join(app.getPath("userData"), "ai"));
   media.init(path.join(app.getPath("userData"), "media"));
   video.init(path.join(app.getPath("userData"), "media"));
+  hwStore = homework.createHomeworkStore(path.join(app.getPath("userData"), "homework"));
   registerIpc();
   createWindow();
   app.on("activate", () => BrowserWindow.getAllWindows().length === 0 && createWindow());

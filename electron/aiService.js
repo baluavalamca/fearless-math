@@ -175,10 +175,11 @@ function decryptKey(stored) {
   return null;
 }
 
-function configure({ enabled, provider, apiKey, model, baseUrl }) {
+function configure({ enabled, provider, apiKey, model, baseUrl, studyModel }) {
   if (typeof enabled === "boolean") settings.enabled = enabled;
   if (provider && PROVIDERS[provider]) settings.provider = provider;
   if (typeof model === "string") settings.model = model.trim();
+  if (typeof studyModel === "string") settings.studyModel = studyModel.trim();
   if (apiKey) settings.keyStored = encryptKey(apiKey.trim());
   if (apiKey === "") settings.keyStored = null;
   if (typeof baseUrl === "string") {
@@ -387,7 +388,7 @@ async function callProvider(prompt, opts = {}) {
   // Local providers (Ollama, LM Studio) run on-device and need no key.
   if (!key && !p.local) throw new Error("no-key");
 
-  const model = (settings.model && settings.model.trim()) || p.defaultModel;
+  const model = (opts.model && String(opts.model).trim()) || (settings.model && settings.model.trim()) || p.defaultModel;
   const url = providerUrl(settings.provider, p);
   const maxTokens = opts.maxTokens || 400;
   // Optional multi-modal image (homework photo). { mime, data: base64 (no data: prefix) }.
@@ -440,6 +441,9 @@ async function callProvider(prompt, opts = {}) {
     body: JSON.stringify({
       model, max_tokens: maxTokens, temperature: 0.4,
       messages: [{ role: "user", content }],
+      // JSON mode (OpenAI only): long structured replies such as Homework study notes
+      // must parse; other OpenAI-style providers differ in support, so leave them be.
+      ...(opts.json && settings.provider === "openai" ? { response_format: { type: "json_object" } } : {}),
     }),
   });
   if (!r.ok) {
@@ -450,6 +454,28 @@ async function callProvider(prompt, opts = {}) {
   const j = await r.json();
   return j.choices?.[0]?.message?.content ?? "";
 }
+
+/** True when an AI provider is switched on and reachable without more setup. */
+function isUsable() {
+  const p = PROVIDERS[settings.provider] || PROVIDERS.anthropic;
+  return !!settings.enabled && (!!p.local || !!settings.keyStored);
+}
+/** Model for reading textbook pages + writing tests (Homework). Reading small Hindi /
+ *  Telugu print needs a strong vision model: side by side on the same page, gpt-4o-mini
+ *  misread words (भृकुटी -> भक्ति) where gpt-4.1 read every word correctly in half the
+ *  time. So on OpenAI's default/mini models, Homework uses gpt-4.1; a parent can set
+ *  `studyModel` to choose another. Other providers use the configured model. */
+function studyModel() {
+  if (settings.studyModel && settings.studyModel.trim()) return settings.studyModel.trim();
+  if (settings.provider === "openai") {
+    const m = (settings.model || "").trim();
+    if (!m || /mini|nano/i.test(m)) return "gpt-4.1";
+  }
+  return undefined;
+}
+
+/** Is the configured provider an on-device one (Ollama / LM Studio)? */
+function isLocal() { return !!(PROVIDERS[settings.provider] || {}).local; }
 
 /* ---------------- public features ---------------- */
 
@@ -1195,6 +1221,7 @@ async function generateConcept({ topic, grade, language, ground = true, verify =
 }
 
 module.exports = {
+  callProvider, isUsable, isLocal, studyModel,
   init, configure, getStatus, providers, explain, whyWrong, coach, rephraseQuestion, askTutor, generateConcept, weeklySummary, solveHomework, mistakePatternInsight,
   // pure functions exported for tests
   buildExplainPrompt, buildWhyWrongPrompt, buildCoachPrompt, buildRephrasePrompt, coachLeaksAnswer, extractJson, validateAiResponse, validateSteps, cacheKey,

@@ -9,7 +9,7 @@
     "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && cross-env ELECTRON_START_URL=http://localhost:5173 electron .\"",
     "build": "vite build",
     "start": "electron .",
-    "test": "node tests/logic.test.js && node tests/store.test.js && node tests/ai.test.js && node tests/practice.test.js",
+    "test": "node tests/logic.test.js && node tests/store.test.js && node tests/ai.test.js && node tests/practice.test.js && node tests/homework.test.js",
     "validate-content": "node tools/validate-content.js content-packs/cbse-class3-5-en-v1/concepts content-packs/cbse-pp1-2-en-v1/concepts",
     "validate-i18n": "node tools/validate-i18n.js --en content-packs/cbse-class3-5-en-v1/concepts,content-packs/cbse-pp1-2-en-v1/concepts --tr content-packs/cbse-class3-5-hi-v1/concepts,content-packs/cbse-class3-5-te-v1/concepts",
     "translate": "node tools/translate-pack.js",
@@ -24,6 +24,7 @@
     "katex": "^0.16.11",
     "lottie-react": "^2.4.1",
     "lucide-react": "^1.30.0",
+    "pdfjs-dist": "^4.10.38",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "three": "^0.160.0"

@@ -249,6 +249,9 @@ interface FmBridge {
   getCachedImage(p: { conceptId: string; style: string }): Promise<ImageResult>;
   generateImage(p: { conceptId: string; style: string; prompt: string; force?: boolean }): Promise<ImageResult>;
   sarvamSpeak(p: { text: string; speaker?: string; style?: string; pace?: number; temperature?: number }): Promise<TtsResult>;
+  hw: HwBridge;
+  savePdf(p: { html: string; fileName: string }): Promise<{ ok: boolean; reason?: string; path?: string }>;
+  openPdf(path: string): Promise<{ ok: boolean }>;
   mediaClearCache(what?: "all" | "images" | "tts"): Promise<{ ok: boolean; removed: number }>;
   sarvamTranscribe(p: { audioBase64: string; mime?: string; language?: string }): Promise<SttResult>;
   createConcept(p: { topic: string; grade?: number; language?: string; ground?: boolean; verify?: boolean }): Promise<CreateConceptResult>;
@@ -325,6 +328,62 @@ export interface AiHomework { ok: boolean; reason?: string; isMathHomework?: boo
  *  Local providers (Ollama, LM Studio) run on-device, so they need no key and no internet. */
 export const aiUsable = (s: AiStatus | null) =>
   !!s && s.enabled && (s.local ? true : (s.hasKey && s.online));
+
+/* ---------------- Homework (study notes + exams from textbook pages) ---------------- */
+export type HwLang = "en" | "hi" | "te" | "sa";
+export interface HwSubject { id: string; name: string; icon: string; lang: HwLang }
+export type HwType = "fill" | "mcq" | "short" | "long";
+export interface HwCatalog {
+  classes: string[]; subjects: Record<string, HwSubject[]>;
+  langs: Record<HwLang, { name: string; bcp: string }>;
+  marks: Record<HwType, number>; typeLabel: Record<HwType, string>; maxPerType: number;
+  cls: string | null; ai: boolean; sarvam: boolean;
+}
+export interface HwRelated { word: string; say: string }
+export interface HwWord {
+  word: string; pronunciation: string; meaning: string;
+  /** Meaning explained in the chapter's own language (Hindi / Telugu / Sanskrit pages). */
+  localMeaning?: string;
+  similar?: HwRelated[]; opposite?: HwRelated[];
+}
+export interface HwSection { original: string; pronunciation: string; meaning: string; hardWords: HwWord[] }
+export interface HwNotes {
+  title: string; kind: "poem" | "prose" | "exercise" | "other"; language: string;
+  sections: HwSection[]; summary: string; keyPoints: string[]; pronunciationBy: "rules" | "ai" | null;
+  /** Who read the printed text: Sarvam Vision OCR, or the AI model itself. */
+  readBy?: "sarvam" | "ai";
+}
+export interface HwPage { id: string; file: string; mime: string; name: string; addedAt: string; notes: HwNotes | null; error: string | null }
+export interface HwQuestion { id: string; type: HwType; q: string; options?: string[]; answer: string; marks: number; page: number | null }
+export interface HwExam {
+  id: string; createdAt: string; pageIds: string[]; counts: Record<HwType, number>; questionLang: HwLang;
+  questions: HwQuestion[]; attempts: { score: number; total: number; at: string }[];
+}
+export interface HwSet { id: string; cls: string; subject: string; title: string; createdAt: string; updatedAt: string; pages: HwPage[]; exams: HwExam[] }
+export interface HwSetSummary { id: string; title: string; cls: string; subject: string; createdAt: string; updatedAt: string; pages: number; done: number; exams: number }
+type R<T> = Promise<{ ok: boolean; reason?: string } & Partial<T>>;
+export interface HwBridge {
+  catalog(): Promise<HwCatalog>;
+  setClass(cls: string): R<{ cls: string }>;
+  list(): Promise<HwSetSummary[]>;
+  get(id: string): R<{ set: HwSet }>;
+  create(p: { cls: string; subject: string; title?: string }): R<{ set: HwSet }>;
+  rename(p: { id: string; title: string }): R<{ set: HwSet }>;
+  remove(id: string): R<object>;
+  addPage(p: { id: string; imageBase64: string; mime: string; name?: string }): R<{ page: HwPage }>;
+  removePage(p: { id: string; pageId: string }): R<{ set: HwSet }>;
+  movePage(p: { id: string; pageId: string; delta: number }): R<{ set: HwSet }>;
+  pageImage(p: { id: string; pageId: string }): R<{ mime: string; base64: string }>;
+  analyzePage(p: { id: string; pageId: string }): R<{ page: HwPage }>;
+  makeExam(p: { id: string; pageIds: string[]; counts: Record<HwType, number>; questionLang: "chapter" | "en" }): R<{ exam: HwExam }>;
+  deleteExam(p: { id: string; examId: string }): R<{ set: HwSet }>;
+  saveAttempt(p: { id: string; examId: string; score: number; total: number }): R<{ exam: HwExam }>;
+  checkFill(p: { given: string; expected: string }): Promise<boolean>;
+  speak(p: { text: string; language: string }): Promise<TtsResult>;
+  transcribe(p: { audioBase64: string; mime: string; language: string }): Promise<{ ok: boolean; transcript?: string; error?: string }>;
+  readWriting(p: { imageBase64: string; mime: string; language: string }): Promise<{ ok: boolean; text?: string; error?: string }>;
+  markWritten(p: { id: string; items: { q: string; answer: string; marks: number; given: string }[] }): R<{ marks: ({ score: number; feedback: string } | null)[] }>;
+}
 
 declare global { interface Window { fm: FmBridge } }
 

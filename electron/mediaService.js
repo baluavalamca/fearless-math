@@ -210,11 +210,17 @@ const V2_SPEAKERS = new Set(["anushka", "manisha", "vidya", "arya", "abhilash", 
 // (0.26% critical-error rate). Used both as the default AND as the safety-net
 // fallback when a v2-only or unknown speaker name is requested on v3.
 const V3_DEFAULT_SPEAKER = "roopa";
+// Languages Bulbul speaks (docs.sarvam.ai text-to-speech).
+const TTS_LANGS = new Set(["bn-IN", "en-IN", "gu-IN", "hi-IN", "kn-IN", "ml-IN", "mr-IN", "od-IN", "pa-IN", "ta-IN", "te-IN"]);
 const V3_FEMALE = "roopa";            // valid v3 gentle/soothing female fallback
 
-async function sarvamTTS({ text, speaker, pace, temperature }) {
+async function sarvamTTS({ text, speaker, pace, temperature, language, anyProvider }) {
   const key = decryptKey(settings.voice.keyStored);
-  if (settings.voice.provider !== "sarvam" || !key) return { ok: false, error: "no-voice-key" };
+  // `anyProvider`: Homework pronunciation uses the Sarvam key whenever one is saved,
+  // even if everyday read-aloud is set to the browser voice (only Sarvam speaks
+  // Hindi/Telugu well on most PCs).
+  if ((!anyProvider && settings.voice.provider !== "sarvam") || !key) return { ok: false, error: "no-voice-key" };
+  const lang = TTS_LANGS.has(language) ? language : (settings.voice.language || "en-IN");
   const model = settings.voice.model || "bulbul:v3";
   const isV3 = model.includes("v3");
   // Pick + guard the speaker so it is always valid for the chosen model.
@@ -228,7 +234,7 @@ async function sarvamTTS({ text, speaker, pace, temperature }) {
 
   // Cache key = everything that changes the audio (incl. expressiveness).
   const hash = crypto.createHash("sha1")
-    .update([clean, model, spk, settings.voice.language || "en-IN", usePace, isV3 ? useTemp : ""].join("|"))
+    .update([clean, model, spk, lang, usePace, isV3 ? useTemp : ""].join("|"))
     .digest("hex");
   const cp = ttsCachePath(hash);
   if (fs.existsSync(cp)) {
@@ -237,7 +243,7 @@ async function sarvamTTS({ text, speaker, pace, temperature }) {
 
   const body = {
     text: clean,
-    target_language_code: settings.voice.language || "en-IN",
+    target_language_code: lang,
     speaker: spk,
     model,
     pace: usePace,
@@ -269,12 +275,82 @@ async function sarvamTTS({ text, speaker, pace, temperature }) {
   }
 }
 
+/* ---------------- Sarvam Vision OCR (Document AI "parse") ----------------
+ * Indic OCR built for Indian scripts (23 languages incl. te-IN, hi-IN, sa-IN). Chat
+ * vision models misread Telugu print badly (whole words replaced), so Homework reads
+ * Indic pages with this first and gives the exact text to the notes model.
+ * Asynchronous: submit -> poll status -> fetch JSON results. ~0 cost to retry. */
+const OCR_LANGS = new Set(["hi-IN", "te-IN", "sa-IN", "bn-IN", "ta-IN", "mr-IN", "gu-IN", "kn-IN", "ml-IN", "od-IN", "pa-IN", "en-IN"]);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Text of the Sarvam results JSON in reading order (shape-tolerant). Exported for tests. */
+// Shape (Document AI "digitise" results): { documents: [{ pages: [{ blocks: [{ text,
+// layout_tag, reading_order }] }] }] }. Headers, footers and page numbers are dropped;
+// blocks are separated by a blank line so stanzas / paragraphs stay apart.
+const OCR_SKIP = new Set(["header", "footer", "page-header", "page-footer", "page-number", "pagenumber"]);
+function ocrText(j) {
+  const docs = Array.isArray(j?.documents) ? j.documents : [j];
+  const pages = docs.flatMap((d) => (Array.isArray(d?.pages) ? d.pages : []));
+  const out = [];
+  for (const p of pages) {
+    const blocks = Array.isArray(p?.blocks) ? p.blocks : [];
+    const sorted = [...blocks].sort((a, b) => (a.reading_order ?? 0) - (b.reading_order ?? 0));
+    for (const b of sorted) {
+      if (OCR_SKIP.has(String(b?.layout_tag || "").toLowerCase())) continue;
+      const t = typeof b?.text === "string" ? b.text.trim() : "";
+      if (t) out.push(t);
+    }
+  }
+  return out.join("\n\n").trim();
+}
+
+async function sarvamOcr({ imageBase64, mime, language, handwritten = false, timeoutMs = 120000 }) {
+  const key = decryptKey(settings.voice.keyStored);
+  if (!key) return { ok: false, error: "no-voice-key" };
+  if (!OCR_LANGS.has(language)) return { ok: false, error: "unsupported-language" };
+  const H = { "api-subscription-key": key };
+  try {
+    const form = new FormData();
+    const ext = /png/i.test(mime) ? "png" : "jpg";
+    form.append("file", new Blob([Buffer.from(imageBase64, "base64")], { type: ext === "png" ? "image/png" : "image/jpeg" }), `page.${ext}`);
+    form.append("language", language);
+    form.append("output_format", "md");
+    form.append("content_type", handwritten ? "handwritten" : "printed");
+    const sub = await fetch("https://api.sarvam.ai/doc-ai/v1/job/parse", { method: "POST", headers: H, body: form });
+    if (!sub.ok) {
+      let msg = `http-${sub.status}`;
+      try { msg += ": " + (await sub.text()).slice(0, 300); } catch { /* body unreadable */ }
+      return { ok: false, error: msg };
+    }
+    const { job_id: jobId } = await sub.json();
+    if (!jobId) return { ok: false, error: "no-job" };
+    const until = Date.now() + timeoutMs;
+    let status = "pending";
+    while (Date.now() < until) {
+      await sleep(1500);
+      const s = await fetch(`https://api.sarvam.ai/doc-ai/v1/job/${jobId}/status`, { headers: H });
+      if (!s.ok) continue;
+      status = (await s.json())?.status;
+      if (["completed", "partially_completed", "failed", "rejected"].includes(status)) break;
+    }
+    if (status !== "completed" && status !== "partially_completed") return { ok: false, error: "ocr-" + status };
+    const r = await fetch(`https://api.sarvam.ai/doc-ai/v1/job/${jobId}/results`, { headers: H });
+    if (!r.ok) return { ok: false, error: `results-http-${r.status}` };
+    const j = await r.json();
+    if (process.env.FM_OCR_DEBUG) { try { fs.writeFileSync(path.join(dir, "ocr-last.json"), JSON.stringify(j, null, 1)); } catch { /* debug only */ } }
+    const text = ocrText(j);
+    return text ? { ok: true, text } : { ok: false, error: "ocr-empty" };
+  } catch (e) {
+    return { ok: false, error: String(e?.message || e) };
+  }
+}
+
 /* ---------------- Sarvam STT (speech -> text) ---------------- */
 /** Transcribe spoken audio (base64 WAV) via Sarvam Saarika. Reuses the Sarvam
  *  voice key. Returns { ok, transcript } or { ok:false, error }. */
-async function sarvamTranscribe({ audioBase64, mime, language }) {
+async function sarvamTranscribe({ audioBase64, mime, language, anyProvider }) {
   const key = decryptKey(settings.voice.keyStored);
-  if (settings.voice.provider !== "sarvam" || !key) return { ok: false, error: "no-voice-key" };
+  if ((!anyProvider && settings.voice.provider !== "sarvam") || !key) return { ok: false, error: "no-voice-key" };
   if (!audioBase64) return { ok: false, error: "no-audio" };
   try {
     const buf = Buffer.from(audioBase64, "base64");
@@ -310,4 +386,6 @@ function clearCache(what = "all") {
   return { ok: true, removed };
 }
 
-module.exports = { init, configure, status, getCachedImage, generateImage, sarvamTTS, sarvamTranscribe, clearCache };
+function hasSarvamKey() { return !!settings.voice.keyStored; }
+
+module.exports = { init, configure, status, getCachedImage, generateImage, sarvamTTS, sarvamTranscribe, sarvamOcr, ocrText, hasSarvamKey, clearCache };

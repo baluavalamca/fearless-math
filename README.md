@@ -73,6 +73,44 @@ tests/logic.test.js          plain-node tests, no framework needed
   examples with story context, steps, and a visual. Answers are computed by
   code, so they are correct by construction — no AI, fully offline.
 
+## 📚 Homework (any CBSE subject, from your own textbook)
+
+Top bar → **Homework** (after Mistake Clinic). Pick a class (asked once when the
+profile doesn't say) and one of the CBSE subjects for that class, then add textbook
+pages: photos, screenshots (Ctrl+V works) or a PDF (first 40 pages).
+
+- **Study notes per page.** Hindi / Telugu / Sanskrit pages: **Sarvam Vision** (Indic
+  OCR) reads the exact printed text, the AI splits it into stanzas / paragraphs and
+  writes the **English meaning** and **hard words**; the **pronunciation in English
+  letters** is computed letter-exact from the text (`electron/translit.js`, with
+  Hindi's silent "a"). Other subjects: simple-words explanation, hard words, key points.
+- **Hard words** carry the meaning in English **and in the chapter's own language**,
+  plus **similar** (synonyms) and **opposite** (antonyms) words. A second, text-only
+  check pass reviews every pair like a teacher and can only remove wrong ones, never
+  add; tests then include CBSE-style synonym / antonym questions from those words.
+- **🔊 Voice** in the text's own language (Sarvam Bulbul: hi-IN / te-IN; meanings in
+  en-IN), falling back to the computer's voices without a Sarvam key.
+- **Test me** from some or all pages: fill in the blanks, multiple choice, short and
+  long answers (CBSE marks 1 / 1 / 3 / 5), in the chapter's language or English.
+  Objective answers are marked automatically; written ones against a model answer.
+- **Answering in Hindi / Telugu / Sanskrit** (`src/components/homework/LocalAnswer.tsx`):
+  type in English letters and each word turns into the script at space
+  (`src/homework/typeIndic.ts`, offline: `pustakam` → పుస్తకం, `laRkee` → लड़की),
+  🎤 speak (Sarvam speech-to-text in that language), 📷 photo of an answer written
+  on paper (Sarvam Vision, handwriting), or 🔤 tap letters. Fill-ins match by sound
+  (तल्वार = तलवार = "talvaar"); written answers are marked by Robo against the model
+  answer (one request per answer, half marks, one line of feedback), and the child
+  can change the mark.
+- **Download PDF**: study notes, question paper, or paper with answer key (A4).
+- **Text size** A / A+ / A++ in the top bar scales the whole app (remembered).
+
+Why this design (tested on real pages): chat vision models misread Telugu print
+(whole words replaced) and gpt-4o-mini misread Hindi; Sarvam Vision read both exactly.
+Sarvam's transliterate API sometimes translated words, so pronunciation is rule-based.
+On OpenAI's default mini model, Homework uses `gpt-4.1` (`studyModel` in ai-settings
+overrides it). Code: `electron/homeworkService.js`, `src/screens/Homework.tsx`,
+`src/components/homework/`, `src/homework/`, tests in `tests/homework.test.js`.
+
 ## The rules the code enforces (Fear-Free Charter)
 
 - Never formula-first: lesson tabs go Story → Picture → Meaning → Steps → Another Way → Examples

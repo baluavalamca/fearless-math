@@ -634,7 +634,14 @@ body.skin-playful .fm-way-card { border-radius: 22px; }
 .fm-nav button:hover { border-color: var(--accent); }
 .fm-nav button.active { background: var(--accent); border-color: var(--accent-dark); color: var(--on-accent); font-weight: 700; }
 /* Compact EN / हिं / తె switcher, pinned to the right end of the top bar (all screens). */
-.fm-nav-lang { display: flex; gap: 5px; margin-left: auto; flex: none; }
+.fm-nav-lang { display: flex; gap: 5px; flex: none; }
+/* Text size A / A+ / A++ (sits before the language chips, pushed to the right) */
+.fm-nav-size { display: flex; gap: 3px; margin-left: auto; flex: none; align-items: center; border: 1.5px solid var(--line); border-radius: 999px; padding: 2px; background: var(--card); }
+.fm-nav-size button.fm-nav-size-chip { border: none; background: none; color: var(--muted); border-radius: 999px; padding: 2px 8px; cursor: pointer; font-weight: 800; line-height: 1.4; }
+.fm-nav-size button.s-a { font-size: 12px; }
+.fm-nav-size button.s-a1 { font-size: 14px; }
+.fm-nav-size button.s-a2 { font-size: 16px; }
+.fm-nav-size button.fm-nav-size-chip.on { background: var(--accent); color: var(--on-accent, #fff); }
 .fm-nav-lang button.fm-nav-lang-chip {
   cursor: pointer; padding: 4px 11px; min-height: 30px; border-radius: 999px;
   background: var(--card); border: 1.5px solid var(--line); color: var(--muted);
