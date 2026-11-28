@@ -114,4 +114,16 @@ function romanize(text, lang = "hi") {
   return res.replace(/(^|\n)(\s*)([a-zāēīōū])/g, (_m, a, b, c) => a + b + c.toUpperCase());
 }
 
-module.exports = { romanize };
+/** How a word SOUNDS, in plain letters: romanised, long vowels folded, so spelling
+ *  variants a child can produce (తల్వార / तलवार, typed "talvaar", ఈ vs ఇ) match.
+ *  Used to mark typed Hindi / Telugu answers in lessons and Homework. */
+function soundKey(text) {
+  const t = String(text || "").normalize("NFC");
+  const script = /[ఀ-౿]/.test(t) ? "te" : /[ऀ-ॿ]/.test(t) ? "hi" : null;
+  const latin = (script ? romanize(t, script) : t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const k = latin.replace(/w/g, "v").replace(/aa/g, "a").replace(/ee|ii/g, "i").replace(/oo|uu/g, "u").replace(/[^a-z0-9]/g, "");
+  // The short "a" is the vowel children (and ्) most often leave out or add: ignore it inside a word.
+  return k.charAt(0) + k.slice(1).replace(/a/g, "");
+}
+
+module.exports = { romanize, soundKey };

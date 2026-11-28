@@ -11,8 +11,10 @@
 import { useEffect, useState } from "react";
 import { ArrowLeft, ArrowRight, ChevronRight, Search, X } from "lucide-react";
 import { ConceptCard, Profile } from "../api";
+import SUBJECTS from "../../schema/subjects.json";
 import { Emoji3D } from "../components/ObjectIcon";
 import { GameHud } from "../components/GameHud";
+import "../flow/flow.css";
 import { LangKey } from "../data/mathFacts";
 
 /** Deep-dive label per language for the 🔬 icon. */
@@ -29,6 +31,18 @@ const STRAND_THEME: Record<string, { icon: string; name: string; world: string; 
   data: { icon: "📰", name: "Data & Probability", world: "Data Newsroom", cls: "region-data" },
 };
 const STRAND_ORDER = ["numbers", "operations", "fractions", "geometry", "measurement", "data"];
+
+/* Other subjects (EVS, Science, Social, languages, GK) take their chapter groups from the
+ * shared registry (schema/subjects.json); maths keeps its own themed worlds above. */
+type SubjectDef = { name: string; icon: string; strands: Record<string, { name: string; icon: string; world: string }> };
+const SUBJECT_DEFS = Object.fromEntries(Object.entries(SUBJECTS as Record<string, unknown>).filter(([k]) => !k.startsWith("_"))) as Record<string, SubjectDef>;
+const SUBJECT_ORDER = Object.keys(SUBJECT_DEFS);
+function themeOf(subject: string | undefined, strand: string) {
+  if (!subject || subject === "maths") return STRAND_THEME[strand];
+  const st = SUBJECT_DEFS[subject]?.strands[strand];
+  return st ? { icon: st.icon, name: st.name, world: st.world, cls: "region-numbers" } : undefined;
+}
+const strandOrderOf = (subject: string) => (subject === "maths" ? STRAND_ORDER : Object.keys(SUBJECT_DEFS[subject]?.strands || {}));
 
 const STAGES: { id: string; label: string; sub: string; grades: number[]; badge: string }[] = [
   { id: "foundation", label: "Foundation", sub: "PP1 – Class 2", grades: [0, 1, 2], badge: "🌱" },
@@ -104,6 +118,12 @@ export function WorldMap({
   const [query, setQuery] = useState("");
   const [stage, setStage] = useState<string>(() => localStorage.getItem("fm_stage") || bandOf(profile.grade));
   const [strand, setStrand] = useState<string>("all");
+  // Which subject the class view shows (maths first; others appear once they have lessons).
+  const subjectsHere = SUBJECT_ORDER.filter((k) => concepts.some((c) => (c.subject || "maths") === k));
+  const [subject, setSubject] = useState<string>(() => localStorage.getItem("fm_subject") || "maths");
+  const subj = subjectsHere.includes(subject) ? subject : "maths";
+  useEffect(() => { localStorage.setItem("fm_subject", subj); }, [subj]);
+  const pool = concepts.filter((c) => (c.subject || "maths") === subj);
   const [streak, setStreak] = useState(1);
 
   useEffect(() => { localStorage.setItem("fm_stage", stage); }, [stage]);
@@ -132,7 +152,7 @@ export function WorldMap({
   if (!cont || cont.status === "locked") cont = ordered.find((c) => ACTIVE.includes(c.status));
 
   const stageStats = (grades: number[]) => {
-    const cs = concepts.filter((c) => grades.includes(c.grade));
+    const cs = pool.filter((c) => grades.includes(c.grade));
     return { m: cs.filter((c) => c.status === "mastered").length, t: cs.length };
   };
   const stageLabelOf = (g: number) => STAGES.find((s) => s.grades.includes(g))?.label ?? "";
@@ -142,12 +162,12 @@ export function WorldMap({
   // ---- SEARCH (global, across every class) ----
   const q = query.trim().toLowerCase();
   const results = q
-    ? ordered.filter((c) => c.name.toLowerCase().includes(q) || (STRAND_THEME[c.strand]?.name.toLowerCase().includes(q))).slice(0, 40)
+    ? ordered.filter((c) => c.name.toLowerCase().includes(q) || (themeOf(c.subject, c.strand)?.name.toLowerCase().includes(q))).slice(0, 40)
     : [];
 
   const stageDef = STAGES.find((s) => s.id === stage) ?? STAGES[0];
-  const inStage = ordered.filter((c) => stageDef.grades.includes(c.grade));
-  const worldsHere = STRAND_ORDER.filter((s) => inStage.some((c) => c.strand === s));
+  const inStage = ordered.filter((c) => stageDef.grades.includes(c.grade) && (c.subject || "maths") === subj);
+  const worldsHere = strandOrderOf(subj).filter((s) => inStage.some((c) => c.strand === s));
   const currentId = inStage.find((c) => ACTIVE.includes(c.status))?.id;
   const shownWorlds = strand === "all" ? worldsHere : [strand];
 
@@ -216,7 +236,7 @@ export function WorldMap({
           <span className="fm-continue-ic"><ArrowRight size={18} /></span>
           <span className="fm-continue-body">
             <span className="fm-continue-lbl">{byId.get(lastId) && lastId === cont.id ? "Continue where you left off" : "Up next"}</span>
-            <span className="fm-continue-name">{cont.name} · {STRAND_THEME[cont.strand]?.name ?? cont.strand}</span>
+            <span className="fm-continue-name">{cont.name} · {themeOf(cont.subject, cont.strand)?.name ?? cont.strand}</span>
           </span>
           <span className="fm-continue-go">Go</span>
         </button>
@@ -246,7 +266,7 @@ export function WorldMap({
                 <span className="fm-search-item-dot">{statusDot(c.status)}</span>
                 <span className="fm-search-item-body">
                   <span className="fm-search-item-name">{c.name}</span>
-                  <span className="fm-search-item-meta">{stageLabelOf(c.grade)} · {STRAND_THEME[c.strand]?.name ?? c.strand}</span>
+                  <span className="fm-search-item-meta">{stageLabelOf(c.grade)} · {(c.subject && c.subject !== "maths" ? SUBJECT_DEFS[c.subject]?.name.split(" · ")[0] + " · " : "")}{themeOf(c.subject, c.strand)?.name ?? c.strand}</span>
                 </span>
                 <span className="fm-search-item-go">{statusText(c.status)}</span>
               </button>
@@ -257,10 +277,21 @@ export function WorldMap({
       ) : view === "home" ? (
         /* -------- HOME: grid of class cards -------- */
         <>
+          {subjectsHere.length > 1 && (
+            <nav className="fl-subjects" aria-label="Choose a subject">
+              {subjectsHere.map((k) => (
+                <button key={k} className={"fl-subject-chip" + (subj === k ? " on" : "")} onClick={() => { setSubject(k); setStrand("all"); }}>
+                  <Emoji3D char={SUBJECT_DEFS[k]?.icon || "📘"} size={24} /> {SUBJECT_DEFS[k]?.name || k}
+                  <small>{concepts.filter((c) => (c.subject || "maths") === k).length}</small>
+                </button>
+              ))}
+            </nav>
+          )}
           <h2 className="fm-section-title">Pick a class</h2>
           <div className="fm-class-grid">
             {STAGES.map((s) => {
               const p = stageStats(s.grades);
+              if (subj !== "maths" && p.t === 0) return null;
               const mine = bandOf(profile.grade) === s.id;
               return (
                 <button key={s.id} className={`fm-class-card ${mine ? "mine" : ""}`} onClick={() => openClass(s.id)}>
@@ -286,7 +317,7 @@ export function WorldMap({
             <button className="fm-back-btn" onClick={() => setView("home")}><ArrowLeft size={16} /> All classes</button>
             <div className="fm-class-head-title">
               <span className={`fm-class-badge${/^\d+$/.test(stageDef.badge) ? "" : " emoji"}`}>{stageDef.badge}</span>
-              <span><b>{stageDef.label}</b> · {stageDef.sub}</span>
+              <span><b>{stageDef.label}</b> · {subj === "maths" ? stageDef.sub : SUBJECT_DEFS[subj]?.name}</span>
             </div>
             <div className="fm-view-toggle" role="tablist" aria-label="View">
               <button className={mode === "path" ? "on" : ""} onClick={() => setMode("path")}>🗺️ Path</button>
@@ -301,8 +332,8 @@ export function WorldMap({
             </button>
             {worldsHere.map((s) => (
               <button key={s} className={strand === s ? "active" : ""} onClick={() => setStrand(s)}
-                title={STRAND_THEME[s] ? `${STRAND_THEME[s].name} · ${STRAND_THEME[s].world}` : s}>
-                {STRAND_THEME[s] ? <><Emoji3D char={STRAND_THEME[s].icon} size={20} /> {STRAND_THEME[s].name}</> : s}
+                title={themeOf(subj, s) ? `${themeOf(subj, s)!.name} · ${themeOf(subj, s)!.world}` : s}>
+                {themeOf(subj, s) ? <><Emoji3D char={themeOf(subj, s)!.icon} size={20} /> {themeOf(subj, s)!.name}</> : s}
               </button>
             ))}
           </nav>
@@ -314,7 +345,7 @@ export function WorldMap({
             shownWorlds.map((s) => {
               const items = inStage.filter((c) => c.strand === s);
               if (!items.length) return null;
-              const theme = STRAND_THEME[s] ?? { icon: "", name: s, world: "", cls: "" };
+              const theme = themeOf(subj, s) ?? { icon: "", name: s, world: "", cls: "" };
               return (
                 <section key={s} className={`fm-region ${theme.cls}`}>
                   <h2 className="fm-region-title">
@@ -335,7 +366,7 @@ export function WorldMap({
                   {shownWorlds.map((s) => {
                     const items = inStage.filter((c) => c.strand === s);
                     if (!items.length) return null;
-                    const theme = STRAND_THEME[s] ?? { icon: "", name: s, world: "", cls: "" };
+                    const theme = themeOf(subj, s) ?? { icon: "", name: s, world: "", cls: "" };
                     return (
                       <div key={s} className={`fm-mm-branch ${theme.cls}`}>
                         <div className="fm-mm-strand"><Emoji3D char={theme.icon} size={18} /> {theme.name} <span className="fm-mm-count">{items.length}</span></div>

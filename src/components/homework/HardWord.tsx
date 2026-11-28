@@ -1,5 +1,6 @@
 import { HwWord } from "../../api";
 import { SayButton, sayIn } from "../../homework/voice";
+import { picUrl } from "../ObjectIcon";
 
 /**
  * One hard word: the word + how to say it + English meaning, its meaning explained in
@@ -14,8 +15,11 @@ export function HardWord({ w, bcp, htmlLang, langName, indic }: {
       {x.word}{x.say && <i> ({x.say})</i>}
     </button>
   );
+  const pic = picUrl(w.pic);
   return (
-    <li className="fm-sh-hw">
+    <li className={"fm-sh-hw" + (pic ? " has-pic" : "")}>
+      {pic && <img className="fm-sh-hw-pic" src={pic} alt="" width={56} height={56} draggable={false} />}
+      <div className="fm-sh-hw-main">
       <div className="fm-sh-hw-top">
         <SayButton text={w.word} bcp={bcp} label={`Say ${w.word}`} small />
         <b lang={htmlLang}>{w.word}</b>
@@ -39,6 +43,7 @@ export function HardWord({ w, bcp, htmlLang, langName, indic }: {
           )}
         </div>
       )}
+      </div>
     </li>
   );
 }

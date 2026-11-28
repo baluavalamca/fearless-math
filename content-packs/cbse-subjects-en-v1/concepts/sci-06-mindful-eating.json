@@ -1,0 +1,115 @@
+{
+  "id": "sci-06-mindful-eating",
+  "subject": "science",
+  "name": "Mindful Eating: Nutrients in Our Food",
+  "grade": 6,
+  "strand": "health",
+  "prerequisites": [],
+  "whatIsIt": "Our food carries nutrients — carbohydrates, proteins, fats, vitamins and minerals — plus fibre and water. A balanced diet has all of them in the right amounts.",
+  "steps": [
+    {
+      "kind": "engage",
+      "pictures": ["🍚", "🥦", "🍎"],
+      "question": "Why do we feel tired when we skip breakfast, and why do doctors tell us to eat food of many colours?",
+      "text": "Rice gives us energy, dal helps us grow and fruits keep us from falling ill. But how do we know what is inside a food?"
+    },
+    {
+      "kind": "predict",
+      "title": "Predict & see: the paper test for fats",
+      "setup": "Scientists test food to find out what it contains. Here is a test you can do at home, with an adult.\n\nTake a small piece of plain paper. Rub a tiny piece of food on it and leave it to dry for a few minutes. Then hold the paper up to the light.",
+      "pictures": ["🥜", "📄", "💡"],
+      "question": "You rub a groundnut (peanut) on the paper. When the paper dries, what will you see against the light?",
+      "options": ["An oily patch that lets light through", "No mark at all", "A blue-black spot"],
+      "answer": "An oily patch that lets light through",
+      "observe": "Groundnut leaves a shiny, oily patch on the paper. It stays even after the paper dries, and light shines through it. A drop of water also wets the paper, but its mark disappears when it dries.",
+      "explain": "Groundnut contains fat (oil). Fat does not dry up like water, so it leaves a lasting patch that lets light through. This is the test for fats.\n\nThe blue-black colour is a different test: it appears when iodine solution is dropped on food that has starch, like potato or rice. Do the iodine test only with your teacher, because iodine stains and must never be tasted."
+    },
+    {
+      "kind": "explain",
+      "title": "Find out: the nutrients",
+      "pictures": ["🍽️"],
+      "text": "The things in food that our body needs are called nutrients. The main ones are carbohydrates, proteins, fats, vitamins and minerals. Food also gives us dietary fibre (roughage) and water, which our body needs too.",
+      "points": [
+        "Carbohydrates (starch and sugar) give us energy — rice, wheat, millets, potato.",
+        "Proteins build and repair the body — dal, beans, milk, eggs, paneer.",
+        "Fats give a lot of energy and are stored in the body — oil, ghee, butter, nuts.",
+        "Vitamins and minerals protect us from diseases — fruits, vegetables, milk.",
+        "Fibre helps food move through the gut; water carries nutrients and removes waste."
+      ],
+      "remember": "A balanced diet has all the nutrients, fibre and water in the right amounts."
+    },
+    {
+      "kind": "compare",
+      "title": "Which test finds which nutrient?",
+      "columns": ["Nutrient", "Test", "What you see"],
+      "rows": [
+        ["Starch (a carbohydrate)", "Add 2–3 drops of dilute iodine solution", "Blue-black colour"],
+        ["Fat", "Rub the food on paper and let it dry", "An oily patch that lets light through"],
+        ["Protein", "Copper sulphate + sodium hydroxide solution (in the lab, with a teacher)", "Violet colour"]
+      ]
+    },
+    {
+      "kind": "keywords",
+      "words": [
+        { "emoji": "🍚", "en": "Carbohydrates", "te": "కార్బోహైడ్రేట్లు", "teSay": "Kaarbohaidretlu", "hi": "कार्बोहाइड्रेट", "hiSay": "Carbohydrate", "note": "Give energy" },
+        { "emoji": "🫘", "en": "Proteins", "te": "మాంసకృత్తులు", "teSay": "Maamsakruttulu", "hi": "प्रोटीन", "hiSay": "Protein", "note": "Build the body" },
+        { "emoji": "🧈", "en": "Fats", "te": "కొవ్వులు", "teSay": "Kovvulu", "hi": "वसा", "hiSay": "Vasaa", "note": "Stored energy" },
+        { "emoji": "🥕", "en": "Vitamins", "te": "విటమిన్లు", "teSay": "Vitaminlu", "hi": "विटामिन", "hiSay": "Vitamin", "note": "Protect from disease" },
+        { "emoji": "🧂", "en": "Minerals", "te": "ఖనిజ లవణాలు", "teSay": "Khanija lavanaalu", "hi": "खनिज लवण", "hiSay": "Khanij lavan", "note": "Iron, calcium, iodine…" },
+        { "emoji": "🍱", "en": "Balanced diet", "te": "సమతుల ఆహారం", "teSay": "Samatula aahaaram", "hi": "संतुलित आहार", "hiSay": "Santulit aahaar", "note": "All nutrients in the right amounts" }
+      ]
+    },
+    {
+      "kind": "elaborate",
+      "title": "In real life",
+      "examples": [
+        { "emoji": "🥕", "title": "Night blindness", "text": "Too little Vitamin A makes it hard to see in dim light. Carrots, papaya and green leafy vegetables give Vitamin A." },
+        { "emoji": "🍋", "title": "Scurvy", "text": "Too little Vitamin C makes gums bleed. Amla, guava, orange and lemon give Vitamin C." },
+        { "emoji": "☀️", "title": "Rickets", "text": "Too little Vitamin D makes bones soft and bent. Sunlight helps our skin make Vitamin D; milk also helps." },
+        { "emoji": "🥬", "title": "Anaemia", "text": "Too little iron makes us tired and pale. Green leafy vegetables, jaggery and dates give iron." },
+        { "emoji": "🧂", "title": "Goitre", "text": "Too little iodine can swell the neck (thyroid). That is why we use iodised salt." },
+        { "emoji": "🌾", "title": "Millets", "text": "Ragi, jowar and bajra are millets: full of fibre and minerals, and they grow with little water. India led the International Year of Millets in 2023." }
+      ],
+      "myths": [
+        { "myth": "Fat is always bad for us.", "fact": "We need some fat for energy and to absorb some vitamins. Too much fried food is what harms us." },
+        { "myth": "A packet of fruit juice is the same as eating the fruit.", "fact": "The whole fruit has fibre, and many packed juices have added sugar. Eating the fruit is better." }
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "Plan a balanced tiffin for tomorrow. Which food gives energy, which helps you grow, and which keeps you healthy?",
+      "idea": "Ragi roti or rice (energy), dal or a boiled egg (body-building), cucumber and a guava (vitamins, minerals and fibre), and a bottle of water."
+    }
+  ],
+  "practice": {
+    "easy": [
+      { "id": "e1", "type": "mcq", "q": "Which nutrient mainly gives us energy?", "options": [{ "label": "Carbohydrates" }, { "label": "Minerals" }, { "label": "Water" }], "answer": "Carbohydrates", "hintLadder": ["Rice and wheat are rich in it.", "It includes starch and sugar.", "Its name starts with 'Carbo…'."] },
+      { "id": "e2", "type": "mcq", "q": "Which food is rich in protein?", "options": [{ "label": "Dal" }, { "label": "Sugar" }, { "label": "Butter" }], "answer": "Dal", "hintLadder": ["Proteins are body-building foods.", "Pulses and beans are rich in protein.", "It is cooked with rice almost every day."] }
+    ],
+    "medium": [
+      { "id": "m1", "type": "mcq", "q": "Iodine solution is dropped on a potato slice. What colour appears?", "options": [{ "label": "Blue-black" }, { "label": "Violet" }, { "label": "No change" }], "answer": "Blue-black", "hintLadder": ["Potato is full of starch.", "Iodine is the test for starch.", "The colour is very dark: blue-…"] },
+      { "id": "m2", "type": "text", "q": "Lack of Vitamin C causes which disease? (one word)", "answer": "scurvy", "accept": ["scurvey"], "hintLadder": ["The gums start bleeding.", "Sailors long ago got it on long voyages without fruit.", "It starts with 'scur…'."] }
+    ],
+    "challenge": [
+      { "id": "c1", "type": "mcq", "q": "A food leaves an oily patch on paper that lets light through. What does the food contain?", "options": [{ "label": "Fat" }, { "label": "Starch" }, { "label": "Protein" }], "answer": "Fat", "hintLadder": ["Water marks disappear when they dry. This one stays.", "Oil and ghee would do this.", "It is the paper test for…"] },
+      { "id": "c2", "type": "mcq", "q": "Why do we use iodised salt?", "options": [{ "label": "To prevent goitre" }, { "label": "To make food sweeter" }, { "label": "To prevent scurvy" }], "answer": "To prevent goitre", "hintLadder": ["Iodine is a mineral the thyroid needs.", "Too little iodine can swell the neck.", "That disease is called…"] }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      { "id": "x1", "type": "mcq", "q": "Night blindness is caused by too little of which vitamin?", "options": [{ "label": "Vitamin A" }, { "label": "Vitamin C" }, { "label": "Vitamin D" }], "answer": "Vitamin A", "hintLadder": ["It is found in carrots and papaya.", "It helps the eyes.", "It is the first letter of the alphabet."] },
+      { "id": "x2", "type": "mcq", "q": "What is roughage another name for?", "options": [{ "label": "Dietary fibre" }, { "label": "Protein" }, { "label": "Fat" }], "answer": "Dietary fibre", "hintLadder": ["It helps food move through the gut.", "Whole grains, fruits and vegetables have it.", "Diet-ary fi-…"] },
+      { "id": "x3", "type": "mcq", "q": "Which of these is a millet?", "options": [{ "label": "Ragi" }, { "label": "Potato" }, { "label": "Paneer" }], "answer": "Ragi", "hintLadder": ["Millets are small grains.", "Jowar and bajra are millets too.", "It is made into ragi malt and ragi mudde."] },
+      { "id": "x4", "type": "mcq", "q": "What is a balanced diet?", "options": [{ "label": "Food with all nutrients, fibre and water in the right amounts" }, { "label": "Food with only proteins" }, { "label": "Eating as much as we can" }], "answer": "Food with all nutrients, fibre and water in the right amounts", "hintLadder": ["Balanced means nothing is missing.", "Not too much, not too little.", "Think of a full thali."] }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain to someone at home the five nutrients, one food for each, and how to test a food for fat.",
+  "revisionCard": { "summary": "Nutrients: carbohydrates (energy), proteins (body-building), fats (stored energy), vitamins and minerals (protection), plus fibre and water. Tests: iodine → blue-black = starch; oily patch = fat; violet = protein. Lack of Vit A → night blindness, Vit C → scurvy, Vit D → rickets, iron → anaemia, iodine → goitre.", "reviewAfterDays": [1, 3, 7] },
+  "meta": {
+    "version": "1.0.0", "curriculum": "CBSE/NCERT · Science Class 6, Curiosity, Ch. 3 Mindful Eating: A Path to a Healthy Body", "language": "en",
+    "authoredBy": "FearlessMath team from LinguKid data", "reviewStatus": "in_review",
+    "sources": ["LinguKid src/data/nutritionData.ts (macronutrients, vitamins, deficiency diseases, Telugu and Hindi names); unsupported claims left out", "NCERT Curiosity Class 6, Ch. 3 (food tests for starch, fat and protein; balanced diet; deficiency diseases; millets)"]
+  }
+}

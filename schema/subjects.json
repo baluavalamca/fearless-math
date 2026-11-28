@@ -1,0 +1,714 @@
+{
+  "_about": "CBSE / NCERT subjects the lesson engine knows. A concept's `subject` must be a key here (no subject = maths) and its `strand` one of that subject's strands. Order = order on the home map. `classes` = CBSE classes where it is taught (0 = PP1). A concept's `grade` is the app's level used for the class tabs (PP1-Class 7 = the class; Class 8-9 = 8, Class 10 = 9, Class 11 = 10, Class 12 = 11). Add a subject here before adding its content pack. `flow` = the lesson flow (docs/SUBJECT-LEARNING-FLOWS.md): maths | evs | science | social | language | gk.",
+  "maths": {
+    "name": "Mathematics",
+    "icon": "➗",
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "strands": {
+      "numbers": {
+        "name": "Numbers & Algebra",
+        "icon": "🌴",
+        "world": "Number Jungle"
+      },
+      "operations": {
+        "name": "Operations",
+        "icon": "🚜",
+        "world": "Operations Farm"
+      },
+      "fractions": {
+        "name": "Fractions & Decimals",
+        "icon": "🍳",
+        "world": "Fraction Kitchen"
+      },
+      "geometry": {
+        "name": "Geometry & Trigonometry",
+        "icon": "🏙️",
+        "world": "Geometry City"
+      },
+      "measurement": {
+        "name": "Measurement",
+        "icon": "🏝️",
+        "world": "Measurement Island"
+      },
+      "data": {
+        "name": "Data & Probability",
+        "icon": "📰",
+        "world": "Data Newsroom"
+      }
+    },
+    "flow": "maths"
+  },
+  "evs": {
+    "name": "EVS · The World Around Us",
+    "icon": "🌳",
+    "classes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "strands": {
+      "family": {
+        "name": "Family & Friends",
+        "icon": "👨‍👩‍👧",
+        "world": "Home Lane"
+      },
+      "plants-animals": {
+        "name": "Plants & Animals",
+        "icon": "🌱",
+        "world": "Green Garden"
+      },
+      "food-water": {
+        "name": "Food & Water",
+        "icon": "💧",
+        "world": "Water Well"
+      },
+      "places": {
+        "name": "Places & Travel",
+        "icon": "🗺️",
+        "world": "Village Road"
+      },
+      "work-things": {
+        "name": "Work & Things",
+        "icon": "🛠️",
+        "world": "Market Square"
+      }
+    },
+    "flow": "evs"
+  },
+  "science": {
+    "name": "Science",
+    "icon": "🔬",
+    "classes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "strands": {
+      "inquiry": {
+        "name": "Doing Science",
+        "icon": "🔬",
+        "world": "Curiosity Lab"
+      },
+      "living": {
+        "name": "Living World",
+        "icon": "🌱",
+        "world": "Life Garden"
+      },
+      "health": {
+        "name": "Food & Health",
+        "icon": "🥗",
+        "world": "Health Hub"
+      },
+      "matter": {
+        "name": "Materials & Matter",
+        "icon": "🧪",
+        "world": "Matter Mine"
+      },
+      "physical": {
+        "name": "Motion, Force & Energy",
+        "icon": "🧲",
+        "world": "Force Field"
+      },
+      "earth-space": {
+        "name": "Earth & Space",
+        "icon": "🪐",
+        "world": "Sky Station"
+      }
+    },
+    "flow": "science"
+  },
+  "social": {
+    "name": "Social Science",
+    "icon": "🗺️",
+    "classes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "strands": {
+      "history": {
+        "name": "History",
+        "icon": "🏛️",
+        "world": "Time Tunnel"
+      },
+      "geography": {
+        "name": "Geography",
+        "icon": "🌍",
+        "world": "Earth Explorer"
+      },
+      "civics": {
+        "name": "Governance & Democracy",
+        "icon": "⚖️",
+        "world": "Democracy Square"
+      },
+      "economics": {
+        "name": "Economic Life",
+        "icon": "💰",
+        "world": "Market Town"
+      },
+      "culture": {
+        "name": "Culture & Heritage",
+        "icon": "🪔",
+        "world": "Heritage Hall"
+      }
+    },
+    "flow": "social"
+  },
+  "telugu": {
+    "name": "Telugu · తెలుగు",
+    "icon": "అ",
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "flow": "language",
+    "lang": "te",
+    "strands": {
+      "akshara": {
+        "name": "Letters & Sounds",
+        "icon": "అ",
+        "world": "Akshara Avenue"
+      },
+      "words": {
+        "name": "Words",
+        "icon": "🔤",
+        "world": "Word Woods"
+      },
+      "grammar": {
+        "name": "Grammar",
+        "icon": "🧩",
+        "world": "Grammar Garden"
+      },
+      "reading": {
+        "name": "Reading",
+        "icon": "📖",
+        "world": "Story Street"
+      },
+      "writing": {
+        "name": "Writing",
+        "icon": "✍️",
+        "world": "Writer's Wharf"
+      },
+      "literature": {
+        "name": "Poems & Literature",
+        "icon": "📜",
+        "world": "Poetry Park"
+      }
+    }
+  },
+  "hindi": {
+    "name": "Hindi · हिंदी",
+    "icon": "अ",
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "flow": "language",
+    "lang": "hi",
+    "strands": {
+      "akshara": {
+        "name": "Letters & Sounds",
+        "icon": "अ",
+        "world": "Akshara Avenue"
+      },
+      "words": {
+        "name": "Words",
+        "icon": "🔤",
+        "world": "Word Woods"
+      },
+      "grammar": {
+        "name": "Grammar",
+        "icon": "🧩",
+        "world": "Grammar Garden"
+      },
+      "reading": {
+        "name": "Reading",
+        "icon": "📖",
+        "world": "Story Street"
+      },
+      "writing": {
+        "name": "Writing",
+        "icon": "✍️",
+        "world": "Writer's Wharf"
+      },
+      "literature": {
+        "name": "Poems & Literature",
+        "icon": "📜",
+        "world": "Poetry Park"
+      }
+    }
+  },
+  "english": {
+    "name": "English",
+    "icon": "🔠",
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "flow": "language",
+    "lang": "en",
+    "strands": {
+      "akshara": {
+        "name": "Letters & Phonics",
+        "icon": "🔤",
+        "world": "Phonics Park"
+      },
+      "words": {
+        "name": "Words",
+        "icon": "🔤",
+        "world": "Word Woods"
+      },
+      "grammar": {
+        "name": "Grammar",
+        "icon": "🧩",
+        "world": "Grammar Garden"
+      },
+      "reading": {
+        "name": "Reading",
+        "icon": "📖",
+        "world": "Story Street"
+      },
+      "writing": {
+        "name": "Writing",
+        "icon": "✍️",
+        "world": "Writer's Wharf"
+      },
+      "literature": {
+        "name": "Poems & Literature",
+        "icon": "📜",
+        "world": "Poetry Park"
+      }
+    }
+  },
+  "gk": {
+    "name": "General Knowledge",
+    "icon": "💡",
+    "classes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "flow": "gk",
+    "strands": {
+      "india": {
+        "name": "Our India",
+        "icon": "🇮🇳",
+        "world": "Bharat Gallery"
+      },
+      "world": {
+        "name": "Our World",
+        "icon": "🌍",
+        "world": "Globe Gallery"
+      },
+      "science-gk": {
+        "name": "Science & Inventions",
+        "icon": "💡",
+        "world": "Invention Hall"
+      },
+      "sports-arts": {
+        "name": "Sports & Arts",
+        "icon": "🏏",
+        "world": "Sports Arena"
+      }
+    }
+  },
+  "physics": {
+    "name": "Physics",
+    "icon": "🧲",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "mechanics": {
+        "name": "Mechanics",
+        "icon": "⚙️",
+        "world": "Motion Mill"
+      },
+      "thermal": {
+        "name": "Heat & Thermodynamics",
+        "icon": "🔥",
+        "world": "Heat Hollow"
+      },
+      "waves-optics": {
+        "name": "Waves & Optics",
+        "icon": "🌈",
+        "world": "Light Lagoon"
+      },
+      "electromagnetism": {
+        "name": "Electricity & Magnetism",
+        "icon": "⚡",
+        "world": "Volt Valley"
+      },
+      "modern": {
+        "name": "Modern Physics",
+        "icon": "⚛️",
+        "world": "Quantum Quay"
+      }
+    },
+    "flow": "science"
+  },
+  "chemistry": {
+    "name": "Chemistry",
+    "icon": "⚗️",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "physical-chem": {
+        "name": "Physical Chemistry",
+        "icon": "🧪",
+        "world": "Reaction Ridge"
+      },
+      "inorganic": {
+        "name": "Inorganic Chemistry",
+        "icon": "🧂",
+        "world": "Element Estate"
+      },
+      "organic": {
+        "name": "Organic Chemistry",
+        "icon": "🌿",
+        "world": "Carbon Cove"
+      }
+    },
+    "flow": "science"
+  },
+  "biology": {
+    "name": "Biology",
+    "icon": "🧬",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "diversity": {
+        "name": "Diversity of Life",
+        "icon": "🦋",
+        "world": "Life Atlas"
+      },
+      "cell": {
+        "name": "Cell & Molecules",
+        "icon": "🔬",
+        "world": "Cell City"
+      },
+      "plant-phys": {
+        "name": "Plant Physiology",
+        "icon": "🌿",
+        "world": "Leaf Lab"
+      },
+      "human-phys": {
+        "name": "Human Physiology",
+        "icon": "🫀",
+        "world": "Body Base"
+      },
+      "genetics": {
+        "name": "Genetics & Evolution",
+        "icon": "🧬",
+        "world": "Gene Garden"
+      },
+      "ecology": {
+        "name": "Ecology & Environment",
+        "icon": "🌍",
+        "world": "Eco Edge"
+      }
+    },
+    "flow": "science"
+  },
+  "computers": {
+    "name": "Computers & IT",
+    "icon": "💻",
+    "classes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "strands": {
+      "basics": {
+        "name": "Computer Basics",
+        "icon": "🖥️",
+        "world": "Byte Bay"
+      },
+      "coding": {
+        "name": "Coding & Logic",
+        "icon": "🧩",
+        "world": "Code Cove"
+      },
+      "data-ai": {
+        "name": "Data & AI",
+        "icon": "🤖",
+        "world": "AI Alley"
+      },
+      "safety": {
+        "name": "Internet & Safety",
+        "icon": "🛡️",
+        "world": "Safe Street"
+      }
+    },
+    "flow": "science"
+  },
+  "economics": {
+    "name": "Economics",
+    "icon": "💰",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "micro": {
+        "name": "Microeconomics",
+        "icon": "🛒",
+        "world": "Market Lane"
+      },
+      "macro": {
+        "name": "Macroeconomics",
+        "icon": "🏦",
+        "world": "Bank Boulevard"
+      },
+      "indian-economy": {
+        "name": "Indian Economy",
+        "icon": "🇮🇳",
+        "world": "Bharat Bazaar"
+      },
+      "statistics": {
+        "name": "Statistics",
+        "icon": "📊",
+        "world": "Data Dock"
+      }
+    },
+    "flow": "social"
+  },
+  "accountancy": {
+    "name": "Accountancy",
+    "icon": "📒",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "basics": {
+        "name": "Accounting Basics",
+        "icon": "📒",
+        "world": "Ledger Lane"
+      },
+      "statements": {
+        "name": "Financial Statements",
+        "icon": "📑",
+        "world": "Statement Street"
+      },
+      "partnership-company": {
+        "name": "Partnership & Company",
+        "icon": "🤝",
+        "world": "Firm Fields"
+      }
+    },
+    "flow": "social"
+  },
+  "business": {
+    "name": "Business Studies",
+    "icon": "🏢",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "business-world": {
+        "name": "World of Business",
+        "icon": "🏪",
+        "world": "Trade Town"
+      },
+      "management": {
+        "name": "Management",
+        "icon": "📋",
+        "world": "Manager Mesa"
+      },
+      "finance-marketing": {
+        "name": "Finance & Marketing",
+        "icon": "📣",
+        "world": "Market Mall"
+      }
+    },
+    "flow": "social"
+  },
+  "history": {
+    "name": "History",
+    "icon": "🏛️",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "ancient": {
+        "name": "Early Societies",
+        "icon": "🏺",
+        "world": "Ancient Arch"
+      },
+      "medieval": {
+        "name": "Medieval World",
+        "icon": "🏰",
+        "world": "Fort Fields"
+      },
+      "modern-history": {
+        "name": "Modern History",
+        "icon": "📜",
+        "world": "Freedom Fort"
+      }
+    },
+    "flow": "social"
+  },
+  "geography": {
+    "name": "Geography",
+    "icon": "🌍",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "physical-geo": {
+        "name": "Physical Geography",
+        "icon": "🏔️",
+        "world": "Landform Land"
+      },
+      "human-geo": {
+        "name": "Human Geography",
+        "icon": "🏙️",
+        "world": "People Plains"
+      },
+      "india-geo": {
+        "name": "Geography of India",
+        "icon": "🇮🇳",
+        "world": "Bharat Bhoomi"
+      }
+    },
+    "flow": "social"
+  },
+  "politics": {
+    "name": "Political Science",
+    "icon": "⚖️",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "constitution": {
+        "name": "Constitution at Work",
+        "icon": "📜",
+        "world": "Constitution Court"
+      },
+      "political-theory": {
+        "name": "Political Theory",
+        "icon": "💭",
+        "world": "Idea Isle"
+      },
+      "world-politics": {
+        "name": "World Politics",
+        "icon": "🌐",
+        "world": "Globe Gate"
+      }
+    },
+    "flow": "social"
+  },
+  "sociology": {
+    "name": "Sociology",
+    "icon": "👥",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "society": {
+        "name": "Understanding Society",
+        "icon": "👥",
+        "world": "Society Square"
+      },
+      "indian-society": {
+        "name": "Indian Society",
+        "icon": "🪔",
+        "world": "Bharat Bhavan"
+      }
+    },
+    "flow": "social"
+  },
+  "psychology": {
+    "name": "Psychology",
+    "icon": "🧠",
+    "classes": [
+      11,
+      12
+    ],
+    "strands": {
+      "mind": {
+        "name": "Mind & Behaviour",
+        "icon": "🧠",
+        "world": "Mind Meadow"
+      },
+      "self-wellbeing": {
+        "name": "Self & Wellbeing",
+        "icon": "🌤️",
+        "world": "Wellness Way"
+      }
+    },
+    "flow": "social"
+  }
+}

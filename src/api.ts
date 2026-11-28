@@ -5,6 +5,8 @@ export type ConceptStatus = "locked" | "available" | "learning" | "practicing" |
 export interface Profile { id: number; name: string; role: string; grade: number; age: number | null; avatar: string; hasPin?: boolean }
 export interface ConceptCard {
   id: string; name: string; grade: number; strand: string;
+  /** "maths" for the original lessons; otherwise a key of schema/subjects.json. */
+  subject: string;
   prerequisites: string[]; world: string | null; character: string | null;
   status: ConceptStatus;
 }
@@ -16,8 +18,14 @@ export interface Question {
 }
 
 export interface Method { name: string; whenToUse: string; steps: string[]; example: string; visual?: unknown }
+/** One teaching screen of a non-maths lesson (schema/flows.json lists the kinds). */
+export interface FlowStep { kind: string; title?: string; [field: string]: unknown }
+
 export interface Concept {
   id: string; name: string; grade: number; strand: string;
+  /** Non-maths lessons: subject key + ordered teaching steps (docs/SUBJECT-LEARNING-FLOWS.md). */
+  subject?: string;
+  steps?: FlowStep[];
   prerequisites: string[];
   whatIsIt: string; whyNeeded: string; realLifeUses: string[];
   vocabulary: { term: string; meaning: string }[];
@@ -345,6 +353,8 @@ export interface HwWord {
   /** Meaning explained in the chapter's own language (Hindi / Telugu / Sanskrit pages). */
   localMeaning?: string;
   similar?: HwRelated[]; opposite?: HwRelated[];
+  /** Key of a bundled Noto 3D picture that shows exactly this word (concrete words only). */
+  pic?: string;
 }
 export interface HwSection { original: string; pronunciation: string; meaning: string; hardWords: HwWord[] }
 export interface HwNotes {

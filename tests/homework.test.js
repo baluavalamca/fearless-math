@@ -136,6 +136,38 @@ t("parents' summary: totals, per-subject average, recent tests and weak question
   assert.deepStrictEqual([s.weak[0].q, s.weak[0].given, s.weak[0].feedback], ["Q2", "short try", "Add 1857."]);
 });
 
+console.log("\nhomework.pictures (Google Noto 3D)");
+t("a hard word gets a picture only when the emoji is bundled AND its name matches the meaning", () => {
+  assert.strictEqual(hw.pictureFor("⚔️", "sword"), "2694");
+  assert.strictEqual(hw.pictureFor("🥭", "mango"), "1f96d");
+  assert.strictEqual(hw.pictureFor("🧑‍🌾", "farmer"), "1f9d1-200d-1f33e");
+  assert.strictEqual(hw.pictureFor("😨", "afraid"), "1f628", "feelings words map to face names");
+  assert.strictEqual(hw.pictureFor("🐘", "elephants"), "1f418", "plurals");
+  assert.strictEqual(hw.pictureFor("🗡️", "sword"), null, "dagger is not a sword");
+  assert.strictEqual(hw.pictureFor("🌿", "neem"), null, "a herb is not neem");
+  assert.strictEqual(hw.pictureFor("🪑", "throne"), null);
+  assert.strictEqual(hw.pictureFor("", "freedom"), null);
+  assert.strictEqual(hw.pictureFor("🇫🇷", "flag"), null, "pictures that are not bundled are never used");
+  assert.strictEqual(hw.pictureFor("🦚", "a large, colorful bird with a long tail", "peacock"), "1f99a", "an English word itself counts");
+  assert.strictEqual(hw.pictureFor("🐂", "male cows used for farming", "bullocks"), null, "ox is not shown for bullocks");
+});
+t("validated notes keep the picture key on the hard word", () => {
+  const v = hw.validateNotes({ sections: [{ original: "तलवार", meaning: "sword", hardWords: [
+    { word: "तलवार", meaning: "sword", emoji: "⚔️" }, { word: "आज़ादी", meaning: "freedom", emoji: "🕊️" }] }] }, hindi);
+  const [a, b] = v.notes.sections[0].hardWords;
+  assert.strictEqual(a.pic, "2694");
+  assert.strictEqual(b.pic, undefined);
+  assert.ok(!("emoji" in a), "the raw model emoji is not stored");
+});
+t("every bundled picture has a name and every name has a picture; the maths pictures are there", () => {
+  const names = require("../electron/emojiNames.json");
+  const files = fs.readdirSync(path.join(__dirname, "..", "src", "assets", "emoji3d")).filter((f) => f.endsWith(".webp")).map((f) => f.slice(0, -5));
+  assert.strictEqual(files.length, Object.keys(names).length);
+  for (const f of files) assert.ok(names[f], "no name for " + f);
+  for (const k of ["1f34e", "1f986", "2795", "2705", "274c", "1f51f", "2b1c", "1fa94", "1f1ee-1f1f3"]) assert.ok(files.includes(k), k);
+  assert.ok(fs.existsSync(path.join(__dirname, "..", "src", "assets", "emoji3d", "NOTICE.txt")));
+});
+
 console.log("\nhomework.chat (Ask Robo)");
 t("chat prompt grounds on the chapter, labels extra knowledge, carries focus + history, treats text as data", () => {
   const p = hw.buildChatPrompt({ cls: "6", subject: hindi, material: "=== PAGE 1: झाँसी की रानी ===", focus: "खूब लड़ी मर्दानी",

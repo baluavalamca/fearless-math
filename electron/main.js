@@ -226,7 +226,7 @@ function registerIpc() {
     if (verdict.correct && context === "clinic") store.awardBadge(profile.id, "fixed-my-mistake");
     // Friendly mistake info comes from authored content
     const mistake = verdict.mistakeTag
-      ? c.commonMistakes.find((m) => m.mistakeTag === verdict.mistakeTag) || null
+      ? (c.commonMistakes || []).find((m) => m.mistakeTag === verdict.mistakeTag) || null
       : null;
     return { ...verdict, mistake, hintLadder: q.hintLadder };
   });
@@ -284,7 +284,7 @@ function registerIpc() {
       const q = allQuestions(c).find((x) => x.id === w.questionId);
       if (!q) return [];
       const mistake = w.lastMistakeTag
-        ? c.commonMistakes.find((m) => m.mistakeTag === w.lastMistakeTag) || null
+        ? (c.commonMistakes || []).find((m) => m.mistakeTag === w.lastMistakeTag) || null
         : null;
       return [{ conceptId: c.id, conceptName: c.name, question: q, tries: w.tries, mistake }];
     });
@@ -320,7 +320,7 @@ function registerIpc() {
         return {
           concept: c.name,
           homeTip: full.realLifeProject || null,
-          fixes: full.commonMistakes.slice(0, 2).map((m) => m.fix),
+          fixes: (full.commonMistakes || []).slice(0, 2).map((m) => m.fix),
         };
       });
     return { profile: { name: profile.name, grade: profile.grade }, concepts: conceptsOut, badges: store.badges(profile.id), tips };
@@ -433,7 +433,7 @@ function registerIpc() {
     if (!q) return { ok: false, reason: "unknown-question" };
     const verdict = logic.checkAnswer(q, answerGiven);
     const mistake = verdict.mistakeTag
-      ? c.commonMistakes.find((mm) => mm.mistakeTag === verdict.mistakeTag) || null
+      ? (c.commonMistakes || []).find((mm) => mm.mistakeTag === verdict.mistakeTag) || null
       : null;
     return ai.coach(c, q, String(answerGiven), mistake);
   });
@@ -455,7 +455,7 @@ function registerIpc() {
     if (!q) return { ok: false, reason: "unknown-question" };
     const verdict = logic.checkAnswer(q, answerGiven);
     const mistake = verdict.mistakeTag
-      ? c.commonMistakes.find((m) => m.mistakeTag === verdict.mistakeTag) || null
+      ? (c.commonMistakes || []).find((m) => m.mistakeTag === verdict.mistakeTag) || null
       : null;
     return ai.whyWrong(c, q, String(answerGiven), mistake);
   });

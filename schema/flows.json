@@ -1,0 +1,37 @@
+{
+  "_about": "Lesson flows for non-maths subjects (docs/SUBJECT-LEARNING-FLOWS.md). A lesson's `steps` is an ordered list of { kind, title?, ...fields }. `kinds` lists the fields each step kind must have. A flow's `required` is an ordered list of groups: the lesson must contain at least one step from each group, and the groups must first appear in this order. Every flow then ends in the shared Practice -> Mastery (+ teach-back) -> spaced revision.",
+  "kinds": {
+    "look": { "fields": ["text"], "label": "Look around" },
+    "cards": { "fields": ["items"], "label": "Picture cards" },
+    "sort": { "fields": ["groups", "items"], "label": "Sort it" },
+    "match": { "fields": ["pairs"], "label": "Match it" },
+    "explain": { "fields": ["text"], "label": "Find out" },
+    "keywords": { "fields": ["words"], "label": "Key words" },
+    "process": { "fields": ["steps"], "label": "How it happens" },
+    "compare": { "fields": ["columns", "rows"], "label": "Compare" },
+    "tryHome": { "fields": ["text"], "label": "Try at home" },
+    "think": { "fields": ["question"], "label": "Think & talk" },
+    "engage": { "fields": ["question"], "label": "Wonder" },
+    "predict": { "fields": ["question", "options", "answer", "observe", "explain"], "label": "Predict & see" },
+    "elaborate": { "fields": ["examples"], "label": "In real life" },
+    "bigQuestion": { "fields": ["question"], "label": "Big question" },
+    "story": { "fields": ["text"], "label": "The story" },
+    "source": { "fields": ["caption", "questions"], "label": "Look at a source" },
+    "timeline": { "fields": ["events"], "label": "Timeline" },
+    "connect": { "fields": ["levels"], "label": "Near to far" },
+    "listen": { "fields": ["items"], "label": "Listen & say" },
+    "akshara": { "fields": ["rows"], "label": "Letters" },
+    "rule": { "fields": ["rule", "examples"], "label": "Learn the rule" },
+    "read": { "fields": ["lines"], "label": "Read" },
+    "use": { "fields": ["items"], "label": "Use it" },
+    "write": { "fields": ["prompt"], "label": "Write" },
+    "facts": { "fields": ["items"], "label": "Fact cards" }
+  },
+  "flows": {
+    "evs": { "name": "Look · Do · Learn", "required": [["look"], ["cards", "sort", "match"], ["explain"]] },
+    "science": { "name": "Wonder · Predict · Explain (5E)", "required": [["engage"], ["predict"], ["explain"], ["elaborate"]] },
+    "social": { "name": "Ask · Story · Source · Connect", "required": [["bigQuestion"], ["story"], ["source"], ["connect"]] },
+    "language": { "name": "Listen · Learn · Words · Use", "required": [["listen"], ["akshara", "rule"], ["cards", "keywords"], ["use"]] },
+    "gk": { "name": "Fact cards · Quick check", "required": [["facts"]] }
+  }
+}

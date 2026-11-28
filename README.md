@@ -63,6 +63,41 @@ tools/validate-content.js    content quality gate (run in CI)
 tests/logic.test.js          plain-node tests, no framework needed
 ```
 
+## Other subjects: EVS, Science, Social Science, Telugu, Hindi, GK
+
+Each subject is taught with its **own** lesson flow, chosen from research
+(`docs/SUBJECT-LEARNING-FLOWS.md`), then the same practice → mastery + teach-back →
+spaced revision as maths:
+
+| Subject | Flow |
+|---|---|
+| EVS (1–5) | Look around → explore (picture cards, sort, match) → find out → try at home → think & talk |
+| Science (6–10) | Wonder → **predict → see → why** → find out → in real life (5E) |
+| Social Science (6–10) | Big question → story → look at a source → timeline → near to far (my place → world) |
+| Telugu · Hindi · English | Listen & say → letters / rule → words (3 languages) → read → use it → write |
+| GK | Fact cards → quick check |
+
+- `schema/subjects.json`: every CBSE subject to Class 12 with its chapter groups and flow;
+  `schema/flows.json`: the step kinds and what each flow requires (checked by
+  `tools/validate-content.js`). Lessons live in `content-packs/cbse-subjects-en-v1/`.
+- The home map has a **subject switcher**; non-maths lessons open in
+  `src/screens/FlowLesson.tsx` (steps in `src/flow/`). Key words show English · తెలుగు ·
+  हिंदी with pronunciation and voice; typed Hindi / Telugu answers count when they sound
+  right.
+- Reference lessons (one per flow), built from the LinguKid and BhashaAcadamy content
+  and fact-checked (`meta.sources`): EVS 3 *Helpers in our neighbourhood*, Science 6
+  *Mindful eating*, Social 8 *How India won its freedom*, Telugu 1 *గుణింతాలు*, Hindi 3
+  *सर्वनाम*, GK 4 *National symbols of India*.
+
+## Pictures (credits)
+
+The 3D pictures in `src/assets/emoji3d/` (1,348, 96 px WebP, offline) are **Google Noto
+Emoji 3D** (Unicode 18.0 release, September 2026), © Google LLC, from
+[googlefonts/noto-emoji](https://github.com/googlefonts/noto-emoji). The Apache 2.0 and
+SIL OFL 1.1 texts and a NOTICE are in that folder and ship with the installer
+(`resources/licenses/noto-emoji`). They replaced the earlier Microsoft Fluent 3D set so
+the whole app has one picture style.
+
 ## Voice & endless examples
 
 - **🔊 Voice readout** on every lesson page, question, and feedback — offline
@@ -115,6 +150,11 @@ pages: photos, screenshots (Ctrl+V works) or a PDF (first 40 pages).
   or the chapter's language with 🔊, questions typed / typed in English letters / spoken.
   The conversation is kept per homework (last 60 messages). Hidden while a test is
   being answered, so it can't give answers away.
+- **Pictures for hard words** (Google Noto 3D emoji, 2026): a concrete hard word (diya,
+  peacock, mango, sword, farmer, afraid…) gets a 3D picture, also in the notes PDF. Kept
+  only when the picture is bundled AND its official English name shares a word with the
+  word or its meaning (`pictureFor`): a dagger is never shown for "sword", nor a herb for
+  "neem". Abstract words get none, by design.
 - **Cache**: a page is read once (notes stored, never re-sent unless ↻); Sarvam voice
   audio is cached on disk per text + language.
 - **Text size** A / A+ / A++ in the top bar scales the whole app (remembered).

@@ -1,0 +1,119 @@
+{
+  "id": "tel-01-guninthalu",
+  "subject": "telugu",
+  "name": "గుణింతాలు · Vowel Signs with క",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [],
+  "whatIsIt": "When a vowel sign joins a consonant, its sound changes: క + ా = కా. Learning all the signs with one letter (the guninthalu) lets us read thousands of words.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Listen to each sound, then say it aloud two times. Clap once for each sound.",
+      "items": [
+        { "text": "క", "lang": "te", "say": "ka", "en": "the letter ka" },
+        { "text": "కా", "lang": "te", "say": "kaa", "en": "long a" },
+        { "text": "కి", "lang": "te", "say": "ki", "en": "short i" },
+        { "text": "కీ", "lang": "te", "say": "kee", "en": "long ee" },
+        { "text": "కు", "lang": "te", "say": "ku", "en": "short u" },
+        { "text": "కూ", "lang": "te", "say": "koo", "en": "long oo" }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "The guninthalu of క",
+      "lang": "te",
+      "text": "Here is క with every vowel sign. Tap a letter to hear it. Read across each row.",
+      "rows": [
+        ["క", "కా", "కి", "కీ", "కు", "కూ", "కృ", "కౄ"],
+        ["కె", "కే", "కై", "కొ", "కో", "కౌ", "కం", "కః"]
+      ],
+      "note": "Short and long go in pairs: కి–కీ, కు–కూ, కె–కే, కొ–కో. The long one is said for a little longer."
+    },
+    {
+      "kind": "rule",
+      "title": "The names of the signs",
+      "lang": "te",
+      "rule": "Each vowel sign has a name. The sign attaches to the consonant, and the consonant takes that vowel sound.\n\n- ా దీర్ఘం (deergham) → కా\n- ి గుడి (gudi) → కి, ీ గుడిదీర్ఘం → కీ\n- ు కొమ్ము (kommu) → కు, ూ కొమ్ముదీర్ఘం → కూ\n- ె ఎత్వం → కె, ే ఏత్వం → కే, ై ఐత్వం → కై\n- ొ ఒత్వం → కొ, ో ఓత్వం → కో, ౌ ఔత్వం → కౌ\n- ం సున్న (sunna) → కం",
+      "examples": [
+        { "text": "కాకి", "say": "kaaki", "en": "crow" },
+        { "text": "కిటికీ", "say": "kitikee", "en": "window" },
+        { "text": "కుక్క", "say": "kukka", "en": "dog" },
+        { "text": "కూర", "say": "koora", "en": "curry" },
+        { "text": "కేక", "say": "kēka", "en": "a shout" },
+        { "text": "కొండ", "say": "konda", "en": "hill" },
+        { "text": "కోతి", "say": "kōti", "en": "monkey" },
+        { "text": "కమలం", "say": "kamalam", "en": "lotus" }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Say each word. Which vowel sign is in it?",
+      "items": [
+        { "emoji": "🐦‍⬛", "te": "కాకి", "teSay": "Kaaki", "en": "Crow", "hi": "कौआ", "hiSay": "Kauaa", "note": "కా = దీర్ఘం" },
+        { "emoji": "🪟", "te": "కిటికీ", "teSay": "Kitikee", "en": "Window", "hi": "खिड़की", "hiSay": "Khidki", "note": "కి = గుడి, కీ = గుడిదీర్ఘం" },
+        { "emoji": "🐕", "te": "కుక్క", "teSay": "Kukka", "en": "Dog", "hi": "कुत्ता", "hiSay": "Kuttaa", "note": "కు = కొమ్ము" },
+        { "emoji": "🍛", "te": "కూర", "teSay": "Koora", "en": "Curry", "hi": "सब्ज़ी", "hiSay": "Sabzi", "note": "కూ = కొమ్ముదీర్ఘం" },
+        { "emoji": "⛰️", "te": "కొండ", "teSay": "Konda", "en": "Hill", "hi": "पहाड़", "hiSay": "Pahaad", "note": "కొ = ఒత్వం" },
+        { "emoji": "🐒", "te": "కోతి", "teSay": "Kōti", "en": "Monkey", "hi": "बंदर", "hiSay": "Bandar", "note": "కో = ఓత్వం" },
+        { "emoji": "🪷", "te": "కమలం", "teSay": "Kamalam", "en": "Lotus", "hi": "कमल", "hiSay": "Kamal", "note": "ం = సున్న" }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it: join the sign",
+      "lang": "te",
+      "prompt": "Which letter do you get? Tap the right one.",
+      "items": [
+        { "text": "క + ా = ___", "options": ["కా", "కి", "కు"], "answer": "కా" },
+        { "text": "క + ీ = ___", "options": ["కి", "కీ", "కె"], "answer": "కీ" },
+        { "text": "క + ూ = ___", "options": ["కు", "కూ", "కృ"], "answer": "కూ" },
+        { "text": "క + ొ = ___", "options": ["కొ", "కో", "కౌ"], "answer": "కొ" },
+        { "text": "___ తి (monkey)", "options": ["కో", "కా", "కు"], "answer": "కో", "en": "కోతి = monkey" }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        { "text": "కాకి కిటికీ దగ్గర ఉంది.", "en": "The crow is near the window." },
+        { "text": "కోతి కొండ ఎక్కింది.", "en": "The monkey climbed the hill." },
+        { "text": "కుక్క కూర తినదు.", "en": "The dog does not eat curry." }
+      ]
+    }
+  ],
+  "practice": {
+    "easy": [
+      { "id": "e1", "type": "mcq", "q": "క + ా makes which letter?", "options": [{ "label": "కా" }, { "label": "కి" }, { "label": "కు" }], "answer": "కా", "hintLadder": ["ా is called దీర్ఘం (deergham).", "It makes a long 'aa' sound.", "Say it: kaa."] },
+      { "id": "e2", "type": "mcq", "q": "Which word means 'dog'?", "options": [{ "label": "కుక్క" }, { "label": "కాకి" }, { "label": "కోతి" }], "answer": "కుక్క", "hintLadder": ["It has the కొమ్ము sign (ు).", "Say it: kuk-ka.", "కాకి is a crow and కోతి is a monkey."] }
+    ],
+    "medium": [
+      { "id": "m1", "type": "mcq", "q": "What is the name of the sign ి (as in కి)?", "options": [{ "label": "గుడి" }, { "label": "కొమ్ము" }, { "label": "దీర్ఘం" }], "answer": "గుడి", "hintLadder": ["It sits on top of the letter like a small loop.", "It makes a short 'i' sound.", "Its name sounds like 'gudi'."] },
+      { "id": "m2", "type": "text", "q": "Type the letter: క + ీ (long ee). You can type in English letters: kee.", "answer": "కీ", "accept": ["kee", "kI", "kii"], "hintLadder": ["It is the long form of కి.", "The sign is గుడిదీర్ఘం.", "It sounds like 'kee'."] }
+    ],
+    "challenge": [
+      { "id": "c1", "type": "mcq", "q": "Which pair is short and long of the same sound?", "options": [{ "label": "కొ – కో" }, { "label": "కా – కు" }, { "label": "కె – కౌ" }], "answer": "కొ – కో", "hintLadder": ["Short and long sound almost the same.", "The long one is said for longer.", "ఒత్వం and ఓత్వం are a pair."] },
+      { "id": "c2", "type": "mcq", "q": "Which letter is in the word కమలం at the end?", "options": [{ "label": "లం (with సున్న)" }, { "label": "లా (with దీర్ఘం)" }, { "label": "లి (with గుడి)" }], "answer": "లం (with సున్న)", "hintLadder": ["Say ka-ma-lam.", "The end sounds like 'm'.", "ం is called సున్న."] }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      { "id": "x1", "type": "mcq", "q": "క + ూ makes which letter?", "options": [{ "label": "కూ" }, { "label": "కు" }, { "label": "కో" }], "answer": "కూ", "hintLadder": ["ూ is the long 'oo' sign.", "Its name is కొమ్ముదీర్ఘం.", "Say it: koo."] },
+      { "id": "x2", "type": "mcq", "q": "Which word means 'monkey'?", "options": [{ "label": "కోతి" }, { "label": "కొండ" }, { "label": "కూర" }], "answer": "కోతి", "hintLadder": ["It starts with a long 'ko' sound.", "కొండ is a hill.", "Say it: kō-ti."] },
+      { "id": "x3", "type": "mcq", "q": "What is the sign ు called?", "options": [{ "label": "కొమ్ము" }, { "label": "గుడి" }, { "label": "సున్న" }], "answer": "కొమ్ము", "hintLadder": ["It is in కుక్క.", "It makes a short 'u' sound.", "Its name is kommu."] },
+      { "id": "x4", "type": "mcq", "q": "క + ే makes which letter?", "options": [{ "label": "కే" }, { "label": "కె" }, { "label": "కై" }], "answer": "కే", "hintLadder": ["ే is the long 'e' sign.", "Its name is ఏత్వం.", "It is in the word కేక."] }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read the whole guninthalu row of క aloud to someone at home, and show them one picture word for three of the signs.",
+  "revisionCard": { "summary": "క కా కి కీ కు కూ కృ కౄ కె కే కై కొ కో కౌ కం కః. Signs: దీర్ఘం ా, గుడి ి, గుడిదీర్ఘం ీ, కొమ్ము ు, కొమ్ముదీర్ఘం ూ, ఎత్వం ె, ఏత్వం ే, ఐత్వం ై, ఒత్వం ొ, ఓత్వం ో, ఔత్వం ౌ, సున్న ం.", "reviewAfterDays": [1, 3, 7] },
+  "meta": {
+    "version": "1.0.0", "curriculum": "Telugu (first language) · Class 1, letters and vowel signs", "language": "en",
+    "authoredBy": "FearlessMath team from LinguKid and BhashaAcadamy data", "reviewStatus": "in_review",
+    "sources": ["LinguKid src/data/guninthaluData.ts (sign names, consonants, quiz ideas)", "BhashaAcadamy curriculum, Class 1–2 reading (simple words, then guninthalu)", "Example words chosen from common early-reader vocabulary"]
+  }
+}

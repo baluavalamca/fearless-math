@@ -237,3 +237,8 @@
 .fm-sh-qchip:hover:not(:disabled) { background: color-mix(in srgb, #8b5cf6 10%, var(--card)); }
 .fm-sh-chat-input { display: flex; gap: 8px; align-items: flex-start; }
 .fm-sh-chat-input .fm-sh-ans { flex: 1; }
+
+/* hard-word picture (Google Noto 3D) */
+.fm-sh-hw.has-pic { flex-direction: row !important; align-items: flex-start !important; gap: 10px; }
+.fm-sh-hw-pic { width: 56px; height: 56px; flex: none; filter: drop-shadow(0 3px 4px rgba(0,0,0,.15)); }
+.fm-sh-hw-main { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; }

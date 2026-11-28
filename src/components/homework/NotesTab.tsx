@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { HwCatalog, HwSet, HwSubject } from "../../api";
 import { SayButton } from "../../homework/voice";
-import { notesDocument } from "../../homework/pdfDoc";
+import { notesDocument, picDataUrls } from "../../homework/pdfDoc";
+import { picUrl } from "../ObjectIcon";
 import { PdfButton } from "./PdfButton";
 import { PageThumb } from "./PagesTab";
 import { HardWord } from "./HardWord";
@@ -46,7 +47,8 @@ export function NotesTab({ set, subject, cat, onGoPages, onAsk }: { set: HwSet; 
           <label className="fm-sh-toggle"><input type="checkbox" checked={showMeaning} onChange={(e) => setShowMeaning(e.target.checked)} /> {indic ? "English meaning" : "Simple words"}</label>
           <label className="fm-sh-toggle"><input type="checkbox" checked={showPhoto} onChange={(e) => setShowPhoto(e.target.checked)} /> Page photo</label>
           <PdfButton label="Download notes PDF" fileName={`${set.title} - notes`}
-            build={() => notesDocument(set, subject, shown, lang.name)} />
+            build={async () => notesDocument(set, subject, shown, lang.name,
+              await picDataUrls(shown.flatMap((p) => p.notes!.sections.flatMap((s) => s.hardWords.map((w) => w.pic || ""))).filter(Boolean), picUrl))} />
         </div>
       </div>
 

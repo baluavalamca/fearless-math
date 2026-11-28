@@ -9,8 +9,8 @@
     "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && cross-env ELECTRON_START_URL=http://localhost:5173 electron .\"",
     "build": "vite build",
     "start": "electron .",
-    "test": "node tests/logic.test.js && node tests/store.test.js && node tests/ai.test.js && node tests/practice.test.js && node tests/homework.test.js",
-    "validate-content": "node tools/validate-content.js content-packs/cbse-class3-5-en-v1/concepts content-packs/cbse-pp1-2-en-v1/concepts",
+    "test": "node tests/logic.test.js && node tests/store.test.js && node tests/ai.test.js && node tests/practice.test.js && node tests/homework.test.js && node tests/flow.test.js",
+    "validate-content": "node tools/validate-content.js content-packs/cbse-class3-5-en-v1/concepts content-packs/cbse-pp1-2-en-v1/concepts content-packs/cbse-subjects-en-v1/concepts",
     "validate-i18n": "node tools/validate-i18n.js --en content-packs/cbse-class3-5-en-v1/concepts,content-packs/cbse-pp1-2-en-v1/concepts --tr content-packs/cbse-class3-5-hi-v1/concepts,content-packs/cbse-class3-5-te-v1/concepts",
     "translate": "node tools/translate-pack.js",
     "pack": "vite build && electron-builder --dir",
@@ -63,6 +63,14 @@
       {
         "from": "content-packs",
         "to": "content-packs"
+      },
+      {
+        "from": "src/assets/emoji3d",
+        "to": "licenses/noto-emoji",
+        "filter": [
+          "LICENSE-*",
+          "NOTICE.txt"
+        ]
       }
     ],
     "asar": true,

@@ -3,6 +3,8 @@
  * The local "math truth layer": answers are judged here, never by AI.
  */
 
+const { soundKey } = require("./translit");
+
 /** Normalize a free-text answer for comparison. */
 function normalize(s) {
   return String(s ?? "").trim().toLowerCase().replace(/\s+/g, " ");
@@ -58,7 +60,18 @@ function checkAnswer(question, given) {
     return { correct, mistakeTag: null, explain: correct ? question.explain || null : null };
   }
 
-  return { correct: g === key, mistakeTag: null, explain: null };
+  // text: the key or any listed alternative (`accept`), ignoring case, spaces and end
+  // punctuation; a Hindi / Telugu answer also counts when it SOUNDS the same (spelling
+  // variants like तल्वार / तलवार, or the word typed in English letters).
+  const tidy = (x) => normalize(x).replace(/[.,!?;:'"।]+$/g, "").replace(/^[.,!?;:'"]+/, "");
+  const keys = [question.answer, ...(Array.isArray(question.accept) ? question.accept : [])];
+  if (keys.some((k) => tidy(k) === tidy(given))) return { correct: true, mistakeTag: null, explain: question.explain || null };
+  const indic = keys.some((k) => /[ऀ-ॿఀ-౿]/.test(String(k)));
+  if (indic && tidy(given)) {
+    const gk = soundKey(given);
+    if (gk.length >= 2 && keys.some((k) => soundKey(k) === gk)) return { correct: true, mistakeTag: null, explain: question.explain || null };
+  }
+  return { correct: false, mistakeTag: null, explain: null };
 }
 
 /**

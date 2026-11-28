@@ -3,6 +3,7 @@ import { ChevronUp, X } from "lucide-react";
 import { api, Concept, ConceptCard, Profile } from "./api";
 import { WorldMap } from "./screens/WorldMap";
 import { LessonPlayer } from "./screens/LessonPlayer";
+import { FlowLesson } from "./screens/FlowLesson";
 import { MistakeClinic } from "./screens/MistakeClinic";
 import { AskRobo } from "./screens/AskRobo";
 import { HomeworkSolver } from "./screens/HomeworkSolver";
@@ -241,8 +242,11 @@ export default function App() {
   if (open) {
     return <>
       <Doodles />
-      <LessonPlayer concept={open} lang={lang} onExit={() => { setOpen(null); refresh(); }} onDeepDive={() => deepDive(open!.id, open!.name)} />
-      <Suspense fallback={null}><MathToolbox /><AdvancedToolbox /></Suspense>
+      {open.steps && open.subject && open.subject !== "maths"
+        ? <FlowLesson concept={open} onExit={() => { setOpen(null); refresh(); }} onDeepDive={() => deepDive(open!.id, open!.name)} />
+        : <LessonPlayer concept={open} lang={lang} onExit={() => { setOpen(null); refresh(); }} onDeepDive={() => deepDive(open!.id, open!.name)} />}
+      {/* The maths toolboxes belong to maths lessons only. */}
+      {!(open.subject && open.subject !== "maths") && <Suspense fallback={null}><MathToolbox /><AdvancedToolbox /></Suspense>}
     </>;
   }
 

@@ -3,7 +3,7 @@ import { api } from "../../api";
 
 /** "Download PDF": builds the HTML lazily, asks where to save, then offers to open it. */
 export function PdfButton({ label, fileName, build, disabled }: {
-  label: string; fileName: string; build: () => string; disabled?: boolean;
+  label: string; fileName: string; build: () => string | Promise<string>; disabled?: boolean;
 }) {
   const [busy, setBusy] = useState(false);
   const [saved, setSaved] = useState<string | null>(null);
@@ -11,7 +11,7 @@ export function PdfButton({ label, fileName, build, disabled }: {
   async function go() {
     setBusy(true); setErr(null); setSaved(null);
     try {
-      const r = await api.savePdf({ html: build(), fileName });
+      const r = await api.savePdf({ html: await build(), fileName });
       if (r.ok && r.path) setSaved(r.path);
       else if (r.reason !== "cancelled") setErr("Couldn't make the PDF. Please try again.");
     } catch {

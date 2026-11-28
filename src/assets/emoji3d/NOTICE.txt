@@ -1,0 +1,10 @@
+3D emoji pictures in this folder: Google Noto Emoji 3D (Unicode 18.0 release, September 2026)
+Copyright Google LLC. Source: https://github.com/googlefonts/noto-emoji (3D/png/128).
+
+The noto-emoji README states that image resources are under the Apache License 2.0
+(LICENSE-Apache-2.0.txt); the repository's LICENSE file is the SIL Open Font License 1.1
+(LICENSE-OFL.txt). Both texts are included here.
+
+Changes made for FearlessMath: a subset of 1,348 pictures (nature, food, places,
+activities, objects, people, feelings, and the shapes / marks the maths lessons use),
+resized from 128 px PNG to 96 px WebP. File names are the emoji code points without FE0F.

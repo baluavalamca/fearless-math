@@ -1,0 +1,107 @@
+{
+  "id": "soc-08-freedom-struggle",
+  "subject": "social",
+  "name": "How India Won Its Freedom",
+  "grade": 8,
+  "strand": "history",
+  "prerequisites": [],
+  "whatIsIt": "For about ninety years, from 1857 to 1947, people across India — farmers, students, workers, women, leaders — struggled against British rule until India became free on 15 August 1947.",
+  "steps": [
+    {
+      "kind": "bigQuestion",
+      "pictures": ["🇮🇳"],
+      "question": "How did ordinary people, most of them without weapons, win freedom from one of the most powerful empires in the world?",
+      "subQuestions": [
+        "Why were Indians unhappy with British rule?",
+        "What different ways did people choose to resist?",
+        "Why did the movement finally succeed in 1947?"
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "The story of the struggle",
+      "pictures": ["🔥", "✊", "🕊️", "🌊"],
+      "text": "In 1857, soldiers of the British East India Company's army (sepoys) rose in revolt. In March, Mangal Pandey attacked his officers at Barrackpore near Calcutta; in May the sepoys at Meerut rebelled and marched to Delhi. Leaders like Rani Lakshmibai of Jhansi, Bahadur Shah Zafar, Nana Sahib and Tatya Tope joined. The British crushed the revolt, but the Company's rule ended and the British Crown began to rule India directly.\n\nIn 1905 the British divided Bengal. People answered with Swadeshi: they boycotted British goods and used Indian-made cloth and things instead. The partition was cancelled in 1911.\n\nIn April 1919, British soldiers fired on a peaceful crowd at Jallianwala Bagh in Amritsar, killing hundreds. Mahatma Gandhi then led the Non-Cooperation Movement (1920–22): people gave up British titles, schools, courts and cloth, and wore khadi. Gandhi stopped it after the violence at Chauri Chaura in 1922, because he believed the struggle must stay non-violent.\n\nIn 1930, Gandhi walked about 240 miles from Sabarmati Ashram to Dandi and made salt from sea water, breaking an unjust salt law. In 1942 he gave the call 'Quit India'. Leaders were jailed, but people kept the movement alive. Others, like Bhagat Singh and Netaji Subhas Chandra Bose, chose different paths to fight for freedom.\n\nOn 15 August 1947, India became independent."
+    },
+    {
+      "kind": "timeline",
+      "title": "Timeline",
+      "events": [
+        { "year": "1857", "emoji": "🔥", "title": "The Revolt of 1857", "text": "Barrackpore (March), Meerut and Delhi (May). Company rule ends; the British Crown takes over." },
+        { "year": "1905", "emoji": "✊", "title": "Partition of Bengal and the Swadeshi movement", "text": "Boycott of British goods; Indian-made things used instead." },
+        { "year": "1919", "emoji": "🕯️", "title": "Jallianwala Bagh, Amritsar", "text": "British troops fire on a peaceful gathering on 13 April." },
+        { "year": "1920–22", "emoji": "🕊️", "title": "Non-Cooperation Movement", "text": "Nationwide non-violent protest led by Gandhi." },
+        { "year": "1930", "emoji": "🌊", "title": "Salt March to Dandi", "text": "Gandhi breaks the salt law on 6 April." },
+        { "year": "1942", "emoji": "📣", "title": "Quit India Movement", "text": "Launched on 8 August at Gowalia Tank, Bombay: 'Do or Die'." },
+        { "year": "1947", "emoji": "🇮🇳", "title": "Independence", "text": "India becomes free on 15 August." }
+      ]
+    },
+    {
+      "kind": "source",
+      "title": "Look at a source",
+      "quote": "Here is a mantra, a short one, that I give you… The mantra is: 'Do or Die'. We shall either free India or die in the attempt.",
+      "by": "Mahatma Gandhi, speech at Gowalia Tank, Bombay, 8 August 1942",
+      "caption": "Historians learn about the past from sources: speeches, letters, newspapers, photographs. This is part of the speech that started the Quit India Movement.",
+      "questions": [
+        { "q": "When and where was this said?", "a": "On 8 August 1942, in Bombay (now Mumbai), at the start of the Quit India Movement." },
+        { "q": "What was Gandhi asking people to do?", "a": "To give everything to the struggle for freedom and not to stop until India was free." },
+        { "q": "Gandhi believed in non-violence. Does 'Do or Die' mean people should attack others?", "a": "No. He meant being ready to sacrifice oneself, not hurting others. Reading a source carefully, with its time and speaker, helps us understand what was really meant." }
+      ]
+    },
+    {
+      "kind": "keywords",
+      "words": [
+        { "emoji": "🧵", "en": "Swadeshi", "te": "స్వదేశీ", "teSay": "Swadeshi", "hi": "स्वदेशी", "hiSay": "Swadeshi", "note": "Using things made in our own country" },
+        { "emoji": "✋", "en": "Boycott", "te": "బహిష్కరణ", "teSay": "Bahishkarana", "hi": "बहिष्कार", "hiSay": "Bahishkaar", "note": "Refusing to buy or use something as a protest" },
+        { "emoji": "🕊️", "en": "Satyagraha", "te": "సత్యాగ్రహం", "teSay": "Satyaagraham", "hi": "सत्याग्रह", "hiSay": "Satyaagrah", "note": "Holding on to truth; peaceful resistance" },
+        { "emoji": "🇮🇳", "en": "Independence", "te": "స్వాతంత్ర్యం", "teSay": "Swaatantryam", "hi": "स्वतंत्रता", "hiSay": "Swatantrata", "note": "Freedom to rule ourselves" }
+      ]
+    },
+    {
+      "kind": "connect",
+      "title": "Near to far",
+      "levels": [
+        { "level": "Near home", "emoji": "🏹", "text": "In the forests of the Godavari region of Andhra Pradesh, Alluri Sitarama Raju led the Rampa rebellion (1922–24) for the rights of tribal people. He is remembered as Manyam Veerudu." },
+        { "level": "Our state", "emoji": "🏛️", "text": "Leaders from Andhra and Telangana joined every national movement. Find out about a freedom fighter from your own district and their story." },
+        { "level": "India", "emoji": "🇮🇳", "text": "People of every region, language and religion joined together. Their unity made the movement too big to stop." },
+        { "level": "The world", "emoji": "🌍", "text": "India's freedom in 1947 encouraged other colonies in Asia and Africa. Leaders like Martin Luther King Jr. and Nelson Mandela learned from Gandhi's non-violent methods." }
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "Why do you think non-violent protest brought so many ordinary people into the freedom struggle?",
+      "idea": "Anyone could join — children, women, farmers, old people — without weapons. Peaceful protest also made the British look unjust when they used force, and it won support from people around the world."
+    }
+  ],
+  "practice": {
+    "easy": [
+      { "id": "e1", "type": "mcq", "q": "On which date did India become independent?", "options": [{ "label": "15 August 1947" }, { "label": "26 January 1950" }, { "label": "2 October 1869" }], "answer": "15 August 1947", "hintLadder": ["We celebrate it as Independence Day.", "It is in August.", "The year is 1947."] },
+      { "id": "e2", "type": "mcq", "q": "Who led the Salt March to Dandi in 1930?", "options": [{ "label": "Mahatma Gandhi" }, { "label": "Bhagat Singh" }, { "label": "Rani Lakshmibai" }], "answer": "Mahatma Gandhi", "hintLadder": ["He believed in non-violence.", "He walked from Sabarmati Ashram.", "He is called the Father of the Nation."] }
+    ],
+    "medium": [
+      { "id": "m1", "type": "mcq", "q": "What did the Swadeshi movement ask people to do?", "options": [{ "label": "Boycott British goods and use Indian-made things" }, { "label": "Join the British army" }, { "label": "Stop paying all taxes to the village" }], "answer": "Boycott British goods and use Indian-made things", "hintLadder": ["Swa = own, desh = country.", "It began after the partition of Bengal in 1905.", "People burnt foreign cloth."] },
+      { "id": "m2", "type": "text", "q": "Which movement began in 1942 with the call 'Do or Die'? Type its name.", "answer": "Quit India", "accept": ["Quit India Movement", "the Quit India Movement", "Bharat Chhodo Andolan", "भारत छोड़ो आंदोलन"], "hintLadder": ["The British were asked to leave India.", "It started on 8 August 1942.", "_____ India."] }
+    ],
+    "challenge": [
+      { "id": "c1", "type": "mcq", "q": "Why did Gandhi stop the Non-Cooperation Movement in 1922?", "options": [{ "label": "Violence broke out at Chauri Chaura" }, { "label": "India had become free" }, { "label": "The British agreed to all demands" }], "answer": "Violence broke out at Chauri Chaura", "hintLadder": ["Gandhi wanted the struggle to stay non-violent.", "A police station was set on fire.", "The place is in Uttar Pradesh: Chauri…"] },
+      { "id": "c2", "type": "mcq", "q": "What changed after the Revolt of 1857?", "options": [{ "label": "The East India Company's rule ended and the British Crown ruled directly" }, { "label": "India became independent" }, { "label": "The British left Delhi" }], "answer": "The East India Company's rule ended and the British Crown ruled directly", "hintLadder": ["The revolt was crushed, but something changed in London.", "The Company lost its power.", "Who ruled after that?"] }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      { "id": "x1", "type": "mcq", "q": "Where did British troops fire on a peaceful crowd in April 1919?", "options": [{ "label": "Jallianwala Bagh, Amritsar" }, { "label": "Dandi, Gujarat" }, { "label": "Meerut" }], "answer": "Jallianwala Bagh, Amritsar", "hintLadder": ["It is in Punjab.", "The place was a garden with one narrow exit.", "Jallianwala…"] },
+      { "id": "x2", "type": "mcq", "q": "What does 'boycott' mean?", "options": [{ "label": "Refusing to buy or use something as a protest" }, { "label": "Making salt from sea water" }, { "label": "Joining the army" }], "answer": "Refusing to buy or use something as a protest", "hintLadder": ["The Swadeshi movement used it against British goods.", "It is a way to protest peacefully.", "You stop buying or using something."] },
+      { "id": "x3", "type": "mcq", "q": "Alluri Sitarama Raju led the Rampa rebellion in which region?", "options": [{ "label": "Godavari forests of Andhra Pradesh" }, { "label": "Bengal" }, { "label": "Punjab" }], "answer": "Godavari forests of Andhra Pradesh", "hintLadder": ["He is called Manyam Veerudu.", "He fought for tribal people's rights.", "It is close to home for Telugu children."] },
+      { "id": "x4", "type": "mcq", "q": "Which event came first?", "options": [{ "label": "The Revolt of 1857" }, { "label": "The Salt March" }, { "label": "The Quit India Movement" }], "answer": "The Revolt of 1857", "hintLadder": ["Look at the years on the timeline.", "1857, 1930, 1942.", "The smallest year comes first."] }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell the story of India's freedom struggle in your own words, using at least three events from the timeline and one freedom fighter.",
+  "revisionCard": { "summary": "1857 Revolt → 1905 Swadeshi → 1919 Jallianwala Bagh → 1920–22 Non-Cooperation → 1930 Salt March → 1942 Quit India → 15 August 1947 Independence. Mostly non-violent mass struggle; many paths and leaders.", "reviewAfterDays": [1, 3, 7] },
+  "meta": {
+    "version": "1.0.0", "curriculum": "CBSE/NCERT · Social Science Class 8 (the national movement)", "language": "en",
+    "authoredBy": "FearlessMath team from LinguKid data", "reviewStatus": "in_review",
+    "sources": ["LinguKid src/data/freedomStruggleData.ts (events, leaders, Telugu and Hindi names); corrected: Mangal Pandey acted at Barrackpore (March 1857), separate from the Meerut uprising (May 1857)", "Gandhi, Quit India speech, 8 August 1942 (public domain)"]
+  }
+}

@@ -119,8 +119,9 @@ t("ease factor never drops below the SM-2 floor of 1.3", () => {
 
 console.log("\ncontentLoader");
 const { packs, concepts } = loadPacks(path.join(__dirname, "..", "content-packs"));
-t("packs load (Class 3-5 + PP1-2 + hi/te translation packs)", () => assert.strictEqual(packs.length, 6));
-t("all 233 concepts present across 2 packs", () => assert.strictEqual(concepts.size, 233));
+t("packs load (Class 3-5 + PP1-2 + hi/te translation packs + other subjects)", () => assert.strictEqual(packs.length, 7));
+const mathsCount = [...concepts.values()].filter((c) => !c.subject || c.subject === "maths").length;
+t("all 233 maths concepts present across 2 packs", () => assert.strictEqual(mathsCount, 233));
 t("every answer key in every concept verifies against itself", () => {
   for (const c of concepts.values()) {
     const all = [...c.practice.easy, ...c.practice.medium, ...c.practice.challenge, ...c.masteryCheck.questions];
@@ -143,8 +144,10 @@ t("full path: place value -> add -> subtract/multiply -> divide -> fractions", (
   // and the Reasoning band (grade-13) are intentionally standalone — each apt-* / reason-*
   // chapter with no prerequisites is a root so learners can jump straight in.
   assert.ok(u0.includes("found-01-prenumber"), "pre-number readiness is the foundation root");
-  assert.ok(u0.every((id) => id === "found-01-prenumber" || id.startsWith("apt-") || id.startsWith("reason-")),
-    "the only roots are foundation pre-number + standalone aptitude/reasoning chapters");
+  // Lessons of other subjects (EVS, Science, …) are separate trees, so their first lessons are roots too.
+  const otherSubject = new Set(all.filter((c) => c.subject && c.subject !== "maths").map((c) => c.id));
+  assert.ok(u0.every((id) => id === "found-01-prenumber" || id.startsWith("apt-") || id.startsWith("reason-") || otherSubject.has(id)),
+    "the only maths roots are foundation pre-number + standalone aptitude/reasoning chapters");
 
   // Foundation: pre-number -> counting -> counting-to-100 -> place value
   assert.ok(unlockedConcepts(all, ["found-01-prenumber"]).includes("pp1-01-count-to-10"), "pre-number unlocks counting");

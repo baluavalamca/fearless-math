@@ -1,0 +1,100 @@
+{
+  "id": "hin-03-sarvanam",
+  "subject": "hindi",
+  "name": "सर्वनाम · Pronouns",
+  "grade": 3,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Words that we use in place of a name (संज्ञा) are called सर्वनाम (pronouns): मैं, तुम, आप, वह, हम, वे.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Listen to each word, then say it with its meaning. Point to the right person as you say it!",
+      "items": [
+        { "text": "मैं", "lang": "hi", "say": "main", "en": "I", "emoji": "🙋" },
+        { "text": "तुम", "lang": "hi", "say": "tum", "en": "you (friend)", "emoji": "🫵" },
+        { "text": "आप", "lang": "hi", "say": "aap", "en": "you (with respect)", "emoji": "🙏" },
+        { "text": "वह", "lang": "hi", "say": "vah", "en": "he / she / that", "emoji": "👉" },
+        { "text": "हम", "lang": "hi", "say": "ham", "en": "we", "emoji": "👫" },
+        { "text": "वे", "lang": "hi", "say": "ve", "en": "they", "emoji": "👨‍👩‍👧" }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "The rule",
+      "lang": "hi",
+      "rule": "संज्ञा के स्थान पर आने वाले शब्द सर्वनाम कहलाते हैं।\n\nA pronoun stands in place of a name, so we do not repeat the name again and again.\n\n- Talking about yourself: मैं (I), हम (we)\n- Talking to someone: तुम (a friend), आप (an elder or anyone you respect)\n- Talking about someone else: वह (one person or thing), वे (many people, or one person with respect)",
+      "examples": [
+        { "text": "रीना पढ़ रही है। वह बहुत होशियार है।", "say": "Reena padh rahi hai. Vah bahut hoshiyaar hai.", "en": "Reena is studying. She is very clever." },
+        { "text": "मैं स्कूल जाता हूँ।", "say": "Main school jaata hoon.", "en": "I go to school." },
+        { "text": "दादाजी, आप क्या खाएँगे?", "say": "Daadaaji, aap kya khaaenge?", "en": "Grandfather, what will you eat?" },
+        { "text": "मोहन और सोहन दोस्त हैं। वे साथ खेलते हैं।", "say": "Mohan aur Sohan dost hain. Ve saath khelte hain.", "en": "Mohan and Sohan are friends. They play together." },
+        { "text": "हम सब भारतीय हैं।", "say": "Ham sab Bhaaratiya hain.", "en": "We are all Indians." }
+      ]
+    },
+    {
+      "kind": "keywords",
+      "title": "Key words in three languages",
+      "words": [
+        { "emoji": "🙋", "hi": "मैं", "hiSay": "Main", "en": "I", "te": "నేను", "teSay": "Nēnu" },
+        { "emoji": "🫵", "hi": "तुम", "hiSay": "Tum", "en": "You", "te": "నువ్వు", "teSay": "Nuvvu" },
+        { "emoji": "🙏", "hi": "आप", "hiSay": "Aap", "en": "You (respect)", "te": "మీరు", "teSay": "Meeru" },
+        { "emoji": "👉", "hi": "वह", "hiSay": "Vah", "en": "He / She", "te": "అతను / ఆమె", "teSay": "Atanu / Aame" },
+        { "emoji": "👫", "hi": "हम", "hiSay": "Ham", "en": "We", "te": "మేము / మనం", "teSay": "Mēmu / Manam" },
+        { "emoji": "👨‍👩‍👧", "hi": "वे", "hiSay": "Ve", "en": "They", "te": "వారు", "teSay": "Vaaru" }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it: fill the blank",
+      "lang": "hi",
+      "prompt": "Choose the right सर्वनाम.",
+      "items": [
+        { "text": "रीना पढ़ रही है। ___ बहुत होशियार है।", "options": ["वह", "हम", "मैं"], "answer": "वह", "en": "Reena is studying. ___ is very clever." },
+        { "text": "मोहन और सोहन खेल रहे हैं। ___ दोस्त हैं।", "options": ["वे", "वह", "मैं"], "answer": "वे", "en": "Mohan and Sohan are playing. ___ are friends." },
+        { "text": "दादाजी, ___ क्या खाएँगे?", "options": ["आप", "तुम", "वह"], "answer": "आप", "en": "Grandfather, what will ___ eat?" },
+        { "text": "___ स्कूल जाता हूँ।", "options": ["मैं", "वे", "आप"], "answer": "मैं", "en": "___ go to school." }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "lang": "hi",
+      "prompt": "अपने दोस्त के बारे में दो वाक्य लिखो। पहले वाक्य में उसका नाम लिखो, दूसरे में 'वह' लिखो। (Write two sentences about your friend: the name first, then 'वह'.)",
+      "helpers": ["मेरा दोस्त", "मेरी दोस्त", "वह", "खेलता है", "खेलती है", "पढ़ता है"],
+      "model": "मेरा दोस्त अमन है। वह क्रिकेट खेलता है।"
+    }
+  ],
+  "practice": {
+    "easy": [
+      { "id": "e1", "type": "mcq", "q": "Which word means 'I' in Hindi?", "options": [{ "label": "मैं" }, { "label": "तुम" }, { "label": "वे" }], "answer": "मैं", "hintLadder": ["You use it to talk about yourself.", "It sounds like 'main'.", "मैं स्कूल जाता हूँ।"] },
+      { "id": "e2", "type": "mcq", "q": "We speak to an elder with respect. Which word do we use for 'you'?", "options": [{ "label": "आप" }, { "label": "तुम" }, { "label": "मैं" }], "answer": "आप", "hintLadder": ["तुम is for friends.", "This word shows respect.", "It sounds like 'aap'."] }
+    ],
+    "medium": [
+      { "id": "m1", "type": "mcq", "q": "सीता गाती है। ___ अच्छा गाती है। Fill the blank.", "options": [{ "label": "वह" }, { "label": "हम" }, { "label": "वे" }], "answer": "वह", "hintLadder": ["We are talking about one girl.", "Use the word for he / she.", "It sounds like 'vah'."] },
+      { "id": "m2", "type": "text", "q": "Type the Hindi word for 'we'. (You can type in English letters: ham.)", "answer": "हम", "accept": ["ham", "hum"], "hintLadder": ["It is used for yourself and others together.", "It has two letters: ह and म.", "It sounds like 'ham'."] }
+    ],
+    "challenge": [
+      { "id": "c1", "type": "mcq", "q": "Which sentence uses a सर्वनाम correctly?", "options": [{ "label": "बच्चे पार्क गए। वे खुश थे।" }, { "label": "बच्चे पार्क गए। मैं खुश थे।" }, { "label": "बच्चे पार्क गए। आप खुश थे।" }], "answer": "बच्चे पार्क गए। वे खुश थे।", "hintLadder": ["बच्चे means many children.", "For many people we use 'they'.", "'They' in Hindi is वे."] },
+      { "id": "c2", "type": "mcq", "q": "What is a सर्वनाम?", "options": [{ "label": "A word used in place of a name" }, { "label": "A word that shows action" }, { "label": "A word that describes colour" }], "answer": "A word used in place of a name", "hintLadder": ["संज्ञा is a name.", "सर्वनाम comes in its place.", "Like 'वह' in place of 'रीना'."] }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      { "id": "x1", "type": "mcq", "q": "Which word means 'they'?", "options": [{ "label": "वे" }, { "label": "वह" }, { "label": "हम" }], "answer": "वे", "hintLadder": ["It is used for many people.", "वह is for one person.", "It sounds like 've'."] },
+      { "id": "x2", "type": "mcq", "q": "___ कहाँ रहते हैं, चाचाजी? Choose the respectful word.", "options": [{ "label": "आप" }, { "label": "तुम" }, { "label": "मैं" }], "answer": "आप", "hintLadder": ["चाचाजी is an elder.", "Use the respectful 'you'.", "It is आप."] },
+      { "id": "x3", "type": "mcq", "q": "In 'राम खेलता है। वह तेज़ दौड़ता है।', which word is the सर्वनाम?", "options": [{ "label": "वह" }, { "label": "राम" }, { "label": "दौड़ता" }], "answer": "वह", "hintLadder": ["राम is a name (संज्ञा).", "Find the word used in place of राम.", "It is in the second sentence."] },
+      { "id": "x4", "type": "mcq", "q": "Which Telugu word means the same as हम?", "options": [{ "label": "మేము" }, { "label": "నేను" }, { "label": "వారు" }], "answer": "మేము", "hintLadder": ["हम means 'we'.", "నేను means 'I'.", "వారు means 'they'."] }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain what a सर्वनाम is and make one sentence each with मैं, आप and वे.",
+  "revisionCard": { "summary": "सर्वनाम = a word in place of a name. मैं (I), हम (we), तुम (you, friend), आप (you, respect), वह (he/she), वे (they).", "reviewAfterDays": [1, 3, 7] },
+  "meta": {
+    "version": "1.0.0", "curriculum": "Hindi (CBSE) · Class 3 grammar: सर्वनाम", "language": "en",
+    "authoredBy": "FearlessMath team from LinguKid data", "reviewStatus": "in_review",
+    "sources": ["LinguKid src/data/hindiCbseGrammarData.ts (G3: सर्वनाम, विशेषण, क्रिया; examples and key terms)", "Scope kept to personal pronouns for Class 3; the six types of सर्वनाम are left for later classes"]
+  }
+}

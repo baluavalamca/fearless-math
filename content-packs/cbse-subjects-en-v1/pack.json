@@ -1,0 +1,9 @@
+{
+  "name": "CBSE subjects beyond maths: EVS, Science, Social Science, Telugu, Hindi, GK (English, with Telugu and Hindi words)",
+  "version": "0.1.0",
+  "curriculum": "CBSE/NCERT",
+  "grades": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+  "language": "en",
+  "world": "Learning Grove",
+  "about": "Lessons follow the subject flows in docs/SUBJECT-LEARNING-FLOWS.md. Raw material from the LinguKid and BhashaAcadamy repositories, checked before publishing (meta.sources, meta.reviewStatus)."
+}

@@ -25,7 +25,9 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
-const { romanize } = require("./translit");
+const { romanize, soundKey } = require("./translit");
+// Official English names of the bundled Noto 3D pictures (key = code points without FE0F).
+const EMOJI_NAMES = require("./emojiNames.json");
 
 /* ---------------- classes + CBSE subjects (pure) ---------------- */
 
@@ -98,6 +100,10 @@ function extractJson(text) {
 
 /* ---------------- study notes: prompt + validation (pure) ---------------- */
 
+const PIC_RULE = `ONE standard emoji that shows EXACTLY this thing (an animal, plant, food, object, place,
+    vehicle, person's role, body part or a feeling), e.g. sword -> "⚔️", mango -> "🥭", lamp -> "🪔", afraid -> "😨".
+    "" for anything abstract or when no emoji shows exactly this (no "close enough" pictures).`;
+
 // What CBSE language papers call synonyms / antonyms, so the model aims at textbook answers.
 const SYN_TERM = { hi: "पर्यायवाची शब्द", te: "పర్యాయపదాలు", sa: "पर्यायवाचिनः शब्दाः" };
 const ANT_TERM = { hi: "विलोम शब्द", te: "వ్యతిరేక పదాలు", sa: "विलोमशब्दाः" };
@@ -118,14 +124,15 @@ function buildNotesPrompt({ cls, subject, ocrText }) {
     "word" (in ${lang.name} script), "pronunciation" (English letters), "meaning" (short English meaning),
     "localMeaning": the meaning explained simply IN ${lang.name} (${lang.name} script, one short sentence, the way a ${lang.name} teacher explains it, not just a translation),
     "similar": 1-3 ${lang.name} SYNONYMS (${SYN_TERM[subject.lang] || "synonyms"}), ${lang.name} script,
-    "opposite": 1-2 ${lang.name} ANTONYMS (${ANT_TERM[subject.lang] || "antonyms"}), ${lang.name} script.
+    "opposite": 1-2 ${lang.name} ANTONYMS (${ANT_TERM[subject.lang] || "antonyms"}), ${lang.name} script,
+    "emoji": ${PIC_RULE}
   ${WORD_RULES}`
     : `- "original": the text EXACTLY as printed (one section per paragraph, poem stanza, or numbered question block).
 - "pronunciation": "" (empty).
 - "meaning": the same idea explained in simpler words a ${classLabel(cls)} child understands.
 - "hardWords": up to 6 difficult words or terms from it, each with: "word", "pronunciation": a simple sound-it-out
     guide like "pho-to-SYN-the-sis", "meaning": short simple meaning, "localMeaning": "",
-    "similar": 1-3 synonyms, "opposite": 1-2 antonyms.
+    "similar": 1-3 synonyms, "opposite": 1-2 antonyms, "emoji": ${PIC_RULE}
   ${WORD_RULES}`;
   return `You are a kind study helper inside a children's learning app in India. You are looking at a PHOTO
 of one page of a CBSE ${subject.name} textbook (or a screenshot of it) for ${classLabel(cls)}.
@@ -156,7 +163,44 @@ SAFETY: if the photo is NOT a school textbook / study material page (a person, a
 unsafe for a child), or you cannot read it, reply {"isSchoolwork": false} and nothing else.
 
 Reply with ONLY this JSON:
-{"isSchoolwork": true, "language": "...", "title": "...", "kind": "...", "sections": [{"original": "...", "pronunciation": "...", "meaning": "...", "hardWords": [{"word": "...", "pronunciation": "...", "meaning": "...", "localMeaning": "...", "similar": ["..."], "opposite": ["..."]}]}], "summary": "...", "keyPoints": ["..."]}`;
+{"isSchoolwork": true, "language": "...", "title": "...", "kind": "...", "sections": [{"original": "...", "pronunciation": "...", "meaning": "...", "hardWords": [{"word": "...", "pronunciation": "...", "meaning": "...", "localMeaning": "...", "similar": ["..."], "opposite": ["..."], "emoji": ""}]}], "summary": "...", "keyPoints": ["..."]}`;
+}
+
+/* ---------------- a picture for a hard word (pure) ----------------
+ * A wrong picture teaches the wrong thing, so the model's emoji is kept only when the
+ * picture is bundled AND its official English name shares a real word with the word's
+ * meaning (sword ~ "crossed swords" yes; sword ~ "dagger" no; neem ~ "herb" no). */
+const STOP = new Set("a an the of or and to in on for with like its it is are be used use which that this kind type sort thing things some very small big one from by as at into".split(" "));
+// Feelings: everyday words to the words in the emoji names.
+const FEEL = {
+  happy: ["grinning", "smiling", "beaming"], glad: ["grinning", "smiling"], joy: ["joy", "grinning"], joyful: ["joy", "grinning"],
+  sad: ["sad", "crying", "frowning", "disappointed"], unhappy: ["sad", "frowning"], cry: ["crying"], crying: ["crying"],
+  angry: ["angry", "pouting", "enraged"], anger: ["angry", "enraged"], afraid: ["fearful", "anxious"], fear: ["fearful"],
+  scared: ["fearful", "anxious"], frightened: ["fearful"], surprised: ["astonished", "surprised"], surprise: ["astonished"],
+  tired: ["tired", "sleepy"], sleepy: ["sleepy"], love: ["heart"], laugh: ["joy", "laughing"], strong: ["flexed"],
+};
+function stem(w) {
+  if (w.length > 4 && /(ses|xes|ches|shes)$/.test(w)) return w.slice(0, -2);
+  if (w.length > 3 && w.endsWith("ies")) return w.slice(0, -3) + "y";
+  if (w.length > 3 && w.endsWith("s") && !w.endsWith("ss")) return w.slice(0, -1);
+  return w;
+}
+function words(text) {
+  return String(text || "").toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 2 && !STOP.has(w)).map(stem);
+}
+function emojiKey(emoji) {
+  return [...String(emoji || "")].map((c) => c.codePointAt(0).toString(16)).filter((h) => h !== "fe0f" && h !== "fe0e").join("-");
+}
+/** The bundled picture key for this emoji + meaning (and the word itself, when it is
+ *  an English word: a meaning often describes it without naming it), or null. */
+function pictureFor(emoji, meaning, word = "") {
+  const key = emojiKey(String(emoji || "").trim());
+  const name = key && EMOJI_NAMES[key];
+  if (!name) return null;
+  const nameWords = new Set(words(name));
+  const meaningWords = [...words(meaning), ...words(/^[A-Za-z][A-Za-z \-]*$/.test(word) ? word : "")];
+  const hit = meaningWords.some((w) => nameWords.has(w) || (FEEL[w] || []).some((x) => nameWords.has(x)));
+  return hit ? key : null;
 }
 
 /** Clean the model's notes; returns { ok, notes } | { ok:false, reason }. */
@@ -177,11 +221,13 @@ function validateNotes(obj, subject) {
       const words = (list, max) => [...new Set((Array.isArray(list) ? list : [])
         .map((x) => str(typeof x === "string" ? x : x?.word, 40))
         .filter((x) => x && x !== word && !/[.!?]$/.test(x)))].slice(0, max).map((x) => ({ word: x, say: "" }));
+      const pic = pictureFor(w?.emoji, meaning, word);
       hardWords.push({
         word, pronunciation: str(w?.pronunciation, 80), meaning,
         localMeaning: indic ? str(w?.localMeaning, 300) : "",
         similar: words(w?.similar, 3),
         opposite: words(w?.opposite, 2),
+        ...(pic ? { pic } : {}),
       });
     }
     sections.push({
@@ -312,16 +358,6 @@ function validateExam(obj, counts) {
   return { ok: true, questions };
 }
 
-/** How a word SOUNDS, in plain letters: romanised, long vowels folded, so spelling
- *  variants a child can produce (तल्वार / तलवार, typed "talvaar", ఈ vs ఇ) match. */
-function soundKey(text) {
-  const t = String(text || "").normalize("NFC");
-  const script = /[\u0C00-\u0C7F]/.test(t) ? "te" : /[\u0900-\u097F]/.test(t) ? "hi" : null;
-  const latin = (script ? romanize(t, script) : t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  const k = latin.replace(/w/g, "v").replace(/aa/g, "a").replace(/ee|ii/g, "i").replace(/oo|uu/g, "u").replace(/[^a-z0-9]/g, "");
-  // The short "a" is the vowel children (and ्) most often leave out or add: ignore it inside a word.
-  return k.charAt(0) + k.slice(1).replace(/a/g, "");
-}
 
 /** Lenient check for a typed fill-in-the-blank answer: case, spaces, punctuation, and
  *  in Hindi / Telugu also spelling that sounds the same (or the word typed in English letters). */
@@ -810,7 +846,7 @@ module.exports = {
   CLASSES, LANGS, TYPES, MARKS, TYPE_LABEL, MAX_PER_TYPE,
   subjectsFor, findSubject, classLabel, cleanCounts, materialFrom, sameAnswer, soundKey,
   buildMarkPrompt, validateMarks, markWritten, cleanAttempt, summarize, MAX_ATTEMPTS,
-  buildChatPrompt, validateChat, chat, MAX_CHAT,
+  buildChatPrompt, validateChat, chat, MAX_CHAT, pictureFor, emojiKey,
   buildNotesPrompt, validateNotes, buildExamPrompt, validateExam, extractJson,
   createHomeworkStore, analyzePage, generateExam, addPronunciation, buildWordCheckPrompt, applyWordCheck,
 };

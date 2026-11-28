@@ -1,0 +1,132 @@
+{
+  "id": "evs-03-helpers",
+  "subject": "evs",
+  "name": "Helpers in Our Neighbourhood",
+  "grade": 3,
+  "strand": "work-things",
+  "prerequisites": [],
+  "whatIsIt": "Many people work every day to keep us healthy, safe, fed and comfortable. They are our community helpers.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": ["🏘️", "🌅"],
+      "text": "Early in the morning, your street wakes up. The milkman rings his bell. A farmer is already in the field. The postman cycles past with a bag full of letters. At school, your teacher is waiting for you.",
+      "question": "Who helps your family every day? Name three people."
+    },
+    {
+      "kind": "cards",
+      "title": "Meet the helpers",
+      "text": "Tap 🔊 to hear each name in English, Telugu and Hindi.",
+      "items": [
+        { "emoji": "🧑‍⚕️", "en": "Doctor", "te": "వైద్యుడు", "teSay": "Vaidyudu", "hi": "डॉक्टर", "hiSay": "Doctor", "note": "Checks us when we are ill and gives medicine." },
+        { "emoji": "👩‍⚕️", "en": "Nurse", "te": "నర్సు", "teSay": "Narsu", "hi": "नर्स", "hiSay": "Nurse", "note": "Takes care of patients in hospital." },
+        { "emoji": "🧑‍🏫", "en": "Teacher", "te": "ఉపాధ్యాయుడు", "teSay": "Upaadhyaayudu", "hi": "शिक्षक", "hiSay": "Shikshak", "note": "Helps us learn to read, write and think." },
+        { "emoji": "🧑‍🌾", "en": "Farmer", "te": "రైతు", "teSay": "Raitu", "hi": "किसान", "hiSay": "Kisaan", "note": "Grows rice, wheat, pulses and vegetables." },
+        { "emoji": "👮", "en": "Police officer", "te": "పోలీసు", "teSay": "Poleesu", "hi": "पुलिस", "hiSay": "Pulis", "note": "Keeps us safe and helps when there is trouble." },
+        { "emoji": "🧑‍🚒", "en": "Firefighter", "te": "అగ్నిమాపక సిబ్బంది", "teSay": "Agnimaapaka sibbandi", "hi": "अग्निशमन कर्मी", "hiSay": "Agnishaman karmi", "note": "Puts out fires and rescues people." },
+        { "emoji": "📮", "en": "Postman", "te": "పోస్ట్‌మ్యాన్", "teSay": "Post-myaan", "hi": "डाकिया", "hiSay": "Daakiya", "note": "Brings letters and parcels to our home." },
+        { "emoji": "🪚", "en": "Carpenter", "te": "వడ్రంగి", "teSay": "Vadrangi", "hi": "बढ़ई", "hiSay": "Badhai", "note": "Makes and mends wooden doors, tables and chairs." },
+        { "emoji": "🧵", "en": "Tailor", "te": "దర్జీ", "teSay": "Darjee", "hi": "दर्ज़ी", "hiSay": "Darzi", "note": "Stitches our clothes and school uniforms." },
+        { "emoji": "🏺", "en": "Potter", "te": "కుమ్మరి", "teSay": "Kummari", "hi": "कुम्हार", "hiSay": "Kumhaar", "note": "Makes pots and diyas from clay." },
+        { "emoji": "🥛", "en": "Milkman", "te": "పాలవాడు", "teSay": "Paalavaadu", "hi": "दूधवाला", "hiSay": "Doodhwaala", "note": "Brings fresh milk to our homes." },
+        { "emoji": "💡", "en": "Electrician", "te": "ఎలక్ట్రీషియన్", "teSay": "Elektreeshiyan", "hi": "बिजली मिस्त्री", "hiSay": "Bijli mistri", "note": "Fixes wires, lights and fans safely." }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Helpers and their tools",
+      "prompt": "Every helper needs tools. Tap a helper, then tap the tool they use.",
+      "pairs": [
+        { "emoji": "🧑‍⚕️", "left": "Doctor", "right": "🩺 Stethoscope" },
+        { "emoji": "🧑‍🌾", "left": "Farmer", "right": "🚜 Tractor" },
+        { "emoji": "📮", "left": "Postman", "right": "✉️ Letters" },
+        { "emoji": "🧑‍🚒", "left": "Firefighter", "right": "🧯 Fire extinguisher" },
+        { "emoji": "🧵", "left": "Tailor", "right": "✂️ Scissors and thread" },
+        { "emoji": "🧑‍🏫", "left": "Teacher", "right": "📚 Books" }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "How do they help?",
+      "prompt": "Tap a helper, then tap the way they help us.",
+      "groups": [
+        { "id": "health", "label": "Keep us healthy", "emoji": "🏥" },
+        { "id": "food", "label": "Give us food", "emoji": "🍚" },
+        { "id": "safety", "label": "Keep us safe", "emoji": "🛡️" },
+        { "id": "things", "label": "Make things we use", "emoji": "🛠️" }
+      ],
+      "items": [
+        { "label": "Doctor", "emoji": "🧑‍⚕️", "group": "health" },
+        { "label": "Nurse", "emoji": "👩‍⚕️", "group": "health" },
+        { "label": "Farmer", "emoji": "🧑‍🌾", "group": "food" },
+        { "label": "Milkman", "emoji": "🥛", "group": "food" },
+        { "label": "Police officer", "emoji": "👮", "group": "safety" },
+        { "label": "Firefighter", "emoji": "🧑‍🚒", "group": "safety" },
+        { "label": "Carpenter", "emoji": "🪚", "group": "things" },
+        { "label": "Potter", "emoji": "🏺", "group": "things" }
+      ],
+      "after": "Some helpers keep us healthy, some feed us, some keep us safe and some make the things we use."
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": ["🤝"],
+      "text": "People who do work that helps everyone around them are called community helpers.\n\nEvery kind of work is important. Without farmers we would have no food. Without sanitation workers our streets would be full of waste. Without doctors and nurses, sick people would not get well.",
+      "points": [
+        "Helpers use special tools to do their work.",
+        "Some helpers, like firefighters and doctors, help us in emergencies, even at night.",
+        "We should respect every helper and say thank you."
+      ],
+      "remember": "All work is important. Every helper deserves our respect and a thank-you."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": ["🗣️"],
+      "text": "Talk to one helper near your home: the milkman, a shopkeeper, a security guard or the person who collects waste.",
+      "steps": [
+        "Ask: What is your name? What work do you do?",
+        "Ask: Which tools do you use?",
+        "Ask: What is the hardest part of your work?",
+        "Say thank you, and draw a picture of them at work."
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "What would happen if nobody collected the waste from your street for one week?",
+      "hint": "Think about smell, flies and mosquitoes, and children playing outside.",
+      "idea": "The street would smell bad, flies and mosquitoes would spread disease, and it would not be safe to play. That shows how important sanitation workers are."
+    }
+  ],
+  "practice": {
+    "easy": [
+      { "id": "e1", "type": "mcq", "q": "Who grows rice and vegetables in the fields?", "options": [{ "label": "Farmer" }, { "label": "Tailor" }, { "label": "Postman" }], "answer": "Farmer", "hintLadder": ["Think of who works in the fields.", "This person uses a tractor and a plough.", "In Telugu we call them రైతు (raitu)."] },
+      { "id": "e2", "type": "mcq", "q": "Who brings letters and parcels to our home?", "options": [{ "label": "Postman" }, { "label": "Carpenter" }, { "label": "Nurse" }], "answer": "Postman", "hintLadder": ["Letters come by post.", "This helper carries a mail bag.", "In Hindi this helper is डाकिया (daakiya)."] }
+    ],
+    "medium": [
+      { "id": "m1", "type": "mcq", "q": "Which tool does a doctor use to listen to your heartbeat?", "options": [{ "label": "Stethoscope" }, { "label": "Saw" }, { "label": "Scissors" }], "answer": "Stethoscope", "hintLadder": ["The doctor puts it on your chest.", "It goes in the doctor's ears too.", "Its name starts with 'Stetho…'."] },
+      { "id": "m2", "type": "text", "q": "Who makes clay pots and diyas? Type one word.", "answer": "potter", "accept": ["a potter", "the potter", "kummari", "కుమ్మరి", "कुम्हार", "kumhaar"], "hintLadder": ["This helper works with clay and a wheel.", "The word sounds like 'pot'.", "It is p-o-t-t-e-r."] }
+    ],
+    "challenge": [
+      { "id": "c1", "type": "mcq", "q": "A fire breaks out in a building. Whom should we call?", "options": [{ "label": "Firefighters" }, { "label": "The tailor" }, { "label": "The milkman" }], "answer": "Firefighters", "hintLadder": ["Who has a fire hose and a fire truck?", "In India the fire service number is 101.", "They are called fire…"] },
+      { "id": "c2", "type": "mcq", "q": "Why should we say thank you to community helpers?", "options": [{ "label": "Their work makes our lives healthy, safe and easy" }, { "label": "Because they are our relatives" }, { "label": "Because we have to pay them" }], "answer": "Their work makes our lives healthy, safe and easy", "hintLadder": ["Think about what would happen without them.", "They help everyone, not just their own family.", "Saying thank you shows we value their work."] }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      { "id": "x1", "type": "mcq", "q": "Who keeps us safe and helps when there is trouble?", "options": [{ "label": "Police officer" }, { "label": "Potter" }, { "label": "Tailor" }], "answer": "Police officer", "hintLadder": ["They wear a uniform and may drive a patrol car.", "We can call them on 112 in an emergency.", "In Telugu: పోలీసు."] },
+      { "id": "x2", "type": "mcq", "q": "Who stitches our clothes and school uniforms?", "options": [{ "label": "Tailor" }, { "label": "Farmer" }, { "label": "Electrician" }], "answer": "Tailor", "hintLadder": ["This helper uses a sewing machine.", "They also use thread and a measuring tape.", "In Hindi: दर्ज़ी (darzi)."] },
+      { "id": "x3", "type": "mcq", "q": "Who makes wooden tables, chairs and doors?", "options": [{ "label": "Carpenter" }, { "label": "Doctor" }, { "label": "Postman" }], "answer": "Carpenter", "hintLadder": ["This helper uses a saw and a hammer.", "They work with wood.", "In Telugu: వడ్రంగి (vadrangi)."] },
+      { "id": "x4", "type": "mcq", "q": "Which helper takes care of patients in a hospital?", "options": [{ "label": "Nurse" }, { "label": "Milkman" }, { "label": "Carpenter" }], "answer": "Nurse", "hintLadder": ["This helper works with doctors.", "They give medicine and check temperature.", "In Telugu: నర్సు."] }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone at home about three community helpers: what each one does and which tool they use.",
+  "revisionCard": { "summary": "Community helpers (doctor, farmer, teacher, police, firefighter, postman, carpenter, tailor, potter…) keep us healthy, fed, safe and comfortable. All work is important.", "reviewAfterDays": [1, 3, 7] },
+  "meta": {
+    "version": "1.0.0", "curriculum": "CBSE/NCERT · EVS Class 3 (The World Around Us)", "language": "en",
+    "authoredBy": "FearlessMath team from LinguKid data", "reviewStatus": "in_review",
+    "sources": ["LinguKid src/data/communityHelpersData.ts (helpers, tools, Telugu and Hindi names; spellings corrected: పాలవాడు, అగ్నిమాపక సిబ్బంది, अग्निशमन कर्मी)", "NCERT Our Wondrous World (Class 3), theme: people around us"]
+  }
+}

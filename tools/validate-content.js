@@ -25,7 +25,7 @@ const FRACTION_RE = /^\d+\s*\/\s*\d+$/;
 const NUMBER_RE = /^-?\d+(\.\d+)?$/;
 const TAG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
-function checkQuestion(q, where, mistakeTags) {
+function checkQuestion(q, where, mistakeTags, opts = {}) {
   if (!isStr(q.id)) err(`${where}: question missing id`);
   if (!["mcq", "text", "fraction", "number"].includes(q.type))
     err(`${where}/${q.id}: bad type "${q.type}"`);
@@ -54,9 +54,10 @@ function checkQuestion(q, where, mistakeTags) {
       err(`${where}/${q.id}: duplicate option labels`);
     for (const o of q.options) {
       if (o.label === q.answer) continue;
-      if (!o.mistakeTag)
-        warn(`${where}/${q.id}: distractor "${o.label}" has no mistakeTag (mistake diagnosis weaker)`);
-      else if (!mistakeTags.has(o.mistakeTag))
+      if (!o.mistakeTag) {
+        // Maths uses tagged distractors for mistake diagnosis; other subjects don't need them.
+        if (!opts.flow) warn(`${where}/${q.id}: distractor "${o.label}" has no mistakeTag (mistake diagnosis weaker)`);
+      } else if (!mistakeTags.has(o.mistakeTag))
         err(`${where}/${q.id}: mistakeTag "${o.mistakeTag}" not declared in commonMistakes`);
     }
   }
@@ -68,6 +69,91 @@ function checkMethod(m, where) {
     err(`${where}: method needs name, whenToUse, steps[], example`);
 }
 
+/* ---------------- subject lesson flows (EVS, Science, Social, languages, GK) ----------------
+ * docs/SUBJECT-LEARNING-FLOWS.md. Shared with maths: retrieval practice, a mastery check with
+ * teach-back, spaced revision and the 3-hint fear-free rule. Different: the teaching part is an
+ * ordered list of `steps` whose kinds must satisfy the subject's flow. */
+const SUBJECTS = require("../schema/subjects.json");
+const FLOWS = require("../schema/flows.json");
+
+function checkStep(s, i) {
+  const where = `steps[${i}]`;
+  const kind = s && FLOWS.kinds[s.kind];
+  if (!kind) { err(`${where}: unknown step kind "${s && s.kind}"`); return; }
+  for (const f of kind.fields) {
+    const v = s[f];
+    const ok = Array.isArray(v) ? v.length > 0 : typeof v === "number" ? true : isStr(v);
+    if (!ok) err(`${where} (${s.kind}): "${f}" is required`);
+  }
+  if (s.kind === "predict") {
+    if (!isArr(s.options, 2)) err(`${where} (predict): needs >= 2 options`);
+    else if (!s.options.includes(s.answer)) err(`${where} (predict): answer "${s.answer}" is not one of the options`);
+  }
+  if (s.kind === "sort" && isArr(s.groups) && isArr(s.items)) {
+    const ids = new Set(s.groups.map((g) => g.id));
+    s.items.forEach((it, j) => { if (!ids.has(it.group)) err(`${where} (sort): item ${j} group "${it.group}" is not a group id`); });
+  }
+  if (s.kind === "use" && isArr(s.items)) {
+    s.items.forEach((it, j) => {
+      if (!isStr(it.text) || !isStr(it.answer)) err(`${where} (use): item ${j} needs text and answer`);
+      else if (isArr(it.options) && !it.options.includes(it.answer)) err(`${where} (use): item ${j} answer not among options`);
+    });
+  }
+  if (s.kind === "source" && isArr(s.questions)) {
+    s.questions.forEach((q, j) => { if (!isStr(q.q) || !isStr(q.a)) err(`${where} (source): question ${j} needs q and a`); });
+  }
+}
+
+function validateFlowConcept(c) {
+  const sub = SUBJECTS[c.subject];
+  if (!sub || c.subject.startsWith("_")) { err(`subject "${c.subject}" is not in schema/subjects.json`); return c; }
+  const flow = FLOWS.flows[sub.flow];
+  if (!flow) { err(`subject "${c.subject}" has no lesson flow`); return c; }
+  if (!TAG_RE.test(c.id || "")) err("id missing or not kebab-case");
+  if (!isStr(c.name, 3)) err("name missing");
+  if (!Number.isInteger(c.grade) || c.grade < 0 || c.grade > 13) err("grade must be 0-13");
+  if (!sub.strands[c.strand]) err(`strand "${c.strand}" is not a ${c.subject} strand (${Object.keys(sub.strands).join(", ")})`);
+  if (!Array.isArray(c.prerequisites)) err("prerequisites must be an array");
+  if (!isStr(c.whatIsIt, 10)) err("whatIsIt (one-line summary) missing/too short");
+  if (!isArr(c.steps, 3)) { err("steps needs >= 3 teaching steps"); return c; }
+  c.steps.forEach(checkStep);
+  // Flow: one step from each required group, groups first appearing in order.
+  let last = -1;
+  for (const group of flow.required) {
+    const at = c.steps.findIndex((s) => group.includes(s.kind));
+    if (at < 0) err(`flow "${sub.flow}" needs a ${group.join(" / ")} step`);
+    else if (at < last) err(`flow "${sub.flow}": the ${group.join(" / ")} step must come later (order: ${flow.required.map((g) => g.join("/")).join(" → ")})`);
+    else last = at;
+  }
+  const mistakeTags = new Set((c.commonMistakes || []).map((m) => m.mistakeTag));
+  const ids = new Set();
+  const allQ = [];
+  for (const lvl of ["easy", "medium", "challenge"]) {
+    const list = c.practice && c.practice[lvl];
+    if (!isArr(list, 2)) { err(`practice.${lvl} needs >= 2 questions (retrieval practice)`); continue; }
+    list.forEach((q) => allQ.push([q, `practice.${lvl}`]));
+  }
+  if (!c.masteryCheck || !isArr(c.masteryCheck.questions, 4)) err("masteryCheck needs >= 4 questions");
+  else {
+    if (!(c.masteryCheck.passThreshold >= 0.7)) err("masteryCheck.passThreshold must be >= 0.7");
+    if (c.masteryCheck.requireTeachBack !== true) err("masteryCheck.requireTeachBack must be true");
+    c.masteryCheck.questions.forEach((q) => allQ.push([q, "masteryCheck"]));
+  }
+  for (const [q, where] of allQ) {
+    if (q.id) { if (ids.has(q.id)) err(`duplicate question id "${q.id}"`); ids.add(q.id); }
+    checkQuestion(q, where, mistakeTags, { flow: true });
+    if (q.accept !== undefined && !isArr(q.accept, 1)) err(`${where}/${q.id}: accept must be a non-empty list of other right answers`);
+  }
+  if (!isStr(c.teachBackPrompt, 10)) err("teachBackPrompt required (explain-it-back rule)");
+  if (!c.revisionCard || !isStr(c.revisionCard.summary)) err("revisionCard.summary required (spaced revision)");
+  if (!c.meta || !isStr(c.meta.version) || !isStr(c.meta.curriculum) || !isStr(c.meta.language))
+    err("meta.version/curriculum/language required");
+  else if (!["draft", "in_review", "approved"].includes(c.meta.reviewStatus))
+    err("meta.reviewStatus must be draft|in_review|approved");
+  else if (!isArr(c.meta.sources, 1)) err("meta.sources: where the content came from (e.g. LinguKid data file, NCERT chapter)");
+  return c;
+}
+
 function validateConcept(file) {
   current = path.basename(file);
   let c;
@@ -77,6 +163,9 @@ function validateConcept(file) {
     err(`invalid JSON: ${e.message}`);
     return null;
   }
+
+  // Non-maths subjects use their own lesson flow (schema/flows.json); maths keeps every rule below.
+  if (c.subject !== undefined && c.subject !== "maths") return validateFlowConcept(c);
 
   // 1. STRUCTURE
   if (!TAG_RE.test(c.id || "")) err("id missing or not kebab-case");

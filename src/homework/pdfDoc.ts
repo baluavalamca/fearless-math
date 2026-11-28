@@ -36,6 +36,7 @@ const CSS = `
   .ans { margin: 0 0 8pt; page-break-inside: avoid; }
   .ans b { color: #6b3fd6; }
   .newpage { page-break-before: always; }
+  img.pic { width: 26pt; height: 26pt; vertical-align: middle; margin-right: 5pt; }
 `;
 
 function doc(title: string, body: string): string {
@@ -45,7 +46,7 @@ function doc(title: string, body: string): string {
 const classText = (cls: string) => (/^PP/.test(cls) ? cls : `Class ${cls}`);
 const today = () => new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
 
-function notesBlock(n: HwNotes, indic: boolean, langName: string): string {
+function notesBlock(n: HwNotes, indic: boolean, langName: string, pics: Record<string, string>): string {
   let h = "";
   for (const s of n.sections) {
     h += `<div class="sec"><div class="orig">${lines(s.original)}</div>`;
@@ -56,7 +57,8 @@ function notesBlock(n: HwNotes, indic: boolean, langName: string): string {
       h += `<div class="lab">Hard words</div><table><tr><th>${indic ? langName : "Word"}</th><th>Say it</th><th>Meaning</th>`
         + `${indic ? `<th>In ${esc(langName)}</th>` : ""}<th>Similar</th><th>Opposite</th></tr>`;
       for (const w of s.hardWords) {
-        h += `<tr><td>${esc(w.word)}</td><td class="pron">${esc(w.pronunciation)}</td><td>${esc(w.meaning)}</td>`
+        const img = w.pic && pics[w.pic] ? `<img class="pic" src="${pics[w.pic]}" alt="">` : "";
+        h += `<tr><td>${img}${esc(w.word)}</td><td class="pron">${esc(w.pronunciation)}</td><td>${esc(w.meaning)}</td>`
           + `${indic ? `<td>${esc(w.localMeaning || "")}</td>` : ""}<td>${rel(w.similar)}</td><td>${rel(w.opposite)}</td></tr>`;
       }
       h += `</table>`;
@@ -71,12 +73,12 @@ function notesBlock(n: HwNotes, indic: boolean, langName: string): string {
   return h;
 }
 
-export function notesDocument(set: HwSet, subject: HwSubject, pages: HwPage[], langName: string): string {
+export function notesDocument(set: HwSet, subject: HwSubject, pages: HwPage[], langName: string, pics: Record<string, string> = {}): string {
   const indic = subject.lang !== "en";
   let body = `<h1>${esc(set.title)}</h1><div class="meta">${esc(subject.name)} · ${classText(set.cls)} · Study notes · ${today()}</div>`;
   pages.forEach((p, i) => {
     if (!p.notes) return;
-    body += `<h2>${i + 1}. ${esc(p.notes.title)}</h2>` + notesBlock(p.notes, indic, langName);
+    body += `<h2>${i + 1}. ${esc(p.notes.title)}</h2>` + notesBlock(p.notes, indic, langName, pics);
   });
   return doc(set.title + " – notes", body);
 }
@@ -112,4 +114,22 @@ export function examDocument(set: HwSet, subject: HwSubject, exam: HwExam, typeL
     });
   }
   return doc(set.title + " – test", body);
+}
+
+/** The bundled pictures of these keys as data URLs, so the stand-alone PDF page can show them. */
+export async function picDataUrls(keys: string[], urlOf: (k: string) => string | null): Promise<Record<string, string>> {
+  const out: Record<string, string> = {};
+  await Promise.all([...new Set(keys)].map(async (k) => {
+    const url = urlOf(k);
+    if (!url) return;
+    try {
+      const img = new Image();
+      await new Promise<void>((res, rej) => { img.onload = () => res(); img.onerror = () => rej(new Error("img")); img.src = url; });
+      const c = document.createElement("canvas");
+      c.width = img.naturalWidth || 96; c.height = img.naturalHeight || 96;
+      c.getContext("2d")?.drawImage(img, 0, 0);
+      out[k] = c.toDataURL("image/png");
+    } catch { /* that picture is left out of the PDF */ }
+  }));
+  return out;
 }

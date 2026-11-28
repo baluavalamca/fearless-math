@@ -218,6 +218,13 @@ function getStatus() {
 
 /* ---------------- prompt building (pure, testable) ---------------- */
 
+// Lessons of other subjects reuse the same helpers; they must not call themselves "math".
+const SUBJECT_NAMES = (() => { try { return require("../schema/subjects.json"); } catch { return {}; } })();
+function subjectWord(concept) {
+  const sub = concept && concept.subject && concept.subject !== "maths" ? SUBJECT_NAMES[concept.subject] : null;
+  return sub ? sub.name.split(" · ")[0].replace(/^EVS$/, "EVS").toLowerCase().replace(/^evs/, "EVS") : "math";
+}
+
 function conceptContext(concept) {
   // Only the verified lesson content — never learner data.
   return JSON.stringify({
@@ -244,7 +251,7 @@ const STYLE_INSTRUCTION = {
 };
 
 function buildExplainPrompt(concept, style) {
-  return `You are Robo Reason, a kind math helper inside a children's app.
+  return `You are Robo Reason, a kind ${subjectWord(concept)} helper inside a children's app.
 Below is the VERIFIED lesson content for the concept "${concept.name}" (Class ${concept.grade}).
 LESSON JSON:
 ${conceptContext(concept)}
@@ -263,7 +270,7 @@ STRICT RULES:
 }
 
 function buildWhyWrongPrompt(concept, question, answerGiven, mistake) {
-  return `You are Robo Reason, a kind math helper inside a children's app.
+  return `You are Robo Reason, a kind ${subjectWord(concept)} helper inside a children's app.
 VERIFIED lesson content for "${concept.name}" (Class ${concept.grade}):
 ${conceptContext(concept)}
 
@@ -283,7 +290,7 @@ STRICT RULES:
 }
 
 function buildCoachPrompt(concept, question, answerGiven, mistake) {
-  return `You are Robo Reason, a kind Socratic math COACH inside a children's app.
+  return `You are Robo Reason, a kind Socratic ${subjectWord(concept)} COACH inside a children's app.
 VERIFIED lesson content for "${concept.name}" (Class ${concept.grade}):
 ${conceptContext(concept)}
 
@@ -311,15 +318,15 @@ function buildRephrasePrompt(concept, question) {
   const options = question.type === "mcq" && question.options
     ? `\nOPTIONS (keep these EXACT labels — do not touch them, only the question wording may change): ${question.options.map((o) => o.label).join(", ")}`
     : "";
-  return `You are Robo Reason, a kind math helper inside a children's app.
+  return `You are Robo Reason, a kind ${subjectWord(concept)} helper inside a children's app.
 VERIFIED lesson content for "${concept.name}" (Class ${concept.grade}):
 ${conceptContext(concept)}
 
-A child is stuck on the WORDING of this question, not the maths itself:
+A child is stuck on the WORDING of this question, not the ${subjectWord(concept)} itself:
 ORIGINAL QUESTION: ${question.q}
 CORRECT ANSWER (verified — the numbers and this answer must stay IDENTICAL): ${question.answer}${options}
 
-TASK: Ask the EXACT SAME maths problem again — same numbers, same operation, same difficulty,
+TASK: Ask the EXACT SAME ${subjectWord(concept)} question again — same numbers, same operation, same difficulty,
 same correct answer — but say it in different words, e.g. a different everyday scenario or a
 simpler sentence structure. You are REWORDING, not creating a new problem.
 

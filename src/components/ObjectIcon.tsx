@@ -75,9 +75,12 @@ function resolve(name: string): string {
 const NAMES = Object.keys(ICONS);
 export const OBJECT_ICON_NAMES = NAMES;
 
-/* ---- 3D emoji (Microsoft Fluent Emoji 3D, MIT) bundled offline ----
- * Real rendered 3D icons kids recognise instantly. Rendered when a match
- * exists; otherwise we fall back to the crisp flat SVG above. */
+/* ---- 3D emoji (Google Noto 3D, 2026; Apache 2.0 / OFL 1.1, see assets/emoji3d) ----
+ * Real rendered 3D icons kids recognise instantly, bundled offline: the kid-useful
+ * groups (nature, food, places, activities, objects, people, feelings) plus the
+ * shapes / arrows / marks the maths lessons use. Files are named by the full emoji
+ * sequence without FE0F (farmer = 1f9d1-200d-1f33e). Rendered when a match exists;
+ * otherwise we fall back to the crisp flat SVG above. */
 const rawUrls = (import.meta as unknown as {
   glob: (p: string, o?: Record<string, unknown>) => Record<string, string>;
 }).glob("../assets/emoji3d/*.webp", { eager: true, query: "?url", import: "default" });
@@ -103,8 +106,17 @@ export function emoji3dUrl(name: string): string | null {
   const r = resolve(name);
   const emoji = NAME_EMOJI[r] ?? (isEmoji(name) ? name : NAME_EMOJI[(name || "").toLowerCase().trim()] ?? "");
   if (!emoji) return null;
-  const hex = emoji.codePointAt(0)!.toString(16);
-  return EMOJI3D[hex] ?? null;
+  return picUrl(emojiKey(emoji)) ?? EMOJI3D[emoji.codePointAt(0)!.toString(16)] ?? null;
+}
+
+/** File key of an emoji: its code points in hex, joined by "-", without FE0F. */
+export function emojiKey(emoji: string): string {
+  return [...emoji].map((c) => c.codePointAt(0)!.toString(16)).filter((h) => h !== "fe0f").join("-");
+}
+
+/** Bundled 3D picture for a file key (as stored with homework hard words), or null. */
+export function picUrl(key: string | undefined | null): string | null {
+  return key ? EMOJI3D[key.toLowerCase()] ?? null : null;
 }
 
 export function hasObjectIcon(name: string): boolean {
