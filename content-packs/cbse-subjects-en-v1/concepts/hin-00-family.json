@@ -1,0 +1,582 @@
+{
+  "id": "hin-00-family",
+  "subject": "hindi",
+  "cls": "PP1",
+  "name": "मेरा परिवार · My Family",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Family words in Hindi: माँ (mother), पिता (father), भाई (brother), बहन (sister) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "माँ",
+          "lang": "hi",
+          "say": "Maan",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "पिता",
+          "lang": "hi",
+          "say": "Pitaa",
+          "en": "father",
+          "emoji": "👨"
+        },
+        {
+          "text": "भाई",
+          "lang": "hi",
+          "say": "Bhaaee",
+          "en": "brother",
+          "emoji": "👦"
+        },
+        {
+          "text": "बहन",
+          "lang": "hi",
+          "say": "Bahan",
+          "en": "sister",
+          "emoji": "👧"
+        },
+        {
+          "text": "दादा",
+          "lang": "hi",
+          "say": "Daadaa",
+          "en": "grandfather (father's father)",
+          "emoji": "👴"
+        },
+        {
+          "text": "दादी",
+          "lang": "hi",
+          "say": "Daadee",
+          "en": "grandmother (father's mother)",
+          "emoji": "👵"
+        },
+        {
+          "text": "नाना",
+          "lang": "hi",
+          "say": "Naanaa",
+          "en": "grandfather (mother's father)"
+        },
+        {
+          "text": "नानी",
+          "lang": "hi",
+          "say": "Naanee",
+          "en": "grandmother (mother's mother)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Father's side and mother's side",
+      "lang": "hi",
+      "rule": "Hindi has different words: दादा, दादी = father's father and mother; नाना, नानी = mother's father and mother.",
+      "examples": [
+        {
+          "text": "मेरी दादी कहानी सुनाती हैं।",
+          "say": "Meree daadee kahaanee sunaatee hain.",
+          "en": "My grandmother tells stories."
+        },
+        {
+          "text": "मेरे नाना गाँव में रहते हैं।",
+          "say": "Mere naanaa gaanv men rahte hain.",
+          "en": "My grandfather lives in the village."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "hi": "माँ",
+          "hiSay": "Maan"
+        },
+        {
+          "emoji": "👨",
+          "en": "father",
+          "hi": "पिता",
+          "hiSay": "Pitaa"
+        },
+        {
+          "emoji": "👦",
+          "en": "brother",
+          "hi": "भाई",
+          "hiSay": "Bhaaee"
+        },
+        {
+          "emoji": "👧",
+          "en": "sister",
+          "hi": "बहन",
+          "hiSay": "Bahan"
+        },
+        {
+          "emoji": "👴",
+          "en": "grandfather (father's father)",
+          "hi": "दादा",
+          "hiSay": "Daadaa"
+        },
+        {
+          "emoji": "👵",
+          "en": "grandmother (father's mother)",
+          "hi": "दादी",
+          "hiSay": "Daadee"
+        },
+        {
+          "en": "grandfather (mother's father)",
+          "hi": "नाना",
+          "hiSay": "Naanaa"
+        },
+        {
+          "en": "grandmother (mother's mother)",
+          "hi": "नानी",
+          "hiSay": "Naanee"
+        },
+        {
+          "en": "uncle (father's younger brother)",
+          "hi": "चाचा",
+          "hiSay": "Chaachaa"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👩 mother = ___",
+          "options": [
+            "दादा",
+            "पिता",
+            "माँ"
+          ],
+          "answer": "माँ"
+        },
+        {
+          "text": "👨 father = ___",
+          "options": [
+            "दादा",
+            "पिता",
+            "नानी"
+          ],
+          "answer": "पिता"
+        },
+        {
+          "text": "👦 brother = ___",
+          "options": [
+            "भाई",
+            "पिता",
+            "नानी"
+          ],
+          "answer": "भाई"
+        },
+        {
+          "text": "👧 sister = ___",
+          "options": [
+            "दादी",
+            "पिता",
+            "बहन"
+          ],
+          "answer": "बहन"
+        },
+        {
+          "text": "👴 grandfather (father's father) = ___",
+          "options": [
+            "दादी",
+            "दादा",
+            "चाचा"
+          ],
+          "answer": "दादा"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "माँ",
+          "en": "mother"
+        },
+        {
+          "text": "पिता",
+          "en": "father"
+        },
+        {
+          "text": "भाई",
+          "en": "brother"
+        },
+        {
+          "text": "बहन",
+          "en": "sister"
+        },
+        {
+          "text": "दादा",
+          "en": "grandfather (father's father)"
+        },
+        {
+          "text": "दादी",
+          "en": "grandmother (father's mother)"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Draw your family and write माँ and पिता under their pictures."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👩 Which word means \"mother\"?",
+        "options": [
+          {
+            "label": "दादा"
+          },
+          {
+            "label": "पिता"
+          },
+          {
+            "label": "माँ"
+          }
+        ],
+        "answer": "माँ",
+        "hintLadder": [
+          "Think of: mother.",
+          "It begins with म.",
+          "Say it: Maan."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👨 Which word means \"father\"?",
+        "options": [
+          {
+            "label": "दादा"
+          },
+          {
+            "label": "पिता"
+          },
+          {
+            "label": "नानी"
+          }
+        ],
+        "answer": "पिता",
+        "hintLadder": [
+          "Think of: father.",
+          "It begins with प.",
+          "Say it: Pitaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👦 Which word means \"brother\"?",
+        "options": [
+          {
+            "label": "भाई"
+          },
+          {
+            "label": "पिता"
+          },
+          {
+            "label": "नानी"
+          }
+        ],
+        "answer": "भाई",
+        "hintLadder": [
+          "Think of: brother.",
+          "It begins with भ.",
+          "Say it: Bhaaee."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does बहन (Bahan) mean?",
+        "options": [
+          {
+            "label": "grandmother (father's mother)"
+          },
+          {
+            "label": "father"
+          },
+          {
+            "label": "sister"
+          }
+        ],
+        "answer": "sister",
+        "hintLadder": [
+          "Say it aloud: Bahan.",
+          "Think of the picture 👧.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does दादा (Daadaa) mean?",
+        "options": [
+          {
+            "label": "grandmother (father's mother)"
+          },
+          {
+            "label": "grandfather (father's father)"
+          },
+          {
+            "label": "uncle (father's younger brother)"
+          }
+        ],
+        "answer": "grandfather (father's father)",
+        "hintLadder": [
+          "Say it aloud: Daadaa.",
+          "Think of the picture 👴.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does दादी (Daadee) mean?",
+        "options": [
+          {
+            "label": "grandmother (father's mother)"
+          },
+          {
+            "label": "brother"
+          },
+          {
+            "label": "uncle (father's younger brother)"
+          }
+        ],
+        "answer": "grandmother (father's mother)",
+        "hintLadder": [
+          "Say it aloud: Daadee.",
+          "Think of the picture 👵.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "👵 Which word means \"grandmother (father's mother)\"?",
+        "options": [
+          {
+            "label": "नाना"
+          },
+          {
+            "label": "भाई"
+          },
+          {
+            "label": "दादी"
+          }
+        ],
+        "answer": "दादी",
+        "hintLadder": [
+          "Think of: grandmother (father's mother).",
+          "It begins with द.",
+          "Say it: Daadee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"grandfather (mother's father)\"?",
+        "options": [
+          {
+            "label": "दादी"
+          },
+          {
+            "label": "नाना"
+          },
+          {
+            "label": "माँ"
+          }
+        ],
+        "answer": "नाना",
+        "hintLadder": [
+          "Think of: grandfather (mother's father).",
+          "It begins with न.",
+          "Say it: Naanaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"grandmother (mother's mother)\"?",
+        "options": [
+          {
+            "label": "नानी"
+          },
+          {
+            "label": "बहन"
+          },
+          {
+            "label": "माँ"
+          }
+        ],
+        "answer": "नानी",
+        "hintLadder": [
+          "Think of: grandmother (mother's mother).",
+          "It begins with न.",
+          "Say it: Naanee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does नाना (Naanaa) mean?",
+        "options": [
+          {
+            "label": "grandmother (mother's mother)"
+          },
+          {
+            "label": "sister"
+          },
+          {
+            "label": "grandfather (mother's father)"
+          }
+        ],
+        "answer": "grandfather (mother's father)",
+        "hintLadder": [
+          "Say it aloud: Naanaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does नानी (Naanee) mean?",
+        "options": [
+          {
+            "label": "grandfather (mother's father)"
+          },
+          {
+            "label": "grandmother (mother's mother)"
+          },
+          {
+            "label": "father"
+          }
+        ],
+        "answer": "grandmother (mother's mother)",
+        "hintLadder": [
+          "Say it aloud: Naanee.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"uncle (father's younger brother)\"?",
+        "options": [
+          {
+            "label": "चाचा"
+          },
+          {
+            "label": "दादा"
+          },
+          {
+            "label": "पिता"
+          }
+        ],
+        "answer": "चाचा",
+        "hintLadder": [
+          "Think of: uncle (father's younger brother).",
+          "It begins with च.",
+          "Say it: Chaachaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does चाचा (Chaachaa) mean?",
+        "options": [
+          {
+            "label": "grandmother (mother's mother)"
+          },
+          {
+            "label": "grandfather (father's father)"
+          },
+          {
+            "label": "uncle (father's younger brother)"
+          }
+        ],
+        "answer": "uncle (father's younger brother)",
+        "hintLadder": [
+          "Say it aloud: Chaachaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does माँ (Maan) mean?",
+        "options": [
+          {
+            "label": "uncle (father's younger brother)"
+          },
+          {
+            "label": "mother"
+          },
+          {
+            "label": "sister"
+          }
+        ],
+        "answer": "mother",
+        "hintLadder": [
+          "Say it aloud: Maan.",
+          "Think of the picture 👩.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone the Hindi word for each person in your family.",
+  "revisionCard": {
+    "summary": "माँ mother, पिता father, भाई brother, बहन sister, दादा–दादी, नाना–नानी grandparents.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Hindi · Words: family",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 50
+}

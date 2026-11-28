@@ -1,0 +1,578 @@
+{
+  "id": "hin-03-viram",
+  "subject": "hindi",
+  "name": "विराम चिह्न · Punctuation",
+  "grade": 3,
+  "strand": "writing",
+  "prerequisites": [],
+  "whatIsIt": "Punctuation marks (विराम चिह्न) show where a sentence stops, asks or exclaims. Hindi ends a sentence with । (पूर्ण विराम).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "पूर्ण विराम ( । )",
+          "lang": "hi",
+          "say": "Poorn viraam ( . )",
+          "en": "full stop"
+        },
+        {
+          "text": "अल्प विराम ( , )",
+          "lang": "hi",
+          "say": "Alp viraam ( , )",
+          "en": "comma"
+        },
+        {
+          "text": "प्रश्नवाचक चिह्न ( ? )",
+          "lang": "hi",
+          "say": "Prashnavaachak chihn ( ? )",
+          "en": "question mark"
+        },
+        {
+          "text": "विस्मयादिबोधक चिह्न ( ! )",
+          "lang": "hi",
+          "say": "Vismayaadibodhak chihn ( ! )",
+          "en": "exclamation mark"
+        },
+        {
+          "text": "उद्धरण चिह्न ( \" \" )",
+          "lang": "hi",
+          "say": "Uddharan chihn ( \" \" )",
+          "en": "quotation marks"
+        },
+        {
+          "text": "योजक चिह्न ( - )",
+          "lang": "hi",
+          "say": "Yojak chihn ( - )",
+          "en": "hyphen"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Marks that help us read",
+      "lang": "hi",
+      "rule": "A telling sentence ends with । . A question ends with ? . A surprise ends with ! . A short pause is , . A hyphen - joins words like माता-पिता.",
+      "examples": [
+        {
+          "text": "मैं स्कूल गया।",
+          "say": "Main skool gayaa.",
+          "en": "I went to school."
+        },
+        {
+          "text": "तुम्हारा नाम क्या है?",
+          "say": "Tumhaaraa naam kyaa hai?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "वाह! कितना सुंदर!",
+          "say": "Vaah! kitnaa sundar!",
+          "en": "Wow! How beautiful!"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "full stop",
+          "hi": "पूर्ण विराम ( । )",
+          "hiSay": "Poorn viraam ( . )"
+        },
+        {
+          "en": "comma",
+          "hi": "अल्प विराम ( , )",
+          "hiSay": "Alp viraam ( , )"
+        },
+        {
+          "en": "question mark",
+          "hi": "प्रश्नवाचक चिह्न ( ? )",
+          "hiSay": "Prashnavaachak chihn ( ? )"
+        },
+        {
+          "en": "exclamation mark",
+          "hi": "विस्मयादिबोधक चिह्न ( ! )",
+          "hiSay": "Vismayaadibodhak chihn ( ! )"
+        },
+        {
+          "en": "quotation marks",
+          "hi": "उद्धरण चिह्न ( \" \" )",
+          "hiSay": "Uddharan chihn ( \" \" )"
+        },
+        {
+          "en": "hyphen",
+          "hi": "योजक चिह्न ( - )",
+          "hiSay": "Yojak chihn ( - )"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Mark and name",
+      "prompt": "Tap a mark, then its name.",
+      "pairs": [
+        {
+          "left": "।",
+          "right": "पूर्ण विराम"
+        },
+        {
+          "left": ",",
+          "right": "अल्प विराम"
+        },
+        {
+          "left": "?",
+          "right": "प्रश्नवाचक चिह्न"
+        },
+        {
+          "left": "!",
+          "right": "विस्मयादिबोधक चिह्न"
+        },
+        {
+          "left": "\" \"",
+          "right": "उद्धरण चिह्न"
+        },
+        {
+          "left": "-",
+          "right": "योजक चिह्न"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the name of the mark.",
+      "items": [
+        {
+          "text": "। (full stop) → ___",
+          "options": [
+            "उद्धरण चिह्न",
+            "अल्प विराम",
+            "पूर्ण विराम"
+          ],
+          "answer": "पूर्ण विराम"
+        },
+        {
+          "text": ", (comma) → ___",
+          "options": [
+            "पूर्ण विराम",
+            "अल्प विराम",
+            "प्रश्नवाचक चिह्न"
+          ],
+          "answer": "अल्प विराम"
+        },
+        {
+          "text": "? (question mark) → ___",
+          "options": [
+            "प्रश्नवाचक चिह्न",
+            "योजक चिह्न",
+            "पूर्ण विराम"
+          ],
+          "answer": "प्रश्नवाचक चिह्न"
+        },
+        {
+          "text": "! (exclamation mark) → ___",
+          "options": [
+            "प्रश्नवाचक चिह्न",
+            "पूर्ण विराम",
+            "विस्मयादिबोधक चिह्न"
+          ],
+          "answer": "विस्मयादिबोधक चिह्न"
+        },
+        {
+          "text": "\" \" (quotation marks) → ___",
+          "options": [
+            "अल्प विराम",
+            "उद्धरण चिह्न",
+            "पूर्ण विराम"
+          ],
+          "answer": "उद्धरण चिह्न"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "पूर्ण विराम ( । )",
+          "en": "full stop"
+        },
+        {
+          "text": "अल्प विराम ( , )",
+          "en": "comma"
+        },
+        {
+          "text": "प्रश्नवाचक चिह्न ( ? )",
+          "en": "question mark"
+        },
+        {
+          "text": "विस्मयादिबोधक चिह्न ( ! )",
+          "en": "exclamation mark"
+        },
+        {
+          "text": "उद्धरण चिह्न ( \" \" )",
+          "en": "quotation marks"
+        },
+        {
+          "text": "योजक चिह्न ( - )",
+          "en": "hyphen"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one telling sentence, one question and one surprise sentence with the right marks."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which name means \"full stop\"?",
+        "options": [
+          {
+            "label": "उद्धरण चिह्न ( \" \" )"
+          },
+          {
+            "label": "अल्प विराम ( , )"
+          },
+          {
+            "label": "पूर्ण विराम ( । )"
+          }
+        ],
+        "answer": "पूर्ण विराम ( । )",
+        "hintLadder": [
+          "Think of: full stop.",
+          "It begins with प.",
+          "Say it: Poorn viraam ( . )."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which name means \"comma\"?",
+        "options": [
+          {
+            "label": "पूर्ण विराम ( । )"
+          },
+          {
+            "label": "अल्प विराम ( , )"
+          },
+          {
+            "label": "प्रश्नवाचक चिह्न ( ? )"
+          }
+        ],
+        "answer": "अल्प विराम ( , )",
+        "hintLadder": [
+          "Think of: comma.",
+          "It begins with अ.",
+          "Say it: Alp viraam ( , )."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which name means \"question mark\"?",
+        "options": [
+          {
+            "label": "प्रश्नवाचक चिह्न ( ? )"
+          },
+          {
+            "label": "योजक चिह्न ( - )"
+          },
+          {
+            "label": "पूर्ण विराम ( । )"
+          }
+        ],
+        "answer": "प्रश्नवाचक चिह्न ( ? )",
+        "hintLadder": [
+          "Think of: question mark.",
+          "It begins with प.",
+          "Say it: Prashnavaachak chihn ( ? )."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does विस्मयादिबोधक चिह्न ( ! ) (Vismayaadibodhak chihn ( ! )) mean?",
+        "options": [
+          {
+            "label": "question mark"
+          },
+          {
+            "label": "full stop"
+          },
+          {
+            "label": "exclamation mark"
+          }
+        ],
+        "answer": "exclamation mark",
+        "hintLadder": [
+          "Say it aloud: Vismayaadibodhak chihn ( ! ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does उद्धरण चिह्न ( \" \" ) (Uddharan chihn ( \" \" )) mean?",
+        "options": [
+          {
+            "label": "comma"
+          },
+          {
+            "label": "quotation marks"
+          },
+          {
+            "label": "full stop"
+          }
+        ],
+        "answer": "quotation marks",
+        "hintLadder": [
+          "Say it aloud: Uddharan chihn ( \" \" ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does योजक चिह्न ( - ) (Yojak chihn ( - )) mean?",
+        "options": [
+          {
+            "label": "hyphen"
+          },
+          {
+            "label": "exclamation mark"
+          },
+          {
+            "label": "full stop"
+          }
+        ],
+        "answer": "hyphen",
+        "hintLadder": [
+          "Say it aloud: Yojak chihn ( - ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the name of the mark । (.)?",
+        "options": [
+          {
+            "label": "प्रश्नवाचक चिह्न"
+          },
+          {
+            "label": "अल्प विराम"
+          },
+          {
+            "label": "पूर्ण विराम"
+          }
+        ],
+        "answer": "पूर्ण विराम",
+        "hintLadder": [
+          "। means \"full stop\".",
+          "Think: \"full stop\".",
+          "Say it: Poorn viraam."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which name means \"hyphen\"?",
+        "options": [
+          {
+            "label": "पूर्ण विराम ( । )"
+          },
+          {
+            "label": "योजक चिह्न ( - )"
+          },
+          {
+            "label": "उद्धरण चिह्न ( \" \" )"
+          }
+        ],
+        "answer": "योजक चिह्न ( - )",
+        "hintLadder": [
+          "Think of: hyphen.",
+          "It begins with य.",
+          "Say it: Yojak chihn ( - )."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the name of the mark , (,)?",
+        "options": [
+          {
+            "label": "अल्प विराम"
+          },
+          {
+            "label": "विस्मयादिबोधक चिह्न"
+          },
+          {
+            "label": "पूर्ण विराम"
+          }
+        ],
+        "answer": "अल्प विराम",
+        "hintLadder": [
+          ", means \"comma\".",
+          "Think: \"comma\".",
+          "Say it: Alp viraam."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the name of the mark ! (!)?",
+        "options": [
+          {
+            "label": "पूर्ण विराम"
+          },
+          {
+            "label": "अल्प विराम"
+          },
+          {
+            "label": "विस्मयादिबोधक चिह्न"
+          }
+        ],
+        "answer": "विस्मयादिबोधक चिह्न",
+        "hintLadder": [
+          "! means \"exclamation mark\".",
+          "Think: \"exclamation mark\".",
+          "Say it: Vismayaadibodhak chihn."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does पूर्ण विराम ( । ) (Poorn viraam ( . )) mean?",
+        "options": [
+          {
+            "label": "comma"
+          },
+          {
+            "label": "full stop"
+          },
+          {
+            "label": "quotation marks"
+          }
+        ],
+        "answer": "full stop",
+        "hintLadder": [
+          "Say it aloud: Poorn viraam ( . ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What is the name of the mark \" \" (\" \")?",
+        "options": [
+          {
+            "label": "उद्धरण चिह्न"
+          },
+          {
+            "label": "अल्प विराम"
+          },
+          {
+            "label": "पूर्ण विराम"
+          }
+        ],
+        "answer": "उद्धरण चिह्न",
+        "hintLadder": [
+          "\" \" means \"quotation marks\".",
+          "Think: \"quotation marks\".",
+          "Say it: Uddharan chihn."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does अल्प विराम ( , ) (Alp viraam ( , )) mean?",
+        "options": [
+          {
+            "label": "hyphen"
+          },
+          {
+            "label": "full stop"
+          },
+          {
+            "label": "comma"
+          }
+        ],
+        "answer": "comma",
+        "hintLadder": [
+          "Say it aloud: Alp viraam ( , ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What is the name of the mark - (-)?",
+        "options": [
+          {
+            "label": "पूर्ण विराम"
+          },
+          {
+            "label": "योजक चिह्न"
+          },
+          {
+            "label": "प्रश्नवाचक चिह्न"
+          }
+        ],
+        "answer": "योजक चिह्न",
+        "hintLadder": [
+          "- means \"hyphen\".",
+          "Think: \"hyphen\".",
+          "Say it: Yojak chihn."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone a sentence from a Hindi book and name each punctuation mark in it.",
+  "revisionCard": {
+    "summary": "। पूर्ण विराम, , अल्प विराम, ? प्रश्नवाचक, ! विस्मयादिबोधक, \" \" उद्धरण, - योजक.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Hindi · लेखन: विराम चिह्न",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 360
+}

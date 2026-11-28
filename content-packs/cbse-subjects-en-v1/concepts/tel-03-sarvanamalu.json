@@ -1,0 +1,548 @@
+{
+  "id": "tel-03-sarvanamalu",
+  "subject": "telugu",
+  "name": "సర్వనామాలు · Pronouns",
+  "grade": 3,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A సర్వనామం is used in place of a name: రవి → అతను, సీత → ఆమె.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "నేను",
+          "lang": "te",
+          "say": "Nēnu",
+          "en": "I"
+        },
+        {
+          "text": "నువ్వు",
+          "lang": "te",
+          "say": "Nuvvu",
+          "en": "you (one friend)"
+        },
+        {
+          "text": "అతను",
+          "lang": "te",
+          "say": "Atanu",
+          "en": "he"
+        },
+        {
+          "text": "ఆమె",
+          "lang": "te",
+          "say": "Aame",
+          "en": "she"
+        },
+        {
+          "text": "అది",
+          "lang": "te",
+          "say": "Adi",
+          "en": "it / that"
+        },
+        {
+          "text": "మేము",
+          "lang": "te",
+          "say": "Mēmu",
+          "en": "we"
+        },
+        {
+          "text": "మీరు",
+          "lang": "te",
+          "say": "Meeru",
+          "en": "you (many / respectful)"
+        },
+        {
+          "text": "వారు",
+          "lang": "te",
+          "say": "Vaaru",
+          "en": "they"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Instead of the name",
+      "lang": "te",
+      "rule": "So we don't repeat a name, we use a సర్వనామం: రవి బడికి వెళ్ళాడు. అతను బాగా చదువుతాడు.",
+      "examples": [
+        {
+          "text": "రవి బడికి వెళ్ళాడు. అతను బాగా చదువుతాడు.",
+          "say": "Ravi badiki vellaadu. atanu baagaa chaduvutaadu.",
+          "en": "Ravi went to school. He studies well."
+        },
+        {
+          "text": "సీత పాడింది. ఆమె గొంతు బాగుంది.",
+          "say": "Seeta paadindi. aame gontu baagundi.",
+          "en": "Sita sang. Her voice is nice."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "I",
+          "te": "నేను",
+          "teSay": "Nēnu"
+        },
+        {
+          "en": "you (one friend)",
+          "te": "నువ్వు",
+          "teSay": "Nuvvu"
+        },
+        {
+          "en": "he",
+          "te": "అతను",
+          "teSay": "Atanu"
+        },
+        {
+          "en": "she",
+          "te": "ఆమె",
+          "teSay": "Aame"
+        },
+        {
+          "en": "it / that",
+          "te": "అది",
+          "teSay": "Adi"
+        },
+        {
+          "en": "we",
+          "te": "మేము",
+          "teSay": "Mēmu"
+        },
+        {
+          "en": "you (many / respectful)",
+          "te": "మీరు",
+          "teSay": "Meeru"
+        },
+        {
+          "en": "they",
+          "te": "వారు",
+          "teSay": "Vaaru"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "I = ___",
+          "options": [
+            "అది",
+            "అతను",
+            "నేను"
+          ],
+          "answer": "నేను"
+        },
+        {
+          "text": "you (one friend) = ___",
+          "options": [
+            "మేము",
+            "నువ్వు",
+            "వారు"
+          ],
+          "answer": "నువ్వు"
+        },
+        {
+          "text": "he = ___",
+          "options": [
+            "అతను",
+            "ఆమె",
+            "నేను"
+          ],
+          "answer": "అతను"
+        },
+        {
+          "text": "she = ___",
+          "options": [
+            "మీరు",
+            "అది",
+            "ఆమె"
+          ],
+          "answer": "ఆమె"
+        },
+        {
+          "text": "it / that = ___",
+          "options": [
+            "వారు",
+            "అది",
+            "నువ్వు"
+          ],
+          "answer": "అది"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "నేను బడికి వెళ్తాను.",
+          "en": "I go to school."
+        },
+        {
+          "text": "వారు ఆడుకుంటున్నారు.",
+          "en": "They are playing."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write two sentences about a friend: first with the name, then with అతను or ఆమె."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"I\"?",
+        "options": [
+          {
+            "label": "అది"
+          },
+          {
+            "label": "అతను"
+          },
+          {
+            "label": "నేను"
+          }
+        ],
+        "answer": "నేను",
+        "hintLadder": [
+          "Think of: I.",
+          "It begins with న.",
+          "Say it: Nēnu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"you (one friend)\"?",
+        "options": [
+          {
+            "label": "మేము"
+          },
+          {
+            "label": "నువ్వు"
+          },
+          {
+            "label": "వారు"
+          }
+        ],
+        "answer": "నువ్వు",
+        "hintLadder": [
+          "Think of: you (one friend).",
+          "It begins with న.",
+          "Say it: Nuvvu."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"he\"?",
+        "options": [
+          {
+            "label": "అతను"
+          },
+          {
+            "label": "ఆమె"
+          },
+          {
+            "label": "నేను"
+          }
+        ],
+        "answer": "అతను",
+        "hintLadder": [
+          "Think of: he.",
+          "It begins with అ.",
+          "Say it: Atanu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ఆమె (Aame) mean?",
+        "options": [
+          {
+            "label": "you (many / respectful)"
+          },
+          {
+            "label": "it / that"
+          },
+          {
+            "label": "she"
+          }
+        ],
+        "answer": "she",
+        "hintLadder": [
+          "Say it aloud: Aame.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does అది (Adi) mean?",
+        "options": [
+          {
+            "label": "they"
+          },
+          {
+            "label": "it / that"
+          },
+          {
+            "label": "you (one friend)"
+          }
+        ],
+        "answer": "it / that",
+        "hintLadder": [
+          "Say it aloud: Adi.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does మేము (Mēmu) mean?",
+        "options": [
+          {
+            "label": "we"
+          },
+          {
+            "label": "it / that"
+          },
+          {
+            "label": "he"
+          }
+        ],
+        "answer": "we",
+        "hintLadder": [
+          "Say it aloud: Mēmu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"we\"?",
+        "options": [
+          {
+            "label": "నేను"
+          },
+          {
+            "label": "మీరు"
+          },
+          {
+            "label": "మేము"
+          }
+        ],
+        "answer": "మేము",
+        "hintLadder": [
+          "Think of: we.",
+          "It begins with మ.",
+          "Say it: Mēmu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"you (many / respectful)\"?",
+        "options": [
+          {
+            "label": "నువ్వు"
+          },
+          {
+            "label": "మీరు"
+          },
+          {
+            "label": "ఆమె"
+          }
+        ],
+        "answer": "మీరు",
+        "hintLadder": [
+          "Think of: you (many / respectful).",
+          "It begins with మ.",
+          "Say it: Meeru."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"they\"?",
+        "options": [
+          {
+            "label": "వారు"
+          },
+          {
+            "label": "మీరు"
+          },
+          {
+            "label": "అది"
+          }
+        ],
+        "answer": "వారు",
+        "hintLadder": [
+          "Think of: they.",
+          "It begins with వ.",
+          "Say it: Vaaru."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does మీరు (Meeru) mean?",
+        "options": [
+          {
+            "label": "he"
+          },
+          {
+            "label": "I"
+          },
+          {
+            "label": "you (many / respectful)"
+          }
+        ],
+        "answer": "you (many / respectful)",
+        "hintLadder": [
+          "Say it aloud: Meeru.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does వారు (Vaaru) mean?",
+        "options": [
+          {
+            "label": "she"
+          },
+          {
+            "label": "they"
+          },
+          {
+            "label": "we"
+          }
+        ],
+        "answer": "they",
+        "hintLadder": [
+          "Say it aloud: Vaaru.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does నేను (Nēnu) mean?",
+        "options": [
+          {
+            "label": "I"
+          },
+          {
+            "label": "he"
+          },
+          {
+            "label": "they"
+          }
+        ],
+        "answer": "I",
+        "hintLadder": [
+          "Say it aloud: Nēnu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does నువ్వు (Nuvvu) mean?",
+        "options": [
+          {
+            "label": "we"
+          },
+          {
+            "label": "she"
+          },
+          {
+            "label": "you (one friend)"
+          }
+        ],
+        "answer": "you (one friend)",
+        "hintLadder": [
+          "Say it aloud: Nuvvu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does అతను (Atanu) mean?",
+        "options": [
+          {
+            "label": "you (many / respectful)"
+          },
+          {
+            "label": "he"
+          },
+          {
+            "label": "I"
+          }
+        ],
+        "answer": "he",
+        "hintLadder": [
+          "Say it aloud: Atanu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone about a friend using అతను or ఆమె instead of the name.",
+  "revisionCard": {
+    "summary": "నేను I, నువ్వు you, అతను he, ఆమె she, అది it, మేము we, మీరు you (many), వారు they.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Telugu · Grammar: pronouns",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 280
+}

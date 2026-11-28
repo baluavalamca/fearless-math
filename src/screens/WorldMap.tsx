@@ -14,6 +14,8 @@ import { ConceptCard, Profile } from "../api";
 import SUBJECTS from "../../schema/subjects.json";
 import { Emoji3D } from "../components/ObjectIcon";
 import { GameHud } from "../components/GameHud";
+import { NcertBooks, hasBooks, chapterCount } from "../components/NcertBooks";
+import { bonusXp } from "../flow/xp";
 import "../flow/flow.css";
 import { LangKey } from "../data/mathFacts";
 
@@ -65,7 +67,16 @@ const bandOf = (g: number) =>
   g <= 9 ? "class8" :
   g === 10 ? "class10" :
   g === 11 ? "class11" : "class12";
+/** Real CBSE classes behind each stage tab (the syllabus is per class; Class 8 and 9 share a tab). */
+const STAGE_CLASSES: Record<string, string[]> = {
+  foundation: ["1", "2"], class3: ["3"], class4: ["4"], class5: ["5"], class6: ["6"], class7: ["7"],
+  class8: ["8", "9"], class10: ["10"], class11: ["11"], class12: ["12"],
+};
+const classesOf = (stageId: string) => STAGE_CLASSES[stageId] ?? [];
+const ALL_CLASSES = Object.values(STAGE_CLASSES).flat();
 const ACTIVE = ["available", "learning", "practicing"];
+/** The action a stop offers, shown as a button label everywhere a topic is listed. */
+const actionText = (s: string) => (s === "locked" ? "🔒 Locked" : s === "mastered" ? "⭐ Revise" : s === "learning" || s === "practicing" ? "▶ Continue" : "▶ Learn");
 const statusText = (s: string) =>
   s === "mastered" ? "Mastered ⭐" : s === "learning" ? "Learning" : s === "practicing" ? "Keep practicing" : s === "locked" ? "Locked" : "Ready";
 const statusDot = (s: string) => (s === "mastered" ? "⭐" : s === "locked" ? "🔒" : ACTIVE.includes(s) ? "•" : "•");
@@ -92,6 +103,7 @@ export function WorldMap({
   profile,
   onOpen,
   onDeepDive,
+  onLessonMade,
   onFacts,
   lang = "en",
   onChangeLanguage,
@@ -102,6 +114,8 @@ export function WorldMap({
   onOpen: (id: string) => void;
   /** Deep-dive: hand this concept to Ask Robo to explore it further. */
   onDeepDive?: (id: string, name: string) => void;
+  /** A chapter lesson was just written: refresh the list and open it. */
+  onLessonMade?: (id: string) => void;
   /** Open the Fun Facts screen (from the home teaser). */
   onFacts?: () => void;
   lang?: LangKey;
@@ -113,17 +127,33 @@ export function WorldMap({
   enabledLangs?: string[];
 }) {
   const explore = localStorage.getItem("fm_explore") === "1";
-  const [view, setView] = useState<"home" | "class">("home");
-  const [mode, setMode] = useState<"path" | "mind">("path");
+  // Opening a lesson unmounts the map; remember where the child was so Back returns to the topic list.
+  const [view, setView] = useState<"home" | "class">(() => (sessionStorage.getItem("fm_view") === "class" ? "class" : "home"));
+  const [mode, setMode] = useState<"path" | "mind">(() => (sessionStorage.getItem("fm_mapmode") === "mind" ? "mind" : "path"));
+  useEffect(() => { sessionStorage.setItem("fm_mapmode", mode); }, [mode]);
   const [query, setQuery] = useState("");
   const [stage, setStage] = useState<string>(() => localStorage.getItem("fm_stage") || bandOf(profile.grade));
-  const [strand, setStrand] = useState<string>("all");
+  const [strand, setStrand] = useState<string>(() => sessionStorage.getItem("fm_strand") || "all");
+  useEffect(() => { sessionStorage.setItem("fm_view", view); sessionStorage.setItem("fm_strand", strand); }, [view, strand]);
+  useEffect(() => {
+    const y = Number(sessionStorage.getItem("fm_scroll") || 0);
+    if (y > 0) requestAnimationFrame(() => window.scrollTo({ top: y }));
+    const save = () => sessionStorage.setItem("fm_scroll", String(window.scrollY));
+    window.addEventListener("scroll", save, { passive: true });
+    return () => window.removeEventListener("scroll", save);
+  }, []);
   // Which subject the class view shows (maths first; others appear once they have lessons).
-  const subjectsHere = SUBJECT_ORDER.filter((k) => concepts.some((c) => (c.subject || "maths") === k));
+  const subjectsHere = SUBJECT_ORDER.filter((k) => concepts.some((c) => (c.subject || "maths") === k) || hasBooks(ALL_CLASSES, k));
   const [subject, setSubject] = useState<string>(() => localStorage.getItem("fm_subject") || "maths");
   const subj = subjectsHere.includes(subject) ? subject : "maths";
   useEffect(() => { localStorage.setItem("fm_subject", subj); }, [subj]);
   const pool = concepts.filter((c) => (c.subject || "maths") === subj);
+  // Chips show the subjects of the learner's own class first; the rest sit behind "More subjects".
+  const myStage = bandOf(profile.grade);
+  const myGrades = STAGES.find((x) => x.id === myStage)?.grades ?? [];
+  const mySubjects = subjectsHere.filter((k) => k === "maths" || hasBooks(classesOf(myStage), k) || concepts.some((c) => (c.subject || "maths") === k && myGrades.includes(c.grade)));
+  const [allSubjects, setAllSubjects] = useState(false);
+  const chips = allSubjects ? subjectsHere : subjectsHere.filter((k) => mySubjects.includes(k) || k === subj);
   const [streak, setStreak] = useState(1);
 
   useEffect(() => { localStorage.setItem("fm_stage", stage); }, [stage]);
@@ -147,7 +177,7 @@ export function WorldMap({
   const sCount = useCountUp(streak);
   const byId = new Map(concepts.map((c) => [c.id, c]));
   const ppRank = (c: ConceptCard) => (c.cls === "PP2" ? 1 : 0);
-  const ordered = [...concepts].sort((a, b) => a.grade - b.grade || ppRank(a) - ppRank(b) || a.id.localeCompare(b.id));
+  const ordered = [...concepts].sort((a, b) => a.grade - b.grade || ppRank(a) - ppRank(b) || (a.order ?? 1e6) - (b.order ?? 1e6) || a.id.localeCompare(b.id));
   const lastId = localStorage.getItem("fm_last_" + profile.id) || "";
   let cont = byId.get(lastId);
   if (!cont || cont.status === "locked") cont = ordered.find((c) => ACTIVE.includes(c.status));
@@ -158,7 +188,7 @@ export function WorldMap({
   };
   const stageLabelOf = (g: number) => STAGES.find((s) => s.grades.includes(g))?.label ?? "";
 
-  function openClass(id: string) { setStage(id); setStrand("all"); setMode("path"); setView("class"); }
+  function openClass(id: string) { setStage(id); setStrand("all"); setMode("path"); setView("class"); window.scrollTo({ top: 0 }); }
 
   // ---- SEARCH (global, across every class) ----
   const q = query.trim().toLowerCase();
@@ -196,7 +226,10 @@ export function WorldMap({
             <span className="fm-node-name">{c.cls && <span className={`fl-pp-badge ${c.cls.toLowerCase()}`}>{c.cls}</span>}{c.name}</span>
             <span className="fm-node-status">{isCur ? "You're here — let's go!" : statusText(c.status)}</span>
           </span>
-          {isCur && <span className="fm-node-start">Start</span>}
+          {/* A clear action on every stop, so a topic never looks like plain text. */}
+          <span className={`fm-node-start${isCur ? "" : " quiet"}${locked ? " locked" : ""}`}>
+            {locked ? "🔒 Locked" : c.status === "mastered" ? "⭐ Revise" : isCur ? "▶ Start" : c.status === "learning" || c.status === "practicing" ? "▶ Continue" : "▶ Learn"}
+          </span>
         </button>
         {deepBtn(c)}
       </div>
@@ -210,6 +243,7 @@ export function WorldMap({
         <button className={`fm-mm-leaf ${c.status}`} onClick={() => onOpen(c.id)} title={c.name}>
           <span className="fm-mm-leaf-dot">{statusDot(c.status)}</span>
           <span className="fm-mm-leaf-name">{c.name}</span>
+          <span className="fm-mm-leaf-go">{actionText(c.status)}</span>
         </button>
         {deepBtn(c)}
       </div>
@@ -243,7 +277,7 @@ export function WorldMap({
         </button>
       )}
 
-      {view === "home" && !q && <GameHud concepts={concepts} streak={streak} />}
+      {view === "home" && !q && <GameHud concepts={concepts} streak={streak} bonus={bonusXp(profile.id)} />}
 
       {/* -------- SEARCH (always available, above the classes) -------- */}
       <div className="fm-search-wrap">
@@ -269,7 +303,7 @@ export function WorldMap({
                   <span className="fm-search-item-name">{c.name}</span>
                   <span className="fm-search-item-meta">{stageLabelOf(c.grade)} · {(c.subject && c.subject !== "maths" ? SUBJECT_DEFS[c.subject]?.name.split(" · ")[0] + " · " : "")}{themeOf(c.subject, c.strand)?.name ?? c.strand}</span>
                 </span>
-                <span className="fm-search-item-go">{statusText(c.status)}</span>
+                <span className="fm-search-item-go">{actionText(c.status)}</span>
               </button>
               {deepBtn(c)}
             </div>
@@ -280,19 +314,25 @@ export function WorldMap({
         <>
           {subjectsHere.length > 1 && (
             <nav className="fl-subjects" aria-label="Choose a subject">
-              {subjectsHere.map((k) => (
+              {chips.map((k) => (
                 <button key={k} className={"fl-subject-chip" + (subj === k ? " on" : "")} onClick={() => { setSubject(k); setStrand("all"); }}>
                   <Emoji3D char={SUBJECT_DEFS[k]?.icon || "📘"} size={24} /> {SUBJECT_DEFS[k]?.name || k}
-                  <small>{concepts.filter((c) => (c.subject || "maths") === k).length}</small>
+                  <small>{concepts.filter((c) => (c.subject || "maths") === k).length || "📚"}</small>
                 </button>
               ))}
+              {subjectsHere.length > mySubjects.length && (
+                <button className="fl-subject-chip fl-subject-more" onClick={() => setAllSubjects((v) => !v)}>
+                  {allSubjects ? "Fewer subjects ▴" : `More subjects (${subjectsHere.length - chips.length}) ▾`}
+                </button>
+              )}
             </nav>
           )}
           <h2 className="fm-section-title">Pick a class</h2>
           <div className="fm-class-grid">
             {STAGES.map((s) => {
               const p = stageStats(s.grades);
-              if (subj !== "maths" && p.t === 0) return null;
+              const books = subj !== "maths" && hasBooks(classesOf(s.id), subj);
+              if (subj !== "maths" && p.t === 0 && !books) return null;
               const mine = bandOf(profile.grade) === s.id;
               return (
                 <button key={s.id} className={`fm-class-card ${mine ? "mine" : ""}`} onClick={() => openClass(s.id)}>
@@ -302,7 +342,7 @@ export function WorldMap({
                     <span className="fm-class-sub">{s.sub}</span>
                     <span className="fm-class-prog">
                       <span className="fm-class-bar"><span style={{ width: `${p.t ? (p.m / p.t) * 100 : 0}%` }} /></span>
-                      ⭐ {p.m}/{p.t}
+                      {p.t ? <>⭐ {p.m}/{p.t}</> : <>📚 {chapterCount(classesOf(s.id), subj)} chapters</>}
                     </span>
                   </span>
                   <span className="fm-class-arrow"><ChevronRight size={20} /></span>
@@ -315,7 +355,7 @@ export function WorldMap({
         /* -------- CLASS: concepts of the chosen class -------- */
         <>
           <div className="fm-class-head">
-            <button className="fm-back-btn" onClick={() => setView("home")}><ArrowLeft size={16} /> All classes</button>
+            <button className="fm-back-btn" onClick={() => { setView("home"); window.scrollTo({ top: 0 }); }}><ArrowLeft size={16} /> All classes</button>
             <div className="fm-class-head-title">
               <span className={`fm-class-badge${/^\d+$/.test(stageDef.badge) ? "" : " emoji"}`}>{stageDef.badge}</span>
               <span><b>{stageDef.label}</b> · {subj === "maths" ? stageDef.sub : SUBJECT_DEFS[subj]?.name}</span>
@@ -326,6 +366,7 @@ export function WorldMap({
             </div>
           </div>
 
+          {inStage.length > 0 && <>
           <p className="fm-world-menu-label">Jump to a topic in {stageDef.label}:</p>
           <nav className="fm-world-menu" aria-label="Filter by topic">
             <button className={strand === "all" ? "active" : ""} onClick={() => setStrand("all")}>
@@ -338,8 +379,9 @@ export function WorldMap({
               </button>
             ))}
           </nav>
+          </>}
 
-          {inStage.length === 0 && <p className="fm-empty">No stops in this class yet.</p>}
+          {inStage.length === 0 && <p className="fm-empty">{hasBooks(classesOf(stageDef.id), subj) ? "Your NCERT books are below. Tap ✨ Make this lesson on any chapter and Robo writes the lesson for you to learn and practise." : "No stops in this class yet."}</p>}
 
           {mode === "path" ? (
             /* Guided roadmap — UNCHANGED behaviour */
@@ -378,6 +420,11 @@ export function WorldMap({
                 </div>
               </div>
             </div>
+          )}
+
+          {(
+            <NcertBooks classes={classesOf(stageDef.id)} subject={subj} subjectName={SUBJECT_DEFS[subj]?.name.split(" · ")[0] || subj}
+              byId={byId} onOpen={onOpen} onAsk={onDeepDive} onMade={onLessonMade} />
           )}
         </>
       )}

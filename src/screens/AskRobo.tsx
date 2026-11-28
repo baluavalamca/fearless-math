@@ -1,10 +1,10 @@
 /**
- * Ask Robo — a kid-safe, free-form MATHS tutor chat.
+ * Ask Robo — a kid-safe, free-form school tutor chat (every CBSE / NCERT subject).
  *
  * Design (Khanmigo-style, matched to this app's safety model):
- *  • Maths-only, grade-aware answers (the child's grade comes from the profile;
+ *  • School-subjects-only, grade-aware answers (the child's grade comes from the profile;
  *    their NAME and progress are never sent — only the question + grade).
- *  • Gentle refusal for anything that isn't school maths.
+ *  • Gentle refusal for anything that isn't a school subject.
  *  • Step-by-step explanation + a tiny worked example + a "now you try" nudge.
  *  • Voice read-aloud, suggested starter questions, quick follow-ups.
  *  • Grounding: if the question matches one of the app's lessons, offer to open it.
@@ -206,7 +206,7 @@ export function AskRobo({ profile, concepts, onOpen, seed, onSeedConsumed }: {
         <RoboAvatar size={52} />
         <div>
           <h1>Ask Robo</h1>
-          <p className="fm-dash-sub">Your maths helper. Ask any maths question — Robo explains it kindly, step by step.</p>
+          <p className="fm-dash-sub">Your study helper. Ask about any school subject — Robo explains it kindly, step by step.</p>
         </div>
         {micReady && (
           <button
@@ -228,7 +228,7 @@ export function AskRobo({ profile, concepts, onOpen, seed, onSeedConsumed }: {
         {msgs.length === 0 && (
           <div className="fm-ar-welcome">
             <RoboAvatar size={72} className="big" />
-            <p><strong>Hi {profile.name}! I'm Robo.</strong> Ask me anything about maths and I'll explain it simply. Try one of these:</p>
+            <p><strong>Hi {profile.name}! I'm Robo.</strong> Ask me anything from your school subjects and I'll explain it simply. Try one of these:</p>
             <div className="fm-ar-starters">
               {starters(profile.grade).map((s) => (
                 <button key={s} className="fm-ar-chip" disabled={!usable} onClick={() => ask(s)}>{s}</button>
@@ -285,9 +285,9 @@ export function AskRobo({ profile, concepts, onOpen, seed, onSeedConsumed }: {
             !usable ? "Turn on the AI Tutor to chat" :
             rec ? "Listening… tap the mic to stop and send" :
             transcribing ? "Robo's working out what you said…" :
-            voiceMode ? "Tap the mic and ask out loud, or type here…" : "Ask a maths question…"
+            voiceMode ? "Tap the mic and ask out loud, or type here…" : "Ask a question about any subject…"
           }
-          onChange={(e) => setInput(e.target.value)} aria-label="Ask a maths question" />
+          onChange={(e) => setInput(e.target.value)} aria-label="Ask a question" />
         {micReady && (
           <button type="button" className={"fm-secondary" + (rec ? " fm-mic-on" : "")}
             disabled={!usable || busy || transcribing} onClick={toggleMic}
@@ -297,7 +297,7 @@ export function AskRobo({ profile, concepts, onOpen, seed, onSeedConsumed }: {
         )}
         <button className="fm-primary" type="submit" disabled={!usable || busy || !input.trim() || !!rec || transcribing}>Ask →</button>
       </form>
-      <p className="fm-ar-foot">Robo only answers maths, keeps it kind, and never sees your name — just your question.</p>
+      <p className="fm-ar-foot">Robo only answers school subjects, keeps it kind, and never sees your name — just your question.</p>
 
       {pictureConcept && (
         <ConceptImageModal concept={pictureConcept} initialStyle="story" onClose={() => setPictureConcept(null)} />

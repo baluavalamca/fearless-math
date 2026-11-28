@@ -1,0 +1,591 @@
+{
+  "id": "tel-04-jatheeyalu",
+  "subject": "telugu",
+  "name": "జాతీయాలు · Idioms",
+  "grade": 4,
+  "strand": "literature",
+  "prerequisites": [],
+  "whatIsIt": "A జాతీయం is a phrase whose meaning is different from its words: తలలో నాలుక = someone everyone loves.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "కన్నులు కాయలు కాచు · చాలా కాలం ఎదురుచూడు",
+          "lang": "te",
+          "say": "Kannulu kaayalu kaachu · Chaalaa kaalam eduruchoodu",
+          "en": "eyes grow fruit · wait a very long time"
+        },
+        {
+          "text": "తలలో నాలుక · అందరికీ ఇష్టమైనవాడు",
+          "lang": "te",
+          "say": "Talalō naaluka · Andarikee ishtamainavaadu",
+          "en": "tongue in the head · loved by everyone"
+        },
+        {
+          "text": "కుడి భుజం · నమ్మకమైన సహాయకుడు",
+          "lang": "te",
+          "say": "Kudi bhujam · Nammakamaina sahaayakudu",
+          "en": "right shoulder · most trusted helper"
+        },
+        {
+          "text": "ఆకాశానికి ఎత్తు · ఎక్కువగా పొగడు",
+          "lang": "te",
+          "say": "Aakaashaaniki ettu · Ekkuvagaa pogadu",
+          "en": "lift to the sky · praise too much"
+        },
+        {
+          "text": "నిప్పులు చెరుగు · చాలా కోపపడు",
+          "lang": "te",
+          "say": "Nippulu cherugu · Chaalaa kōpapadu",
+          "en": "spit fire · get very angry",
+          "emoji": "🔥"
+        },
+        {
+          "text": "చేతులెత్తేయు · ఓటమి ఒప్పుకొను",
+          "lang": "te",
+          "say": "Chētulettēyu · Ōtami oppukonu",
+          "en": "raise both hands · give up"
+        },
+        {
+          "text": "నోరు జారు · అనుకోకుండా మాట అను",
+          "lang": "te",
+          "say": "Nōru jaaru · Anukōkundaa maata anu",
+          "en": "slip of the mouth · say something by mistake"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Not word for word",
+      "lang": "te",
+      "rule": "Learn the meaning of the whole phrase, not each word. Use it in a sentence to remember it.",
+      "examples": [
+        {
+          "text": "సీత అందరికీ తలలో నాలుకలా ఉంటుంది.",
+          "say": "Seeta andarikee talalō naalukalaa untundi.",
+          "en": "Everyone loves Sita."
+        },
+        {
+          "text": "అమ్మ కోసం కన్నులు కాయలు కాచేలా ఎదురుచూశాను.",
+          "say": "Amma kōsam kannulu kaayalu kaachēlaa eduruchooshaanu.",
+          "en": "I waited a very long time for Mother."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "eyes grow fruit",
+          "te": "కన్నులు కాయలు కాచు",
+          "teSay": "Kannulu kaayalu kaachu"
+        },
+        {
+          "en": "tongue in the head",
+          "te": "తలలో నాలుక",
+          "teSay": "Talalō naaluka"
+        },
+        {
+          "en": "right shoulder",
+          "te": "కుడి భుజం",
+          "teSay": "Kudi bhujam"
+        },
+        {
+          "en": "lift to the sky",
+          "te": "ఆకాశానికి ఎత్తు",
+          "teSay": "Aakaashaaniki ettu"
+        },
+        {
+          "emoji": "🔥",
+          "en": "spit fire",
+          "te": "నిప్పులు చెరుగు",
+          "teSay": "Nippulu cherugu"
+        },
+        {
+          "en": "raise both hands",
+          "te": "చేతులెత్తేయు",
+          "teSay": "Chētulettēyu"
+        },
+        {
+          "en": "slip of the mouth",
+          "te": "నోరు జారు",
+          "teSay": "Nōru jaaru"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Idiom and meaning",
+      "prompt": "Tap an idiom, then its meaning.",
+      "pairs": [
+        {
+          "left": "కన్నులు కాయలు కాచు",
+          "right": "చాలా కాలం ఎదురుచూడు"
+        },
+        {
+          "left": "తలలో నాలుక",
+          "right": "అందరికీ ఇష్టమైనవాడు"
+        },
+        {
+          "left": "కుడి భుజం",
+          "right": "నమ్మకమైన సహాయకుడు"
+        },
+        {
+          "left": "ఆకాశానికి ఎత్తు",
+          "right": "ఎక్కువగా పొగడు"
+        },
+        {
+          "emoji": "🔥",
+          "left": "నిప్పులు చెరుగు",
+          "right": "చాలా కోపపడు"
+        },
+        {
+          "left": "చేతులెత్తేయు",
+          "right": "ఓటమి ఒప్పుకొను"
+        },
+        {
+          "left": "నోరు జారు",
+          "right": "అనుకోకుండా మాట అను"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the meaning.",
+      "items": [
+        {
+          "text": "కన్నులు కాయలు కాచు (eyes grow fruit) → ___",
+          "options": [
+            "చాలా కోపపడు",
+            "ఎక్కువగా పొగడు",
+            "చాలా కాలం ఎదురుచూడు"
+          ],
+          "answer": "చాలా కాలం ఎదురుచూడు"
+        },
+        {
+          "text": "తలలో నాలుక (tongue in the head) → ___",
+          "options": [
+            "అనుకోకుండా మాట అను",
+            "అందరికీ ఇష్టమైనవాడు",
+            "చాలా కాలం ఎదురుచూడు"
+          ],
+          "answer": "అందరికీ ఇష్టమైనవాడు"
+        },
+        {
+          "text": "కుడి భుజం (right shoulder) → ___",
+          "options": [
+            "నమ్మకమైన సహాయకుడు",
+            "చాలా కోపపడు",
+            "ఎక్కువగా పొగడు"
+          ],
+          "answer": "నమ్మకమైన సహాయకుడు"
+        },
+        {
+          "text": "ఆకాశానికి ఎత్తు (lift to the sky) → ___",
+          "options": [
+            "చాలా కాలం ఎదురుచూడు",
+            "అనుకోకుండా మాట అను",
+            "ఎక్కువగా పొగడు"
+          ],
+          "answer": "ఎక్కువగా పొగడు"
+        },
+        {
+          "text": "నిప్పులు చెరుగు (spit fire) → ___",
+          "options": [
+            "నమ్మకమైన సహాయకుడు",
+            "చాలా కోపపడు",
+            "ఎక్కువగా పొగడు"
+          ],
+          "answer": "చాలా కోపపడు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "కన్నులు కాయలు కాచు",
+          "en": "eyes grow fruit"
+        },
+        {
+          "text": "తలలో నాలుక",
+          "en": "tongue in the head"
+        },
+        {
+          "text": "కుడి భుజం",
+          "en": "right shoulder"
+        },
+        {
+          "text": "ఆకాశానికి ఎత్తు",
+          "en": "lift to the sky"
+        },
+        {
+          "text": "నిప్పులు చెరుగు",
+          "en": "spit fire"
+        },
+        {
+          "text": "చేతులెత్తేయు",
+          "en": "raise both hands"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write two sentences, each using one జాతీయం."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which idiom means \"eyes grow fruit\"?",
+        "options": [
+          {
+            "label": "నిప్పులు చెరుగు"
+          },
+          {
+            "label": "ఆకాశానికి ఎత్తు"
+          },
+          {
+            "label": "కన్నులు కాయలు కాచు"
+          }
+        ],
+        "answer": "కన్నులు కాయలు కాచు",
+        "hintLadder": [
+          "Think of: eyes grow fruit.",
+          "It begins with క.",
+          "Say it: Kannulu kaayalu kaachu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which idiom means \"tongue in the head\"?",
+        "options": [
+          {
+            "label": "నోరు జారు"
+          },
+          {
+            "label": "తలలో నాలుక"
+          },
+          {
+            "label": "కన్నులు కాయలు కాచు"
+          }
+        ],
+        "answer": "తలలో నాలుక",
+        "hintLadder": [
+          "Think of: tongue in the head.",
+          "It begins with త.",
+          "Say it: Talalō naaluka."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which idiom means \"right shoulder\"?",
+        "options": [
+          {
+            "label": "కుడి భుజం"
+          },
+          {
+            "label": "నిప్పులు చెరుగు"
+          },
+          {
+            "label": "ఆకాశానికి ఎత్తు"
+          }
+        ],
+        "answer": "కుడి భుజం",
+        "hintLadder": [
+          "Think of: right shoulder.",
+          "It begins with క.",
+          "Say it: Kudi bhujam."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ఆకాశానికి ఎత్తు (Aakaashaaniki ettu) mean?",
+        "options": [
+          {
+            "label": "eyes grow fruit"
+          },
+          {
+            "label": "slip of the mouth"
+          },
+          {
+            "label": "lift to the sky"
+          }
+        ],
+        "answer": "lift to the sky",
+        "hintLadder": [
+          "Say it aloud: Aakaashaaniki ettu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does నిప్పులు చెరుగు (Nippulu cherugu) mean?",
+        "options": [
+          {
+            "label": "right shoulder"
+          },
+          {
+            "label": "spit fire"
+          },
+          {
+            "label": "lift to the sky"
+          }
+        ],
+        "answer": "spit fire",
+        "hintLadder": [
+          "Say it aloud: Nippulu cherugu.",
+          "Think of the picture 🔥.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does చేతులెత్తేయు (Chētulettēyu) mean?",
+        "options": [
+          {
+            "label": "raise both hands"
+          },
+          {
+            "label": "eyes grow fruit"
+          },
+          {
+            "label": "slip of the mouth"
+          }
+        ],
+        "answer": "raise both hands",
+        "hintLadder": [
+          "Say it aloud: Chētulettēyu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What does this idiom mean: కన్నులు కాయలు కాచు (Kannulu kaayalu kaachu)?",
+        "options": [
+          {
+            "label": "చాలా కోపపడు"
+          },
+          {
+            "label": "ఎక్కువగా పొగడు"
+          },
+          {
+            "label": "చాలా కాలం ఎదురుచూడు"
+          }
+        ],
+        "answer": "చాలా కాలం ఎదురుచూడు",
+        "hintLadder": [
+          "కన్నులు కాయలు కాచు means \"eyes grow fruit\".",
+          "Think: \"wait a very long time\".",
+          "Say it: Chaalaa kaalam eduruchoodu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which idiom means \"raise both hands\"?",
+        "options": [
+          {
+            "label": "నోరు జారు"
+          },
+          {
+            "label": "చేతులెత్తేయు"
+          },
+          {
+            "label": "కన్నులు కాయలు కాచు"
+          }
+        ],
+        "answer": "చేతులెత్తేయు",
+        "hintLadder": [
+          "Think of: raise both hands.",
+          "It begins with చ.",
+          "Say it: Chētulettēyu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What does this idiom mean: తలలో నాలుక (Talalō naaluka)?",
+        "options": [
+          {
+            "label": "అందరికీ ఇష్టమైనవాడు"
+          },
+          {
+            "label": "చాలా కోపపడు"
+          },
+          {
+            "label": "ఎక్కువగా పొగడు"
+          }
+        ],
+        "answer": "అందరికీ ఇష్టమైనవాడు",
+        "hintLadder": [
+          "తలలో నాలుక means \"tongue in the head\".",
+          "Think: \"loved by everyone\".",
+          "Say it: Andarikee ishtamainavaadu."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does this idiom mean: ఆకాశానికి ఎత్తు (Aakaashaaniki ettu)?",
+        "options": [
+          {
+            "label": "చాలా కాలం ఎదురుచూడు"
+          },
+          {
+            "label": "అనుకోకుండా మాట అను"
+          },
+          {
+            "label": "ఎక్కువగా పొగడు"
+          }
+        ],
+        "answer": "ఎక్కువగా పొగడు",
+        "hintLadder": [
+          "ఆకాశానికి ఎత్తు means \"lift to the sky\".",
+          "Think: \"praise too much\".",
+          "Say it: Ekkuvagaa pogadu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which idiom means \"slip of the mouth\"?",
+        "options": [
+          {
+            "label": "కుడి భుజం"
+          },
+          {
+            "label": "నోరు జారు"
+          },
+          {
+            "label": "ఆకాశానికి ఎత్తు"
+          }
+        ],
+        "answer": "నోరు జారు",
+        "hintLadder": [
+          "Think of: slip of the mouth.",
+          "It begins with న.",
+          "Say it: Nōru jaaru."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does నోరు జారు (Nōru jaaru) mean?",
+        "options": [
+          {
+            "label": "slip of the mouth"
+          },
+          {
+            "label": "eyes grow fruit"
+          },
+          {
+            "label": "raise both hands"
+          }
+        ],
+        "answer": "slip of the mouth",
+        "hintLadder": [
+          "Say it aloud: Nōru jaaru.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does this idiom mean: నిప్పులు చెరుగు (Nippulu cherugu)?",
+        "options": [
+          {
+            "label": "ఎక్కువగా పొగడు"
+          },
+          {
+            "label": "నమ్మకమైన సహాయకుడు"
+          },
+          {
+            "label": "చాలా కోపపడు"
+          }
+        ],
+        "answer": "చాలా కోపపడు",
+        "hintLadder": [
+          "నిప్పులు చెరుగు means \"spit fire\".",
+          "Think: \"get very angry\".",
+          "Say it: Chaalaa kōpapadu."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does కన్నులు కాయలు కాచు (Kannulu kaayalu kaachu) mean?",
+        "options": [
+          {
+            "label": "slip of the mouth"
+          },
+          {
+            "label": "eyes grow fruit"
+          },
+          {
+            "label": "tongue in the head"
+          }
+        ],
+        "answer": "eyes grow fruit",
+        "hintLadder": [
+          "Say it aloud: Kannulu kaayalu kaachu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain two Telugu idioms to someone and use each in a sentence.",
+  "revisionCard": {
+    "summary": "కన్నులు కాయలు కాచు = wait long; తలలో నాలుక = loved by all; కుడి భుజం = trusted helper.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Telugu · Language: idioms",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 400
+}

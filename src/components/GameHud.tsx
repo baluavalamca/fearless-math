@@ -22,13 +22,13 @@ const BADGE_NAME: Record<string, string> = {
   "memory-booster": "Memory booster",
 };
 
-export function GameHud({ concepts, streak }: { concepts: ConceptCard[]; streak: number }) {
+export function GameHud({ concepts, streak, bonus = 0 }: { concepts: ConceptCard[]; streak: number; /** XP earned inside lessons (steps, answers, extra practice). */ bonus?: number }) {
   const [badges, setBadges] = useState<{ badge_id: string }[]>([]);
   useEffect(() => { api.listBadges().then((b) => setBadges(b || [])).catch(() => setBadges([])); }, []);
 
   const mastered = concepts.filter((c) => c.status === "mastered").length;
   const total = concepts.length || 1;
-  const xp = mastered * XP_PER_CONCEPT;
+  const xp = mastered * XP_PER_CONCEPT + bonus;
   const level = Math.floor(xp / XP_PER_LEVEL) + 1;
   const intoLevel = xp % XP_PER_LEVEL;
   const lvlPct = Math.round((intoLevel / XP_PER_LEVEL) * 100);

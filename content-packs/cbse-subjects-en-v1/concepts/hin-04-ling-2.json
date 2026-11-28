@@ -1,0 +1,612 @@
+{
+  "id": "hin-04-ling-2",
+  "subject": "hindi",
+  "name": "लिंग 2 · More Boy and Girl Words",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "More masculine and feminine pairs: अध्यापक – अध्यापिका, माली – मालिन, देव – देवी.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "अध्यापक · अध्यापिका",
+          "lang": "hi",
+          "say": "Adhyaapak · Adhyaapikaa",
+          "en": "teacher (man) · teacher (woman)",
+          "emoji": "🧑‍🏫"
+        },
+        {
+          "text": "नायक · नायिका",
+          "lang": "hi",
+          "say": "Naayak · Naayikaa",
+          "en": "hero · heroine"
+        },
+        {
+          "text": "माली · मालिन",
+          "lang": "hi",
+          "say": "Maalee · Maalin",
+          "en": "gardener (man) · gardener (woman)",
+          "emoji": "🧑‍🌾"
+        },
+        {
+          "text": "धोबी · धोबिन",
+          "lang": "hi",
+          "say": "Dhobee · Dhobin",
+          "en": "washerman · washerwoman"
+        },
+        {
+          "text": "पुत्र · पुत्री",
+          "lang": "hi",
+          "say": "Putr · Putree",
+          "en": "son · daughter"
+        },
+        {
+          "text": "देव · देवी",
+          "lang": "hi",
+          "say": "Dev · Devee",
+          "en": "god · goddess"
+        },
+        {
+          "text": "सेवक · सेविका",
+          "lang": "hi",
+          "say": "Sevak · Sevikaa",
+          "en": "servant (man) · servant (woman)"
+        },
+        {
+          "text": "ऊँट · ऊँटनी",
+          "lang": "hi",
+          "say": "Oont · Oontanee",
+          "en": "camel · she-camel",
+          "emoji": "🐫"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "More ways to change",
+      "lang": "hi",
+      "rule": "-अक → -इका (अध्यापक → अध्यापिका, सेवक → सेविका). Some add -इन (माली → मालिन, धोबी → धोबिन). Some add -ई (देव → देवी, पुत्र → पुत्री).",
+      "examples": [
+        {
+          "text": "अध्यापिका",
+          "say": "Adhyaapikaa",
+          "en": "teacher (woman)"
+        },
+        {
+          "text": "मालिन",
+          "say": "Maalin",
+          "en": "gardener (woman)"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🧑‍🏫",
+          "en": "teacher (man)",
+          "hi": "अध्यापक",
+          "hiSay": "Adhyaapak"
+        },
+        {
+          "en": "hero",
+          "hi": "नायक",
+          "hiSay": "Naayak"
+        },
+        {
+          "emoji": "🧑‍🌾",
+          "en": "gardener (man)",
+          "hi": "माली",
+          "hiSay": "Maalee"
+        },
+        {
+          "en": "washerman",
+          "hi": "धोबी",
+          "hiSay": "Dhobee"
+        },
+        {
+          "en": "son",
+          "hi": "पुत्र",
+          "hiSay": "Putr"
+        },
+        {
+          "en": "god",
+          "hi": "देव",
+          "hiSay": "Dev"
+        },
+        {
+          "en": "servant (man)",
+          "hi": "सेवक",
+          "hiSay": "Sevak"
+        },
+        {
+          "emoji": "🐫",
+          "en": "camel",
+          "hi": "ऊँट",
+          "hiSay": "Oont"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Masculine and feminine",
+      "prompt": "Tap the masculine word, then its feminine word.",
+      "pairs": [
+        {
+          "emoji": "🧑‍🏫",
+          "left": "अध्यापक",
+          "right": "अध्यापिका"
+        },
+        {
+          "left": "नायक",
+          "right": "नायिका"
+        },
+        {
+          "emoji": "🧑‍🌾",
+          "left": "माली",
+          "right": "मालिन"
+        },
+        {
+          "left": "धोबी",
+          "right": "धोबिन"
+        },
+        {
+          "left": "पुत्र",
+          "right": "पुत्री"
+        },
+        {
+          "left": "देव",
+          "right": "देवी"
+        },
+        {
+          "left": "सेवक",
+          "right": "सेविका"
+        },
+        {
+          "emoji": "🐫",
+          "left": "ऊँट",
+          "right": "ऊँटनी"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the feminine word.",
+      "items": [
+        {
+          "text": "अध्यापक (teacher (man)) → ___",
+          "options": [
+            "पुत्री",
+            "मालिन",
+            "अध्यापिका"
+          ],
+          "answer": "अध्यापिका"
+        },
+        {
+          "text": "नायक (hero) → ___",
+          "options": [
+            "देवी",
+            "नायिका",
+            "ऊँटनी"
+          ],
+          "answer": "नायिका"
+        },
+        {
+          "text": "माली (gardener (man)) → ___",
+          "options": [
+            "मालिन",
+            "धोबिन",
+            "अध्यापिका"
+          ],
+          "answer": "मालिन"
+        },
+        {
+          "text": "धोबी (washerman) → ___",
+          "options": [
+            "सेविका",
+            "पुत्री",
+            "धोबिन"
+          ],
+          "answer": "धोबिन"
+        },
+        {
+          "text": "पुत्र (son) → ___",
+          "options": [
+            "ऊँटनी",
+            "पुत्री",
+            "नायिका"
+          ],
+          "answer": "पुत्री"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "अध्यापक",
+          "en": "teacher (man)"
+        },
+        {
+          "text": "नायक",
+          "en": "hero"
+        },
+        {
+          "text": "माली",
+          "en": "gardener (man)"
+        },
+        {
+          "text": "धोबी",
+          "en": "washerman"
+        },
+        {
+          "text": "पुत्र",
+          "en": "son"
+        },
+        {
+          "text": "देव",
+          "en": "god"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write five masculine words and their feminine words."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🧑‍🏫 Which word means \"teacher (man)\"?",
+        "options": [
+          {
+            "label": "पुत्र"
+          },
+          {
+            "label": "माली"
+          },
+          {
+            "label": "अध्यापक"
+          }
+        ],
+        "answer": "अध्यापक",
+        "hintLadder": [
+          "Think of: teacher (man).",
+          "It begins with अ.",
+          "Say it: Adhyaapak."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"hero\"?",
+        "options": [
+          {
+            "label": "देव"
+          },
+          {
+            "label": "नायक"
+          },
+          {
+            "label": "ऊँट"
+          }
+        ],
+        "answer": "नायक",
+        "hintLadder": [
+          "Think of: hero.",
+          "It begins with न.",
+          "Say it: Naayak."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🧑‍🌾 Which word means \"gardener (man)\"?",
+        "options": [
+          {
+            "label": "माली"
+          },
+          {
+            "label": "धोबी"
+          },
+          {
+            "label": "अध्यापक"
+          }
+        ],
+        "answer": "माली",
+        "hintLadder": [
+          "Think of: gardener (man).",
+          "It begins with म.",
+          "Say it: Maalee."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does धोबी (Dhobee) mean?",
+        "options": [
+          {
+            "label": "servant (man)"
+          },
+          {
+            "label": "son"
+          },
+          {
+            "label": "washerman"
+          }
+        ],
+        "answer": "washerman",
+        "hintLadder": [
+          "Say it aloud: Dhobee.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पुत्र (Putr) mean?",
+        "options": [
+          {
+            "label": "camel"
+          },
+          {
+            "label": "son"
+          },
+          {
+            "label": "hero"
+          }
+        ],
+        "answer": "son",
+        "hintLadder": [
+          "Say it aloud: Putr.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does देव (Dev) mean?",
+        "options": [
+          {
+            "label": "god"
+          },
+          {
+            "label": "son"
+          },
+          {
+            "label": "gardener (man)"
+          }
+        ],
+        "answer": "god",
+        "hintLadder": [
+          "Say it aloud: Dev.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the feminine word for अध्यापक (Adhyaapak)?",
+        "options": [
+          {
+            "label": "नायिका"
+          },
+          {
+            "label": "सेविका"
+          },
+          {
+            "label": "अध्यापिका"
+          }
+        ],
+        "answer": "अध्यापिका",
+        "hintLadder": [
+          "अध्यापक means \"teacher (man)\".",
+          "Think: \"teacher (woman)\".",
+          "Say it: Adhyaapikaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"god\"?",
+        "options": [
+          {
+            "label": "नायक"
+          },
+          {
+            "label": "देव"
+          },
+          {
+            "label": "धोबी"
+          }
+        ],
+        "answer": "देव",
+        "hintLadder": [
+          "Think of: god.",
+          "It begins with द.",
+          "Say it: Dev."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the feminine word for नायक (Naayak)?",
+        "options": [
+          {
+            "label": "नायिका"
+          },
+          {
+            "label": "ऊँटनी"
+          },
+          {
+            "label": "देवी"
+          }
+        ],
+        "answer": "नायिका",
+        "hintLadder": [
+          "नायक means \"hero\".",
+          "Think: \"heroine\".",
+          "Say it: Naayikaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the feminine word for धोबी (Dhobee)?",
+        "options": [
+          {
+            "label": "मालिन"
+          },
+          {
+            "label": "अध्यापिका"
+          },
+          {
+            "label": "धोबिन"
+          }
+        ],
+        "answer": "धोबिन",
+        "hintLadder": [
+          "धोबी means \"washerman\".",
+          "Think: \"washerwoman\".",
+          "Say it: Dhobin."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which word means \"servant (man)\"?",
+        "options": [
+          {
+            "label": "धोबी"
+          },
+          {
+            "label": "सेवक"
+          },
+          {
+            "label": "देव"
+          }
+        ],
+        "answer": "सेवक",
+        "hintLadder": [
+          "Think of: servant (man).",
+          "It begins with स.",
+          "Say it: Sevak."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does सेवक (Sevak) mean?",
+        "options": [
+          {
+            "label": "servant (man)"
+          },
+          {
+            "label": "hero"
+          },
+          {
+            "label": "camel"
+          }
+        ],
+        "answer": "servant (man)",
+        "hintLadder": [
+          "Say it aloud: Sevak.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the feminine word for पुत्र (Putr)?",
+        "options": [
+          {
+            "label": "देवी"
+          },
+          {
+            "label": "मालिन"
+          },
+          {
+            "label": "पुत्री"
+          }
+        ],
+        "answer": "पुत्री",
+        "hintLadder": [
+          "पुत्र means \"son\".",
+          "Think: \"daughter\".",
+          "Say it: Putree."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🐫 Which word means \"camel\"?",
+        "options": [
+          {
+            "label": "देव"
+          },
+          {
+            "label": "ऊँट"
+          },
+          {
+            "label": "अध्यापक"
+          }
+        ],
+        "answer": "ऊँट",
+        "hintLadder": [
+          "Think of: camel.",
+          "It begins with ऊ.",
+          "Say it: Oont."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone three ways a Hindi word changes from masculine to feminine.",
+  "revisionCard": {
+    "summary": "अध्यापक–अध्यापिका, माली–मालिन, धोबी–धोबिन, पुत्र–पुत्री, देव–देवी, सेवक–सेविका, ऊँट–ऊँटनी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · व्याकरण: लिंग",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 410
+}

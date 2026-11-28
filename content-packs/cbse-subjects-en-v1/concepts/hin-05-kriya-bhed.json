@@ -1,0 +1,603 @@
+{
+  "id": "hin-05-kriya-bhed",
+  "subject": "hindi",
+  "name": "क्रिया के भेद · Verbs With and Without an Object",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A सकर्मक क्रिया acts on something (राम पत्र लिखता है: writes what? a letter). An अकर्मक क्रिया needs no object (बच्चा हँसता है).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "राम पत्र लिखता है।",
+          "lang": "hi",
+          "say": "Raam patr likhtaa hai.",
+          "en": "Ram writes a letter."
+        },
+        {
+          "text": "माँ खाना बनाती है।",
+          "lang": "hi",
+          "say": "Maan khaanaa banaatee hai.",
+          "en": "Mother cooks food."
+        },
+        {
+          "text": "सीता गाना गाती है।",
+          "lang": "hi",
+          "say": "Seetaa gaanaa gaatee hai.",
+          "en": "Sita sings a song."
+        },
+        {
+          "text": "किसान खेत जोतता है।",
+          "lang": "hi",
+          "say": "Kisaan khet jottaa hai.",
+          "en": "The farmer ploughs the field."
+        },
+        {
+          "text": "बच्चा हँसता है।",
+          "lang": "hi",
+          "say": "Bachchaa hansataa hai.",
+          "en": "The child laughs."
+        },
+        {
+          "text": "चिड़िया उड़ती है।",
+          "lang": "hi",
+          "say": "Chiriyaa urtee hai.",
+          "en": "The bird flies."
+        },
+        {
+          "text": "वह सोता है।",
+          "lang": "hi",
+          "say": "Vah sotaa hai.",
+          "en": "He sleeps."
+        },
+        {
+          "text": "कुत्ता दौड़ता है।",
+          "lang": "hi",
+          "say": "Kuttaa daurtaa hai.",
+          "en": "The dog runs."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Ask 'क्या?'",
+      "lang": "hi",
+      "rule": "Ask क्या? (what?) with the verb. If there is an answer (पत्र), the verb is सकर्मक. If not, it is अकर्मक.",
+      "examples": [
+        {
+          "text": "माँ खाना बनाती है।",
+          "say": "Maan khaanaa banaatee hai.",
+          "en": "Mother cooks food. (what? food → सकर्मक)"
+        },
+        {
+          "text": "चिड़िया उड़ती है।",
+          "say": "Chiriyaa urtee hai.",
+          "en": "The bird flies. (no 'what' → अकर्मक)"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Ram writes a letter.",
+          "hi": "राम पत्र लिखता है।",
+          "hiSay": "Raam patr likhtaa hai."
+        },
+        {
+          "en": "Mother cooks food.",
+          "hi": "माँ खाना बनाती है।",
+          "hiSay": "Maan khaanaa banaatee hai."
+        },
+        {
+          "en": "Sita sings a song.",
+          "hi": "सीता गाना गाती है।",
+          "hiSay": "Seetaa gaanaa gaatee hai."
+        },
+        {
+          "en": "The farmer ploughs the field.",
+          "hi": "किसान खेत जोतता है।",
+          "hiSay": "Kisaan khet jottaa hai."
+        },
+        {
+          "en": "The child laughs.",
+          "hi": "बच्चा हँसता है।",
+          "hiSay": "Bachchaa hansataa hai."
+        },
+        {
+          "en": "The bird flies.",
+          "hi": "चिड़िया उड़ती है।",
+          "hiSay": "Chiriyaa urtee hai."
+        },
+        {
+          "en": "He sleeps.",
+          "hi": "वह सोता है।",
+          "hiSay": "Vah sotaa hai."
+        },
+        {
+          "en": "The dog runs.",
+          "hi": "कुत्ता दौड़ता है।",
+          "hiSay": "Kuttaa daurtaa hai."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "With or without an object?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "s",
+          "label": "सकर्मक (with object)",
+          "emoji": "📦"
+        },
+        {
+          "id": "a",
+          "label": "अकर्मक (no object)",
+          "emoji": "🕊️"
+        }
+      ],
+      "items": [
+        {
+          "label": "राम पत्र लिखता है।",
+          "group": "s"
+        },
+        {
+          "label": "माँ खाना बनाती है।",
+          "group": "s"
+        },
+        {
+          "label": "सीता गाना गाती है।",
+          "group": "s"
+        },
+        {
+          "label": "किसान खेत जोतता है।",
+          "group": "s"
+        },
+        {
+          "label": "बच्चा हँसता है।",
+          "group": "a"
+        },
+        {
+          "label": "चिड़िया उड़ती है।",
+          "group": "a"
+        },
+        {
+          "label": "वह सोता है।",
+          "group": "a"
+        },
+        {
+          "label": "कुत्ता दौड़ता है।",
+          "group": "a"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Ram writes a letter. = ___",
+          "options": [
+            "बच्चा हँसता है।",
+            "सीता गाना गाती है।",
+            "राम पत्र लिखता है।"
+          ],
+          "answer": "राम पत्र लिखता है।"
+        },
+        {
+          "text": "Mother cooks food. = ___",
+          "options": [
+            "चिड़िया उड़ती है।",
+            "माँ खाना बनाती है।",
+            "कुत्ता दौड़ता है।"
+          ],
+          "answer": "माँ खाना बनाती है।"
+        },
+        {
+          "text": "Sita sings a song. = ___",
+          "options": [
+            "सीता गाना गाती है।",
+            "किसान खेत जोतता है।",
+            "राम पत्र लिखता है।"
+          ],
+          "answer": "सीता गाना गाती है।"
+        },
+        {
+          "text": "The farmer ploughs the field. = ___",
+          "options": [
+            "वह सोता है।",
+            "बच्चा हँसता है।",
+            "किसान खेत जोतता है।"
+          ],
+          "answer": "किसान खेत जोतता है।"
+        },
+        {
+          "text": "The child laughs. = ___",
+          "options": [
+            "कुत्ता दौड़ता है।",
+            "बच्चा हँसता है।",
+            "माँ खाना बनाती है।"
+          ],
+          "answer": "बच्चा हँसता है।"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "राम पत्र लिखता है।",
+          "en": "Ram writes a letter."
+        },
+        {
+          "text": "माँ खाना बनाती है।",
+          "en": "Mother cooks food."
+        },
+        {
+          "text": "सीता गाना गाती है।",
+          "en": "Sita sings a song."
+        },
+        {
+          "text": "किसान खेत जोतता है।",
+          "en": "The farmer ploughs the field."
+        },
+        {
+          "text": "बच्चा हँसता है।",
+          "en": "The child laughs."
+        },
+        {
+          "text": "चिड़िया उड़ती है।",
+          "en": "The bird flies."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write two sentences with सकर्मक verbs and two with अकर्मक verbs."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which sentence means \"Ram writes a letter.\"?",
+        "options": [
+          {
+            "label": "बच्चा हँसता है।"
+          },
+          {
+            "label": "सीता गाना गाती है।"
+          },
+          {
+            "label": "राम पत्र लिखता है।"
+          }
+        ],
+        "answer": "राम पत्र लिखता है।",
+        "hintLadder": [
+          "Think of: Ram writes a letter..",
+          "It begins with र.",
+          "Say it: Raam patr likhtaa hai.."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which sentence means \"Mother cooks food.\"?",
+        "options": [
+          {
+            "label": "चिड़िया उड़ती है।"
+          },
+          {
+            "label": "माँ खाना बनाती है।"
+          },
+          {
+            "label": "कुत्ता दौड़ता है।"
+          }
+        ],
+        "answer": "माँ खाना बनाती है।",
+        "hintLadder": [
+          "Think of: Mother cooks food..",
+          "It begins with म.",
+          "Say it: Maan khaanaa banaatee hai.."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which sentence means \"Sita sings a song.\"?",
+        "options": [
+          {
+            "label": "सीता गाना गाती है।"
+          },
+          {
+            "label": "किसान खेत जोतता है।"
+          },
+          {
+            "label": "राम पत्र लिखता है।"
+          }
+        ],
+        "answer": "सीता गाना गाती है।",
+        "hintLadder": [
+          "Think of: Sita sings a song..",
+          "It begins with स.",
+          "Say it: Seetaa gaanaa gaatee hai.."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does किसान खेत जोतता है। (Kisaan khet jottaa hai.) mean?",
+        "options": [
+          {
+            "label": "He sleeps."
+          },
+          {
+            "label": "The child laughs."
+          },
+          {
+            "label": "The farmer ploughs the field."
+          }
+        ],
+        "answer": "The farmer ploughs the field.",
+        "hintLadder": [
+          "Say it aloud: Kisaan khet jottaa hai..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बच्चा हँसता है। (Bachchaa hansataa hai.) mean?",
+        "options": [
+          {
+            "label": "The dog runs."
+          },
+          {
+            "label": "The child laughs."
+          },
+          {
+            "label": "Mother cooks food."
+          }
+        ],
+        "answer": "The child laughs.",
+        "hintLadder": [
+          "Say it aloud: Bachchaa hansataa hai..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does चिड़िया उड़ती है। (Chiriyaa urtee hai.) mean?",
+        "options": [
+          {
+            "label": "The bird flies."
+          },
+          {
+            "label": "The child laughs."
+          },
+          {
+            "label": "Sita sings a song."
+          }
+        ],
+        "answer": "The bird flies.",
+        "hintLadder": [
+          "Say it aloud: Chiriyaa urtee hai..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is राम पत्र लिखता है। (Ram writes a letter.) with an object (सकर्मक) or without an object (अकर्मक)?",
+        "options": [
+          {
+            "label": "अकर्मक (no object)"
+          },
+          {
+            "label": "सकर्मक (with object)"
+          }
+        ],
+        "answer": "सकर्मक (with object)",
+        "hintLadder": [
+          "Ask 'क्या?': there is an answer.",
+          "राम पत्र लिखता है। means \"Ram writes a letter.\".",
+          "It is with an object (सकर्मक)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which sentence means \"The bird flies.\"?",
+        "options": [
+          {
+            "label": "माँ खाना बनाती है।"
+          },
+          {
+            "label": "चिड़िया उड़ती है।"
+          },
+          {
+            "label": "किसान खेत जोतता है।"
+          }
+        ],
+        "answer": "चिड़िया उड़ती है।",
+        "hintLadder": [
+          "Think of: The bird flies..",
+          "It begins with च.",
+          "Say it: Chiriyaa urtee hai.."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is माँ खाना बनाती है। (Mother cooks food.) with an object (सकर्मक) or without an object (अकर्मक)?",
+        "options": [
+          {
+            "label": "अकर्मक (no object)"
+          },
+          {
+            "label": "सकर्मक (with object)"
+          }
+        ],
+        "answer": "सकर्मक (with object)",
+        "hintLadder": [
+          "Ask 'क्या?': there is an answer.",
+          "माँ खाना बनाती है। means \"Mother cooks food.\".",
+          "It is with an object (सकर्मक)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is किसान खेत जोतता है। (The farmer ploughs the field.) with an object (सकर्मक) or without an object (अकर्मक)?",
+        "options": [
+          {
+            "label": "सकर्मक (with object)"
+          },
+          {
+            "label": "अकर्मक (no object)"
+          }
+        ],
+        "answer": "सकर्मक (with object)",
+        "hintLadder": [
+          "Ask 'क्या?': there is an answer.",
+          "किसान खेत जोतता है। means \"The farmer ploughs the field.\".",
+          "It is with an object (सकर्मक)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which sentence means \"He sleeps.\"?",
+        "options": [
+          {
+            "label": "किसान खेत जोतता है।"
+          },
+          {
+            "label": "वह सोता है।"
+          },
+          {
+            "label": "चिड़िया उड़ती है।"
+          }
+        ],
+        "answer": "वह सोता है।",
+        "hintLadder": [
+          "Think of: He sleeps..",
+          "It begins with व.",
+          "Say it: Vah sotaa hai.."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does वह सोता है। (Vah sotaa hai.) mean?",
+        "options": [
+          {
+            "label": "He sleeps."
+          },
+          {
+            "label": "Mother cooks food."
+          },
+          {
+            "label": "The dog runs."
+          }
+        ],
+        "answer": "He sleeps.",
+        "hintLadder": [
+          "Say it aloud: Vah sotaa hai..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is बच्चा हँसता है। (The child laughs.) with an object (सकर्मक) or without an object (अकर्मक)?",
+        "options": [
+          {
+            "label": "सकर्मक (with object)"
+          },
+          {
+            "label": "अकर्मक (no object)"
+          }
+        ],
+        "answer": "अकर्मक (no object)",
+        "hintLadder": [
+          "Ask 'क्या?': there is no answer.",
+          "बच्चा हँसता है। means \"The child laughs.\".",
+          "It is without an object (अकर्मक)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sentence means \"The dog runs.\"?",
+        "options": [
+          {
+            "label": "चिड़िया उड़ती है।"
+          },
+          {
+            "label": "कुत्ता दौड़ता है।"
+          },
+          {
+            "label": "राम पत्र लिखता है।"
+          }
+        ],
+        "answer": "कुत्ता दौड़ता है।",
+        "hintLadder": [
+          "Think of: The dog runs..",
+          "It begins with क.",
+          "Say it: Kuttaa daurtaa hai.."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain the 'क्या?' test to someone with one sentence of each kind.",
+  "revisionCard": {
+    "summary": "सकर्मक: has an object (पत्र लिखता है). अकर्मक: no object (हँसता है, उड़ती है).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · व्याकरण: सकर्मक और अकर्मक क्रिया",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 510
+}

@@ -1,0 +1,627 @@
+{
+  "id": "tel-03-paryayapadalu",
+  "subject": "telugu",
+  "name": "పర్యాయపదాలు · Same-Meaning Words",
+  "grade": 3,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "పర్యాయపదాలు are different words with the same meaning: నీరు = జలం (water).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "నీరు · జలం",
+          "lang": "te",
+          "say": "Neeru · Jalam",
+          "en": "water · water",
+          "emoji": "💧"
+        },
+        {
+          "text": "సూర్యుడు · రవి",
+          "lang": "te",
+          "say": "Sooryudu · Ravi",
+          "en": "sun · sun",
+          "emoji": "☀️"
+        },
+        {
+          "text": "చెట్టు · వృక్షం",
+          "lang": "te",
+          "say": "Chettu · Vriksham",
+          "en": "tree · tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "ఇల్లు · గృహం",
+          "lang": "te",
+          "say": "Illu · Griham",
+          "en": "house · house",
+          "emoji": "🏠"
+        },
+        {
+          "text": "తల్లి · మాత",
+          "lang": "te",
+          "say": "Talli · Maata",
+          "en": "mother · mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "పువ్వు · పుష్పం",
+          "lang": "te",
+          "say": "Puvvu · Pushpam",
+          "en": "flower · flower",
+          "emoji": "🌸"
+        },
+        {
+          "text": "ఆకాశం · గగనం",
+          "lang": "te",
+          "say": "Aakaasham · Gaganam",
+          "en": "sky · sky",
+          "emoji": "🌌"
+        },
+        {
+          "text": "కన్ను · నేత్రం",
+          "lang": "te",
+          "say": "Kannu · Nētram",
+          "en": "eye · eye",
+          "emoji": "👁️"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Same meaning, different word",
+      "lang": "te",
+      "rule": "Books and poems often use a second word for the same thing. Knowing both helps you read more.",
+      "examples": [
+        {
+          "text": "నీరు = జలం",
+          "say": "Neeru = jalam",
+          "en": "water"
+        },
+        {
+          "text": "చెట్టు = వృక్షం",
+          "say": "Chettu = vriksham",
+          "en": "tree"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "💧",
+          "en": "water",
+          "te": "నీరు",
+          "teSay": "Neeru"
+        },
+        {
+          "emoji": "☀️",
+          "en": "sun",
+          "te": "సూర్యుడు",
+          "teSay": "Sooryudu"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "te": "చెట్టు",
+          "teSay": "Chettu"
+        },
+        {
+          "emoji": "🏠",
+          "en": "house",
+          "te": "ఇల్లు",
+          "teSay": "Illu"
+        },
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "te": "తల్లి",
+          "teSay": "Talli"
+        },
+        {
+          "emoji": "🌸",
+          "en": "flower",
+          "te": "పువ్వు",
+          "teSay": "Puvvu"
+        },
+        {
+          "emoji": "🌌",
+          "en": "sky",
+          "te": "ఆకాశం",
+          "teSay": "Aakaasham"
+        },
+        {
+          "emoji": "👁️",
+          "en": "eye",
+          "te": "కన్ను",
+          "teSay": "Kannu"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Same meaning",
+      "prompt": "Tap a word, then tap the word with the same meaning.",
+      "pairs": [
+        {
+          "emoji": "💧",
+          "left": "నీరు",
+          "right": "జలం"
+        },
+        {
+          "emoji": "☀️",
+          "left": "సూర్యుడు",
+          "right": "రవి"
+        },
+        {
+          "emoji": "🌳",
+          "left": "చెట్టు",
+          "right": "వృక్షం"
+        },
+        {
+          "emoji": "🏠",
+          "left": "ఇల్లు",
+          "right": "గృహం"
+        },
+        {
+          "emoji": "👩",
+          "left": "తల్లి",
+          "right": "మాత"
+        },
+        {
+          "emoji": "🌸",
+          "left": "పువ్వు",
+          "right": "పుష్పం"
+        },
+        {
+          "emoji": "🌌",
+          "left": "ఆకాశం",
+          "right": "గగనం"
+        },
+        {
+          "emoji": "👁️",
+          "left": "కన్ను",
+          "right": "నేత్రం"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the word with the same meaning.",
+      "items": [
+        {
+          "text": "నీరు (water) → ___",
+          "options": [
+            "మాత",
+            "వృక్షం",
+            "జలం"
+          ],
+          "answer": "జలం"
+        },
+        {
+          "text": "సూర్యుడు (sun) → ___",
+          "options": [
+            "పుష్పం",
+            "రవి",
+            "నేత్రం"
+          ],
+          "answer": "రవి"
+        },
+        {
+          "text": "చెట్టు (tree) → ___",
+          "options": [
+            "వృక్షం",
+            "గృహం",
+            "జలం"
+          ],
+          "answer": "వృక్షం"
+        },
+        {
+          "text": "ఇల్లు (house) → ___",
+          "options": [
+            "గగనం",
+            "మాత",
+            "గృహం"
+          ],
+          "answer": "గృహం"
+        },
+        {
+          "text": "తల్లి (mother) → ___",
+          "options": [
+            "నేత్రం",
+            "మాత",
+            "రవి"
+          ],
+          "answer": "మాత"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "నీరు",
+          "en": "water"
+        },
+        {
+          "text": "సూర్యుడు",
+          "en": "sun"
+        },
+        {
+          "text": "చెట్టు",
+          "en": "tree"
+        },
+        {
+          "text": "ఇల్లు",
+          "en": "house"
+        },
+        {
+          "text": "తల్లి",
+          "en": "mother"
+        },
+        {
+          "text": "పువ్వు",
+          "en": "flower"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four pairs of same-meaning words."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "💧 Which word means \"water\"?",
+        "options": [
+          {
+            "label": "తల్లి"
+          },
+          {
+            "label": "చెట్టు"
+          },
+          {
+            "label": "నీరు"
+          }
+        ],
+        "answer": "నీరు",
+        "hintLadder": [
+          "Think of: water.",
+          "It begins with న.",
+          "Say it: Neeru."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "☀️ Which word means \"sun\"?",
+        "options": [
+          {
+            "label": "పువ్వు"
+          },
+          {
+            "label": "సూర్యుడు"
+          },
+          {
+            "label": "కన్ను"
+          }
+        ],
+        "answer": "సూర్యుడు",
+        "hintLadder": [
+          "Think of: sun.",
+          "It begins with స.",
+          "Say it: Sooryudu."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🌳 Which word means \"tree\"?",
+        "options": [
+          {
+            "label": "చెట్టు"
+          },
+          {
+            "label": "ఇల్లు"
+          },
+          {
+            "label": "నీరు"
+          }
+        ],
+        "answer": "చెట్టు",
+        "hintLadder": [
+          "Think of: tree.",
+          "It begins with చ.",
+          "Say it: Chettu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ఇల్లు (Illu) mean?",
+        "options": [
+          {
+            "label": "sky"
+          },
+          {
+            "label": "mother"
+          },
+          {
+            "label": "house"
+          }
+        ],
+        "answer": "house",
+        "hintLadder": [
+          "Say it aloud: Illu.",
+          "Think of the picture 🏠.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does తల్లి (Talli) mean?",
+        "options": [
+          {
+            "label": "eye"
+          },
+          {
+            "label": "mother"
+          },
+          {
+            "label": "sun"
+          }
+        ],
+        "answer": "mother",
+        "hintLadder": [
+          "Say it aloud: Talli.",
+          "Think of the picture 👩.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does పువ్వు (Puvvu) mean?",
+        "options": [
+          {
+            "label": "flower"
+          },
+          {
+            "label": "mother"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "flower",
+        "hintLadder": [
+          "Say it aloud: Puvvu.",
+          "Think of the picture 🌸.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means the same as నీరు (Neeru)?",
+        "options": [
+          {
+            "label": "రవి"
+          },
+          {
+            "label": "గగనం"
+          },
+          {
+            "label": "జలం"
+          }
+        ],
+        "answer": "జలం",
+        "hintLadder": [
+          "నీరు means \"water\".",
+          "Think: \"water\".",
+          "Say it: Jalam."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🌸 Which word means \"flower\"?",
+        "options": [
+          {
+            "label": "సూర్యుడు"
+          },
+          {
+            "label": "పువ్వు"
+          },
+          {
+            "label": "ఇల్లు"
+          }
+        ],
+        "answer": "పువ్వు",
+        "hintLadder": [
+          "Think of: flower.",
+          "It begins with ప.",
+          "Say it: Puvvu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means the same as సూర్యుడు (Sooryudu)?",
+        "options": [
+          {
+            "label": "రవి"
+          },
+          {
+            "label": "నేత్రం"
+          },
+          {
+            "label": "పుష్పం"
+          }
+        ],
+        "answer": "రవి",
+        "hintLadder": [
+          "సూర్యుడు means \"sun\".",
+          "Think: \"sun\".",
+          "Say it: Ravi."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which word means the same as ఇల్లు (Illu)?",
+        "options": [
+          {
+            "label": "వృక్షం"
+          },
+          {
+            "label": "జలం"
+          },
+          {
+            "label": "గృహం"
+          }
+        ],
+        "answer": "గృహం",
+        "hintLadder": [
+          "ఇల్లు means \"house\".",
+          "Think: \"house\".",
+          "Say it: Griham."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🌌 Which word means \"sky\"?",
+        "options": [
+          {
+            "label": "ఇల్లు"
+          },
+          {
+            "label": "ఆకాశం"
+          },
+          {
+            "label": "పువ్వు"
+          }
+        ],
+        "answer": "ఆకాశం",
+        "hintLadder": [
+          "Think of: sky.",
+          "It begins with ఆ.",
+          "Say it: Aakaasham."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ఆకాశం (Aakaasham) mean?",
+        "options": [
+          {
+            "label": "sky"
+          },
+          {
+            "label": "sun"
+          },
+          {
+            "label": "eye"
+          }
+        ],
+        "answer": "sky",
+        "hintLadder": [
+          "Say it aloud: Aakaasham.",
+          "Think of the picture 🌌.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which word means the same as తల్లి (Talli)?",
+        "options": [
+          {
+            "label": "పుష్పం"
+          },
+          {
+            "label": "వృక్షం"
+          },
+          {
+            "label": "మాత"
+          }
+        ],
+        "answer": "మాత",
+        "hintLadder": [
+          "తల్లి means \"mother\".",
+          "Think: \"mother\".",
+          "Say it: Maata."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "👁️ Which word means \"eye\"?",
+        "options": [
+          {
+            "label": "పువ్వు"
+          },
+          {
+            "label": "కన్ను"
+          },
+          {
+            "label": "నీరు"
+          }
+        ],
+        "answer": "కన్ను",
+        "hintLadder": [
+          "Think of: eye.",
+          "It begins with క.",
+          "Say it: Kannu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say a Telugu word and ask someone for another word with the same meaning.",
+  "revisionCard": {
+    "summary": "నీరు–జలం, సూర్యుడు–రవి, చెట్టు–వృక్షం, ఇల్లు–గృహం, పువ్వు–పుష్పం, కన్ను–నేత్రం.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Telugu · Words: synonyms",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 300
+}

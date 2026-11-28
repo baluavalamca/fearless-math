@@ -1,0 +1,625 @@
+{
+  "id": "tel-05-vakya-rakalu",
+  "subject": "telugu",
+  "name": "వాక్య రకాలు · Kinds of Sentences",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Sentences can tell (సామాన్య), ask (ప్రశ్నార్థక), show surprise (ఆశ్చర్యార్థక) or give an order (ఆజ్ఞార్థక).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "రవి బడికి వెళ్ళాడు.",
+          "lang": "te",
+          "say": "Ravi badiki vellaadu.",
+          "en": "Ravi went to school."
+        },
+        {
+          "text": "ఆకాశం నీలంగా ఉంది.",
+          "lang": "te",
+          "say": "Aakaasham neelangaa undi.",
+          "en": "The sky is blue."
+        },
+        {
+          "text": "నీ పేరు ఏమిటి?",
+          "lang": "te",
+          "say": "Nee pēru ēmiti?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "నువ్వు ఎక్కడికి వెళ్తున్నావు?",
+          "lang": "te",
+          "say": "Nuvvu ekkadiki veltunnaavu?",
+          "en": "Where are you going?"
+        },
+        {
+          "text": "ఆహా! ఎంత అందమైన పువ్వు!",
+          "lang": "te",
+          "say": "Aahaa! enta andamaina puvvu!",
+          "en": "Wow! What a beautiful flower!"
+        },
+        {
+          "text": "అబ్బ! ఎంత ఎత్తైన కొండ!",
+          "lang": "te",
+          "say": "Abba! enta ettaina konda!",
+          "en": "Oh! What a tall hill!"
+        },
+        {
+          "text": "తలుపు మూయి.",
+          "lang": "te",
+          "say": "Talupu mooyi.",
+          "en": "Close the door."
+        },
+        {
+          "text": "నిశ్శబ్దంగా కూర్చో.",
+          "lang": "te",
+          "say": "Nishshabdangaa koorchō.",
+          "en": "Sit quietly."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Look at the end mark",
+      "lang": "te",
+      "rule": "Telling: ends with . . Asking: ends with ? . Surprise: often starts with ఆహా! / అబ్బ! and ends with ! . Order: tells someone to do something.",
+      "examples": [
+        {
+          "text": "ఆకాశం నీలంగా ఉంది.",
+          "say": "Aakaasham neelangaa undi.",
+          "en": "The sky is blue."
+        },
+        {
+          "text": "తలుపు మూయి.",
+          "say": "Talupu mooyi.",
+          "en": "Close the door."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Ravi went to school.",
+          "te": "రవి బడికి వెళ్ళాడు.",
+          "teSay": "Ravi badiki vellaadu."
+        },
+        {
+          "en": "The sky is blue.",
+          "te": "ఆకాశం నీలంగా ఉంది.",
+          "teSay": "Aakaasham neelangaa undi."
+        },
+        {
+          "en": "What is your name?",
+          "te": "నీ పేరు ఏమిటి?",
+          "teSay": "Nee pēru ēmiti?"
+        },
+        {
+          "en": "Where are you going?",
+          "te": "నువ్వు ఎక్కడికి వెళ్తున్నావు?",
+          "teSay": "Nuvvu ekkadiki veltunnaavu?"
+        },
+        {
+          "en": "Wow! What a beautiful flower!",
+          "te": "ఆహా! ఎంత అందమైన పువ్వు!",
+          "teSay": "Aahaa! enta andamaina puvvu!"
+        },
+        {
+          "en": "Oh! What a tall hill!",
+          "te": "అబ్బ! ఎంత ఎత్తైన కొండ!",
+          "teSay": "Abba! enta ettaina konda!"
+        },
+        {
+          "en": "Close the door.",
+          "te": "తలుపు మూయి.",
+          "teSay": "Talupu mooyi."
+        },
+        {
+          "en": "Sit quietly.",
+          "te": "నిశ్శబ్దంగా కూర్చో.",
+          "teSay": "Nishshabdangaa koorchō."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Which kind?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "s",
+          "label": "సామాన్య వాక్యం (telling)",
+          "emoji": "💬"
+        },
+        {
+          "id": "q",
+          "label": "ప్రశ్నార్థక వాక్యం (asking)",
+          "emoji": "❓"
+        },
+        {
+          "id": "e",
+          "label": "ఆశ్చర్యార్థక వాక్యం (surprise)",
+          "emoji": "😮"
+        },
+        {
+          "id": "c",
+          "label": "ఆజ్ఞార్థక వాక్యం (order)",
+          "emoji": "👉"
+        }
+      ],
+      "items": [
+        {
+          "label": "రవి బడికి వెళ్ళాడు.",
+          "group": "s"
+        },
+        {
+          "label": "ఆకాశం నీలంగా ఉంది.",
+          "group": "s"
+        },
+        {
+          "label": "నీ పేరు ఏమిటి?",
+          "group": "q"
+        },
+        {
+          "label": "నువ్వు ఎక్కడికి వెళ్తున్నావు?",
+          "group": "q"
+        },
+        {
+          "label": "ఆహా! ఎంత అందమైన పువ్వు!",
+          "group": "e"
+        },
+        {
+          "label": "అబ్బ! ఎంత ఎత్తైన కొండ!",
+          "group": "e"
+        },
+        {
+          "label": "తలుపు మూయి.",
+          "group": "c"
+        },
+        {
+          "label": "నిశ్శబ్దంగా కూర్చో.",
+          "group": "c"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Ravi went to school. = ___",
+          "options": [
+            "ఆహా! ఎంత అందమైన పువ్వు!",
+            "నీ పేరు ఏమిటి?",
+            "రవి బడికి వెళ్ళాడు."
+          ],
+          "answer": "రవి బడికి వెళ్ళాడు."
+        },
+        {
+          "text": "The sky is blue. = ___",
+          "options": [
+            "అబ్బ! ఎంత ఎత్తైన కొండ!",
+            "ఆకాశం నీలంగా ఉంది.",
+            "నిశ్శబ్దంగా కూర్చో."
+          ],
+          "answer": "ఆకాశం నీలంగా ఉంది."
+        },
+        {
+          "text": "What is your name? = ___",
+          "options": [
+            "నీ పేరు ఏమిటి?",
+            "నువ్వు ఎక్కడికి వెళ్తున్నావు?",
+            "రవి బడికి వెళ్ళాడు."
+          ],
+          "answer": "నీ పేరు ఏమిటి?"
+        },
+        {
+          "text": "Where are you going? = ___",
+          "options": [
+            "తలుపు మూయి.",
+            "ఆహా! ఎంత అందమైన పువ్వు!",
+            "నువ్వు ఎక్కడికి వెళ్తున్నావు?"
+          ],
+          "answer": "నువ్వు ఎక్కడికి వెళ్తున్నావు?"
+        },
+        {
+          "text": "Wow! What a beautiful flower! = ___",
+          "options": [
+            "నిశ్శబ్దంగా కూర్చో.",
+            "ఆహా! ఎంత అందమైన పువ్వు!",
+            "ఆకాశం నీలంగా ఉంది."
+          ],
+          "answer": "ఆహా! ఎంత అందమైన పువ్వు!"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "రవి బడికి వెళ్ళాడు.",
+          "en": "Ravi went to school."
+        },
+        {
+          "text": "ఆకాశం నీలంగా ఉంది.",
+          "en": "The sky is blue."
+        },
+        {
+          "text": "నీ పేరు ఏమిటి?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "నువ్వు ఎక్కడికి వెళ్తున్నావు?",
+          "en": "Where are you going?"
+        },
+        {
+          "text": "ఆహా! ఎంత అందమైన పువ్వు!",
+          "en": "Wow! What a beautiful flower!"
+        },
+        {
+          "text": "అబ్బ! ఎంత ఎత్తైన కొండ!",
+          "en": "Oh! What a tall hill!"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one sentence of each kind about your school."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which sentence means \"Ravi went to school.\"?",
+        "options": [
+          {
+            "label": "ఆహా! ఎంత అందమైన పువ్వు!"
+          },
+          {
+            "label": "నీ పేరు ఏమిటి?"
+          },
+          {
+            "label": "రవి బడికి వెళ్ళాడు."
+          }
+        ],
+        "answer": "రవి బడికి వెళ్ళాడు.",
+        "hintLadder": [
+          "Think of: Ravi went to school..",
+          "It begins with ర.",
+          "Say it: Ravi badiki vellaadu.."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which sentence means \"The sky is blue.\"?",
+        "options": [
+          {
+            "label": "అబ్బ! ఎంత ఎత్తైన కొండ!"
+          },
+          {
+            "label": "ఆకాశం నీలంగా ఉంది."
+          },
+          {
+            "label": "నిశ్శబ్దంగా కూర్చో."
+          }
+        ],
+        "answer": "ఆకాశం నీలంగా ఉంది.",
+        "hintLadder": [
+          "Think of: The sky is blue..",
+          "It begins with ఆ.",
+          "Say it: Aakaasham neelangaa undi.."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which sentence means \"What is your name?\"?",
+        "options": [
+          {
+            "label": "నీ పేరు ఏమిటి?"
+          },
+          {
+            "label": "నువ్వు ఎక్కడికి వెళ్తున్నావు?"
+          },
+          {
+            "label": "రవి బడికి వెళ్ళాడు."
+          }
+        ],
+        "answer": "నీ పేరు ఏమిటి?",
+        "hintLadder": [
+          "Think of: What is your name?.",
+          "It begins with న.",
+          "Say it: Nee pēru ēmiti?."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నువ్వు ఎక్కడికి వెళ్తున్నావు? (Nuvvu ekkadiki veltunnaavu?) mean?",
+        "options": [
+          {
+            "label": "Close the door."
+          },
+          {
+            "label": "Wow! What a beautiful flower!"
+          },
+          {
+            "label": "Where are you going?"
+          }
+        ],
+        "answer": "Where are you going?",
+        "hintLadder": [
+          "Say it aloud: Nuvvu ekkadiki veltunnaavu?.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ఆహా! ఎంత అందమైన పువ్వు! (Aahaa! enta andamaina puvvu!) mean?",
+        "options": [
+          {
+            "label": "Sit quietly."
+          },
+          {
+            "label": "Wow! What a beautiful flower!"
+          },
+          {
+            "label": "The sky is blue."
+          }
+        ],
+        "answer": "Wow! What a beautiful flower!",
+        "hintLadder": [
+          "Say it aloud: Aahaa! enta andamaina puvvu!.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does అబ్బ! ఎంత ఎత్తైన కొండ! (Abba! enta ettaina konda!) mean?",
+        "options": [
+          {
+            "label": "Oh! What a tall hill!"
+          },
+          {
+            "label": "Wow! What a beautiful flower!"
+          },
+          {
+            "label": "What is your name?"
+          }
+        ],
+        "answer": "Oh! What a tall hill!",
+        "hintLadder": [
+          "Say it aloud: Abba! enta ettaina konda!.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is రవి బడికి వెళ్ళాడు. (Ravi went to school.) a telling sentence or an asking sentence or a surprise sentence or an order?",
+        "options": [
+          {
+            "label": "ప్రశ్నార్థక వాక్యం (asking)"
+          },
+          {
+            "label": "ఆజ్ఞార్థక వాక్యం (order)"
+          },
+          {
+            "label": "సామాన్య వాక్యం (telling)"
+          }
+        ],
+        "answer": "సామాన్య వాక్యం (telling)",
+        "hintLadder": [
+          "It just tells something.",
+          "రవి బడికి వెళ్ళాడు. means \"Ravi went to school.\".",
+          "It is a telling sentence."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which sentence means \"Oh! What a tall hill!\"?",
+        "options": [
+          {
+            "label": "ఆకాశం నీలంగా ఉంది."
+          },
+          {
+            "label": "అబ్బ! ఎంత ఎత్తైన కొండ!"
+          },
+          {
+            "label": "నువ్వు ఎక్కడికి వెళ్తున్నావు?"
+          }
+        ],
+        "answer": "అబ్బ! ఎంత ఎత్తైన కొండ!",
+        "hintLadder": [
+          "Think of: Oh! What a tall hill!.",
+          "It begins with అ.",
+          "Say it: Abba! enta ettaina konda!."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is ఆకాశం నీలంగా ఉంది. (The sky is blue.) a telling sentence or an asking sentence or a surprise sentence or an order?",
+        "options": [
+          {
+            "label": "సామాన్య వాక్యం (telling)"
+          },
+          {
+            "label": "ప్రశ్నార్థక వాక్యం (asking)"
+          },
+          {
+            "label": "ఆజ్ఞార్థక వాక్యం (order)"
+          }
+        ],
+        "answer": "సామాన్య వాక్యం (telling)",
+        "hintLadder": [
+          "It just tells something.",
+          "ఆకాశం నీలంగా ఉంది. means \"The sky is blue.\".",
+          "It is a telling sentence."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is నువ్వు ఎక్కడికి వెళ్తున్నావు? (Where are you going?) a telling sentence or an asking sentence or a surprise sentence or an order?",
+        "options": [
+          {
+            "label": "సామాన్య వాక్యం (telling)"
+          },
+          {
+            "label": "ఆజ్ఞార్థక వాక్యం (order)"
+          },
+          {
+            "label": "ప్రశ్నార్థక వాక్యం (asking)"
+          }
+        ],
+        "answer": "ప్రశ్నార్థక వాక్యం (asking)",
+        "hintLadder": [
+          "It asks and ends with ?",
+          "నువ్వు ఎక్కడికి వెళ్తున్నావు? means \"Where are you going?\".",
+          "It is an asking sentence."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which sentence means \"Close the door.\"?",
+        "options": [
+          {
+            "label": "నువ్వు ఎక్కడికి వెళ్తున్నావు?"
+          },
+          {
+            "label": "తలుపు మూయి."
+          },
+          {
+            "label": "అబ్బ! ఎంత ఎత్తైన కొండ!"
+          }
+        ],
+        "answer": "తలుపు మూయి.",
+        "hintLadder": [
+          "Think of: Close the door..",
+          "It begins with త.",
+          "Say it: Talupu mooyi.."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does తలుపు మూయి. (Talupu mooyi.) mean?",
+        "options": [
+          {
+            "label": "Close the door."
+          },
+          {
+            "label": "The sky is blue."
+          },
+          {
+            "label": "Sit quietly."
+          }
+        ],
+        "answer": "Close the door.",
+        "hintLadder": [
+          "Say it aloud: Talupu mooyi..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is ఆహా! ఎంత అందమైన పువ్వు! (Wow! What a beautiful flower!) a telling sentence or an asking sentence or a surprise sentence or an order?",
+        "options": [
+          {
+            "label": "సామాన్య వాక్యం (telling)"
+          },
+          {
+            "label": "ఆజ్ఞార్థక వాక్యం (order)"
+          },
+          {
+            "label": "ఆశ్చర్యార్థక వాక్యం (surprise)"
+          }
+        ],
+        "answer": "ఆశ్చర్యార్థక వాక్యం (surprise)",
+        "hintLadder": [
+          "It shows surprise and ends with !",
+          "ఆహా! ఎంత అందమైన పువ్వు! means \"Wow! What a beautiful flower!\".",
+          "It is a surprise sentence."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sentence means \"Sit quietly.\"?",
+        "options": [
+          {
+            "label": "అబ్బ! ఎంత ఎత్తైన కొండ!"
+          },
+          {
+            "label": "నిశ్శబ్దంగా కూర్చో."
+          },
+          {
+            "label": "రవి బడికి వెళ్ళాడు."
+          }
+        ],
+        "answer": "నిశ్శబ్దంగా కూర్చో.",
+        "hintLadder": [
+          "Think of: Sit quietly..",
+          "It begins with న.",
+          "Say it: Nishshabdangaa koorchō.."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say one sentence of each kind to someone and let them guess the kind.",
+  "revisionCard": {
+    "summary": "సామాన్య (.), ప్రశ్నార్థక (?), ఆశ్చర్యార్థక (!), ఆజ్ఞార్థక (an order).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Telugu · Grammar: kinds of sentences",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 450
+}

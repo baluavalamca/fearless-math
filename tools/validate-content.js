@@ -421,7 +421,18 @@ function validateConcept(file) {
   return c;
 }
 
+/** Check one subject-flow lesson in memory (used by the app for AI-made chapter lessons). */
+function checkFlow(c) {
+  errors.length = 0; warnings.length = 0; current = (c && c.id) || "lesson";
+  try { validateFlowConcept(c); } catch (e) { err("could not check: " + e.message); }
+  const out = { errors: errors.map((x) => x.replace(/^\[[^\]]*\] ERROR: /, "")), warnings: warnings.slice() };
+  errors.length = 0; warnings.length = 0;
+  return out;
+}
+module.exports = { checkFlow };
+
 // ---- main ----
+if (require.main === module) {
 const dirs = process.argv.slice(2);
 if (!dirs.length) { console.error("Usage: node validate-content.js <conceptsDir> [<conceptsDir> ...]"); process.exit(2); }
 
@@ -462,4 +473,5 @@ if (errors.length) {
 } else {
   console.log(`RESULT: PASS (${warnings.length} warning(s))`);
   process.exit(0);
+}
 }

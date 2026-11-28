@@ -1,0 +1,615 @@
+{
+  "id": "hin-03-ek-shabd",
+  "subject": "hindi",
+  "name": "अनेक शब्दों के लिए एक शब्द · One Word for Many",
+  "grade": 3,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "One word can say what a whole phrase says: जो खेती करे = किसान (farmer).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "जो खेती करे · किसान",
+          "lang": "hi",
+          "say": "Jo khetee kare · Kisaan",
+          "en": "one who farms · farmer",
+          "emoji": "🧑‍🌾"
+        },
+        {
+          "text": "जो पढ़ाए · अध्यापक",
+          "lang": "hi",
+          "say": "Jo parhaae · Adhyaapak",
+          "en": "one who teaches · teacher",
+          "emoji": "🧑‍🏫"
+        },
+        {
+          "text": "जो विद्या पढ़े · विद्यार्थी",
+          "lang": "hi",
+          "say": "Jo vidyaa parhe · Vidyaarthee",
+          "en": "one who studies · student",
+          "emoji": "🎒"
+        },
+        {
+          "text": "जिसका कोई न हो · अनाथ",
+          "lang": "hi",
+          "say": "Jiskaa koee na ho · Anaath",
+          "en": "one who has no one · orphan"
+        },
+        {
+          "text": "जो कभी न मरे · अमर",
+          "lang": "hi",
+          "say": "Jo kabhee na mare · Amar",
+          "en": "one who never dies · immortal"
+        },
+        {
+          "text": "जो सच बोले · सत्यवादी",
+          "lang": "hi",
+          "say": "Jo sach bole · Satyavaadee",
+          "en": "one who speaks the truth · truthful"
+        },
+        {
+          "text": "जो दिखाई न दे · अदृश्य",
+          "lang": "hi",
+          "say": "Jo dikhaaee na de · Adrishy",
+          "en": "that cannot be seen · invisible"
+        },
+        {
+          "text": "सप्ताह में एक बार होने वाला · साप्ताहिक",
+          "lang": "hi",
+          "say": "Saptaah men ek baar hone vaalaa · Saaptaahik",
+          "en": "happening once a week · weekly",
+          "emoji": "📅"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it short",
+      "lang": "hi",
+      "rule": "Learning these words makes your writing short and clear.",
+      "examples": [
+        {
+          "text": "जो खेती करे = किसान",
+          "say": "Jo khetee kare = kisaan",
+          "en": "one who farms = farmer"
+        },
+        {
+          "text": "जो कभी न मरे = अमर",
+          "say": "Jo kabhee na mare = amar",
+          "en": "one who never dies = immortal"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🧑‍🌾",
+          "en": "one who farms",
+          "hi": "जो खेती करे",
+          "hiSay": "Jo khetee kare"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "en": "one who teaches",
+          "hi": "जो पढ़ाए",
+          "hiSay": "Jo parhaae"
+        },
+        {
+          "emoji": "🎒",
+          "en": "one who studies",
+          "hi": "जो विद्या पढ़े",
+          "hiSay": "Jo vidyaa parhe"
+        },
+        {
+          "en": "one who has no one",
+          "hi": "जिसका कोई न हो",
+          "hiSay": "Jiskaa koee na ho"
+        },
+        {
+          "en": "one who never dies",
+          "hi": "जो कभी न मरे",
+          "hiSay": "Jo kabhee na mare"
+        },
+        {
+          "en": "one who speaks the truth",
+          "hi": "जो सच बोले",
+          "hiSay": "Jo sach bole"
+        },
+        {
+          "en": "that cannot be seen",
+          "hi": "जो दिखाई न दे",
+          "hiSay": "Jo dikhaaee na de"
+        },
+        {
+          "emoji": "📅",
+          "en": "happening once a week",
+          "hi": "सप्ताह में एक बार होने वाला",
+          "hiSay": "Saptaah men ek baar hone vaalaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Phrase and word",
+      "prompt": "Tap a phrase, then the one word for it.",
+      "pairs": [
+        {
+          "emoji": "🧑‍🌾",
+          "left": "जो खेती करे",
+          "right": "किसान"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "left": "जो पढ़ाए",
+          "right": "अध्यापक"
+        },
+        {
+          "emoji": "🎒",
+          "left": "जो विद्या पढ़े",
+          "right": "विद्यार्थी"
+        },
+        {
+          "left": "जिसका कोई न हो",
+          "right": "अनाथ"
+        },
+        {
+          "left": "जो कभी न मरे",
+          "right": "अमर"
+        },
+        {
+          "left": "जो सच बोले",
+          "right": "सत्यवादी"
+        },
+        {
+          "left": "जो दिखाई न दे",
+          "right": "अदृश्य"
+        },
+        {
+          "emoji": "📅",
+          "left": "सप्ताह में एक बार होने वाला",
+          "right": "साप्ताहिक"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the one word.",
+      "items": [
+        {
+          "text": "जो खेती करे (one who farms) → ___",
+          "options": [
+            "अमर",
+            "विद्यार्थी",
+            "किसान"
+          ],
+          "answer": "किसान"
+        },
+        {
+          "text": "जो पढ़ाए (one who teaches) → ___",
+          "options": [
+            "सत्यवादी",
+            "अध्यापक",
+            "साप्ताहिक"
+          ],
+          "answer": "अध्यापक"
+        },
+        {
+          "text": "जो विद्या पढ़े (one who studies) → ___",
+          "options": [
+            "विद्यार्थी",
+            "अनाथ",
+            "किसान"
+          ],
+          "answer": "विद्यार्थी"
+        },
+        {
+          "text": "जिसका कोई न हो (one who has no one) → ___",
+          "options": [
+            "अदृश्य",
+            "अमर",
+            "अनाथ"
+          ],
+          "answer": "अनाथ"
+        },
+        {
+          "text": "जो कभी न मरे (one who never dies) → ___",
+          "options": [
+            "साप्ताहिक",
+            "अमर",
+            "अध्यापक"
+          ],
+          "answer": "अमर"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "जो खेती करे",
+          "en": "one who farms"
+        },
+        {
+          "text": "जो पढ़ाए",
+          "en": "one who teaches"
+        },
+        {
+          "text": "जो विद्या पढ़े",
+          "en": "one who studies"
+        },
+        {
+          "text": "जिसका कोई न हो",
+          "en": "one who has no one"
+        },
+        {
+          "text": "जो कभी न मरे",
+          "en": "one who never dies"
+        },
+        {
+          "text": "जो सच बोले",
+          "en": "one who speaks the truth"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four phrases and their one-word answers."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🧑‍🌾 Which phrase means \"one who farms\"?",
+        "options": [
+          {
+            "label": "जो कभी न मरे"
+          },
+          {
+            "label": "जो विद्या पढ़े"
+          },
+          {
+            "label": "जो खेती करे"
+          }
+        ],
+        "answer": "जो खेती करे",
+        "hintLadder": [
+          "Think of: one who farms.",
+          "It begins with ज.",
+          "Say it: Jo khetee kare."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🧑‍🏫 Which phrase means \"one who teaches\"?",
+        "options": [
+          {
+            "label": "जो सच बोले"
+          },
+          {
+            "label": "जो पढ़ाए"
+          },
+          {
+            "label": "सप्ताह में एक बार होने वाला"
+          }
+        ],
+        "answer": "जो पढ़ाए",
+        "hintLadder": [
+          "Think of: one who teaches.",
+          "It begins with ज.",
+          "Say it: Jo parhaae."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🎒 Which phrase means \"one who studies\"?",
+        "options": [
+          {
+            "label": "जो विद्या पढ़े"
+          },
+          {
+            "label": "जिसका कोई न हो"
+          },
+          {
+            "label": "जो खेती करे"
+          }
+        ],
+        "answer": "जो विद्या पढ़े",
+        "hintLadder": [
+          "Think of: one who studies.",
+          "It begins with ज.",
+          "Say it: Jo vidyaa parhe."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does जिसका कोई न हो (Jiskaa koee na ho) mean?",
+        "options": [
+          {
+            "label": "that cannot be seen"
+          },
+          {
+            "label": "one who never dies"
+          },
+          {
+            "label": "one who has no one"
+          }
+        ],
+        "answer": "one who has no one",
+        "hintLadder": [
+          "Say it aloud: Jiskaa koee na ho.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does जो कभी न मरे (Jo kabhee na mare) mean?",
+        "options": [
+          {
+            "label": "happening once a week"
+          },
+          {
+            "label": "one who never dies"
+          },
+          {
+            "label": "one who teaches"
+          }
+        ],
+        "answer": "one who never dies",
+        "hintLadder": [
+          "Say it aloud: Jo kabhee na mare.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does जो सच बोले (Jo sach bole) mean?",
+        "options": [
+          {
+            "label": "one who speaks the truth"
+          },
+          {
+            "label": "one who never dies"
+          },
+          {
+            "label": "one who studies"
+          }
+        ],
+        "answer": "one who speaks the truth",
+        "hintLadder": [
+          "Say it aloud: Jo sach bole.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which one word means जो खेती करे (Jo khetee kare)?",
+        "options": [
+          {
+            "label": "अध्यापक"
+          },
+          {
+            "label": "अदृश्य"
+          },
+          {
+            "label": "किसान"
+          }
+        ],
+        "answer": "किसान",
+        "hintLadder": [
+          "जो खेती करे means \"one who farms\".",
+          "Think: \"farmer\".",
+          "Say it: Kisaan."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which phrase means \"one who speaks the truth\"?",
+        "options": [
+          {
+            "label": "जो पढ़ाए"
+          },
+          {
+            "label": "जो सच बोले"
+          },
+          {
+            "label": "जिसका कोई न हो"
+          }
+        ],
+        "answer": "जो सच बोले",
+        "hintLadder": [
+          "Think of: one who speaks the truth.",
+          "It begins with ज.",
+          "Say it: Jo sach bole."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which one word means जो पढ़ाए (Jo parhaae)?",
+        "options": [
+          {
+            "label": "अध्यापक"
+          },
+          {
+            "label": "साप्ताहिक"
+          },
+          {
+            "label": "सत्यवादी"
+          }
+        ],
+        "answer": "अध्यापक",
+        "hintLadder": [
+          "जो पढ़ाए means \"one who teaches\".",
+          "Think: \"teacher\".",
+          "Say it: Adhyaapak."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which one word means जिसका कोई न हो (Jiskaa koee na ho)?",
+        "options": [
+          {
+            "label": "विद्यार्थी"
+          },
+          {
+            "label": "किसान"
+          },
+          {
+            "label": "अनाथ"
+          }
+        ],
+        "answer": "अनाथ",
+        "hintLadder": [
+          "जिसका कोई न हो means \"one who has no one\".",
+          "Think: \"orphan\".",
+          "Say it: Anaath."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which phrase means \"that cannot be seen\"?",
+        "options": [
+          {
+            "label": "जिसका कोई न हो"
+          },
+          {
+            "label": "जो दिखाई न दे"
+          },
+          {
+            "label": "जो सच बोले"
+          }
+        ],
+        "answer": "जो दिखाई न दे",
+        "hintLadder": [
+          "Think of: that cannot be seen.",
+          "It begins with ज.",
+          "Say it: Jo dikhaaee na de."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does जो दिखाई न दे (Jo dikhaaee na de) mean?",
+        "options": [
+          {
+            "label": "that cannot be seen"
+          },
+          {
+            "label": "one who teaches"
+          },
+          {
+            "label": "happening once a week"
+          }
+        ],
+        "answer": "that cannot be seen",
+        "hintLadder": [
+          "Say it aloud: Jo dikhaaee na de.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which one word means जो कभी न मरे (Jo kabhee na mare)?",
+        "options": [
+          {
+            "label": "सत्यवादी"
+          },
+          {
+            "label": "विद्यार्थी"
+          },
+          {
+            "label": "अमर"
+          }
+        ],
+        "answer": "अमर",
+        "hintLadder": [
+          "जो कभी न मरे means \"one who never dies\".",
+          "Think: \"immortal\".",
+          "Say it: Amar."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "📅 Which phrase means \"happening once a week\"?",
+        "options": [
+          {
+            "label": "जो सच बोले"
+          },
+          {
+            "label": "सप्ताह में एक बार होने वाला"
+          },
+          {
+            "label": "जो खेती करे"
+          }
+        ],
+        "answer": "सप्ताह में एक बार होने वाला",
+        "hintLadder": [
+          "Think of: happening once a week.",
+          "It begins with स.",
+          "Say it: Saptaah men ek baar hone vaalaa."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Describe a person and let someone guess the one Hindi word.",
+  "revisionCard": {
+    "summary": "किसान, अध्यापक, विद्यार्थी, अनाथ, अमर, सत्यवादी, अदृश्य, साप्ताहिक.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Hindi · शब्द: अनेक शब्दों के लिए एक शब्द",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 350
+}

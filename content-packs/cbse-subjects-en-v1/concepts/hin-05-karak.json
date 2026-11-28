@@ -1,0 +1,603 @@
+{
+  "id": "hin-05-karak",
+  "subject": "hindi",
+  "name": "कारक · Case Markers",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "कारक shows how a noun is linked to the verb, often with a small sign (विभक्ति): राम ने, राम को, राम से …",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "कर्ता · ने",
+          "lang": "hi",
+          "say": "Kartaa · Ne",
+          "en": "doer · ne"
+        },
+        {
+          "text": "कर्म · को",
+          "lang": "hi",
+          "say": "Karm · Ko",
+          "en": "object · ko"
+        },
+        {
+          "text": "करण · से (साधन)",
+          "lang": "hi",
+          "say": "Karan · Se (saadhan)",
+          "en": "instrument · se (with)"
+        },
+        {
+          "text": "संप्रदान · के लिए",
+          "lang": "hi",
+          "say": "Sampradaan · Ke lie",
+          "en": "for whom · ke liye"
+        },
+        {
+          "text": "अपादान · से (अलग होना)",
+          "lang": "hi",
+          "say": "Apaadaan · Se (alag honaa)",
+          "en": "separation · se (away from)"
+        },
+        {
+          "text": "संबंध · का, के, की",
+          "lang": "hi",
+          "say": "Sambandh · Kaa, ke, kee",
+          "en": "relation · kaa, ke, kee"
+        },
+        {
+          "text": "अधिकरण · में, पर",
+          "lang": "hi",
+          "say": "Adhikran · Men, par",
+          "en": "place · mein, par"
+        },
+        {
+          "text": "संबोधन · हे, अरे",
+          "lang": "hi",
+          "say": "Sambodhan · He, are",
+          "en": "calling · he, are"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Eight कारक",
+      "lang": "hi",
+      "rule": "कर्ता (ने), कर्म (को), करण (से: with), संप्रदान (के लिए), अपादान (से: away from), संबंध (का, के, की), अधिकरण (में, पर), संबोधन (हे, अरे).",
+      "examples": [
+        {
+          "text": "राम ने चाकू से फल काटा।",
+          "say": "Raam ne chaakoo se phal kaataa.",
+          "en": "Ram cut the fruit with a knife. (ने: कर्ता, से: करण)"
+        },
+        {
+          "text": "पेड़ से पत्ता गिरा।",
+          "say": "Per se pattaa giraa.",
+          "en": "A leaf fell from the tree. (से: अपादान)"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "doer",
+          "hi": "कर्ता",
+          "hiSay": "Kartaa"
+        },
+        {
+          "en": "object",
+          "hi": "कर्म",
+          "hiSay": "Karm"
+        },
+        {
+          "en": "instrument",
+          "hi": "करण",
+          "hiSay": "Karan"
+        },
+        {
+          "en": "for whom",
+          "hi": "संप्रदान",
+          "hiSay": "Sampradaan"
+        },
+        {
+          "en": "separation",
+          "hi": "अपादान",
+          "hiSay": "Apaadaan"
+        },
+        {
+          "en": "relation",
+          "hi": "संबंध",
+          "hiSay": "Sambandh"
+        },
+        {
+          "en": "place",
+          "hi": "अधिकरण",
+          "hiSay": "Adhikran"
+        },
+        {
+          "en": "calling",
+          "hi": "संबोधन",
+          "hiSay": "Sambodhan"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "कारक and its sign",
+      "prompt": "Tap a कारक, then its sign.",
+      "pairs": [
+        {
+          "left": "कर्ता",
+          "right": "ने"
+        },
+        {
+          "left": "कर्म",
+          "right": "को"
+        },
+        {
+          "left": "करण",
+          "right": "से (साधन)"
+        },
+        {
+          "left": "संप्रदान",
+          "right": "के लिए"
+        },
+        {
+          "left": "अपादान",
+          "right": "से (अलग होना)"
+        },
+        {
+          "left": "संबंध",
+          "right": "का, के, की"
+        },
+        {
+          "left": "अधिकरण",
+          "right": "में, पर"
+        },
+        {
+          "left": "संबोधन",
+          "right": "हे, अरे"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the sign.",
+      "items": [
+        {
+          "text": "कर्ता (doer) → ___",
+          "options": [
+            "से (अलग होना)",
+            "से (साधन)",
+            "ने"
+          ],
+          "answer": "ने"
+        },
+        {
+          "text": "कर्म (object) → ___",
+          "options": [
+            "का, के, की",
+            "को",
+            "हे, अरे"
+          ],
+          "answer": "को"
+        },
+        {
+          "text": "करण (instrument) → ___",
+          "options": [
+            "से (साधन)",
+            "के लिए",
+            "ने"
+          ],
+          "answer": "से (साधन)"
+        },
+        {
+          "text": "संप्रदान (for whom) → ___",
+          "options": [
+            "में, पर",
+            "से (अलग होना)",
+            "के लिए"
+          ],
+          "answer": "के लिए"
+        },
+        {
+          "text": "अपादान (separation) → ___",
+          "options": [
+            "हे, अरे",
+            "से (अलग होना)",
+            "को"
+          ],
+          "answer": "से (अलग होना)"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "कर्ता",
+          "en": "doer"
+        },
+        {
+          "text": "कर्म",
+          "en": "object"
+        },
+        {
+          "text": "करण",
+          "en": "instrument"
+        },
+        {
+          "text": "संप्रदान",
+          "en": "for whom"
+        },
+        {
+          "text": "अपादान",
+          "en": "separation"
+        },
+        {
+          "text": "संबंध",
+          "en": "relation"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one sentence for each of three कारक and underline the sign."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which case means \"doer\"?",
+        "options": [
+          {
+            "label": "अपादान"
+          },
+          {
+            "label": "करण"
+          },
+          {
+            "label": "कर्ता"
+          }
+        ],
+        "answer": "कर्ता",
+        "hintLadder": [
+          "Think of: doer.",
+          "It begins with क.",
+          "Say it: Kartaa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which case means \"object\"?",
+        "options": [
+          {
+            "label": "संबंध"
+          },
+          {
+            "label": "कर्म"
+          },
+          {
+            "label": "संबोधन"
+          }
+        ],
+        "answer": "कर्म",
+        "hintLadder": [
+          "Think of: object.",
+          "It begins with क.",
+          "Say it: Karm."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which case means \"instrument\"?",
+        "options": [
+          {
+            "label": "करण"
+          },
+          {
+            "label": "संप्रदान"
+          },
+          {
+            "label": "कर्ता"
+          }
+        ],
+        "answer": "करण",
+        "hintLadder": [
+          "Think of: instrument.",
+          "It begins with क.",
+          "Say it: Karan."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does संप्रदान (Sampradaan) mean?",
+        "options": [
+          {
+            "label": "place"
+          },
+          {
+            "label": "separation"
+          },
+          {
+            "label": "for whom"
+          }
+        ],
+        "answer": "for whom",
+        "hintLadder": [
+          "Say it aloud: Sampradaan.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does अपादान (Apaadaan) mean?",
+        "options": [
+          {
+            "label": "calling"
+          },
+          {
+            "label": "separation"
+          },
+          {
+            "label": "object"
+          }
+        ],
+        "answer": "separation",
+        "hintLadder": [
+          "Say it aloud: Apaadaan.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does संबंध (Sambandh) mean?",
+        "options": [
+          {
+            "label": "relation"
+          },
+          {
+            "label": "separation"
+          },
+          {
+            "label": "instrument"
+          }
+        ],
+        "answer": "relation",
+        "hintLadder": [
+          "Say it aloud: Sambandh.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the sign of कर्ता (Kartaa)?",
+        "options": [
+          {
+            "label": "को"
+          },
+          {
+            "label": "में, पर"
+          },
+          {
+            "label": "ने"
+          }
+        ],
+        "answer": "ने",
+        "hintLadder": [
+          "कर्ता means \"doer\".",
+          "Think: \"ne\".",
+          "Say it: Ne."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which case means \"relation\"?",
+        "options": [
+          {
+            "label": "कर्म"
+          },
+          {
+            "label": "संबंध"
+          },
+          {
+            "label": "संप्रदान"
+          }
+        ],
+        "answer": "संबंध",
+        "hintLadder": [
+          "Think of: relation.",
+          "It begins with स.",
+          "Say it: Sambandh."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the sign of कर्म (Karm)?",
+        "options": [
+          {
+            "label": "को"
+          },
+          {
+            "label": "हे, अरे"
+          },
+          {
+            "label": "का, के, की"
+          }
+        ],
+        "answer": "को",
+        "hintLadder": [
+          "कर्म means \"object\".",
+          "Think: \"ko\".",
+          "Say it: Ko."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the sign of संप्रदान (Sampradaan)?",
+        "options": [
+          {
+            "label": "से (साधन)"
+          },
+          {
+            "label": "ने"
+          },
+          {
+            "label": "के लिए"
+          }
+        ],
+        "answer": "के लिए",
+        "hintLadder": [
+          "संप्रदान means \"for whom\".",
+          "Think: \"ke liye\".",
+          "Say it: Ke lie."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which case means \"place\"?",
+        "options": [
+          {
+            "label": "संप्रदान"
+          },
+          {
+            "label": "अधिकरण"
+          },
+          {
+            "label": "संबंध"
+          }
+        ],
+        "answer": "अधिकरण",
+        "hintLadder": [
+          "Think of: place.",
+          "It begins with अ.",
+          "Say it: Adhikran."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does अधिकरण (Adhikran) mean?",
+        "options": [
+          {
+            "label": "place"
+          },
+          {
+            "label": "object"
+          },
+          {
+            "label": "calling"
+          }
+        ],
+        "answer": "place",
+        "hintLadder": [
+          "Say it aloud: Adhikran.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the sign of अपादान (Apaadaan)?",
+        "options": [
+          {
+            "label": "का, के, की"
+          },
+          {
+            "label": "से (साधन)"
+          },
+          {
+            "label": "से (अलग होना)"
+          }
+        ],
+        "answer": "से (अलग होना)",
+        "hintLadder": [
+          "अपादान means \"separation\".",
+          "Think: \"se (away from)\".",
+          "Say it: Se (alag honaa)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which case means \"calling\"?",
+        "options": [
+          {
+            "label": "संबंध"
+          },
+          {
+            "label": "संबोधन"
+          },
+          {
+            "label": "कर्ता"
+          }
+        ],
+        "answer": "संबोधन",
+        "hintLadder": [
+          "Think of: calling.",
+          "It begins with स.",
+          "Say it: Sambodhan."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Recite the eight कारक and their signs to someone at home.",
+  "revisionCard": {
+    "summary": "कर्ता ने, कर्म को, करण से, संप्रदान के लिए, अपादान से, संबंध का-के-की, अधिकरण में-पर, संबोधन हे-अरे.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · व्याकरण: कारक",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 490
+}

@@ -1,0 +1,575 @@
+{
+  "id": "hin-02-dda-ddha",
+  "subject": "hindi",
+  "name": "ड़ और ढ़",
+  "grade": 2,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-02-ra-forms"
+  ],
+  "whatIsIt": "ड़ and ढ़ have a dot below. The tongue flaps quickly: पेड़ (peṛ), पढ़ना (paṛhnaa). They are not the same as ड and ढ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "पेड़",
+          "lang": "hi",
+          "say": "Per",
+          "en": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "सड़क",
+          "lang": "hi",
+          "say": "Sarak",
+          "en": "road",
+          "emoji": "🛣️"
+        },
+        {
+          "text": "घोड़ा",
+          "lang": "hi",
+          "say": "Ghoraa",
+          "en": "horse",
+          "emoji": "🐎"
+        },
+        {
+          "text": "लड़का",
+          "lang": "hi",
+          "say": "Larkaa",
+          "en": "boy",
+          "emoji": "👦"
+        },
+        {
+          "text": "पढ़ाई",
+          "lang": "hi",
+          "say": "Parhaaee",
+          "en": "study",
+          "emoji": "📖"
+        },
+        {
+          "text": "बढ़ई",
+          "lang": "hi",
+          "say": "Barhaee",
+          "en": "carpenter",
+          "emoji": "🪚"
+        },
+        {
+          "text": "बूढ़ा",
+          "lang": "hi",
+          "say": "Boorhaa",
+          "en": "old man",
+          "emoji": "👴"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "With and without the dot",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "ड",
+          "ड़"
+        ],
+        [
+          "ढ",
+          "ढ़"
+        ]
+      ],
+      "note": "ड (ḍa) and ड़ (ṛa) sound different. Listen carefully."
+    },
+    {
+      "kind": "rule",
+      "title": "The dot changes the sound",
+      "lang": "hi",
+      "rule": "ड़ and ढ़ never start a Hindi word; they come in the middle or at the end: सड़क, पेड़, पढ़ाई.",
+      "examples": [
+        {
+          "text": "पेड़",
+          "say": "Per",
+          "en": "tree"
+        },
+        {
+          "text": "सड़क",
+          "say": "Sarak",
+          "en": "road"
+        },
+        {
+          "text": "पढ़ाई",
+          "say": "Parhaaee",
+          "en": "study"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "hi": "पेड़",
+          "hiSay": "Per"
+        },
+        {
+          "emoji": "🛣️",
+          "en": "road",
+          "hi": "सड़क",
+          "hiSay": "Sarak"
+        },
+        {
+          "emoji": "🐎",
+          "en": "horse",
+          "hi": "घोड़ा",
+          "hiSay": "Ghoraa"
+        },
+        {
+          "emoji": "👦",
+          "en": "boy",
+          "hi": "लड़का",
+          "hiSay": "Larkaa"
+        },
+        {
+          "emoji": "📖",
+          "en": "study",
+          "hi": "पढ़ाई",
+          "hiSay": "Parhaaee"
+        },
+        {
+          "emoji": "🪚",
+          "en": "carpenter",
+          "hi": "बढ़ई",
+          "hiSay": "Barhaee"
+        },
+        {
+          "emoji": "👴",
+          "en": "old man",
+          "hi": "बूढ़ा",
+          "hiSay": "Boorhaa"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🌳 tree = ___",
+          "options": [
+            "पढ़ाई",
+            "लड़का",
+            "पेड़"
+          ],
+          "answer": "पेड़"
+        },
+        {
+          "text": "🛣️ road = ___",
+          "options": [
+            "बूढ़ा",
+            "सड़क",
+            "पेड़"
+          ],
+          "answer": "सड़क"
+        },
+        {
+          "text": "🐎 horse = ___",
+          "options": [
+            "घोड़ा",
+            "पढ़ाई",
+            "लड़का"
+          ],
+          "answer": "घोड़ा"
+        },
+        {
+          "text": "👦 boy = ___",
+          "options": [
+            "पेड़",
+            "बूढ़ा",
+            "लड़का"
+          ],
+          "answer": "लड़का"
+        },
+        {
+          "text": "📖 study = ___",
+          "options": [
+            "घोड़ा",
+            "पढ़ाई",
+            "लड़का"
+          ],
+          "answer": "पढ़ाई"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "लड़का पेड़ के नीचे पढ़ता है।",
+          "en": "The boy studies under the tree."
+        },
+        {
+          "text": "बढ़ई ने कुर्सी बनाई।",
+          "en": "The carpenter made a chair."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write पेड़, सड़क and पढ़ाई and put the dot carefully."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🌳 Which word means \"tree\"?",
+        "options": [
+          {
+            "label": "पढ़ाई"
+          },
+          {
+            "label": "लड़का"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "पेड़",
+        "hintLadder": [
+          "Think of: tree.",
+          "It begins with प.",
+          "Say it: Per."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🛣️ Which word means \"road\"?",
+        "options": [
+          {
+            "label": "बूढ़ा"
+          },
+          {
+            "label": "सड़क"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "सड़क",
+        "hintLadder": [
+          "Think of: road.",
+          "It begins with स.",
+          "Say it: Sarak."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐎 Which word means \"horse\"?",
+        "options": [
+          {
+            "label": "घोड़ा"
+          },
+          {
+            "label": "पढ़ाई"
+          },
+          {
+            "label": "लड़का"
+          }
+        ],
+        "answer": "घोड़ा",
+        "hintLadder": [
+          "Think of: horse.",
+          "It begins with घ.",
+          "Say it: Ghoraa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does लड़का (Larkaa) mean?",
+        "options": [
+          {
+            "label": "tree"
+          },
+          {
+            "label": "old man"
+          },
+          {
+            "label": "boy"
+          }
+        ],
+        "answer": "boy",
+        "hintLadder": [
+          "Say it aloud: Larkaa.",
+          "Think of the picture 👦.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पढ़ाई (Parhaaee) mean?",
+        "options": [
+          {
+            "label": "horse"
+          },
+          {
+            "label": "study"
+          },
+          {
+            "label": "boy"
+          }
+        ],
+        "answer": "study",
+        "hintLadder": [
+          "Say it aloud: Parhaaee.",
+          "Think of the picture 📖.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does बढ़ई (Barhaee) mean?",
+        "options": [
+          {
+            "label": "carpenter"
+          },
+          {
+            "label": "tree"
+          },
+          {
+            "label": "old man"
+          }
+        ],
+        "answer": "carpenter",
+        "hintLadder": [
+          "Say it aloud: Barhaee.",
+          "Think of the picture 🪚.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🪚 Which word means \"carpenter\"?",
+        "options": [
+          {
+            "label": "लड़का"
+          },
+          {
+            "label": "घोड़ा"
+          },
+          {
+            "label": "बढ़ई"
+          }
+        ],
+        "answer": "बढ़ई",
+        "hintLadder": [
+          "Think of: carpenter.",
+          "It begins with ब.",
+          "Say it: Barhaee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "👴 Which word means \"old man\"?",
+        "options": [
+          {
+            "label": "बढ़ई"
+          },
+          {
+            "label": "बूढ़ा"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "बूढ़ा",
+        "hintLadder": [
+          "Think of: old man.",
+          "It begins with ब.",
+          "Say it: Boorhaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "👦 Which word means \"boy\"?",
+        "options": [
+          {
+            "label": "लड़का"
+          },
+          {
+            "label": "पढ़ाई"
+          },
+          {
+            "label": "घोड़ा"
+          }
+        ],
+        "answer": "लड़का",
+        "hintLadder": [
+          "Think of: boy.",
+          "It begins with ल.",
+          "Say it: Larkaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does बूढ़ा (Boorhaa) mean?",
+        "options": [
+          {
+            "label": "tree"
+          },
+          {
+            "label": "carpenter"
+          },
+          {
+            "label": "old man"
+          }
+        ],
+        "answer": "old man",
+        "hintLadder": [
+          "Say it aloud: Boorhaa.",
+          "Think of the picture 👴.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does पेड़ (Per) mean?",
+        "options": [
+          {
+            "label": "boy"
+          },
+          {
+            "label": "tree"
+          },
+          {
+            "label": "study"
+          }
+        ],
+        "answer": "tree",
+        "hintLadder": [
+          "Say it aloud: Per.",
+          "Think of the picture 🌳.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does सड़क (Sarak) mean?",
+        "options": [
+          {
+            "label": "road"
+          },
+          {
+            "label": "tree"
+          },
+          {
+            "label": "old man"
+          }
+        ],
+        "answer": "road",
+        "hintLadder": [
+          "Say it aloud: Sarak.",
+          "Think of the picture 🛣️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does घोड़ा (Ghoraa) mean?",
+        "options": [
+          {
+            "label": "study"
+          },
+          {
+            "label": "boy"
+          },
+          {
+            "label": "horse"
+          }
+        ],
+        "answer": "horse",
+        "hintLadder": [
+          "Say it aloud: Ghoraa.",
+          "Think of the picture 🐎.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "📖 Which word means \"study\"?",
+        "options": [
+          {
+            "label": "बूढ़ा"
+          },
+          {
+            "label": "पढ़ाई"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "पढ़ाई",
+        "hintLadder": [
+          "Think of: study.",
+          "It begins with प.",
+          "Say it: Parhaaee."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read पेड़ and पढ़ाई and say how ड़ sounds different from ड.",
+  "revisionCard": {
+    "summary": "ड़: पेड़, सड़क, घोड़ा, लड़का. ढ़: पढ़ाई, बढ़ई, बूढ़ा. They never start a word.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · व्यंजन: ड़, ढ़",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 230
+}

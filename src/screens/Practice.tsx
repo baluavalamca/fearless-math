@@ -26,6 +26,7 @@ export function Practice({
   onDone,
   doneLabel,
   adaptive = false,
+  onAnswer,
 }: {
   concept: Concept;
   questions: Question[];
@@ -37,6 +38,8 @@ export function Practice({
    *  per-question from the learner's recent streak (2 strong -> harder,
    *  2 weak -> easier), instead of a fixed easy->medium->challenge ramp. */
   adaptive?: boolean;
+  /** Called after each checked answer (used for XP and combos in subject lessons). */
+  onAnswer?: (correct: boolean, hintsUsed: number) => void;
 }) {
   const [idx, setIdx] = useState(0);
   const [hintsShown, setHintsShown] = useState(0);
@@ -162,6 +165,7 @@ export function Practice({
       question: q, // generated practice is judged from the inline question (still server-side)
     });
     setVerdict(v);
+    onAnswer?.(!!v.correct, hintsShown);
     setAiWhy(null);
     setCoach(null);
 

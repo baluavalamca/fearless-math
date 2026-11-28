@@ -1,0 +1,555 @@
+{
+  "id": "hin-01-first-sentences",
+  "subject": "hindi",
+  "name": "पहले वाक्य · First Sentences",
+  "grade": 1,
+  "strand": "reading",
+  "prerequisites": [],
+  "whatIsIt": "Joining words into short sentences: यह घर है (this is a house), वह पेड़ है (that is a tree).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "यह",
+          "lang": "hi",
+          "say": "Yah",
+          "en": "this"
+        },
+        {
+          "text": "वह",
+          "lang": "hi",
+          "say": "Vah",
+          "en": "that"
+        },
+        {
+          "text": "मैं",
+          "lang": "hi",
+          "say": "Main",
+          "en": "I"
+        },
+        {
+          "text": "तुम",
+          "lang": "hi",
+          "say": "Tum",
+          "en": "you"
+        },
+        {
+          "text": "स्कूल",
+          "lang": "hi",
+          "say": "Skool",
+          "en": "school",
+          "emoji": "🏫"
+        },
+        {
+          "text": "घर",
+          "lang": "hi",
+          "say": "Ghar",
+          "en": "house",
+          "emoji": "🏠"
+        },
+        {
+          "text": "पेड़",
+          "lang": "hi",
+          "say": "Per",
+          "en": "tree",
+          "emoji": "🌳"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "यह and वह",
+      "lang": "hi",
+      "rule": "यह = this (near). वह = that (far). A Hindi sentence often ends with है (is): यह घर है.",
+      "examples": [
+        {
+          "text": "यह घर है।",
+          "say": "Yah ghar hai.",
+          "en": "This is a house."
+        },
+        {
+          "text": "वह पेड़ है।",
+          "say": "Vah per hai.",
+          "en": "That is a tree."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "this",
+          "hi": "यह",
+          "hiSay": "Yah"
+        },
+        {
+          "en": "that",
+          "hi": "वह",
+          "hiSay": "Vah"
+        },
+        {
+          "en": "I",
+          "hi": "मैं",
+          "hiSay": "Main"
+        },
+        {
+          "en": "you",
+          "hi": "तुम",
+          "hiSay": "Tum"
+        },
+        {
+          "emoji": "🏫",
+          "en": "school",
+          "hi": "स्कूल",
+          "hiSay": "Skool"
+        },
+        {
+          "emoji": "🏠",
+          "en": "house",
+          "hi": "घर",
+          "hiSay": "Ghar"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "hi": "पेड़",
+          "hiSay": "Per"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "this = ___",
+          "options": [
+            "स्कूल",
+            "तुम",
+            "यह"
+          ],
+          "answer": "यह"
+        },
+        {
+          "text": "that = ___",
+          "options": [
+            "पेड़",
+            "वह",
+            "यह"
+          ],
+          "answer": "वह"
+        },
+        {
+          "text": "I = ___",
+          "options": [
+            "मैं",
+            "स्कूल",
+            "तुम"
+          ],
+          "answer": "मैं"
+        },
+        {
+          "text": "you = ___",
+          "options": [
+            "यह",
+            "पेड़",
+            "तुम"
+          ],
+          "answer": "तुम"
+        },
+        {
+          "text": "🏫 school = ___",
+          "options": [
+            "मैं",
+            "स्कूल",
+            "तुम"
+          ],
+          "answer": "स्कूल"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "यह घर है।",
+          "en": "This is a house."
+        },
+        {
+          "text": "वह पेड़ है।",
+          "en": "That is a tree."
+        },
+        {
+          "text": "माँ खाना बनाती है।",
+          "en": "Mother cooks food."
+        },
+        {
+          "text": "बंदर पेड़ पर है।",
+          "en": "The monkey is on the tree."
+        },
+        {
+          "text": "मेरा नाम रिया है।",
+          "en": "My name is Riya."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write two sentences: यह ___ है। वह ___ है। Fill them with things you see."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"this\"?",
+        "options": [
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "तुम"
+          },
+          {
+            "label": "यह"
+          }
+        ],
+        "answer": "यह",
+        "hintLadder": [
+          "Think of: this.",
+          "It begins with य.",
+          "Say it: Yah."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"that\"?",
+        "options": [
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "वह"
+          },
+          {
+            "label": "यह"
+          }
+        ],
+        "answer": "वह",
+        "hintLadder": [
+          "Think of: that.",
+          "It begins with व.",
+          "Say it: Vah."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"I\"?",
+        "options": [
+          {
+            "label": "मैं"
+          },
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "तुम"
+          }
+        ],
+        "answer": "मैं",
+        "hintLadder": [
+          "Think of: I.",
+          "It begins with म.",
+          "Say it: Main."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does तुम (Tum) mean?",
+        "options": [
+          {
+            "label": "this"
+          },
+          {
+            "label": "tree"
+          },
+          {
+            "label": "you"
+          }
+        ],
+        "answer": "you",
+        "hintLadder": [
+          "Say it aloud: Tum.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does स्कूल (Skool) mean?",
+        "options": [
+          {
+            "label": "I"
+          },
+          {
+            "label": "school"
+          },
+          {
+            "label": "you"
+          }
+        ],
+        "answer": "school",
+        "hintLadder": [
+          "Say it aloud: Skool.",
+          "Think of the picture 🏫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does घर (Ghar) mean?",
+        "options": [
+          {
+            "label": "house"
+          },
+          {
+            "label": "this"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "house",
+        "hintLadder": [
+          "Say it aloud: Ghar.",
+          "Think of the picture 🏠.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🏠 Which word means \"house\"?",
+        "options": [
+          {
+            "label": "तुम"
+          },
+          {
+            "label": "मैं"
+          },
+          {
+            "label": "घर"
+          }
+        ],
+        "answer": "घर",
+        "hintLadder": [
+          "Think of: house.",
+          "It begins with घ.",
+          "Say it: Ghar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🌳 Which word means \"tree\"?",
+        "options": [
+          {
+            "label": "घर"
+          },
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "यह"
+          }
+        ],
+        "answer": "पेड़",
+        "hintLadder": [
+          "Think of: tree.",
+          "It begins with प.",
+          "Say it: Per."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"you\"?",
+        "options": [
+          {
+            "label": "तुम"
+          },
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "मैं"
+          }
+        ],
+        "answer": "तुम",
+        "hintLadder": [
+          "Think of: you.",
+          "It begins with त.",
+          "Say it: Tum."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does पेड़ (Per) mean?",
+        "options": [
+          {
+            "label": "this"
+          },
+          {
+            "label": "house"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "tree",
+        "hintLadder": [
+          "Say it aloud: Per.",
+          "Think of the picture 🌳.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does यह (Yah) mean?",
+        "options": [
+          {
+            "label": "you"
+          },
+          {
+            "label": "this"
+          },
+          {
+            "label": "school"
+          }
+        ],
+        "answer": "this",
+        "hintLadder": [
+          "Say it aloud: Yah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does वह (Vah) mean?",
+        "options": [
+          {
+            "label": "that"
+          },
+          {
+            "label": "this"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "that",
+        "hintLadder": [
+          "Say it aloud: Vah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does मैं (Main) mean?",
+        "options": [
+          {
+            "label": "school"
+          },
+          {
+            "label": "you"
+          },
+          {
+            "label": "I"
+          }
+        ],
+        "answer": "I",
+        "hintLadder": [
+          "Say it aloud: Main.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🏫 Which word means \"school\"?",
+        "options": [
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "यह"
+          }
+        ],
+        "answer": "स्कूल",
+        "hintLadder": [
+          "Think of: school.",
+          "It begins with स.",
+          "Say it: Skool."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Point to two things and make sentences with यह and वह in Hindi.",
+  "revisionCard": {
+    "summary": "यह = this, वह = that, मैं = I, तुम = you. यह घर है। वह पेड़ है।",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · Reading: first sentences",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 190
+}

@@ -1,0 +1,609 @@
+{
+  "id": "hin-05-pratyay",
+  "subject": "hindi",
+  "name": "प्रत्यय · Suffixes",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A प्रत्यय joins the END of a word and makes a new word: मीठा + आस = मिठास (sweetness), बच्चा + पन = बचपन (childhood).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "मिठास · आस",
+          "lang": "hi",
+          "say": "Mithaas · Aas",
+          "en": "sweetness · -aas"
+        },
+        {
+          "text": "लिखावट · आवट",
+          "lang": "hi",
+          "say": "Likhaavat · Aavat",
+          "en": "handwriting · -aavat"
+        },
+        {
+          "text": "दूधवाला · वाला",
+          "lang": "hi",
+          "say": "Doodhvaalaa · Vaalaa",
+          "en": "milkman · -vaalaa",
+          "emoji": "🥛"
+        },
+        {
+          "text": "सुंदरता · ता",
+          "lang": "hi",
+          "say": "Sundartaa · Taa",
+          "en": "beauty · -taa"
+        },
+        {
+          "text": "बचपन · पन",
+          "lang": "hi",
+          "say": "Bachpan · Pan",
+          "en": "childhood · -pan"
+        },
+        {
+          "text": "धार्मिक · इक",
+          "lang": "hi",
+          "say": "Dhaarmik · Ik",
+          "en": "religious · -ik"
+        },
+        {
+          "text": "पढ़ाई · आई",
+          "lang": "hi",
+          "say": "Parhaaee · Aaee",
+          "en": "studies · -aaee",
+          "emoji": "📖"
+        },
+        {
+          "text": "लड़ाकू · आकू",
+          "lang": "hi",
+          "say": "Laraakoo · Aakoo",
+          "en": "fighter · -aakoo"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "At the end",
+      "lang": "hi",
+      "rule": "Common प्रत्यय: -आस, -आवट, -वाला, -ता, -पन, -इक, -आई, -आकू. The first word sometimes changes a little: मीठा → मिठ + आस.",
+      "examples": [
+        {
+          "text": "लिख + आवट = लिखावट",
+          "say": "Likh + aavat = likhaavat",
+          "en": "handwriting"
+        },
+        {
+          "text": "धर्म + इक = धार्मिक",
+          "say": "Dharm + ik = dhaarmik",
+          "en": "religious"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "sweetness",
+          "hi": "मिठास",
+          "hiSay": "Mithaas"
+        },
+        {
+          "en": "handwriting",
+          "hi": "लिखावट",
+          "hiSay": "Likhaavat"
+        },
+        {
+          "emoji": "🥛",
+          "en": "milkman",
+          "hi": "दूधवाला",
+          "hiSay": "Doodhvaalaa"
+        },
+        {
+          "en": "beauty",
+          "hi": "सुंदरता",
+          "hiSay": "Sundartaa"
+        },
+        {
+          "en": "childhood",
+          "hi": "बचपन",
+          "hiSay": "Bachpan"
+        },
+        {
+          "en": "religious",
+          "hi": "धार्मिक",
+          "hiSay": "Dhaarmik"
+        },
+        {
+          "emoji": "📖",
+          "en": "studies",
+          "hi": "पढ़ाई",
+          "hiSay": "Parhaaee"
+        },
+        {
+          "en": "fighter",
+          "hi": "लड़ाकू",
+          "hiSay": "Laraakoo"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Word and its suffix",
+      "prompt": "Tap a word, then its प्रत्यय.",
+      "pairs": [
+        {
+          "left": "मिठास",
+          "right": "आस"
+        },
+        {
+          "left": "लिखावट",
+          "right": "आवट"
+        },
+        {
+          "emoji": "🥛",
+          "left": "दूधवाला",
+          "right": "वाला"
+        },
+        {
+          "left": "सुंदरता",
+          "right": "ता"
+        },
+        {
+          "left": "बचपन",
+          "right": "पन"
+        },
+        {
+          "left": "धार्मिक",
+          "right": "इक"
+        },
+        {
+          "emoji": "📖",
+          "left": "पढ़ाई",
+          "right": "आई"
+        },
+        {
+          "left": "लड़ाकू",
+          "right": "आकू"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the प्रत्यय.",
+      "items": [
+        {
+          "text": "मिठास (sweetness) → ___",
+          "options": [
+            "पन",
+            "वाला",
+            "आस"
+          ],
+          "answer": "आस"
+        },
+        {
+          "text": "लिखावट (handwriting) → ___",
+          "options": [
+            "इक",
+            "आवट",
+            "आकू"
+          ],
+          "answer": "आवट"
+        },
+        {
+          "text": "दूधवाला (milkman) → ___",
+          "options": [
+            "वाला",
+            "ता",
+            "आस"
+          ],
+          "answer": "वाला"
+        },
+        {
+          "text": "सुंदरता (beauty) → ___",
+          "options": [
+            "आई",
+            "पन",
+            "ता"
+          ],
+          "answer": "ता"
+        },
+        {
+          "text": "बचपन (childhood) → ___",
+          "options": [
+            "आकू",
+            "पन",
+            "आवट"
+          ],
+          "answer": "पन"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "मिठास",
+          "en": "sweetness"
+        },
+        {
+          "text": "लिखावट",
+          "en": "handwriting"
+        },
+        {
+          "text": "दूधवाला",
+          "en": "milkman"
+        },
+        {
+          "text": "सुंदरता",
+          "en": "beauty"
+        },
+        {
+          "text": "बचपन",
+          "en": "childhood"
+        },
+        {
+          "text": "धार्मिक",
+          "en": "religious"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Make new words with -पन, -ता and -वाला."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"sweetness\"?",
+        "options": [
+          {
+            "label": "बचपन"
+          },
+          {
+            "label": "दूधवाला"
+          },
+          {
+            "label": "मिठास"
+          }
+        ],
+        "answer": "मिठास",
+        "hintLadder": [
+          "Think of: sweetness.",
+          "It begins with म.",
+          "Say it: Mithaas."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"handwriting\"?",
+        "options": [
+          {
+            "label": "धार्मिक"
+          },
+          {
+            "label": "लिखावट"
+          },
+          {
+            "label": "लड़ाकू"
+          }
+        ],
+        "answer": "लिखावट",
+        "hintLadder": [
+          "Think of: handwriting.",
+          "It begins with ल.",
+          "Say it: Likhaavat."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🥛 Which word means \"milkman\"?",
+        "options": [
+          {
+            "label": "दूधवाला"
+          },
+          {
+            "label": "सुंदरता"
+          },
+          {
+            "label": "मिठास"
+          }
+        ],
+        "answer": "दूधवाला",
+        "hintLadder": [
+          "Think of: milkman.",
+          "It begins with द.",
+          "Say it: Doodhvaalaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does सुंदरता (Sundartaa) mean?",
+        "options": [
+          {
+            "label": "studies"
+          },
+          {
+            "label": "childhood"
+          },
+          {
+            "label": "beauty"
+          }
+        ],
+        "answer": "beauty",
+        "hintLadder": [
+          "Say it aloud: Sundartaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बचपन (Bachpan) mean?",
+        "options": [
+          {
+            "label": "fighter"
+          },
+          {
+            "label": "childhood"
+          },
+          {
+            "label": "handwriting"
+          }
+        ],
+        "answer": "childhood",
+        "hintLadder": [
+          "Say it aloud: Bachpan.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does धार्मिक (Dhaarmik) mean?",
+        "options": [
+          {
+            "label": "religious"
+          },
+          {
+            "label": "childhood"
+          },
+          {
+            "label": "milkman"
+          }
+        ],
+        "answer": "religious",
+        "hintLadder": [
+          "Say it aloud: Dhaarmik.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which प्रत्यय is in मिठास (Mithaas)?",
+        "options": [
+          {
+            "label": "आवट"
+          },
+          {
+            "label": "आई"
+          },
+          {
+            "label": "आस"
+          }
+        ],
+        "answer": "आस",
+        "hintLadder": [
+          "मिठास means \"sweetness\".",
+          "Think: \"-aas\".",
+          "Say it: Aas."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"religious\"?",
+        "options": [
+          {
+            "label": "लिखावट"
+          },
+          {
+            "label": "धार्मिक"
+          },
+          {
+            "label": "सुंदरता"
+          }
+        ],
+        "answer": "धार्मिक",
+        "hintLadder": [
+          "Think of: religious.",
+          "It begins with ध.",
+          "Say it: Dhaarmik."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which प्रत्यय is in लिखावट (Likhaavat)?",
+        "options": [
+          {
+            "label": "आवट"
+          },
+          {
+            "label": "आकू"
+          },
+          {
+            "label": "इक"
+          }
+        ],
+        "answer": "आवट",
+        "hintLadder": [
+          "लिखावट means \"handwriting\".",
+          "Think: \"-aavat\".",
+          "Say it: Aavat."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which प्रत्यय is in सुंदरता (Sundartaa)?",
+        "options": [
+          {
+            "label": "वाला"
+          },
+          {
+            "label": "आस"
+          },
+          {
+            "label": "ता"
+          }
+        ],
+        "answer": "ता",
+        "hintLadder": [
+          "सुंदरता means \"beauty\".",
+          "Think: \"-taa\".",
+          "Say it: Taa."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "📖 Which word means \"studies\"?",
+        "options": [
+          {
+            "label": "सुंदरता"
+          },
+          {
+            "label": "पढ़ाई"
+          },
+          {
+            "label": "धार्मिक"
+          }
+        ],
+        "answer": "पढ़ाई",
+        "hintLadder": [
+          "Think of: studies.",
+          "It begins with प.",
+          "Say it: Parhaaee."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does पढ़ाई (Parhaaee) mean?",
+        "options": [
+          {
+            "label": "studies"
+          },
+          {
+            "label": "handwriting"
+          },
+          {
+            "label": "fighter"
+          }
+        ],
+        "answer": "studies",
+        "hintLadder": [
+          "Say it aloud: Parhaaee.",
+          "Think of the picture 📖.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which प्रत्यय is in बचपन (Bachpan)?",
+        "options": [
+          {
+            "label": "इक"
+          },
+          {
+            "label": "वाला"
+          },
+          {
+            "label": "पन"
+          }
+        ],
+        "answer": "पन",
+        "hintLadder": [
+          "बचपन means \"childhood\".",
+          "Think: \"-pan\".",
+          "Say it: Pan."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"fighter\"?",
+        "options": [
+          {
+            "label": "धार्मिक"
+          },
+          {
+            "label": "लड़ाकू"
+          },
+          {
+            "label": "मिठास"
+          }
+        ],
+        "answer": "लड़ाकू",
+        "hintLadder": [
+          "Think of: fighter.",
+          "It begins with ल.",
+          "Say it: Laraakoo."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone how a प्रत्यय makes a new word, with two examples.",
+  "revisionCard": {
+    "summary": "-आस मिठास, -आवट लिखावट, -वाला दूधवाला, -ता सुंदरता, -पन बचपन, -इक धार्मिक, -आई पढ़ाई.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · शब्द-रचना: प्रत्यय",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 470
+}

@@ -3,12 +3,19 @@
 export type ConceptStatus = "locked" | "available" | "learning" | "practicing" | "mastered";
 
 export interface Profile { id: number; name: string; role: string; grade: number; age: number | null; avatar: string; hasPin?: boolean }
+/** Where a chapter sits in the NCERT syllabus (schema/syllabus.json). */
+export interface ChapterInfo { cls: string; subject: string; code: string; book: string; unit: string; n: number; title: string }
+
 export interface ConceptCard {
   id: string; name: string; grade: number; strand: string;
   /** "maths" for the original lessons; otherwise a key of schema/subjects.json. */
   subject: string;
   /** "PP1" | "PP2" for level-0 lessons, else null. */
   cls?: "PP1" | "PP2" | null;
+  /** Teaching order inside a class (lower first); null = by id. */
+  order?: number | null;
+  /** Written by the AI tutor for an NCERT chapter (checked, not teacher-reviewed). */
+  aiMade?: boolean;
   prerequisites: string[]; world: string | null; character: string | null;
   status: ConceptStatus;
 }
@@ -223,6 +230,14 @@ interface FmBridge {
   getProfile(): Promise<{ id: number; name: string; grade: number }>;
   listConcepts(): Promise<ConceptCard[]>;
   getConcept(id: string): Promise<Concept>;
+  /** AI tutor writes (and the content checker verifies) a lesson for one NCERT chapter. */
+  makeChapterLesson(info: ChapterInfo): Promise<{ ok: boolean; id?: string; reason?: string; errors?: string[] }>;
+  /** Delete an AI-made chapter lesson (to make it again). */
+  removeChapterLesson(id: string): Promise<{ ok: boolean }>;
+  /** Robo writes new examples for a lesson screen. */
+  moreExamples(p: { conceptId: string; stepIndex: number }): Promise<{ ok: boolean; reason?: string; examples?: { emoji: string; title: string; text: string }[] }>;
+  /** Robo writes new practice questions on the lesson (checked: answer among options, 3 hints). */
+  moreQuestions(p: { conceptId: string; n: number; seed: number }): Promise<{ ok: boolean; reason?: string; questions?: Question[] }>;
   listFormulas(): Promise<FormulaGroup[]>;
   setConceptEnabled(p: { conceptId: string; enabled: boolean }): Promise<{ ok: boolean }>;
   contentLanguages(): Promise<string[]>;
@@ -432,6 +447,10 @@ export const api: FmBridge = {
     return p;
   },
   // Switching language changes concept CONTENT, so drop the memoised lessons.
+  removeChapterLesson(id: string) {
+    _conceptCache.delete(id);
+    return _bridge.removeChapterLesson(id);
+  },
   setLanguage(lang: string) {
     _conceptCache.clear();
     return _bridge.setLanguage(lang);

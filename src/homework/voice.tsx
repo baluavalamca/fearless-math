@@ -82,3 +82,77 @@ export function SayButton({ text, bcp, label, small }: { text: string; bcp: stri
     </button>
   );
 }
+
+/* ---------------- Read a whole screen aloud (mixed English / Telugu / Hindi) ---------------- */
+
+/** Split text into runs by script, so each run is read by a voice of its own language. */
+export function scriptRuns(text: string): { text: string; bcp: string }[] {
+  const bcpOf = (ch: string) => (/[ఀ-౿]/.test(ch) ? "te-IN" : /[ऀ-ॿ]/.test(ch) ? "hi-IN" : /[A-Za-z]/.test(ch) ? "en-IN" : "");
+  const runs: { text: string; bcp: string }[] = [];
+  for (const ch of text.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}🔊⏹◌]/gu, " ")) {
+    const b = bcpOf(ch);
+    const last = runs[runs.length - 1];
+    if (!b || (last && last.bcp === b)) { if (last) last.text += ch; else if (b) runs.push({ text: ch, bcp: b }); continue; }
+    runs.push({ text: ch, bcp: b });
+  }
+  return runs.map((r) => ({ ...r, text: r.text.replace(/\s+/g, " ").trim() })).filter((r) => /[\p{L}\p{N}]/u.test(r.text));
+}
+
+/** Read mixed-language text: Sarvam per language when a key is saved, else the computer's voices. */
+export function sayMixed(text: string, key: string): void {
+  stopHwVoice();
+  const my = ++token;
+  const runs = scriptRuns(text);
+  if (!runs.length) return;
+  setKey(key);
+  let i = 0;
+  const done = () => { if (my === token) setKey(null); };
+  const next = async () => {
+    if (my !== token) return;
+    if (i >= runs.length) { done(); return; }
+    const { text: piece, bcp } = runs[i++];
+    try {
+      const r = await api.hw.speak({ text: piece.slice(0, 1500), language: bcp });
+      if (my !== token) return;
+      if (r.ok && r.audioBase64) {
+        audio = new Audio(`data:${r.mime || "audio/wav"};base64,${r.audioBase64}`);
+        audio.onended = () => { audio = null; void next(); };
+        audio.onerror = () => { audio = null; speakInLang(piece, bcp, () => void next()); };
+        await audio.play();
+        return;
+      }
+    } catch { /* no Sarvam voice: use the computer's voice below */ }
+    if (my === token) speakInLang(piece, bcp, () => void next());
+  };
+  void next();
+}
+
+/** 🔊 Read this page: reads the visible text of the element `targetId` (buttons and hidden parts skipped). */
+export function ReadPageButton({ targetId, label = "Read this page" }: { targetId: string; label?: string }) {
+  const key = "page|" + targetId;
+  const [, force] = useState(0);
+  useEffect(() => {
+    const f = () => force((n) => n + 1);
+    listeners.add(f);
+    return () => { listeners.delete(f); };
+  }, []);
+  const on = speakingKey === key;
+  const read = () => {
+    const el = document.getElementById(targetId);
+    if (!el) return;
+    // Walk the visible text nodes, skipping buttons, so separate words never run together.
+    const parts: string[] = [];
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => ((n.parentElement?.closest("button, [aria-hidden='true'], .fm-sh-say, script, style")) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+    });
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) { const t = (n.textContent || "").trim(); if (t) parts.push(t); }
+    const text = parts.map((p) => (/[.!?।:,]$/.test(p) ? p : p + ".")).join(" ");
+    sayMixed(text, key);
+  };
+  return (
+    <button type="button" className={"fl-readpage" + (on ? " on" : "")} onClick={() => (on ? stopHwVoice() : read())}
+      aria-label={on ? "Stop reading" : label}>
+      {on ? "⏹ Stop" : `🔊 ${label}`}
+    </button>
+  );
+}

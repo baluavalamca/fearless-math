@@ -1,0 +1,572 @@
+{
+  "id": "tel-01-gudi",
+  "subject": "telugu",
+  "name": "గుడి ( ి ) and గుడి దీర్ఘం ( ీ )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-01-deergham"
+  ],
+  "whatIsIt": "ి (గుడి) gives a short 'i': కి. ీ (గుడి దీర్ఘం) gives a long 'ee': కీ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "చీమ",
+          "lang": "te",
+          "say": "Cheema",
+          "en": "ant",
+          "emoji": "🐜"
+        },
+        {
+          "text": "చీర",
+          "lang": "te",
+          "say": "Cheera",
+          "en": "saree",
+          "emoji": "🥻"
+        },
+        {
+          "text": "నీరు",
+          "lang": "te",
+          "say": "Neeru",
+          "en": "water",
+          "emoji": "💧"
+        },
+        {
+          "text": "పీత",
+          "lang": "te",
+          "say": "Peeta",
+          "en": "crab",
+          "emoji": "🦀"
+        },
+        {
+          "text": "కిటికీ",
+          "lang": "te",
+          "say": "Kitikee",
+          "en": "window",
+          "emoji": "🪟"
+        },
+        {
+          "text": "మిరప",
+          "lang": "te",
+          "say": "Mirapa",
+          "en": "chilli",
+          "emoji": "🌶️"
+        },
+        {
+          "text": "దీపం",
+          "lang": "te",
+          "say": "Deepam",
+          "en": "lamp",
+          "emoji": "🪔"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "ి and ీ",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "కి",
+          "గి",
+          "చి",
+          "జి",
+          "టి"
+        ],
+        [
+          "డి",
+          "తి",
+          "ది",
+          "ని",
+          "పి"
+        ],
+        [
+          "కీ",
+          "గీ",
+          "చీ",
+          "జీ",
+          "టీ"
+        ],
+        [
+          "డీ",
+          "తీ",
+          "దీ",
+          "నీ",
+          "పీ"
+        ]
+      ],
+      "note": "Rows 1–2: short ి (ki). Rows 3–4: long ీ (kee)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🐜",
+          "en": "ant",
+          "te": "చీమ",
+          "teSay": "Cheema"
+        },
+        {
+          "emoji": "🥻",
+          "en": "saree",
+          "te": "చీర",
+          "teSay": "Cheera"
+        },
+        {
+          "emoji": "💧",
+          "en": "water",
+          "te": "నీరు",
+          "teSay": "Neeru"
+        },
+        {
+          "emoji": "🦀",
+          "en": "crab",
+          "te": "పీత",
+          "teSay": "Peeta"
+        },
+        {
+          "emoji": "🪟",
+          "en": "window",
+          "te": "కిటికీ",
+          "teSay": "Kitikee"
+        },
+        {
+          "emoji": "🌶️",
+          "en": "chilli",
+          "te": "మిరప",
+          "teSay": "Mirapa"
+        },
+        {
+          "emoji": "🪔",
+          "en": "lamp",
+          "te": "దీపం",
+          "teSay": "Deepam"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🐜 ant = ___",
+          "options": [
+            "కిటికీ",
+            "పీత",
+            "చీమ"
+          ],
+          "answer": "చీమ"
+        },
+        {
+          "text": "🥻 saree = ___",
+          "options": [
+            "దీపం",
+            "చీర",
+            "చీమ"
+          ],
+          "answer": "చీర"
+        },
+        {
+          "text": "💧 water = ___",
+          "options": [
+            "నీరు",
+            "కిటికీ",
+            "పీత"
+          ],
+          "answer": "నీరు"
+        },
+        {
+          "text": "🦀 crab = ___",
+          "options": [
+            "చీమ",
+            "దీపం",
+            "పీత"
+          ],
+          "answer": "పీత"
+        },
+        {
+          "text": "🪟 window = ___",
+          "options": [
+            "నీరు",
+            "కిటికీ",
+            "పీత"
+          ],
+          "answer": "కిటికీ"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "చీమ చిన్నది.",
+          "en": "The ant is small."
+        },
+        {
+          "text": "దీపం వెలిగించు.",
+          "en": "Light the lamp."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write కి, కీ, చి, చీ, పి, పీ and say short and long."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐜 Which word means \"ant\"?",
+        "options": [
+          {
+            "label": "కిటికీ"
+          },
+          {
+            "label": "పీత"
+          },
+          {
+            "label": "చీమ"
+          }
+        ],
+        "answer": "చీమ",
+        "hintLadder": [
+          "Think of: ant.",
+          "It begins with చ.",
+          "Say it: Cheema."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🥻 Which word means \"saree\"?",
+        "options": [
+          {
+            "label": "దీపం"
+          },
+          {
+            "label": "చీర"
+          },
+          {
+            "label": "చీమ"
+          }
+        ],
+        "answer": "చీర",
+        "hintLadder": [
+          "Think of: saree.",
+          "It begins with చ.",
+          "Say it: Cheera."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "💧 Which word means \"water\"?",
+        "options": [
+          {
+            "label": "నీరు"
+          },
+          {
+            "label": "కిటికీ"
+          },
+          {
+            "label": "పీత"
+          }
+        ],
+        "answer": "నీరు",
+        "hintLadder": [
+          "Think of: water.",
+          "It begins with న.",
+          "Say it: Neeru."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does పీత (Peeta) mean?",
+        "options": [
+          {
+            "label": "ant"
+          },
+          {
+            "label": "lamp"
+          },
+          {
+            "label": "crab"
+          }
+        ],
+        "answer": "crab",
+        "hintLadder": [
+          "Say it aloud: Peeta.",
+          "Think of the picture 🦀.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does కిటికీ (Kitikee) mean?",
+        "options": [
+          {
+            "label": "water"
+          },
+          {
+            "label": "window"
+          },
+          {
+            "label": "crab"
+          }
+        ],
+        "answer": "window",
+        "hintLadder": [
+          "Say it aloud: Kitikee.",
+          "Think of the picture 🪟.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does మిరప (Mirapa) mean?",
+        "options": [
+          {
+            "label": "chilli"
+          },
+          {
+            "label": "ant"
+          },
+          {
+            "label": "lamp"
+          }
+        ],
+        "answer": "chilli",
+        "hintLadder": [
+          "Say it aloud: Mirapa.",
+          "Think of the picture 🌶️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in చీమ (Cheema)?",
+        "options": [
+          {
+            "label": "ఒత్వం ( ◌ొ )"
+          },
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          },
+          {
+            "label": "గుడి దీర్ఘం ( ◌ీ )"
+          }
+        ],
+        "answer": "గుడి దీర్ఘం ( ◌ీ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Cheema.",
+          "It is the గుడి దీర్ఘం ( ◌ీ ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🌶️ Which word means \"chilli\"?",
+        "options": [
+          {
+            "label": "దీపం"
+          },
+          {
+            "label": "మిరప"
+          },
+          {
+            "label": "చీమ"
+          }
+        ],
+        "answer": "మిరప",
+        "hintLadder": [
+          "Think of: chilli.",
+          "It begins with మ.",
+          "Say it: Mirapa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in చీర (Cheera)?",
+        "options": [
+          {
+            "label": "గుడి దీర్ఘం ( ◌ీ )"
+          },
+          {
+            "label": "గుడి ( ◌ి )"
+          },
+          {
+            "label": "ఏత్వం ( ◌ే )"
+          }
+        ],
+        "answer": "గుడి దీర్ఘం ( ◌ీ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Cheera.",
+          "It is the గుడి దీర్ఘం ( ◌ీ ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in పీత (Peeta)?",
+        "options": [
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          },
+          {
+            "label": "గుడి దీర్ఘం ( ◌ీ )"
+          }
+        ],
+        "answer": "గుడి దీర్ఘం ( ◌ీ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Peeta.",
+          "It is the గుడి దీర్ఘం ( ◌ీ ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🪔 Which word means \"lamp\"?",
+        "options": [
+          {
+            "label": "నీరు"
+          },
+          {
+            "label": "దీపం"
+          },
+          {
+            "label": "పీత"
+          }
+        ],
+        "answer": "దీపం",
+        "hintLadder": [
+          "Think of: lamp.",
+          "It begins with ద.",
+          "Say it: Deepam."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does దీపం (Deepam) mean?",
+        "options": [
+          {
+            "label": "lamp"
+          },
+          {
+            "label": "ant"
+          },
+          {
+            "label": "chilli"
+          }
+        ],
+        "answer": "lamp",
+        "hintLadder": [
+          "Say it aloud: Deepam.",
+          "Think of the picture 🪔.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in కిటికీ (Kitikee)?",
+        "options": [
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          },
+          {
+            "label": "గుడి ( ◌ి )"
+          }
+        ],
+        "answer": "గుడి ( ◌ి )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Kitikee.",
+          "It is the గుడి ( ◌ి ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does చీమ (Cheema) mean?",
+        "options": [
+          {
+            "label": "lamp"
+          },
+          {
+            "label": "ant"
+          },
+          {
+            "label": "saree"
+          }
+        ],
+        "answer": "ant",
+        "hintLadder": [
+          "Say it aloud: Cheema.",
+          "Think of the picture 🐜.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read చీమ and కిటికీ and show which sign is short and which is long.",
+  "revisionCard": {
+    "summary": "ి = గుడి (short i), ీ = గుడి దీర్ఘం (long ee): కి కీ. చీమ, చీర, నీరు, కిటికీ, దీపం.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Telugu · గుణింతాలు: గుడి, గుడి దీర్ఘం",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 110
+}

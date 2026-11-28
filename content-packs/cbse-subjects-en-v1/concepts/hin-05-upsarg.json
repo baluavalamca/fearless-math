@@ -1,0 +1,603 @@
+{
+  "id": "hin-05-upsarg",
+  "subject": "hindi",
+  "name": "उपसर्ग · Prefixes",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "An उपसर्ग joins the START of a word and changes its meaning: अ + ज्ञान = अज्ञान (ignorance), सु + पुत्र = सुपुत्र (good son).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "अज्ञान · अ",
+          "lang": "hi",
+          "say": "Ajnyaan · A",
+          "en": "ignorance · a- (not)"
+        },
+        {
+          "text": "अनपढ़ · अन",
+          "lang": "hi",
+          "say": "Anparh · An",
+          "en": "unlettered · an- (not)"
+        },
+        {
+          "text": "निडर · नि",
+          "lang": "hi",
+          "say": "Nidar · Ni",
+          "en": "fearless · ni- (without)"
+        },
+        {
+          "text": "सुपुत्र · सु",
+          "lang": "hi",
+          "say": "Suputr · Su",
+          "en": "good son · su- (good)"
+        },
+        {
+          "text": "कुपुत्र · कु",
+          "lang": "hi",
+          "say": "Kuputr · Ku",
+          "en": "bad son · ku- (bad)"
+        },
+        {
+          "text": "प्रदेश · प्र",
+          "lang": "hi",
+          "say": "Pradesh · Pra",
+          "en": "province · pra- (forward)"
+        },
+        {
+          "text": "बेईमान · बे",
+          "lang": "hi",
+          "say": "Beeemaan · Be",
+          "en": "dishonest · be- (without)"
+        },
+        {
+          "text": "परदेश · पर",
+          "lang": "hi",
+          "say": "Pardesh · Par",
+          "en": "foreign land · par- (other)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "At the front",
+      "lang": "hi",
+      "rule": "अ / अन = not; नि = without; सु = good; कु = bad; प्र = forward / more; बे = without; पर = other.",
+      "examples": [
+        {
+          "text": "अ + ज्ञान = अज्ञान",
+          "say": "A + jnyaan = ajnyaan",
+          "en": "not knowing"
+        },
+        {
+          "text": "बे + ईमान = बेईमान",
+          "say": "Be + eemaan = beeemaan",
+          "en": "dishonest"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "ignorance",
+          "hi": "अज्ञान",
+          "hiSay": "Ajnyaan"
+        },
+        {
+          "en": "unlettered",
+          "hi": "अनपढ़",
+          "hiSay": "Anparh"
+        },
+        {
+          "en": "fearless",
+          "hi": "निडर",
+          "hiSay": "Nidar"
+        },
+        {
+          "en": "good son",
+          "hi": "सुपुत्र",
+          "hiSay": "Suputr"
+        },
+        {
+          "en": "bad son",
+          "hi": "कुपुत्र",
+          "hiSay": "Kuputr"
+        },
+        {
+          "en": "province",
+          "hi": "प्रदेश",
+          "hiSay": "Pradesh"
+        },
+        {
+          "en": "dishonest",
+          "hi": "बेईमान",
+          "hiSay": "Beeemaan"
+        },
+        {
+          "en": "foreign land",
+          "hi": "परदेश",
+          "hiSay": "Pardesh"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Word and its prefix",
+      "prompt": "Tap a word, then its उपसर्ग.",
+      "pairs": [
+        {
+          "left": "अज्ञान",
+          "right": "अ"
+        },
+        {
+          "left": "अनपढ़",
+          "right": "अन"
+        },
+        {
+          "left": "निडर",
+          "right": "नि"
+        },
+        {
+          "left": "सुपुत्र",
+          "right": "सु"
+        },
+        {
+          "left": "कुपुत्र",
+          "right": "कु"
+        },
+        {
+          "left": "प्रदेश",
+          "right": "प्र"
+        },
+        {
+          "left": "बेईमान",
+          "right": "बे"
+        },
+        {
+          "left": "परदेश",
+          "right": "पर"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the उपसर्ग.",
+      "items": [
+        {
+          "text": "अज्ञान (ignorance) → ___",
+          "options": [
+            "कु",
+            "नि",
+            "अ"
+          ],
+          "answer": "अ"
+        },
+        {
+          "text": "अनपढ़ (unlettered) → ___",
+          "options": [
+            "प्र",
+            "अन",
+            "पर"
+          ],
+          "answer": "अन"
+        },
+        {
+          "text": "निडर (fearless) → ___",
+          "options": [
+            "नि",
+            "सु",
+            "अ"
+          ],
+          "answer": "नि"
+        },
+        {
+          "text": "सुपुत्र (good son) → ___",
+          "options": [
+            "बे",
+            "कु",
+            "सु"
+          ],
+          "answer": "सु"
+        },
+        {
+          "text": "कुपुत्र (bad son) → ___",
+          "options": [
+            "पर",
+            "कु",
+            "अन"
+          ],
+          "answer": "कु"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "अज्ञान",
+          "en": "ignorance"
+        },
+        {
+          "text": "अनपढ़",
+          "en": "unlettered"
+        },
+        {
+          "text": "निडर",
+          "en": "fearless"
+        },
+        {
+          "text": "सुपुत्र",
+          "en": "good son"
+        },
+        {
+          "text": "कुपुत्र",
+          "en": "bad son"
+        },
+        {
+          "text": "प्रदेश",
+          "en": "province"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Make new words: सु + ___, अ + ___, बे + ___."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"ignorance\"?",
+        "options": [
+          {
+            "label": "कुपुत्र"
+          },
+          {
+            "label": "निडर"
+          },
+          {
+            "label": "अज्ञान"
+          }
+        ],
+        "answer": "अज्ञान",
+        "hintLadder": [
+          "Think of: ignorance.",
+          "It begins with अ.",
+          "Say it: Ajnyaan."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"unlettered\"?",
+        "options": [
+          {
+            "label": "प्रदेश"
+          },
+          {
+            "label": "अनपढ़"
+          },
+          {
+            "label": "परदेश"
+          }
+        ],
+        "answer": "अनपढ़",
+        "hintLadder": [
+          "Think of: unlettered.",
+          "It begins with अ.",
+          "Say it: Anparh."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"fearless\"?",
+        "options": [
+          {
+            "label": "निडर"
+          },
+          {
+            "label": "सुपुत्र"
+          },
+          {
+            "label": "अज्ञान"
+          }
+        ],
+        "answer": "निडर",
+        "hintLadder": [
+          "Think of: fearless.",
+          "It begins with न.",
+          "Say it: Nidar."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does सुपुत्र (Suputr) mean?",
+        "options": [
+          {
+            "label": "dishonest"
+          },
+          {
+            "label": "bad son"
+          },
+          {
+            "label": "good son"
+          }
+        ],
+        "answer": "good son",
+        "hintLadder": [
+          "Say it aloud: Suputr.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does कुपुत्र (Kuputr) mean?",
+        "options": [
+          {
+            "label": "foreign land"
+          },
+          {
+            "label": "bad son"
+          },
+          {
+            "label": "unlettered"
+          }
+        ],
+        "answer": "bad son",
+        "hintLadder": [
+          "Say it aloud: Kuputr.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does प्रदेश (Pradesh) mean?",
+        "options": [
+          {
+            "label": "province"
+          },
+          {
+            "label": "bad son"
+          },
+          {
+            "label": "fearless"
+          }
+        ],
+        "answer": "province",
+        "hintLadder": [
+          "Say it aloud: Pradesh.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which उपसर्ग is in अज्ञान (Ajnyaan)?",
+        "options": [
+          {
+            "label": "अन"
+          },
+          {
+            "label": "बे"
+          },
+          {
+            "label": "अ"
+          }
+        ],
+        "answer": "अ",
+        "hintLadder": [
+          "अज्ञान means \"ignorance\".",
+          "Think: \"a- (not)\".",
+          "Say it: A."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"province\"?",
+        "options": [
+          {
+            "label": "अनपढ़"
+          },
+          {
+            "label": "प्रदेश"
+          },
+          {
+            "label": "सुपुत्र"
+          }
+        ],
+        "answer": "प्रदेश",
+        "hintLadder": [
+          "Think of: province.",
+          "It begins with प.",
+          "Say it: Pradesh."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which उपसर्ग is in अनपढ़ (Anparh)?",
+        "options": [
+          {
+            "label": "अन"
+          },
+          {
+            "label": "पर"
+          },
+          {
+            "label": "प्र"
+          }
+        ],
+        "answer": "अन",
+        "hintLadder": [
+          "अनपढ़ means \"unlettered\".",
+          "Think: \"an- (not)\".",
+          "Say it: An."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which उपसर्ग is in सुपुत्र (Suputr)?",
+        "options": [
+          {
+            "label": "नि"
+          },
+          {
+            "label": "अ"
+          },
+          {
+            "label": "सु"
+          }
+        ],
+        "answer": "सु",
+        "hintLadder": [
+          "सुपुत्र means \"good son\".",
+          "Think: \"su- (good)\".",
+          "Say it: Su."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which word means \"dishonest\"?",
+        "options": [
+          {
+            "label": "सुपुत्र"
+          },
+          {
+            "label": "बेईमान"
+          },
+          {
+            "label": "प्रदेश"
+          }
+        ],
+        "answer": "बेईमान",
+        "hintLadder": [
+          "Think of: dishonest.",
+          "It begins with ब.",
+          "Say it: Beeemaan."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does बेईमान (Beeemaan) mean?",
+        "options": [
+          {
+            "label": "dishonest"
+          },
+          {
+            "label": "unlettered"
+          },
+          {
+            "label": "foreign land"
+          }
+        ],
+        "answer": "dishonest",
+        "hintLadder": [
+          "Say it aloud: Beeemaan.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which उपसर्ग is in कुपुत्र (Kuputr)?",
+        "options": [
+          {
+            "label": "प्र"
+          },
+          {
+            "label": "नि"
+          },
+          {
+            "label": "कु"
+          }
+        ],
+        "answer": "कु",
+        "hintLadder": [
+          "कुपुत्र means \"bad son\".",
+          "Think: \"ku- (bad)\".",
+          "Say it: Ku."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"foreign land\"?",
+        "options": [
+          {
+            "label": "प्रदेश"
+          },
+          {
+            "label": "परदेश"
+          },
+          {
+            "label": "अज्ञान"
+          }
+        ],
+        "answer": "परदेश",
+        "hintLadder": [
+          "Think of: foreign land.",
+          "It begins with प.",
+          "Say it: Pardesh."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone how an उपसर्ग changes a word, with two examples.",
+  "revisionCard": {
+    "summary": "अ/अन not, नि without, सु good, कु bad, प्र forward, बे without, पर other.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · शब्द-रचना: उपसर्ग",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 460
+}

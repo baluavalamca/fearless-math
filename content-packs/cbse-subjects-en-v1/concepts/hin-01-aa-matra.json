@@ -1,0 +1,571 @@
+{
+  "id": "hin-01-aa-matra",
+  "subject": "hindi",
+  "name": "आ की मात्रा ( ा )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-00-vyanjan-2"
+  ],
+  "whatIsIt": "The sign ा (आ की मात्रा) makes the sound long 'aa': क → का, न → ना.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "नाक",
+          "lang": "hi",
+          "say": "Naak",
+          "en": "nose",
+          "emoji": "👃"
+        },
+        {
+          "text": "कान",
+          "lang": "hi",
+          "say": "Kaan",
+          "en": "ear",
+          "emoji": "👂"
+        },
+        {
+          "text": "राजा",
+          "lang": "hi",
+          "say": "Raajaa",
+          "en": "king",
+          "emoji": "🤴"
+        },
+        {
+          "text": "माला",
+          "lang": "hi",
+          "say": "Maalaa",
+          "en": "garland",
+          "emoji": "📿"
+        },
+        {
+          "text": "ताला",
+          "lang": "hi",
+          "say": "Taalaa",
+          "en": "lock",
+          "emoji": "🔒"
+        },
+        {
+          "text": "गाजर",
+          "lang": "hi",
+          "say": "Gaajar",
+          "en": "carrot",
+          "emoji": "🥕"
+        },
+        {
+          "text": "बादल",
+          "lang": "hi",
+          "say": "Baadal",
+          "en": "cloud",
+          "emoji": "☁️"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Letters with ा",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "का",
+          "खा",
+          "गा",
+          "घा",
+          "चा"
+        ],
+        [
+          "जा",
+          "टा",
+          "डा",
+          "ता",
+          "दा"
+        ],
+        [
+          "ना",
+          "पा",
+          "बा",
+          "मा",
+          "रा"
+        ],
+        [
+          "ला",
+          "वा",
+          "सा",
+          "हा"
+        ]
+      ],
+      "note": "क + ा = का. The ा stands after the letter."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👃",
+          "en": "nose",
+          "hi": "नाक",
+          "hiSay": "Naak"
+        },
+        {
+          "emoji": "👂",
+          "en": "ear",
+          "hi": "कान",
+          "hiSay": "Kaan"
+        },
+        {
+          "emoji": "🤴",
+          "en": "king",
+          "hi": "राजा",
+          "hiSay": "Raajaa"
+        },
+        {
+          "emoji": "📿",
+          "en": "garland",
+          "hi": "माला",
+          "hiSay": "Maalaa"
+        },
+        {
+          "emoji": "🔒",
+          "en": "lock",
+          "hi": "ताला",
+          "hiSay": "Taalaa"
+        },
+        {
+          "emoji": "🥕",
+          "en": "carrot",
+          "hi": "गाजर",
+          "hiSay": "Gaajar"
+        },
+        {
+          "emoji": "☁️",
+          "en": "cloud",
+          "hi": "बादल",
+          "hiSay": "Baadal"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👃 nose = ___",
+          "options": [
+            "ताला",
+            "माला",
+            "नाक"
+          ],
+          "answer": "नाक"
+        },
+        {
+          "text": "👂 ear = ___",
+          "options": [
+            "बादल",
+            "कान",
+            "नाक"
+          ],
+          "answer": "कान"
+        },
+        {
+          "text": "🤴 king = ___",
+          "options": [
+            "राजा",
+            "ताला",
+            "माला"
+          ],
+          "answer": "राजा"
+        },
+        {
+          "text": "📿 garland = ___",
+          "options": [
+            "नाक",
+            "बादल",
+            "माला"
+          ],
+          "answer": "माला"
+        },
+        {
+          "text": "🔒 lock = ___",
+          "options": [
+            "राजा",
+            "ताला",
+            "माला"
+          ],
+          "answer": "ताला"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "राजा का ताला।",
+          "en": "The king's lock."
+        },
+        {
+          "text": "बादल काला है।",
+          "en": "The cloud is black."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write का, गा, ना, मा, रा five times each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👃 Which word means \"nose\"?",
+        "options": [
+          {
+            "label": "ताला"
+          },
+          {
+            "label": "माला"
+          },
+          {
+            "label": "नाक"
+          }
+        ],
+        "answer": "नाक",
+        "hintLadder": [
+          "Think of: nose.",
+          "It begins with न.",
+          "Say it: Naak."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👂 Which word means \"ear\"?",
+        "options": [
+          {
+            "label": "बादल"
+          },
+          {
+            "label": "कान"
+          },
+          {
+            "label": "नाक"
+          }
+        ],
+        "answer": "कान",
+        "hintLadder": [
+          "Think of: ear.",
+          "It begins with क.",
+          "Say it: Kaan."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🤴 Which word means \"king\"?",
+        "options": [
+          {
+            "label": "राजा"
+          },
+          {
+            "label": "ताला"
+          },
+          {
+            "label": "माला"
+          }
+        ],
+        "answer": "राजा",
+        "hintLadder": [
+          "Think of: king.",
+          "It begins with र.",
+          "Say it: Raajaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does माला (Maalaa) mean?",
+        "options": [
+          {
+            "label": "nose"
+          },
+          {
+            "label": "cloud"
+          },
+          {
+            "label": "garland"
+          }
+        ],
+        "answer": "garland",
+        "hintLadder": [
+          "Say it aloud: Maalaa.",
+          "Think of the picture 📿.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ताला (Taalaa) mean?",
+        "options": [
+          {
+            "label": "king"
+          },
+          {
+            "label": "lock"
+          },
+          {
+            "label": "garland"
+          }
+        ],
+        "answer": "lock",
+        "hintLadder": [
+          "Say it aloud: Taalaa.",
+          "Think of the picture 🔒.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does गाजर (Gaajar) mean?",
+        "options": [
+          {
+            "label": "carrot"
+          },
+          {
+            "label": "nose"
+          },
+          {
+            "label": "cloud"
+          }
+        ],
+        "answer": "carrot",
+        "hintLadder": [
+          "Say it aloud: Gaajar.",
+          "Think of the picture 🥕.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in नाक (Naak)?",
+        "options": [
+          {
+            "label": "अनुस्वार ( ◌ं )"
+          },
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "आ की मात्रा ( ◌ा )"
+          }
+        ],
+        "answer": "आ की मात्रा ( ◌ा )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Naak.",
+          "It is the आ की मात्रा ( ◌ा ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🥕 Which word means \"carrot\"?",
+        "options": [
+          {
+            "label": "बादल"
+          },
+          {
+            "label": "गाजर"
+          },
+          {
+            "label": "नाक"
+          }
+        ],
+        "answer": "गाजर",
+        "hintLadder": [
+          "Think of: carrot.",
+          "It begins with ग.",
+          "Say it: Gaajar."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in कान (Kaan)?",
+        "options": [
+          {
+            "label": "आ की मात्रा ( ◌ा )"
+          },
+          {
+            "label": "ऊ की मात्रा ( ◌ू )"
+          },
+          {
+            "label": "औ की मात्रा ( ◌ौ )"
+          }
+        ],
+        "answer": "आ की मात्रा ( ◌ा )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Kaan.",
+          "It is the आ की मात्रा ( ◌ा ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in माला (Maalaa)?",
+        "options": [
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          },
+          {
+            "label": "आ की मात्रा ( ◌ा )"
+          }
+        ],
+        "answer": "आ की मात्रा ( ◌ा )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Maalaa.",
+          "It is the आ की मात्रा ( ◌ा ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "☁️ Which word means \"cloud\"?",
+        "options": [
+          {
+            "label": "राजा"
+          },
+          {
+            "label": "बादल"
+          },
+          {
+            "label": "माला"
+          }
+        ],
+        "answer": "बादल",
+        "hintLadder": [
+          "Think of: cloud.",
+          "It begins with ब.",
+          "Say it: Baadal."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does बादल (Baadal) mean?",
+        "options": [
+          {
+            "label": "cloud"
+          },
+          {
+            "label": "nose"
+          },
+          {
+            "label": "carrot"
+          }
+        ],
+        "answer": "cloud",
+        "hintLadder": [
+          "Say it aloud: Baadal.",
+          "Think of the picture ☁️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in ताला (Taalaa)?",
+        "options": [
+          {
+            "label": "ऊ की मात्रा ( ◌ू )"
+          },
+          {
+            "label": "औ की मात्रा ( ◌ौ )"
+          },
+          {
+            "label": "आ की मात्रा ( ◌ा )"
+          }
+        ],
+        "answer": "आ की मात्रा ( ◌ा )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Taalaa.",
+          "It is the आ की मात्रा ( ◌ा ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does नाक (Naak) mean?",
+        "options": [
+          {
+            "label": "cloud"
+          },
+          {
+            "label": "nose"
+          },
+          {
+            "label": "ear"
+          }
+        ],
+        "answer": "nose",
+        "hintLadder": [
+          "Say it aloud: Naak.",
+          "Think of the picture 👃.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone the ा sign and read नाक, राजा and माला.",
+  "revisionCard": {
+    "summary": "ा = आ की मात्रा: का, ना, मा. नाक, कान, राजा, माला, ताला.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · मात्राएँ: आ",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 100
+}

@@ -1,0 +1,582 @@
+{
+  "id": "tel-00-family",
+  "subject": "telugu",
+  "cls": "PP1",
+  "name": "మా కుటుంబం · My Family",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Family words in Telugu: అమ్మ (mother), నాన్న (father), అక్క (elder sister) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "అమ్మ",
+          "lang": "te",
+          "say": "Amma",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "నాన్న",
+          "lang": "te",
+          "say": "Naanna",
+          "en": "father",
+          "emoji": "👨"
+        },
+        {
+          "text": "అన్నయ్య",
+          "lang": "te",
+          "say": "Annayya",
+          "en": "elder brother",
+          "emoji": "👦"
+        },
+        {
+          "text": "అక్క",
+          "lang": "te",
+          "say": "Akka",
+          "en": "elder sister",
+          "emoji": "👧"
+        },
+        {
+          "text": "తమ్ముడు",
+          "lang": "te",
+          "say": "Tammudu",
+          "en": "younger brother"
+        },
+        {
+          "text": "చెల్లి",
+          "lang": "te",
+          "say": "Chelli",
+          "en": "younger sister"
+        },
+        {
+          "text": "తాతయ్య",
+          "lang": "te",
+          "say": "Taatayya",
+          "en": "grandfather",
+          "emoji": "👴"
+        },
+        {
+          "text": "అమ్మమ్మ",
+          "lang": "te",
+          "say": "Ammamma",
+          "en": "grandmother (mother's mother)",
+          "emoji": "👵"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Elder and younger",
+      "lang": "te",
+      "rule": "Telugu has different words for elder and younger: అన్నయ్య (elder brother), తమ్ముడు (younger brother), అక్క (elder sister), చెల్లి (younger sister).",
+      "examples": [
+        {
+          "text": "మా అక్క పేరు సీత.",
+          "say": "Maa akka pēru seeta.",
+          "en": "My elder sister's name is Sita."
+        },
+        {
+          "text": "నా తమ్ముడు చిన్నవాడు.",
+          "say": "Naa tammudu chinnavaadu.",
+          "en": "My younger brother is small."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "te": "అమ్మ",
+          "teSay": "Amma"
+        },
+        {
+          "emoji": "👨",
+          "en": "father",
+          "te": "నాన్న",
+          "teSay": "Naanna"
+        },
+        {
+          "emoji": "👦",
+          "en": "elder brother",
+          "te": "అన్నయ్య",
+          "teSay": "Annayya"
+        },
+        {
+          "emoji": "👧",
+          "en": "elder sister",
+          "te": "అక్క",
+          "teSay": "Akka"
+        },
+        {
+          "en": "younger brother",
+          "te": "తమ్ముడు",
+          "teSay": "Tammudu"
+        },
+        {
+          "en": "younger sister",
+          "te": "చెల్లి",
+          "teSay": "Chelli"
+        },
+        {
+          "emoji": "👴",
+          "en": "grandfather",
+          "te": "తాతయ్య",
+          "teSay": "Taatayya"
+        },
+        {
+          "emoji": "👵",
+          "en": "grandmother (mother's mother)",
+          "te": "అమ్మమ్మ",
+          "teSay": "Ammamma"
+        },
+        {
+          "en": "grandmother (father's mother)",
+          "te": "నానమ్మ",
+          "teSay": "Naanamma"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👩 mother = ___",
+          "options": [
+            "తమ్ముడు",
+            "నాన్న",
+            "అమ్మ"
+          ],
+          "answer": "అమ్మ"
+        },
+        {
+          "text": "👨 father = ___",
+          "options": [
+            "తమ్ముడు",
+            "నాన్న",
+            "అమ్మమ్మ"
+          ],
+          "answer": "నాన్న"
+        },
+        {
+          "text": "👦 elder brother = ___",
+          "options": [
+            "అన్నయ్య",
+            "నాన్న",
+            "అమ్మమ్మ"
+          ],
+          "answer": "అన్నయ్య"
+        },
+        {
+          "text": "👧 elder sister = ___",
+          "options": [
+            "చెల్లి",
+            "నాన్న",
+            "అక్క"
+          ],
+          "answer": "అక్క"
+        },
+        {
+          "text": "younger brother = ___",
+          "options": [
+            "చెల్లి",
+            "తమ్ముడు",
+            "నానమ్మ"
+          ],
+          "answer": "తమ్ముడు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "అమ్మ",
+          "en": "mother"
+        },
+        {
+          "text": "నాన్న",
+          "en": "father"
+        },
+        {
+          "text": "అన్నయ్య",
+          "en": "elder brother"
+        },
+        {
+          "text": "అక్క",
+          "en": "elder sister"
+        },
+        {
+          "text": "తమ్ముడు",
+          "en": "younger brother"
+        },
+        {
+          "text": "చెల్లి",
+          "en": "younger sister"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Draw your family and write అమ్మ and నాన్న under their pictures."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👩 Which word means \"mother\"?",
+        "options": [
+          {
+            "label": "తమ్ముడు"
+          },
+          {
+            "label": "నాన్న"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "అమ్మ",
+        "hintLadder": [
+          "Think of: mother.",
+          "It begins with అ.",
+          "Say it: Amma."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👨 Which word means \"father\"?",
+        "options": [
+          {
+            "label": "తమ్ముడు"
+          },
+          {
+            "label": "నాన్న"
+          },
+          {
+            "label": "అమ్మమ్మ"
+          }
+        ],
+        "answer": "నాన్న",
+        "hintLadder": [
+          "Think of: father.",
+          "It begins with న.",
+          "Say it: Naanna."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👦 Which word means \"elder brother\"?",
+        "options": [
+          {
+            "label": "అన్నయ్య"
+          },
+          {
+            "label": "నాన్న"
+          },
+          {
+            "label": "అమ్మమ్మ"
+          }
+        ],
+        "answer": "అన్నయ్య",
+        "hintLadder": [
+          "Think of: elder brother.",
+          "It begins with అ.",
+          "Say it: Annayya."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does అక్క (Akka) mean?",
+        "options": [
+          {
+            "label": "younger sister"
+          },
+          {
+            "label": "father"
+          },
+          {
+            "label": "elder sister"
+          }
+        ],
+        "answer": "elder sister",
+        "hintLadder": [
+          "Say it aloud: Akka.",
+          "Think of the picture 👧.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does తమ్ముడు (Tammudu) mean?",
+        "options": [
+          {
+            "label": "younger sister"
+          },
+          {
+            "label": "younger brother"
+          },
+          {
+            "label": "grandmother (father's mother)"
+          }
+        ],
+        "answer": "younger brother",
+        "hintLadder": [
+          "Say it aloud: Tammudu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does చెల్లి (Chelli) mean?",
+        "options": [
+          {
+            "label": "younger sister"
+          },
+          {
+            "label": "elder brother"
+          },
+          {
+            "label": "grandmother (father's mother)"
+          }
+        ],
+        "answer": "younger sister",
+        "hintLadder": [
+          "Say it aloud: Chelli.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"younger sister\"?",
+        "options": [
+          {
+            "label": "తాతయ్య"
+          },
+          {
+            "label": "అన్నయ్య"
+          },
+          {
+            "label": "చెల్లి"
+          }
+        ],
+        "answer": "చెల్లి",
+        "hintLadder": [
+          "Think of: younger sister.",
+          "It begins with చ.",
+          "Say it: Chelli."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "👴 Which word means \"grandfather\"?",
+        "options": [
+          {
+            "label": "చెల్లి"
+          },
+          {
+            "label": "తాతయ్య"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "తాతయ్య",
+        "hintLadder": [
+          "Think of: grandfather.",
+          "It begins with త.",
+          "Say it: Taatayya."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "👵 Which word means \"grandmother (mother's mother)\"?",
+        "options": [
+          {
+            "label": "అమ్మమ్మ"
+          },
+          {
+            "label": "అక్క"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "అమ్మమ్మ",
+        "hintLadder": [
+          "Think of: grandmother (mother's mother).",
+          "It begins with అ.",
+          "Say it: Ammamma."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does తాతయ్య (Taatayya) mean?",
+        "options": [
+          {
+            "label": "grandmother (mother's mother)"
+          },
+          {
+            "label": "elder sister"
+          },
+          {
+            "label": "grandfather"
+          }
+        ],
+        "answer": "grandfather",
+        "hintLadder": [
+          "Say it aloud: Taatayya.",
+          "Think of the picture 👴.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does అమ్మమ్మ (Ammamma) mean?",
+        "options": [
+          {
+            "label": "grandfather"
+          },
+          {
+            "label": "grandmother (mother's mother)"
+          },
+          {
+            "label": "father"
+          }
+        ],
+        "answer": "grandmother (mother's mother)",
+        "hintLadder": [
+          "Say it aloud: Ammamma.",
+          "Think of the picture 👵.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"grandmother (father's mother)\"?",
+        "options": [
+          {
+            "label": "నానమ్మ"
+          },
+          {
+            "label": "తమ్ముడు"
+          },
+          {
+            "label": "నాన్న"
+          }
+        ],
+        "answer": "నానమ్మ",
+        "hintLadder": [
+          "Think of: grandmother (father's mother).",
+          "It begins with న.",
+          "Say it: Naanamma."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does నానమ్మ (Naanamma) mean?",
+        "options": [
+          {
+            "label": "grandmother (mother's mother)"
+          },
+          {
+            "label": "younger brother"
+          },
+          {
+            "label": "grandmother (father's mother)"
+          }
+        ],
+        "answer": "grandmother (father's mother)",
+        "hintLadder": [
+          "Say it aloud: Naanamma.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does అమ్మ (Amma) mean?",
+        "options": [
+          {
+            "label": "grandmother (father's mother)"
+          },
+          {
+            "label": "mother"
+          },
+          {
+            "label": "elder sister"
+          }
+        ],
+        "answer": "mother",
+        "hintLadder": [
+          "Say it aloud: Amma.",
+          "Think of the picture 👩.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone the Telugu word for each person in your family.",
+  "revisionCard": {
+    "summary": "అమ్మ mother, నాన్న father, అన్నయ్య/తమ్ముడు brother, అక్క/చెల్లి sister, తాతయ్య grandfather.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Telugu · Words: family",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 50
+}

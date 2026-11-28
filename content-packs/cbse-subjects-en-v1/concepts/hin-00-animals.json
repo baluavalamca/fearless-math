@@ -1,0 +1,605 @@
+{
+  "id": "hin-00-animals",
+  "subject": "hindi",
+  "cls": "PP1",
+  "name": "जानवर, पक्षी · Animals and Birds",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Names of animals and birds in Hindi: गाय (cow), कुत्ता (dog), तोता (parrot) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "गाय",
+          "lang": "hi",
+          "say": "Gaay",
+          "en": "cow",
+          "emoji": "🐄"
+        },
+        {
+          "text": "कुत्ता",
+          "lang": "hi",
+          "say": "Kuttaa",
+          "en": "dog",
+          "emoji": "🐕"
+        },
+        {
+          "text": "बिल्ली",
+          "lang": "hi",
+          "say": "Billee",
+          "en": "cat",
+          "emoji": "🐈"
+        },
+        {
+          "text": "बकरी",
+          "lang": "hi",
+          "say": "Bakree",
+          "en": "goat",
+          "emoji": "🐐"
+        },
+        {
+          "text": "बंदर",
+          "lang": "hi",
+          "say": "Bandar",
+          "en": "monkey",
+          "emoji": "🐒"
+        },
+        {
+          "text": "हाथी",
+          "lang": "hi",
+          "say": "Haathee",
+          "en": "elephant",
+          "emoji": "🐘"
+        },
+        {
+          "text": "शेर",
+          "lang": "hi",
+          "say": "Sher",
+          "en": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "text": "बाघ",
+          "lang": "hi",
+          "say": "Baagh",
+          "en": "tiger",
+          "emoji": "🐅"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "What it gives or says",
+      "lang": "hi",
+      "rule": "गाय दूध देती है (the cow gives milk). कुत्ता भौं-भौं करता है (the dog says bow-wow).",
+      "examples": [
+        {
+          "text": "गाय दूध देती है।",
+          "say": "Gaay doodh detee hai.",
+          "en": "The cow gives milk."
+        },
+        {
+          "text": "कुत्ता भौं-भौं करता है।",
+          "say": "Kuttaa bhaun-bhaun kartaa hai.",
+          "en": "The dog says bow-wow."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🐄",
+          "en": "cow",
+          "hi": "गाय",
+          "hiSay": "Gaay"
+        },
+        {
+          "emoji": "🐕",
+          "en": "dog",
+          "hi": "कुत्ता",
+          "hiSay": "Kuttaa"
+        },
+        {
+          "emoji": "🐈",
+          "en": "cat",
+          "hi": "बिल्ली",
+          "hiSay": "Billee"
+        },
+        {
+          "emoji": "🐐",
+          "en": "goat",
+          "hi": "बकरी",
+          "hiSay": "Bakree"
+        },
+        {
+          "emoji": "🐒",
+          "en": "monkey",
+          "hi": "बंदर",
+          "hiSay": "Bandar"
+        },
+        {
+          "emoji": "🐘",
+          "en": "elephant",
+          "hi": "हाथी",
+          "hiSay": "Haathee"
+        },
+        {
+          "emoji": "🦁",
+          "en": "lion",
+          "hi": "शेर",
+          "hiSay": "Sher"
+        },
+        {
+          "emoji": "🐅",
+          "en": "tiger",
+          "hi": "बाघ",
+          "hiSay": "Baagh"
+        },
+        {
+          "emoji": "🦜",
+          "en": "parrot",
+          "hi": "तोता",
+          "hiSay": "Totaa"
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "en": "crow",
+          "hi": "कौआ",
+          "hiSay": "Kauaa"
+        },
+        {
+          "emoji": "🦚",
+          "en": "peacock",
+          "hi": "मोर",
+          "hiSay": "Mor"
+        },
+        {
+          "emoji": "🐔",
+          "en": "hen",
+          "hi": "मुर्गी",
+          "hiSay": "Murgee"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🐄 cow = ___",
+          "options": [
+            "बंदर",
+            "कौआ",
+            "गाय"
+          ],
+          "answer": "गाय"
+        },
+        {
+          "text": "🐕 dog = ___",
+          "options": [
+            "गाय",
+            "कुत्ता",
+            "बाघ"
+          ],
+          "answer": "कुत्ता"
+        },
+        {
+          "text": "🐈 cat = ___",
+          "options": [
+            "बिल्ली",
+            "मोर",
+            "बंदर"
+          ],
+          "answer": "बिल्ली"
+        },
+        {
+          "text": "🐐 goat = ___",
+          "options": [
+            "कुत्ता",
+            "बाघ",
+            "बकरी"
+          ],
+          "answer": "बकरी"
+        },
+        {
+          "text": "🐒 monkey = ___",
+          "options": [
+            "मोर",
+            "बंदर",
+            "हाथी"
+          ],
+          "answer": "बंदर"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "गाय",
+          "en": "cow"
+        },
+        {
+          "text": "कुत्ता",
+          "en": "dog"
+        },
+        {
+          "text": "बिल्ली",
+          "en": "cat"
+        },
+        {
+          "text": "बकरी",
+          "en": "goat"
+        },
+        {
+          "text": "बंदर",
+          "en": "monkey"
+        },
+        {
+          "text": "हाथी",
+          "en": "elephant"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Draw your favourite animal and say its name in Hindi."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐄 Which word means \"cow\"?",
+        "options": [
+          {
+            "label": "बंदर"
+          },
+          {
+            "label": "कौआ"
+          },
+          {
+            "label": "गाय"
+          }
+        ],
+        "answer": "गाय",
+        "hintLadder": [
+          "Think of: cow.",
+          "It begins with ग.",
+          "Say it: Gaay."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐕 Which word means \"dog\"?",
+        "options": [
+          {
+            "label": "गाय"
+          },
+          {
+            "label": "कुत्ता"
+          },
+          {
+            "label": "बाघ"
+          }
+        ],
+        "answer": "कुत्ता",
+        "hintLadder": [
+          "Think of: dog.",
+          "It begins with क.",
+          "Say it: Kuttaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐈 Which word means \"cat\"?",
+        "options": [
+          {
+            "label": "बिल्ली"
+          },
+          {
+            "label": "मोर"
+          },
+          {
+            "label": "बंदर"
+          }
+        ],
+        "answer": "बिल्ली",
+        "hintLadder": [
+          "Think of: cat.",
+          "It begins with ब.",
+          "Say it: Billee."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does बकरी (Bakree) mean?",
+        "options": [
+          {
+            "label": "dog"
+          },
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "goat"
+          }
+        ],
+        "answer": "goat",
+        "hintLadder": [
+          "Say it aloud: Bakree.",
+          "Think of the picture 🐐.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बंदर (Bandar) mean?",
+        "options": [
+          {
+            "label": "peacock"
+          },
+          {
+            "label": "monkey"
+          },
+          {
+            "label": "elephant"
+          }
+        ],
+        "answer": "monkey",
+        "hintLadder": [
+          "Say it aloud: Bandar.",
+          "Think of the picture 🐒.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does हाथी (Haathee) mean?",
+        "options": [
+          {
+            "label": "elephant"
+          },
+          {
+            "label": "parrot"
+          },
+          {
+            "label": "dog"
+          }
+        ],
+        "answer": "elephant",
+        "hintLadder": [
+          "Say it aloud: Haathee.",
+          "Think of the picture 🐘.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🐘 Which word means \"elephant\"?",
+        "options": [
+          {
+            "label": "मुर्गी"
+          },
+          {
+            "label": "बंदर"
+          },
+          {
+            "label": "हाथी"
+          }
+        ],
+        "answer": "हाथी",
+        "hintLadder": [
+          "Think of: elephant.",
+          "It begins with ह.",
+          "Say it: Haathee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🦁 Which word means \"lion\"?",
+        "options": [
+          {
+            "label": "तोता"
+          },
+          {
+            "label": "शेर"
+          },
+          {
+            "label": "बिल्ली"
+          }
+        ],
+        "answer": "शेर",
+        "hintLadder": [
+          "Think of: lion.",
+          "It begins with श.",
+          "Say it: Sher."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🐅 Which word means \"tiger\"?",
+        "options": [
+          {
+            "label": "बाघ"
+          },
+          {
+            "label": "हाथी"
+          },
+          {
+            "label": "मुर्गी"
+          }
+        ],
+        "answer": "बाघ",
+        "hintLadder": [
+          "Think of: tiger.",
+          "It begins with ब.",
+          "Say it: Baagh."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does शेर (Sher) mean?",
+        "options": [
+          {
+            "label": "crow"
+          },
+          {
+            "label": "cat"
+          },
+          {
+            "label": "lion"
+          }
+        ],
+        "answer": "lion",
+        "hintLadder": [
+          "Say it aloud: Sher.",
+          "Think of the picture 🦁.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does बाघ (Baagh) mean?",
+        "options": [
+          {
+            "label": "elephant"
+          },
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "cow"
+          }
+        ],
+        "answer": "tiger",
+        "hintLadder": [
+          "Say it aloud: Baagh.",
+          "Think of the picture 🐅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "🦜 Which word means \"parrot\"?",
+        "options": [
+          {
+            "label": "तोता"
+          },
+          {
+            "label": "बकरी"
+          },
+          {
+            "label": "कौआ"
+          }
+        ],
+        "answer": "तोता",
+        "hintLadder": [
+          "Think of: parrot.",
+          "It begins with त.",
+          "Say it: Totaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does तोता (Totaa) mean?",
+        "options": [
+          {
+            "label": "lion"
+          },
+          {
+            "label": "cow"
+          },
+          {
+            "label": "parrot"
+          }
+        ],
+        "answer": "parrot",
+        "hintLadder": [
+          "Say it aloud: Totaa.",
+          "Think of the picture 🦜.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🐦‍⬛ Which word means \"crow\"?",
+        "options": [
+          {
+            "label": "बकरी"
+          },
+          {
+            "label": "कौआ"
+          },
+          {
+            "label": "मोर"
+          }
+        ],
+        "answer": "कौआ",
+        "hintLadder": [
+          "Think of: crow.",
+          "It begins with क.",
+          "Say it: Kauaa."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Name six animals or birds in Hindi and say which one gives us milk.",
+  "revisionCard": {
+    "summary": "गाय cow, कुत्ता dog, बिल्ली cat, बंदर monkey, हाथी elephant, तोता parrot.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Hindi · Words: animals and birds",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 60
+}

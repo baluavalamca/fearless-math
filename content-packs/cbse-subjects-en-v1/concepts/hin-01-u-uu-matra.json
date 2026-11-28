@@ -1,0 +1,572 @@
+{
+  "id": "hin-01-u-uu-matra",
+  "subject": "hindi",
+  "name": "उ और ऊ की मात्रा ( ु ू )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-01-i-ii-matra"
+  ],
+  "whatIsIt": "ु (उ की मात्रा) gives a short 'u': कु. ू (ऊ की मात्रा) gives a long 'oo': कू. Both sit under the letter.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "पुल",
+          "lang": "hi",
+          "say": "Pul",
+          "en": "bridge",
+          "emoji": "🌉"
+        },
+        {
+          "text": "गुलाब",
+          "lang": "hi",
+          "say": "Gulaab",
+          "en": "rose",
+          "emoji": "🌹"
+        },
+        {
+          "text": "सुई",
+          "lang": "hi",
+          "say": "Suee",
+          "en": "needle",
+          "emoji": "🪡"
+        },
+        {
+          "text": "फूल",
+          "lang": "hi",
+          "say": "Phool",
+          "en": "flower",
+          "emoji": "🌸"
+        },
+        {
+          "text": "भालू",
+          "lang": "hi",
+          "say": "Bhaaloo",
+          "en": "bear",
+          "emoji": "🐻"
+        },
+        {
+          "text": "सूरज",
+          "lang": "hi",
+          "say": "Sooraj",
+          "en": "sun",
+          "emoji": "☀️"
+        },
+        {
+          "text": "जूता",
+          "lang": "hi",
+          "say": "Jootaa",
+          "en": "shoe",
+          "emoji": "👟"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "ु and ू",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "कु",
+          "खु",
+          "गु",
+          "घु",
+          "चु"
+        ],
+        [
+          "जु",
+          "टु",
+          "डु",
+          "तु",
+          "दु"
+        ],
+        [
+          "कू",
+          "खू",
+          "गू",
+          "घू",
+          "चू"
+        ],
+        [
+          "जू",
+          "टू",
+          "डू",
+          "तू",
+          "दू"
+        ]
+      ],
+      "note": "Both go under the letter. ु is short (ku), ू is long (koo)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🌉",
+          "en": "bridge",
+          "hi": "पुल",
+          "hiSay": "Pul"
+        },
+        {
+          "emoji": "🌹",
+          "en": "rose",
+          "hi": "गुलाब",
+          "hiSay": "Gulaab"
+        },
+        {
+          "emoji": "🪡",
+          "en": "needle",
+          "hi": "सुई",
+          "hiSay": "Suee"
+        },
+        {
+          "emoji": "🌸",
+          "en": "flower",
+          "hi": "फूल",
+          "hiSay": "Phool"
+        },
+        {
+          "emoji": "🐻",
+          "en": "bear",
+          "hi": "भालू",
+          "hiSay": "Bhaaloo"
+        },
+        {
+          "emoji": "☀️",
+          "en": "sun",
+          "hi": "सूरज",
+          "hiSay": "Sooraj"
+        },
+        {
+          "emoji": "👟",
+          "en": "shoe",
+          "hi": "जूता",
+          "hiSay": "Jootaa"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🌉 bridge = ___",
+          "options": [
+            "भालू",
+            "फूल",
+            "पुल"
+          ],
+          "answer": "पुल"
+        },
+        {
+          "text": "🌹 rose = ___",
+          "options": [
+            "जूता",
+            "गुलाब",
+            "पुल"
+          ],
+          "answer": "गुलाब"
+        },
+        {
+          "text": "🪡 needle = ___",
+          "options": [
+            "सुई",
+            "भालू",
+            "फूल"
+          ],
+          "answer": "सुई"
+        },
+        {
+          "text": "🌸 flower = ___",
+          "options": [
+            "पुल",
+            "जूता",
+            "फूल"
+          ],
+          "answer": "फूल"
+        },
+        {
+          "text": "🐻 bear = ___",
+          "options": [
+            "सुई",
+            "भालू",
+            "फूल"
+          ],
+          "answer": "भालू"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "गुलाब का फूल।",
+          "en": "A rose flower."
+        },
+        {
+          "text": "सूरज निकला।",
+          "en": "The sun came out."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write कु, कू, फु, फू, सु, सू."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🌉 Which word means \"bridge\"?",
+        "options": [
+          {
+            "label": "भालू"
+          },
+          {
+            "label": "फूल"
+          },
+          {
+            "label": "पुल"
+          }
+        ],
+        "answer": "पुल",
+        "hintLadder": [
+          "Think of: bridge.",
+          "It begins with प.",
+          "Say it: Pul."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🌹 Which word means \"rose\"?",
+        "options": [
+          {
+            "label": "जूता"
+          },
+          {
+            "label": "गुलाब"
+          },
+          {
+            "label": "पुल"
+          }
+        ],
+        "answer": "गुलाब",
+        "hintLadder": [
+          "Think of: rose.",
+          "It begins with ग.",
+          "Say it: Gulaab."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🪡 Which word means \"needle\"?",
+        "options": [
+          {
+            "label": "सुई"
+          },
+          {
+            "label": "भालू"
+          },
+          {
+            "label": "फूल"
+          }
+        ],
+        "answer": "सुई",
+        "hintLadder": [
+          "Think of: needle.",
+          "It begins with स.",
+          "Say it: Suee."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does फूल (Phool) mean?",
+        "options": [
+          {
+            "label": "bridge"
+          },
+          {
+            "label": "shoe"
+          },
+          {
+            "label": "flower"
+          }
+        ],
+        "answer": "flower",
+        "hintLadder": [
+          "Say it aloud: Phool.",
+          "Think of the picture 🌸.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does भालू (Bhaaloo) mean?",
+        "options": [
+          {
+            "label": "needle"
+          },
+          {
+            "label": "bear"
+          },
+          {
+            "label": "flower"
+          }
+        ],
+        "answer": "bear",
+        "hintLadder": [
+          "Say it aloud: Bhaaloo.",
+          "Think of the picture 🐻.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does सूरज (Sooraj) mean?",
+        "options": [
+          {
+            "label": "sun"
+          },
+          {
+            "label": "bridge"
+          },
+          {
+            "label": "shoe"
+          }
+        ],
+        "answer": "sun",
+        "hintLadder": [
+          "Say it aloud: Sooraj.",
+          "Think of the picture ☀️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in पुल (Pul)?",
+        "options": [
+          {
+            "label": "अनुस्वार ( ◌ं )"
+          },
+          {
+            "label": "ई की मात्रा ( ◌ी )"
+          },
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          }
+        ],
+        "answer": "उ की मात्रा ( ◌ु )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Pul.",
+          "It is the उ की मात्रा ( ◌ु ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "☀️ Which word means \"sun\"?",
+        "options": [
+          {
+            "label": "जूता"
+          },
+          {
+            "label": "सूरज"
+          },
+          {
+            "label": "पुल"
+          }
+        ],
+        "answer": "सूरज",
+        "hintLadder": [
+          "Think of: sun.",
+          "It begins with स.",
+          "Say it: Sooraj."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in गुलाब (Gulaab)?",
+        "options": [
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          }
+        ],
+        "answer": "उ की मात्रा ( ◌ु )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Gulaab.",
+          "It is the उ की मात्रा ( ◌ु ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in फूल (Phool)?",
+        "options": [
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          },
+          {
+            "label": "ऊ की मात्रा ( ◌ू )"
+          }
+        ],
+        "answer": "ऊ की मात्रा ( ◌ू )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Phool.",
+          "It is the ऊ की मात्रा ( ◌ू ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "👟 Which word means \"shoe\"?",
+        "options": [
+          {
+            "label": "सुई"
+          },
+          {
+            "label": "जूता"
+          },
+          {
+            "label": "फूल"
+          }
+        ],
+        "answer": "जूता",
+        "hintLadder": [
+          "Think of: shoe.",
+          "It begins with ज.",
+          "Say it: Jootaa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does जूता (Jootaa) mean?",
+        "options": [
+          {
+            "label": "shoe"
+          },
+          {
+            "label": "bridge"
+          },
+          {
+            "label": "sun"
+          }
+        ],
+        "answer": "shoe",
+        "hintLadder": [
+          "Say it aloud: Jootaa.",
+          "Think of the picture 👟.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in भालू (Bhaaloo)?",
+        "options": [
+          {
+            "label": "ओ की मात्रा ( ◌ो )"
+          },
+          {
+            "label": "इ की मात्रा ( ◌ि )"
+          },
+          {
+            "label": "ऊ की मात्रा ( ◌ू )"
+          }
+        ],
+        "answer": "ऊ की मात्रा ( ◌ू )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Bhaaloo.",
+          "It is the ऊ की मात्रा ( ◌ू ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does पुल (Pul) mean?",
+        "options": [
+          {
+            "label": "shoe"
+          },
+          {
+            "label": "bridge"
+          },
+          {
+            "label": "rose"
+          }
+        ],
+        "answer": "bridge",
+        "hintLadder": [
+          "Say it aloud: Pul.",
+          "Think of the picture 🌉.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read पुल and फूल and tell the difference between ु and ू.",
+  "revisionCard": {
+    "summary": "ु = उ की मात्रा (short): पुल, गुलाब. ू = ऊ की मात्रा (long): फूल, भालू, सूरज.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · मात्राएँ: उ, ऊ",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 120
+}

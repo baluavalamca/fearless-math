@@ -1,0 +1,627 @@
+{
+  "id": "hin-04-vachan-2",
+  "subject": "hindi",
+  "name": "वचन 2 · More One and Many",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "More words for one and many: नदी → नदियाँ, माला → मालाएँ, कहानी → कहानियाँ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "नदी · नदियाँ",
+          "lang": "hi",
+          "say": "Nadee · Nadiyaan",
+          "en": "river · rivers",
+          "emoji": "🏞️"
+        },
+        {
+          "text": "माला · मालाएँ",
+          "lang": "hi",
+          "say": "Maalaa · Maalaaen",
+          "en": "garland · garlands",
+          "emoji": "📿"
+        },
+        {
+          "text": "कहानी · कहानियाँ",
+          "lang": "hi",
+          "say": "Kahaanee · Kahaaniyaan",
+          "en": "story · stories",
+          "emoji": "📖"
+        },
+        {
+          "text": "बच्चा · बच्चे",
+          "lang": "hi",
+          "say": "Bachchaa · Bachche",
+          "en": "child · children",
+          "emoji": "🧒"
+        },
+        {
+          "text": "पत्ता · पत्ते",
+          "lang": "hi",
+          "say": "Pattaa · Patte",
+          "en": "leaf · leaves",
+          "emoji": "🍃"
+        },
+        {
+          "text": "रात · रातें",
+          "lang": "hi",
+          "say": "Raat · Raaten",
+          "en": "night · nights",
+          "emoji": "🌙"
+        },
+        {
+          "text": "आँख · आँखें",
+          "lang": "hi",
+          "say": "Aankh · Aankhen",
+          "en": "eye · eyes",
+          "emoji": "👁️"
+        },
+        {
+          "text": "गुड़िया · गुड़ियाँ",
+          "lang": "hi",
+          "say": "Guriyaa · Guriyaan",
+          "en": "doll · dolls",
+          "emoji": "🪆"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Patterns",
+      "lang": "hi",
+      "rule": "-ई / -इया → -इयाँ (नदी → नदियाँ, गुड़िया → गुड़ियाँ). Feminine -आ → -आएँ (माला → मालाएँ). Masculine -आ → -ए (बच्चा → बच्चे). Others add -एँ (रात → रातें).",
+      "examples": [
+        {
+          "text": "नदियाँ",
+          "say": "Nadiyaan",
+          "en": "rivers"
+        },
+        {
+          "text": "मालाएँ",
+          "say": "Maalaaen",
+          "en": "garlands"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🏞️",
+          "en": "river",
+          "hi": "नदी",
+          "hiSay": "Nadee"
+        },
+        {
+          "emoji": "📿",
+          "en": "garland",
+          "hi": "माला",
+          "hiSay": "Maalaa"
+        },
+        {
+          "emoji": "📖",
+          "en": "story",
+          "hi": "कहानी",
+          "hiSay": "Kahaanee"
+        },
+        {
+          "emoji": "🧒",
+          "en": "child",
+          "hi": "बच्चा",
+          "hiSay": "Bachchaa"
+        },
+        {
+          "emoji": "🍃",
+          "en": "leaf",
+          "hi": "पत्ता",
+          "hiSay": "Pattaa"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "hi": "रात",
+          "hiSay": "Raat"
+        },
+        {
+          "emoji": "👁️",
+          "en": "eye",
+          "hi": "आँख",
+          "hiSay": "Aankh"
+        },
+        {
+          "emoji": "🪆",
+          "en": "doll",
+          "hi": "गुड़िया",
+          "hiSay": "Guriyaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "One and many",
+      "prompt": "Tap the word for one, then the word for many.",
+      "pairs": [
+        {
+          "emoji": "🏞️",
+          "left": "नदी",
+          "right": "नदियाँ"
+        },
+        {
+          "emoji": "📿",
+          "left": "माला",
+          "right": "मालाएँ"
+        },
+        {
+          "emoji": "📖",
+          "left": "कहानी",
+          "right": "कहानियाँ"
+        },
+        {
+          "emoji": "🧒",
+          "left": "बच्चा",
+          "right": "बच्चे"
+        },
+        {
+          "emoji": "🍃",
+          "left": "पत्ता",
+          "right": "पत्ते"
+        },
+        {
+          "emoji": "🌙",
+          "left": "रात",
+          "right": "रातें"
+        },
+        {
+          "emoji": "👁️",
+          "left": "आँख",
+          "right": "आँखें"
+        },
+        {
+          "emoji": "🪆",
+          "left": "गुड़िया",
+          "right": "गुड़ियाँ"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the word for many.",
+      "items": [
+        {
+          "text": "नदी (river) → ___",
+          "options": [
+            "पत्ते",
+            "कहानियाँ",
+            "नदियाँ"
+          ],
+          "answer": "नदियाँ"
+        },
+        {
+          "text": "माला (garland) → ___",
+          "options": [
+            "रातें",
+            "मालाएँ",
+            "गुड़ियाँ"
+          ],
+          "answer": "मालाएँ"
+        },
+        {
+          "text": "कहानी (story) → ___",
+          "options": [
+            "कहानियाँ",
+            "बच्चे",
+            "नदियाँ"
+          ],
+          "answer": "कहानियाँ"
+        },
+        {
+          "text": "बच्चा (child) → ___",
+          "options": [
+            "आँखें",
+            "पत्ते",
+            "बच्चे"
+          ],
+          "answer": "बच्चे"
+        },
+        {
+          "text": "पत्ता (leaf) → ___",
+          "options": [
+            "गुड़ियाँ",
+            "पत्ते",
+            "मालाएँ"
+          ],
+          "answer": "पत्ते"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "नदी",
+          "en": "river"
+        },
+        {
+          "text": "माला",
+          "en": "garland"
+        },
+        {
+          "text": "कहानी",
+          "en": "story"
+        },
+        {
+          "text": "बच्चा",
+          "en": "child"
+        },
+        {
+          "text": "पत्ता",
+          "en": "leaf"
+        },
+        {
+          "text": "रात",
+          "en": "night"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write six words for one thing and change each into many."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🏞️ Which word means \"river\"?",
+        "options": [
+          {
+            "label": "पत्ता"
+          },
+          {
+            "label": "कहानी"
+          },
+          {
+            "label": "नदी"
+          }
+        ],
+        "answer": "नदी",
+        "hintLadder": [
+          "Think of: river.",
+          "It begins with न.",
+          "Say it: Nadee."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "📿 Which word means \"garland\"?",
+        "options": [
+          {
+            "label": "रात"
+          },
+          {
+            "label": "माला"
+          },
+          {
+            "label": "गुड़िया"
+          }
+        ],
+        "answer": "माला",
+        "hintLadder": [
+          "Think of: garland.",
+          "It begins with म.",
+          "Say it: Maalaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "📖 Which word means \"story\"?",
+        "options": [
+          {
+            "label": "कहानी"
+          },
+          {
+            "label": "बच्चा"
+          },
+          {
+            "label": "नदी"
+          }
+        ],
+        "answer": "कहानी",
+        "hintLadder": [
+          "Think of: story.",
+          "It begins with क.",
+          "Say it: Kahaanee."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does बच्चा (Bachchaa) mean?",
+        "options": [
+          {
+            "label": "eye"
+          },
+          {
+            "label": "leaf"
+          },
+          {
+            "label": "child"
+          }
+        ],
+        "answer": "child",
+        "hintLadder": [
+          "Say it aloud: Bachchaa.",
+          "Think of the picture 🧒.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पत्ता (Pattaa) mean?",
+        "options": [
+          {
+            "label": "doll"
+          },
+          {
+            "label": "leaf"
+          },
+          {
+            "label": "garland"
+          }
+        ],
+        "answer": "leaf",
+        "hintLadder": [
+          "Say it aloud: Pattaa.",
+          "Think of the picture 🍃.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does रात (Raat) mean?",
+        "options": [
+          {
+            "label": "night"
+          },
+          {
+            "label": "leaf"
+          },
+          {
+            "label": "story"
+          }
+        ],
+        "answer": "night",
+        "hintLadder": [
+          "Say it aloud: Raat.",
+          "Think of the picture 🌙.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the word for many of नदी (Nadee)?",
+        "options": [
+          {
+            "label": "मालाएँ"
+          },
+          {
+            "label": "आँखें"
+          },
+          {
+            "label": "नदियाँ"
+          }
+        ],
+        "answer": "नदियाँ",
+        "hintLadder": [
+          "नदी means \"river\".",
+          "Think: \"rivers\".",
+          "Say it: Nadiyaan."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🌙 Which word means \"night\"?",
+        "options": [
+          {
+            "label": "माला"
+          },
+          {
+            "label": "रात"
+          },
+          {
+            "label": "बच्चा"
+          }
+        ],
+        "answer": "रात",
+        "hintLadder": [
+          "Think of: night.",
+          "It begins with र.",
+          "Say it: Raat."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the word for many of माला (Maalaa)?",
+        "options": [
+          {
+            "label": "मालाएँ"
+          },
+          {
+            "label": "गुड़ियाँ"
+          },
+          {
+            "label": "रातें"
+          }
+        ],
+        "answer": "मालाएँ",
+        "hintLadder": [
+          "माला means \"garland\".",
+          "Think: \"garlands\".",
+          "Say it: Maalaaen."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the word for many of बच्चा (Bachchaa)?",
+        "options": [
+          {
+            "label": "कहानियाँ"
+          },
+          {
+            "label": "नदियाँ"
+          },
+          {
+            "label": "बच्चे"
+          }
+        ],
+        "answer": "बच्चे",
+        "hintLadder": [
+          "बच्चा means \"child\".",
+          "Think: \"children\".",
+          "Say it: Bachche."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "👁️ Which word means \"eye\"?",
+        "options": [
+          {
+            "label": "बच्चा"
+          },
+          {
+            "label": "आँख"
+          },
+          {
+            "label": "रात"
+          }
+        ],
+        "answer": "आँख",
+        "hintLadder": [
+          "Think of: eye.",
+          "It begins with आ.",
+          "Say it: Aankh."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does आँख (Aankh) mean?",
+        "options": [
+          {
+            "label": "eye"
+          },
+          {
+            "label": "garland"
+          },
+          {
+            "label": "doll"
+          }
+        ],
+        "answer": "eye",
+        "hintLadder": [
+          "Say it aloud: Aankh.",
+          "Think of the picture 👁️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the word for many of पत्ता (Pattaa)?",
+        "options": [
+          {
+            "label": "रातें"
+          },
+          {
+            "label": "कहानियाँ"
+          },
+          {
+            "label": "पत्ते"
+          }
+        ],
+        "answer": "पत्ते",
+        "hintLadder": [
+          "पत्ता means \"leaf\".",
+          "Think: \"leaves\".",
+          "Say it: Patte."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🪆 Which word means \"doll\"?",
+        "options": [
+          {
+            "label": "रात"
+          },
+          {
+            "label": "गुड़िया"
+          },
+          {
+            "label": "नदी"
+          }
+        ],
+        "answer": "गुड़िया",
+        "hintLadder": [
+          "Think of: doll.",
+          "It begins with ग.",
+          "Say it: Guriyaa."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone four Hindi words and how each changes into many.",
+  "revisionCard": {
+    "summary": "नदी–नदियाँ, माला–मालाएँ, कहानी–कहानियाँ, बच्चा–बच्चे, पत्ता–पत्ते, रात–रातें, आँख–आँखें.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · व्याकरण: वचन",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 420
+}

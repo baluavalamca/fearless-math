@@ -1,0 +1,572 @@
+{
+  "id": "hin-01-e-ai-matra",
+  "subject": "hindi",
+  "name": "ए और ऐ की मात्रा ( े ै )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-01-ri-matra"
+  ],
+  "whatIsIt": "े (ए की मात्रा) gives 'e': के. ै (ऐ की मात्रा) gives 'ai': कै. Both sit on top of the letter.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "सेब",
+          "lang": "hi",
+          "say": "Seb",
+          "en": "apple",
+          "emoji": "🍎"
+        },
+        {
+          "text": "केला",
+          "lang": "hi",
+          "say": "Kelaa",
+          "en": "banana",
+          "emoji": "🍌"
+        },
+        {
+          "text": "मेला",
+          "lang": "hi",
+          "say": "Melaa",
+          "en": "fair",
+          "emoji": "🎡"
+        },
+        {
+          "text": "शेर",
+          "lang": "hi",
+          "say": "Sher",
+          "en": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "text": "बैल",
+          "lang": "hi",
+          "say": "Bail",
+          "en": "ox",
+          "emoji": "🐂"
+        },
+        {
+          "text": "पैर",
+          "lang": "hi",
+          "say": "Pair",
+          "en": "foot",
+          "emoji": "🦶"
+        },
+        {
+          "text": "थैला",
+          "lang": "hi",
+          "say": "Thailaa",
+          "en": "bag",
+          "emoji": "👜"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "े and ै",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "के",
+          "खे",
+          "गे",
+          "घे",
+          "चे"
+        ],
+        [
+          "ने",
+          "पे",
+          "बे",
+          "मे",
+          "रे"
+        ],
+        [
+          "कै",
+          "खै",
+          "गै",
+          "घै",
+          "चै"
+        ],
+        [
+          "नै",
+          "पै",
+          "बै",
+          "मै",
+          "रै"
+        ]
+      ],
+      "note": "One stroke on top: े (ke). Two strokes: ै (kai)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🍎",
+          "en": "apple",
+          "hi": "सेब",
+          "hiSay": "Seb"
+        },
+        {
+          "emoji": "🍌",
+          "en": "banana",
+          "hi": "केला",
+          "hiSay": "Kelaa"
+        },
+        {
+          "emoji": "🎡",
+          "en": "fair",
+          "hi": "मेला",
+          "hiSay": "Melaa"
+        },
+        {
+          "emoji": "🦁",
+          "en": "lion",
+          "hi": "शेर",
+          "hiSay": "Sher"
+        },
+        {
+          "emoji": "🐂",
+          "en": "ox",
+          "hi": "बैल",
+          "hiSay": "Bail"
+        },
+        {
+          "emoji": "🦶",
+          "en": "foot",
+          "hi": "पैर",
+          "hiSay": "Pair"
+        },
+        {
+          "emoji": "👜",
+          "en": "bag",
+          "hi": "थैला",
+          "hiSay": "Thailaa"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🍎 apple = ___",
+          "options": [
+            "बैल",
+            "शेर",
+            "सेब"
+          ],
+          "answer": "सेब"
+        },
+        {
+          "text": "🍌 banana = ___",
+          "options": [
+            "थैला",
+            "केला",
+            "सेब"
+          ],
+          "answer": "केला"
+        },
+        {
+          "text": "🎡 fair = ___",
+          "options": [
+            "मेला",
+            "बैल",
+            "शेर"
+          ],
+          "answer": "मेला"
+        },
+        {
+          "text": "🦁 lion = ___",
+          "options": [
+            "सेब",
+            "थैला",
+            "शेर"
+          ],
+          "answer": "शेर"
+        },
+        {
+          "text": "🐂 ox = ___",
+          "options": [
+            "मेला",
+            "बैल",
+            "शेर"
+          ],
+          "answer": "बैल"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "मेले में केला।",
+          "en": "Bananas at the fair."
+        },
+        {
+          "text": "बैल खेत में है।",
+          "en": "The ox is in the field."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write के, कै, मे, मै, से, सै."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🍎 Which word means \"apple\"?",
+        "options": [
+          {
+            "label": "बैल"
+          },
+          {
+            "label": "शेर"
+          },
+          {
+            "label": "सेब"
+          }
+        ],
+        "answer": "सेब",
+        "hintLadder": [
+          "Think of: apple.",
+          "It begins with स.",
+          "Say it: Seb."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍌 Which word means \"banana\"?",
+        "options": [
+          {
+            "label": "थैला"
+          },
+          {
+            "label": "केला"
+          },
+          {
+            "label": "सेब"
+          }
+        ],
+        "answer": "केला",
+        "hintLadder": [
+          "Think of: banana.",
+          "It begins with क.",
+          "Say it: Kelaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🎡 Which word means \"fair\"?",
+        "options": [
+          {
+            "label": "मेला"
+          },
+          {
+            "label": "बैल"
+          },
+          {
+            "label": "शेर"
+          }
+        ],
+        "answer": "मेला",
+        "hintLadder": [
+          "Think of: fair.",
+          "It begins with म.",
+          "Say it: Melaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does शेर (Sher) mean?",
+        "options": [
+          {
+            "label": "apple"
+          },
+          {
+            "label": "bag"
+          },
+          {
+            "label": "lion"
+          }
+        ],
+        "answer": "lion",
+        "hintLadder": [
+          "Say it aloud: Sher.",
+          "Think of the picture 🦁.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बैल (Bail) mean?",
+        "options": [
+          {
+            "label": "fair"
+          },
+          {
+            "label": "ox"
+          },
+          {
+            "label": "lion"
+          }
+        ],
+        "answer": "ox",
+        "hintLadder": [
+          "Say it aloud: Bail.",
+          "Think of the picture 🐂.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does पैर (Pair) mean?",
+        "options": [
+          {
+            "label": "foot"
+          },
+          {
+            "label": "apple"
+          },
+          {
+            "label": "bag"
+          }
+        ],
+        "answer": "foot",
+        "hintLadder": [
+          "Say it aloud: Pair.",
+          "Think of the picture 🦶.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in सेब (Seb)?",
+        "options": [
+          {
+            "label": "अनुस्वार ( ◌ं )"
+          },
+          {
+            "label": "ई की मात्रा ( ◌ी )"
+          },
+          {
+            "label": "ए की मात्रा ( ◌े )"
+          }
+        ],
+        "answer": "ए की मात्रा ( ◌े )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Seb.",
+          "It is the ए की मात्रा ( ◌े ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🦶 Which word means \"foot\"?",
+        "options": [
+          {
+            "label": "थैला"
+          },
+          {
+            "label": "पैर"
+          },
+          {
+            "label": "सेब"
+          }
+        ],
+        "answer": "पैर",
+        "hintLadder": [
+          "Think of: foot.",
+          "It begins with प.",
+          "Say it: Pair."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in केला (Kelaa)?",
+        "options": [
+          {
+            "label": "ए की मात्रा ( ◌े )"
+          },
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          }
+        ],
+        "answer": "ए की मात्रा ( ◌े )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Kelaa.",
+          "It is the ए की मात्रा ( ◌े ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in शेर (Sher)?",
+        "options": [
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          },
+          {
+            "label": "ए की मात्रा ( ◌े )"
+          }
+        ],
+        "answer": "ए की मात्रा ( ◌े )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Sher.",
+          "It is the ए की मात्रा ( ◌े ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "👜 Which word means \"bag\"?",
+        "options": [
+          {
+            "label": "मेला"
+          },
+          {
+            "label": "थैला"
+          },
+          {
+            "label": "शेर"
+          }
+        ],
+        "answer": "थैला",
+        "hintLadder": [
+          "Think of: bag.",
+          "It begins with थ.",
+          "Say it: Thailaa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does थैला (Thailaa) mean?",
+        "options": [
+          {
+            "label": "bag"
+          },
+          {
+            "label": "apple"
+          },
+          {
+            "label": "foot"
+          }
+        ],
+        "answer": "bag",
+        "hintLadder": [
+          "Say it aloud: Thailaa.",
+          "Think of the picture 👜.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in बैल (Bail)?",
+        "options": [
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "औ की मात्रा ( ◌ौ )"
+          },
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          }
+        ],
+        "answer": "ऐ की मात्रा ( ◌ै )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Bail.",
+          "It is the ऐ की मात्रा ( ◌ै ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does सेब (Seb) mean?",
+        "options": [
+          {
+            "label": "bag"
+          },
+          {
+            "label": "apple"
+          },
+          {
+            "label": "banana"
+          }
+        ],
+        "answer": "apple",
+        "hintLadder": [
+          "Say it aloud: Seb.",
+          "Think of the picture 🍎.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read सेब and बैल and show one stroke and two strokes.",
+  "revisionCard": {
+    "summary": "े = ए की मात्रा: सेब, केला, शेर. ै = ऐ की मात्रा: बैल, पैर, थैला.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · मात्राएँ: ए, ऐ",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 140
+}

@@ -1,0 +1,576 @@
+{
+  "id": "tel-03-directions-time",
+  "subject": "telugu",
+  "name": "దిక్కులు, సమయం · Directions and Time of Day",
+  "grade": 3,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The four directions (తూర్పు, పడమర, ఉత్తరం, దక్షిణం) and the times of day (ఉదయం, మధ్యాహ్నం, సాయంత్రం, రాత్రి).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "తూర్పు",
+          "lang": "te",
+          "say": "Toorpu",
+          "en": "east",
+          "emoji": "🌅"
+        },
+        {
+          "text": "పడమర",
+          "lang": "te",
+          "say": "Padamara",
+          "en": "west",
+          "emoji": "🌇"
+        },
+        {
+          "text": "ఉత్తరం",
+          "lang": "te",
+          "say": "Uttaram",
+          "en": "north"
+        },
+        {
+          "text": "దక్షిణం",
+          "lang": "te",
+          "say": "Dakshinam",
+          "en": "south"
+        },
+        {
+          "text": "ఉదయం",
+          "lang": "te",
+          "say": "Udayam",
+          "en": "morning",
+          "emoji": "🌄"
+        },
+        {
+          "text": "మధ్యాహ్నం",
+          "lang": "te",
+          "say": "Madhyaahnam",
+          "en": "afternoon",
+          "emoji": "☀️"
+        },
+        {
+          "text": "సాయంత్రం",
+          "lang": "te",
+          "say": "Saayantram",
+          "en": "evening",
+          "emoji": "🌆"
+        },
+        {
+          "text": "రాత్రి",
+          "lang": "te",
+          "say": "Raatri",
+          "en": "night",
+          "emoji": "🌙"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "The sun shows the way",
+      "lang": "te",
+      "rule": "The sun rises in the తూర్పు (east) in the ఉదయం (morning) and sets in the పడమర (west) in the సాయంత్రం (evening).",
+      "examples": [
+        {
+          "text": "సూర్యుడు తూర్పున ఉదయిస్తాడు.",
+          "say": "Sooryudu toorpuna udayistaadu.",
+          "en": "The sun rises in the east."
+        },
+        {
+          "text": "సూర్యుడు పడమర అస్తమిస్తాడు.",
+          "say": "Sooryudu padamara astamistaadu.",
+          "en": "The sun sets in the west."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🌅",
+          "en": "east",
+          "te": "తూర్పు",
+          "teSay": "Toorpu"
+        },
+        {
+          "emoji": "🌇",
+          "en": "west",
+          "te": "పడమర",
+          "teSay": "Padamara"
+        },
+        {
+          "en": "north",
+          "te": "ఉత్తరం",
+          "teSay": "Uttaram"
+        },
+        {
+          "en": "south",
+          "te": "దక్షిణం",
+          "teSay": "Dakshinam"
+        },
+        {
+          "emoji": "🌄",
+          "en": "morning",
+          "te": "ఉదయం",
+          "teSay": "Udayam"
+        },
+        {
+          "emoji": "☀️",
+          "en": "afternoon",
+          "te": "మధ్యాహ్నం",
+          "teSay": "Madhyaahnam"
+        },
+        {
+          "emoji": "🌆",
+          "en": "evening",
+          "te": "సాయంత్రం",
+          "teSay": "Saayantram"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "te": "రాత్రి",
+          "teSay": "Raatri"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🌅 east = ___",
+          "options": [
+            "ఉదయం",
+            "ఉత్తరం",
+            "తూర్పు"
+          ],
+          "answer": "తూర్పు"
+        },
+        {
+          "text": "🌇 west = ___",
+          "options": [
+            "మధ్యాహ్నం",
+            "పడమర",
+            "రాత్రి"
+          ],
+          "answer": "పడమర"
+        },
+        {
+          "text": "north = ___",
+          "options": [
+            "ఉత్తరం",
+            "దక్షిణం",
+            "తూర్పు"
+          ],
+          "answer": "ఉత్తరం"
+        },
+        {
+          "text": "south = ___",
+          "options": [
+            "సాయంత్రం",
+            "ఉదయం",
+            "దక్షిణం"
+          ],
+          "answer": "దక్షిణం"
+        },
+        {
+          "text": "🌄 morning = ___",
+          "options": [
+            "రాత్రి",
+            "ఉదయం",
+            "పడమర"
+          ],
+          "answer": "ఉదయం"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "తూర్పు",
+          "en": "east"
+        },
+        {
+          "text": "పడమర",
+          "en": "west"
+        },
+        {
+          "text": "ఉత్తరం",
+          "en": "north"
+        },
+        {
+          "text": "దక్షిణం",
+          "en": "south"
+        },
+        {
+          "text": "ఉదయం",
+          "en": "morning"
+        },
+        {
+          "text": "మధ్యాహ్నం",
+          "en": "afternoon"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Stand in the morning sun: which direction are you facing? Write the four directions."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🌅 Which word means \"east\"?",
+        "options": [
+          {
+            "label": "ఉదయం"
+          },
+          {
+            "label": "ఉత్తరం"
+          },
+          {
+            "label": "తూర్పు"
+          }
+        ],
+        "answer": "తూర్పు",
+        "hintLadder": [
+          "Think of: east.",
+          "It begins with త.",
+          "Say it: Toorpu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🌇 Which word means \"west\"?",
+        "options": [
+          {
+            "label": "మధ్యాహ్నం"
+          },
+          {
+            "label": "పడమర"
+          },
+          {
+            "label": "రాత్రి"
+          }
+        ],
+        "answer": "పడమర",
+        "hintLadder": [
+          "Think of: west.",
+          "It begins with ప.",
+          "Say it: Padamara."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"north\"?",
+        "options": [
+          {
+            "label": "ఉత్తరం"
+          },
+          {
+            "label": "దక్షిణం"
+          },
+          {
+            "label": "తూర్పు"
+          }
+        ],
+        "answer": "ఉత్తరం",
+        "hintLadder": [
+          "Think of: north.",
+          "It begins with ఉ.",
+          "Say it: Uttaram."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does దక్షిణం (Dakshinam) mean?",
+        "options": [
+          {
+            "label": "evening"
+          },
+          {
+            "label": "morning"
+          },
+          {
+            "label": "south"
+          }
+        ],
+        "answer": "south",
+        "hintLadder": [
+          "Say it aloud: Dakshinam.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ఉదయం (Udayam) mean?",
+        "options": [
+          {
+            "label": "night"
+          },
+          {
+            "label": "morning"
+          },
+          {
+            "label": "west"
+          }
+        ],
+        "answer": "morning",
+        "hintLadder": [
+          "Say it aloud: Udayam.",
+          "Think of the picture 🌄.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does మధ్యాహ్నం (Madhyaahnam) mean?",
+        "options": [
+          {
+            "label": "afternoon"
+          },
+          {
+            "label": "morning"
+          },
+          {
+            "label": "north"
+          }
+        ],
+        "answer": "afternoon",
+        "hintLadder": [
+          "Say it aloud: Madhyaahnam.",
+          "Think of the picture ☀️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "☀️ Which word means \"afternoon\"?",
+        "options": [
+          {
+            "label": "తూర్పు"
+          },
+          {
+            "label": "సాయంత్రం"
+          },
+          {
+            "label": "మధ్యాహ్నం"
+          }
+        ],
+        "answer": "మధ్యాహ్నం",
+        "hintLadder": [
+          "Think of: afternoon.",
+          "It begins with మ.",
+          "Say it: Madhyaahnam."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🌆 Which word means \"evening\"?",
+        "options": [
+          {
+            "label": "పడమర"
+          },
+          {
+            "label": "సాయంత్రం"
+          },
+          {
+            "label": "దక్షిణం"
+          }
+        ],
+        "answer": "సాయంత్రం",
+        "hintLadder": [
+          "Think of: evening.",
+          "It begins with స.",
+          "Say it: Saayantram."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🌙 Which word means \"night\"?",
+        "options": [
+          {
+            "label": "రాత్రి"
+          },
+          {
+            "label": "సాయంత్రం"
+          },
+          {
+            "label": "ఉదయం"
+          }
+        ],
+        "answer": "రాత్రి",
+        "hintLadder": [
+          "Think of: night.",
+          "It begins with ర.",
+          "Say it: Raatri."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does సాయంత్రం (Saayantram) mean?",
+        "options": [
+          {
+            "label": "north"
+          },
+          {
+            "label": "east"
+          },
+          {
+            "label": "evening"
+          }
+        ],
+        "answer": "evening",
+        "hintLadder": [
+          "Say it aloud: Saayantram.",
+          "Think of the picture 🌆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does రాత్రి (Raatri) mean?",
+        "options": [
+          {
+            "label": "south"
+          },
+          {
+            "label": "night"
+          },
+          {
+            "label": "afternoon"
+          }
+        ],
+        "answer": "night",
+        "hintLadder": [
+          "Say it aloud: Raatri.",
+          "Think of the picture 🌙.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does తూర్పు (Toorpu) mean?",
+        "options": [
+          {
+            "label": "east"
+          },
+          {
+            "label": "north"
+          },
+          {
+            "label": "night"
+          }
+        ],
+        "answer": "east",
+        "hintLadder": [
+          "Say it aloud: Toorpu.",
+          "Think of the picture 🌅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does పడమర (Padamara) mean?",
+        "options": [
+          {
+            "label": "afternoon"
+          },
+          {
+            "label": "south"
+          },
+          {
+            "label": "west"
+          }
+        ],
+        "answer": "west",
+        "hintLadder": [
+          "Say it aloud: Padamara.",
+          "Think of the picture 🌇.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does ఉత్తరం (Uttaram) mean?",
+        "options": [
+          {
+            "label": "evening"
+          },
+          {
+            "label": "north"
+          },
+          {
+            "label": "east"
+          }
+        ],
+        "answer": "north",
+        "hintLadder": [
+          "Say it aloud: Uttaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone where the sun rises and name all four directions in Telugu.",
+  "revisionCard": {
+    "summary": "తూర్పు east, పడమర west, ఉత్తరం north, దక్షిణం south; ఉదయం, మధ్యాహ్నం, సాయంత్రం, రాత్రి.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Telugu · Words: directions and time",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 340
+}

@@ -116,10 +116,153 @@ t("cls must be PP1 or PP2 on a grade 0 lesson", () => {
 });
 t("the PP builder is in step with the lessons on disk", () => {
   const dir = path.join(__dirname, "..", "content-packs", "cbse-subjects-en-v1", "concepts");
-  const read = () => fs.readdirSync(dir).filter((f) => f.includes("-00-")).map((f) => fs.readFileSync(path.join(dir, f), "utf8")).join("");
+  const read = () => fs.readdirSync(dir).filter((f) => /^(evs|eng|tel|hin)-0[0-2]-/.test(f)).map((f) => fs.readFileSync(path.join(dir, f), "utf8")).join("");
   const before = read();
   execFileSync(process.execPath, [path.join(__dirname, "..", "tools", "pp", "build.js")]);
   assert.strictEqual(read(), before, "run node tools/pp/build.js and keep its output");
 });
 
-console.log(`\n${passed} flow tests passed`);
+t("Telugu and Hindi foundation: every lesson in docs/FOUNDATION-TELUGU-HINDI.md exists (PP1, PP2, Class 1, Class 2)", () => {
+  const { concepts } = loadPacks(path.join(__dirname, "..", "content-packs"));
+  const cards = [...concepts.values()].map(conceptCard);
+  const doc = fs.readFileSync(path.join(__dirname, "..", "docs", "FOUNDATION-TELUGU-HINDI.md"), "utf8");
+  for (const [subj, title] of [["telugu", "## Telugu"], ["hindi", "## Hindi"]]) {
+    const part = doc.split(title)[1].split("\n## ")[0];
+    const rows = part.split(/\r?\n/).filter((l) => /^\| \d+ \|/.test(l));
+    const mine = cards.filter((c) => c.subject === subj && c.grade <= 2);
+    assert.strictEqual(mine.length, rows.length, subj + ": lessons vs list rows");
+    for (const lvl of ["PP1", "PP2", 1, 2]) assert.ok(mine.some((c) => (typeof lvl === "string" ? c.cls === lvl : c.grade === lvl)), subj + " " + lvl);
+  }
+});
+
+t("Telugu and Hindi Classes 3–5: every lesson in the list exists, in each class", () => {
+  const { concepts } = loadPacks(path.join(__dirname, "..", "content-packs"));
+  const cards = [...concepts.values()].map(conceptCard);
+  const doc = fs.readFileSync(path.join(__dirname, "..", "docs", "FOUNDATION-TELUGU-HINDI.md"), "utf8");
+  for (const [subj, title] of [["telugu", "## Telugu · Classes 3–5"], ["hindi", "## Hindi · Classes 3–5"]]) {
+    const rows = doc.split(title)[1].split("\n## ")[0].split(/\r?\n/).filter((l) => /^\| \d+ \|/.test(l));
+    const mine = cards.filter((c) => c.subject === subj && c.grade >= 3 && c.grade <= 5);
+    assert.strictEqual(mine.length, rows.length, subj + ": lessons vs list rows");
+    for (const g of [3, 4, 5]) assert.ok(mine.some((c) => c.grade === g), `${subj} class ${g}`);
+  }
+});
+
+console.log("\nflow.more");
+const more = require("../electron/moreContent");
+t("Robo's new questions are kept only when the checker can mark them", () => {
+  const qs = more.cleanQuestions({ questions: [
+    { q: "Which animal gives milk?", options: ["Cow", "Lion", "Crow"], answer: "Cow", hints: ["a", "b", "c"] },
+    { q: "Answer not in options", options: ["A", "B", "C"], answer: "D", hints: ["a", "b", "c"] },
+    { q: "Too few hints", options: ["A", "B", "C"], answer: "A", hints: ["a"] },
+    { q: "Two options", options: ["A", "B"], answer: "A", hints: ["a", "b", "c"] },
+  ] }, 7);
+  assert.strictEqual(qs.length, 1);
+  assert.deepStrictEqual(qs[0].options.map((o) => o.label), ["Cow", "Lion", "Crow"]);
+  assert.ok(qs[0].id.startsWith("robo-7-") && qs[0].hintLadder.length === 3);
+  assert.ok(checkAnswer(qs[0], "Cow").correct, "the shared answer checker marks it");
+});
+t("Robo's examples drop links and empty cards; only lesson text is sent", () => {
+  const ex = more.cleanExamples({ examples: [{ emoji: "🐄", title: "Milk", text: "A cow gives milk." }, { title: "Bad", text: "see https://x.y" }, { title: "", text: "x" }] });
+  assert.deepStrictEqual(ex.map((e) => e.title), ["Milk"]);
+  const lesson = require("../content-packs/cbse-subjects-en-v1/concepts/evs-00-animals.json");
+  const p = more.buildQuestionsPrompt(lesson, 6);
+  assert.ok(/Animals Around Us/.test(p) && /PP1|pre-primary/.test(p) && !/data:/.test(p));
+});
+
+console.log("\nflow.syllabus");
+const SYL = require("../schema/syllabus.json").classes;
+t("every class 1-12 has its CBSE subjects with NCERT books", () => {
+  const need = (c, subs) => subs.forEach((s) => assert.ok((SYL[c][s] || []).length, `class ${c} has no ${s} book`));
+  for (let c = 1; c <= 12; c++) need(c, ["english", "maths", "hindi"]);
+  for (let c = 3; c <= 5; c++) need(c, ["evs", "arts", "pe"]);
+  for (let c = 6; c <= 10; c++) need(c, ["science", "social", "sanskrit"]);
+  for (let c = 6; c <= 9; c++) need(c, ["vocational"]);
+  for (const c of [11, 12]) need(c, ["physics", "chemistry", "biology", "accountancy", "business", "economics", "history", "geography", "politics", "sociology", "psychology", "computers"]);
+});
+t("syllabus.json is built from tools/syllabus/ncert.js and its lesson links exist", () => {
+  const { build } = require("../tools/syllabus/build");
+  const { errors, json } = build();
+  assert.deepStrictEqual(errors, []);
+  assert.deepStrictEqual(JSON.parse(JSON.stringify(json)).classes, SYL, "run node tools/syllabus/build.js");
+});
+t("chapters are numbered from 1 without gaps, and every subject is a known one", () => {
+  for (const [c, subs] of Object.entries(SYL))
+    for (const [s, books] of Object.entries(subs)) {
+      assert.ok(SUBJECTS[s], `class ${c}: ${s}`);
+      for (const b of books.filter((x) => x.units)) {
+        const ns = b.units.flatMap((u) => u.chapters.map((ch) => ch.n));
+        assert.deepStrictEqual(ns, ns.map((_, i) => i + 1), b.code);
+        assert.strictEqual(b.count, ns.length, b.code);
+      }
+    }
+});
+
+console.log("\nflow.chapterLessons");
+const chapters = require("../electron/chapterLessons");
+const pending = [];
+function ta(name, fn) {
+  pending.push(Promise.resolve().then(fn).then(() => { passed++; console.log("  ✓ " + name); }, (e) => { console.error("  ✗ " + name + " — " + e.message); process.exitCode = 1; }));
+}
+const { checkFlow } = require("../tools/validate-content");
+const REF = require("../content-packs/cbse-subjects-en-v1/concepts/sci-06-mindful-eating.json");
+const INFO = { cls: "6", subject: "science", code: "fecu1", book: "Curiosity", unit: "", n: 4, title: "Exploring Magnets" };
+t("the prompt names the real chapter, the flow order and the reference shapes", () => {
+  const p = chapters.buildChapterPrompt({ ...INFO, example: chapters.trimExample(REF) });
+  assert.ok(/Class 6/.test(p) && /"Curiosity"/.test(p) && /chapter 4: "Exploring Magnets"/.test(p));
+  assert.ok(/engage → predict → explain → elaborate/.test(p), "flow order");
+  assert.ok(/never claim to quote the NCERT book/.test(p));
+});
+t("a model's lesson is cleaned: app-owned fields, level, strand, AI-made draft", () => {
+  const out = chapters.sanitizeLesson({ ...REF, id: "evil", subject: "maths", grade: 99, strand: "nope" }, { ...INFO, cls: "9", code: "iesc1" });
+  assert.strictEqual(out.id, "ncert-iesc1-4");
+  assert.strictEqual(out.subject, "science");
+  assert.strictEqual(out.grade, 8, "Class 9 shares level 8");
+  assert.ok(chapters.levelOf("12") === 11 && chapters.levelOf("3") === 3);
+  assert.strictEqual(out.strand, "inquiry");
+  assert.strictEqual(out.meta.reviewStatus, "draft");
+  assert.ok(/^AI tutor/.test(out.meta.authoredBy) && /Exploring Magnets/.test(out.meta.sources[0]));
+  assert.deepStrictEqual(checkFlow(out).errors, []);
+});
+ta("makeChapterLesson retries once with the checker's errors, then accepts a valid lesson", async () => {
+  const prompts = [];
+  const replies = [JSON.stringify({ name: "Magnets", steps: [{ kind: "explain", text: "x" }] }), JSON.stringify(REF)];
+  const r = await chapters.makeChapterLesson(INFO, {
+    callProvider: async (p) => { prompts.push(p); return replies.shift(); },
+    extractJson: (t) => JSON.parse(t), example: () => REF,
+  });
+  assert.ok(r.ok, JSON.stringify(r));
+  assert.strictEqual(r.attempts, 2);
+  assert.ok(/FAILED THESE CHECKS/.test(prompts[1]) && /steps needs >= 3/.test(prompts[1]));
+});
+ta("a teacher-review problem makes Robo rewrite once with the problem listed; Sarvam sets the local words", async () => {
+  const prompts = [];
+  const replies = [JSON.stringify(REF), JSON.stringify({ problems: ["story — invented plot — describe only the theme"] }), JSON.stringify(REF), JSON.stringify({ problems: [] })];
+  const r = await chapters.makeChapterLesson(INFO, {
+    callProvider: async (p) => { prompts.push(p); return replies.shift(); },
+    extractJson: (t) => JSON.parse(t), example: () => REF,
+    translate: async (en, lang) => (lang === "te-IN" ? "తెలుగు" : "हिंदी"),
+  });
+  assert.ok(r.ok && r.attempts === 2, JSON.stringify(r).slice(0, 200));
+  assert.ok(/teacher review: story — invented plot/.test(prompts[2]));
+  const w = chapters.wordItems(r.lesson)[0];
+  assert.ok(w.te === "తెలుగు" && w.hi === "हिंदी" && w.teSay && w.hiSay);
+});
+ta("makeChapterLesson gives up after two bad answers and never makes maths lessons", async () => {
+  const bad = await chapters.makeChapterLesson(INFO, { callProvider: async () => "not json", extractJson: () => null, example: () => REF });
+  assert.ok(!bad.ok && bad.reason === "check-failed");
+  const m = await chapters.makeChapterLesson({ ...INFO, subject: "maths" }, { callProvider: async () => "", extractJson: () => null, example: () => REF });
+  assert.strictEqual(m.reason, "unsupported");
+});
+
+t("Telugu / Hindi words keep only checked script, with pronunciation computed, never the model's", () => {
+  const L = { steps: [{ kind: "keywords", words: [{ en: "Magnet", te: "గాలి పట్టి", teSay: "Gaali", hi: "चुंबक" }, { en: "Pole", te: "ధ్రువం", hi: "ध्रुव" }] }] };
+  chapters.applyWordCheck(L, { items: [{ i: 0, te: "అయస్కాంతం", hi: "चुंबक" }, { i: 1, te: "", hi: "pole" }] });
+  const [m, p] = L.steps[0].words;
+  assert.strictEqual(m.te, "అయస్కాంతం");
+  assert.strictEqual(m.teSay, "Ayaskaantam");
+  assert.ok(!("te" in p) && !("hi" in p), "unsure or wrong-script words are left out");
+  chapters.applyWordCheck(L, null);
+  assert.ok(!("te" in L.steps[0].words[0]), "no second look: words are left out, not shown unchecked");
+});
+
+Promise.all(pending).then(() => console.log(`\n${passed} flow tests passed`));

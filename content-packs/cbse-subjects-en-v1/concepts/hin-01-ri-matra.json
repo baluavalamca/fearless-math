@@ -1,0 +1,552 @@
+{
+  "id": "hin-01-ri-matra",
+  "subject": "hindi",
+  "name": "ऋ की मात्रा ( ृ )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-01-u-uu-matra"
+  ],
+  "whatIsIt": "ृ (ऋ की मात्रा) gives the sound 'ri': क + ृ = कृ (kri).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "मृग",
+          "lang": "hi",
+          "say": "Mrig",
+          "en": "deer",
+          "emoji": "🦌"
+        },
+        {
+          "text": "गृह",
+          "lang": "hi",
+          "say": "Grih",
+          "en": "home",
+          "emoji": "🏠"
+        },
+        {
+          "text": "वृक्ष",
+          "lang": "hi",
+          "say": "Vriksh",
+          "en": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "कृषक",
+          "lang": "hi",
+          "say": "Krishak",
+          "en": "farmer",
+          "emoji": "🧑‍🌾"
+        },
+        {
+          "text": "हृदय",
+          "lang": "hi",
+          "say": "Hriday",
+          "en": "heart",
+          "emoji": "❤️"
+        },
+        {
+          "text": "नृत्य",
+          "lang": "hi",
+          "say": "Nrity",
+          "en": "dance",
+          "emoji": "💃"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Letters with ृ",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "कृ",
+          "खृ",
+          "गृ",
+          "घृ",
+          "चृ"
+        ],
+        [
+          "जृ",
+          "टृ",
+          "डृ",
+          "तृ",
+          "दृ"
+        ],
+        [
+          "नृ",
+          "पृ",
+          "बृ",
+          "मृ",
+          "रृ"
+        ]
+      ],
+      "note": "ृ sits under the letter and sounds like 'ri': मृ (mri), गृ (gri)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🦌",
+          "en": "deer",
+          "hi": "मृग",
+          "hiSay": "Mrig"
+        },
+        {
+          "emoji": "🏠",
+          "en": "home",
+          "hi": "गृह",
+          "hiSay": "Grih"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "hi": "वृक्ष",
+          "hiSay": "Vriksh"
+        },
+        {
+          "emoji": "🧑‍🌾",
+          "en": "farmer",
+          "hi": "कृषक",
+          "hiSay": "Krishak"
+        },
+        {
+          "emoji": "❤️",
+          "en": "heart",
+          "hi": "हृदय",
+          "hiSay": "Hriday"
+        },
+        {
+          "emoji": "💃",
+          "en": "dance",
+          "hi": "नृत्य",
+          "hiSay": "Nrity"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🦌 deer = ___",
+          "options": [
+            "हृदय",
+            "गृह",
+            "मृग"
+          ],
+          "answer": "मृग"
+        },
+        {
+          "text": "🏠 home = ___",
+          "options": [
+            "मृग",
+            "गृह",
+            "वृक्ष"
+          ],
+          "answer": "गृह"
+        },
+        {
+          "text": "🌳 tree = ___",
+          "options": [
+            "वृक्ष",
+            "नृत्य",
+            "मृग"
+          ],
+          "answer": "वृक्ष"
+        },
+        {
+          "text": "🧑‍🌾 farmer = ___",
+          "options": [
+            "वृक्ष",
+            "मृग",
+            "कृषक"
+          ],
+          "answer": "कृषक"
+        },
+        {
+          "text": "❤️ heart = ___",
+          "options": [
+            "गृह",
+            "हृदय",
+            "मृग"
+          ],
+          "answer": "हृदय"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "वृक्ष पर पक्षी।",
+          "en": "A bird on the tree."
+        },
+        {
+          "text": "कृषक खेत में।",
+          "en": "The farmer in the field."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write कृ, गृ, मृ, वृ, नृ."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🦌 Which word means \"deer\"?",
+        "options": [
+          {
+            "label": "हृदय"
+          },
+          {
+            "label": "गृह"
+          },
+          {
+            "label": "मृग"
+          }
+        ],
+        "answer": "मृग",
+        "hintLadder": [
+          "Think of: deer.",
+          "It begins with म.",
+          "Say it: Mrig."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🏠 Which word means \"home\"?",
+        "options": [
+          {
+            "label": "मृग"
+          },
+          {
+            "label": "गृह"
+          },
+          {
+            "label": "वृक्ष"
+          }
+        ],
+        "answer": "गृह",
+        "hintLadder": [
+          "Think of: home.",
+          "It begins with ग.",
+          "Say it: Grih."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🌳 Which word means \"tree\"?",
+        "options": [
+          {
+            "label": "वृक्ष"
+          },
+          {
+            "label": "नृत्य"
+          },
+          {
+            "label": "मृग"
+          }
+        ],
+        "answer": "वृक्ष",
+        "hintLadder": [
+          "Think of: tree.",
+          "It begins with व.",
+          "Say it: Vriksh."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does कृषक (Krishak) mean?",
+        "options": [
+          {
+            "label": "tree"
+          },
+          {
+            "label": "deer"
+          },
+          {
+            "label": "farmer"
+          }
+        ],
+        "answer": "farmer",
+        "hintLadder": [
+          "Say it aloud: Krishak.",
+          "Think of the picture 🧑‍🌾.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does हृदय (Hriday) mean?",
+        "options": [
+          {
+            "label": "home"
+          },
+          {
+            "label": "heart"
+          },
+          {
+            "label": "deer"
+          }
+        ],
+        "answer": "heart",
+        "hintLadder": [
+          "Say it aloud: Hriday.",
+          "Think of the picture ❤️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does नृत्य (Nrity) mean?",
+        "options": [
+          {
+            "label": "dance"
+          },
+          {
+            "label": "farmer"
+          },
+          {
+            "label": "deer"
+          }
+        ],
+        "answer": "dance",
+        "hintLadder": [
+          "Say it aloud: Nrity.",
+          "Think of the picture 💃.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in मृग (Mrig)?",
+        "options": [
+          {
+            "label": "अनुस्वार ( ◌ं )"
+          },
+          {
+            "label": "ई की मात्रा ( ◌ी )"
+          },
+          {
+            "label": "ऋ की मात्रा ( ◌ृ )"
+          }
+        ],
+        "answer": "ऋ की मात्रा ( ◌ृ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Mrig.",
+          "It is the ऋ की मात्रा ( ◌ृ ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "💃 Which word means \"dance\"?",
+        "options": [
+          {
+            "label": "मृग"
+          },
+          {
+            "label": "नृत्य"
+          },
+          {
+            "label": "हृदय"
+          }
+        ],
+        "answer": "नृत्य",
+        "hintLadder": [
+          "Think of: dance.",
+          "It begins with न.",
+          "Say it: Nrity."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in गृह (Grih)?",
+        "options": [
+          {
+            "label": "ऋ की मात्रा ( ◌ृ )"
+          },
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "औ की मात्रा ( ◌ौ )"
+          }
+        ],
+        "answer": "ऋ की मात्रा ( ◌ृ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Grih.",
+          "It is the ऋ की मात्रा ( ◌ृ ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in कृषक (Krishak)?",
+        "options": [
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          },
+          {
+            "label": "ऋ की मात्रा ( ◌ृ )"
+          }
+        ],
+        "answer": "ऋ की मात्रा ( ◌ृ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Krishak.",
+          "It is the ऋ की मात्रा ( ◌ृ ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does मृग (Mrig) mean?",
+        "options": [
+          {
+            "label": "home"
+          },
+          {
+            "label": "deer"
+          },
+          {
+            "label": "heart"
+          }
+        ],
+        "answer": "deer",
+        "hintLadder": [
+          "Say it aloud: Mrig.",
+          "Think of the picture 🦌.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which sign is in हृदय (Hriday)?",
+        "options": [
+          {
+            "label": "ऋ की मात्रा ( ◌ृ )"
+          },
+          {
+            "label": "आ की मात्रा ( ◌ा )"
+          },
+          {
+            "label": "ए की मात्रा ( ◌े )"
+          }
+        ],
+        "answer": "ऋ की मात्रा ( ◌ृ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Hriday.",
+          "It is the ऋ की मात्रा ( ◌ृ ) sign."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does गृह (Grih) mean?",
+        "options": [
+          {
+            "label": "dance"
+          },
+          {
+            "label": "deer"
+          },
+          {
+            "label": "home"
+          }
+        ],
+        "answer": "home",
+        "hintLadder": [
+          "Say it aloud: Grih.",
+          "Think of the picture 🏠.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sign is in नृत्य (Nrity)?",
+        "options": [
+          {
+            "label": "विसर्ग ( ◌ः )"
+          },
+          {
+            "label": "ऋ की मात्रा ( ◌ृ )"
+          },
+          {
+            "label": "ऐ की मात्रा ( ◌ै )"
+          }
+        ],
+        "answer": "ऋ की मात्रा ( ◌ृ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Nrity.",
+          "It is the ऋ की मात्रा ( ◌ृ ) sign."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read मृग and वृक्ष and show someone the ृ sign.",
+  "revisionCard": {
+    "summary": "ृ = ऋ की मात्रा (ri): मृग, गृह, वृक्ष, कृषक, हृदय.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · मात्राएँ: ऋ",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 130
+}

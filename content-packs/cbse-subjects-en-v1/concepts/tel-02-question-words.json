@@ -1,0 +1,541 @@
+{
+  "id": "tel-02-question-words",
+  "subject": "telugu",
+  "name": "ప్రశ్న పదాలు · Question Words",
+  "grade": 2,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Words to ask questions: ఏమిటి (what), ఎవరు (who), ఎక్కడ (where), ఎప్పుడు (when), ఎందుకు (why), ఎలా (how), ఎన్ని (how many).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ఏమిటి",
+          "lang": "te",
+          "say": "Ēmiti",
+          "en": "what"
+        },
+        {
+          "text": "ఎవరు",
+          "lang": "te",
+          "say": "Evaru",
+          "en": "who"
+        },
+        {
+          "text": "ఎక్కడ",
+          "lang": "te",
+          "say": "Ekkada",
+          "en": "where"
+        },
+        {
+          "text": "ఎప్పుడు",
+          "lang": "te",
+          "say": "Eppudu",
+          "en": "when"
+        },
+        {
+          "text": "ఎందుకు",
+          "lang": "te",
+          "say": "Enduku",
+          "en": "why"
+        },
+        {
+          "text": "ఎలా",
+          "lang": "te",
+          "say": "Elaa",
+          "en": "how"
+        },
+        {
+          "text": "ఎన్ని",
+          "lang": "te",
+          "say": "Enni",
+          "en": "how many"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Asking in Telugu",
+      "lang": "te",
+      "rule": "The question word usually comes just before the end: నీ పేరు ఏమిటి? (What is your name?) నువ్వు ఎక్కడ ఉన్నావు? (Where are you?)",
+      "examples": [
+        {
+          "text": "నీ పేరు ఏమిటి?",
+          "say": "Nee pēru ēmiti?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "బడి ఎక్కడ ఉంది?",
+          "say": "Badi ekkada undi?",
+          "en": "Where is the school?"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "what",
+          "te": "ఏమిటి",
+          "teSay": "Ēmiti"
+        },
+        {
+          "en": "who",
+          "te": "ఎవరు",
+          "teSay": "Evaru"
+        },
+        {
+          "en": "where",
+          "te": "ఎక్కడ",
+          "teSay": "Ekkada"
+        },
+        {
+          "en": "when",
+          "te": "ఎప్పుడు",
+          "teSay": "Eppudu"
+        },
+        {
+          "en": "why",
+          "te": "ఎందుకు",
+          "teSay": "Enduku"
+        },
+        {
+          "en": "how",
+          "te": "ఎలా",
+          "teSay": "Elaa"
+        },
+        {
+          "en": "how many",
+          "te": "ఎన్ని",
+          "teSay": "Enni"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "what = ___",
+          "options": [
+            "ఎందుకు",
+            "ఎప్పుడు",
+            "ఏమిటి"
+          ],
+          "answer": "ఏమిటి"
+        },
+        {
+          "text": "who = ___",
+          "options": [
+            "ఎన్ని",
+            "ఎవరు",
+            "ఏమిటి"
+          ],
+          "answer": "ఎవరు"
+        },
+        {
+          "text": "where = ___",
+          "options": [
+            "ఎక్కడ",
+            "ఎందుకు",
+            "ఎప్పుడు"
+          ],
+          "answer": "ఎక్కడ"
+        },
+        {
+          "text": "when = ___",
+          "options": [
+            "ఏమిటి",
+            "ఎన్ని",
+            "ఎప్పుడు"
+          ],
+          "answer": "ఎప్పుడు"
+        },
+        {
+          "text": "why = ___",
+          "options": [
+            "ఎక్కడ",
+            "ఎందుకు",
+            "ఎప్పుడు"
+          ],
+          "answer": "ఎందుకు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "నీ పేరు ఏమిటి?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "అతను ఎవరు?",
+          "en": "Who is he?"
+        },
+        {
+          "text": "నీ దగ్గర ఎన్ని పెన్సిళ్ళు ఉన్నాయి?",
+          "en": "How many pencils do you have?"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write three questions to ask a friend, using ఏమిటి, ఎక్కడ and ఎన్ని."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"what\"?",
+        "options": [
+          {
+            "label": "ఎందుకు"
+          },
+          {
+            "label": "ఎప్పుడు"
+          },
+          {
+            "label": "ఏమిటి"
+          }
+        ],
+        "answer": "ఏమిటి",
+        "hintLadder": [
+          "Think of: what.",
+          "It begins with ఏ.",
+          "Say it: Ēmiti."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"who\"?",
+        "options": [
+          {
+            "label": "ఎన్ని"
+          },
+          {
+            "label": "ఎవరు"
+          },
+          {
+            "label": "ఏమిటి"
+          }
+        ],
+        "answer": "ఎవరు",
+        "hintLadder": [
+          "Think of: who.",
+          "It begins with ఎ.",
+          "Say it: Evaru."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"where\"?",
+        "options": [
+          {
+            "label": "ఎక్కడ"
+          },
+          {
+            "label": "ఎందుకు"
+          },
+          {
+            "label": "ఎప్పుడు"
+          }
+        ],
+        "answer": "ఎక్కడ",
+        "hintLadder": [
+          "Think of: where.",
+          "It begins with ఎ.",
+          "Say it: Ekkada."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ఎప్పుడు (Eppudu) mean?",
+        "options": [
+          {
+            "label": "what"
+          },
+          {
+            "label": "how many"
+          },
+          {
+            "label": "when"
+          }
+        ],
+        "answer": "when",
+        "hintLadder": [
+          "Say it aloud: Eppudu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ఎందుకు (Enduku) mean?",
+        "options": [
+          {
+            "label": "where"
+          },
+          {
+            "label": "why"
+          },
+          {
+            "label": "when"
+          }
+        ],
+        "answer": "why",
+        "hintLadder": [
+          "Say it aloud: Enduku.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఎలా (Elaa) mean?",
+        "options": [
+          {
+            "label": "how"
+          },
+          {
+            "label": "what"
+          },
+          {
+            "label": "how many"
+          }
+        ],
+        "answer": "how",
+        "hintLadder": [
+          "Say it aloud: Elaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"how\"?",
+        "options": [
+          {
+            "label": "ఎప్పుడు"
+          },
+          {
+            "label": "ఎక్కడ"
+          },
+          {
+            "label": "ఎలా"
+          }
+        ],
+        "answer": "ఎలా",
+        "hintLadder": [
+          "Think of: how.",
+          "It begins with ఎ.",
+          "Say it: Elaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"how many\"?",
+        "options": [
+          {
+            "label": "ఎలా"
+          },
+          {
+            "label": "ఎన్ని"
+          },
+          {
+            "label": "ఏమిటి"
+          }
+        ],
+        "answer": "ఎన్ని",
+        "hintLadder": [
+          "Think of: how many.",
+          "It begins with ఎ.",
+          "Say it: Enni."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"when\"?",
+        "options": [
+          {
+            "label": "ఎప్పుడు"
+          },
+          {
+            "label": "ఎందుకు"
+          },
+          {
+            "label": "ఎక్కడ"
+          }
+        ],
+        "answer": "ఎప్పుడు",
+        "hintLadder": [
+          "Think of: when.",
+          "It begins with ఎ.",
+          "Say it: Eppudu."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does ఎన్ని (Enni) mean?",
+        "options": [
+          {
+            "label": "what"
+          },
+          {
+            "label": "how"
+          },
+          {
+            "label": "how many"
+          }
+        ],
+        "answer": "how many",
+        "hintLadder": [
+          "Say it aloud: Enni.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does ఏమిటి (Ēmiti) mean?",
+        "options": [
+          {
+            "label": "when"
+          },
+          {
+            "label": "what"
+          },
+          {
+            "label": "why"
+          }
+        ],
+        "answer": "what",
+        "hintLadder": [
+          "Say it aloud: Ēmiti.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ఎవరు (Evaru) mean?",
+        "options": [
+          {
+            "label": "who"
+          },
+          {
+            "label": "what"
+          },
+          {
+            "label": "how many"
+          }
+        ],
+        "answer": "who",
+        "hintLadder": [
+          "Say it aloud: Evaru.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does ఎక్కడ (Ekkada) mean?",
+        "options": [
+          {
+            "label": "why"
+          },
+          {
+            "label": "when"
+          },
+          {
+            "label": "where"
+          }
+        ],
+        "answer": "where",
+        "hintLadder": [
+          "Say it aloud: Ekkada.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"why\"?",
+        "options": [
+          {
+            "label": "ఎన్ని"
+          },
+          {
+            "label": "ఎందుకు"
+          },
+          {
+            "label": "ఏమిటి"
+          }
+        ],
+        "answer": "ఎందుకు",
+        "hintLadder": [
+          "Think of: why.",
+          "It begins with ఎ.",
+          "Say it: Enduku."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Ask someone at home three questions in Telugu.",
+  "revisionCard": {
+    "summary": "ఏమిటి what, ఎవరు who, ఎక్కడ where, ఎప్పుడు when, ఎందుకు why, ఎలా how, ఎన్ని how many.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Telugu · Grammar: question words",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 250
+}

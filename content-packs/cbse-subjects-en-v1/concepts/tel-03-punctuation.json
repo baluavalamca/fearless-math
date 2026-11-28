@@ -1,0 +1,559 @@
+{
+  "id": "tel-03-punctuation",
+  "subject": "telugu",
+  "name": "విరామ చిహ్నాలు · Punctuation",
+  "grade": 3,
+  "strand": "writing",
+  "prerequisites": [],
+  "whatIsIt": "Punctuation marks (విరామ చిహ్నాలు) show where a sentence stops, asks or exclaims: . , ? !",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "పూర్ణ బిందువు ( . )",
+          "lang": "te",
+          "say": "Poorna binduvu ( . )",
+          "en": "full stop"
+        },
+        {
+          "text": "అల్ప విరామం ( , )",
+          "lang": "te",
+          "say": "Alpa viraamam ( , )",
+          "en": "comma"
+        },
+        {
+          "text": "ప్రశ్నార్థక చిహ్నం ( ? )",
+          "lang": "te",
+          "say": "Prashnaarthaka chihnam ( ? )",
+          "en": "question mark"
+        },
+        {
+          "text": "ఆశ్చర్యార్థక చిహ్నం ( ! )",
+          "lang": "te",
+          "say": "Aashcharyaarthaka chihnam ( ! )",
+          "en": "exclamation mark"
+        },
+        {
+          "text": "ఉద్ధరణ చిహ్నాలు ( \" \" )",
+          "lang": "te",
+          "say": "Uddharana chihnaalu ( \" \" )",
+          "en": "quotation marks"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Marks that help us read",
+      "lang": "te",
+      "rule": "A sentence that tells ends with . (పూర్ణ బిందువు). A question ends with ? . A surprise ends with ! . A short pause is , .",
+      "examples": [
+        {
+          "text": "నేను బడికి వెళ్ళాను.",
+          "say": "Nēnu badiki vellaanu.",
+          "en": "I went to school."
+        },
+        {
+          "text": "నీ పేరు ఏమిటి?",
+          "say": "Nee pēru ēmiti?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "ఆహా! ఎంత బాగుంది!",
+          "say": "Aahaa! enta baagundi!",
+          "en": "Wow! How nice!"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "full stop",
+          "te": "పూర్ణ బిందువు ( . )",
+          "teSay": "Poorna binduvu ( . )"
+        },
+        {
+          "en": "comma",
+          "te": "అల్ప విరామం ( , )",
+          "teSay": "Alpa viraamam ( , )"
+        },
+        {
+          "en": "question mark",
+          "te": "ప్రశ్నార్థక చిహ్నం ( ? )",
+          "teSay": "Prashnaarthaka chihnam ( ? )"
+        },
+        {
+          "en": "exclamation mark",
+          "te": "ఆశ్చర్యార్థక చిహ్నం ( ! )",
+          "teSay": "Aashcharyaarthaka chihnam ( ! )"
+        },
+        {
+          "en": "quotation marks",
+          "te": "ఉద్ధరణ చిహ్నాలు ( \" \" )",
+          "teSay": "Uddharana chihnaalu ( \" \" )"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Mark and name",
+      "prompt": "Tap a mark, then tap its name.",
+      "pairs": [
+        {
+          "left": ".",
+          "right": "పూర్ణ బిందువు"
+        },
+        {
+          "left": ",",
+          "right": "అల్ప విరామం"
+        },
+        {
+          "left": "?",
+          "right": "ప్రశ్నార్థక చిహ్నం"
+        },
+        {
+          "left": "!",
+          "right": "ఆశ్చర్యార్థక చిహ్నం"
+        },
+        {
+          "left": "\" \"",
+          "right": "ఉద్ధరణ చిహ్నాలు"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the name of the mark.",
+      "items": [
+        {
+          "text": ". (full stop) → ___",
+          "options": [
+            "ఉద్ధరణ చిహ్నాలు",
+            "అల్ప విరామం",
+            "పూర్ణ బిందువు"
+          ],
+          "answer": "పూర్ణ బిందువు"
+        },
+        {
+          "text": ", (comma) → ___",
+          "options": [
+            "ఉద్ధరణ చిహ్నాలు",
+            "అల్ప విరామం",
+            "ఆశ్చర్యార్థక చిహ్నం"
+          ],
+          "answer": "అల్ప విరామం"
+        },
+        {
+          "text": "? (question mark) → ___",
+          "options": [
+            "ప్రశ్నార్థక చిహ్నం",
+            "అల్ప విరామం",
+            "ఆశ్చర్యార్థక చిహ్నం"
+          ],
+          "answer": "ప్రశ్నార్థక చిహ్నం"
+        },
+        {
+          "text": "! (exclamation mark) → ___",
+          "options": [
+            "పూర్ణ బిందువు",
+            "అల్ప విరామం",
+            "ఆశ్చర్యార్థక చిహ్నం"
+          ],
+          "answer": "ఆశ్చర్యార్థక చిహ్నం"
+        },
+        {
+          "text": "\" \" (quotation marks) → ___",
+          "options": [
+            "పూర్ణ బిందువు",
+            "ఉద్ధరణ చిహ్నాలు",
+            "ఆశ్చర్యార్థక చిహ్నం"
+          ],
+          "answer": "ఉద్ధరణ చిహ్నాలు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "పూర్ణ బిందువు ( . )",
+          "en": "full stop"
+        },
+        {
+          "text": "అల్ప విరామం ( , )",
+          "en": "comma"
+        },
+        {
+          "text": "ప్రశ్నార్థక చిహ్నం ( ? )",
+          "en": "question mark"
+        },
+        {
+          "text": "ఆశ్చర్యార్థక చిహ్నం ( ! )",
+          "en": "exclamation mark"
+        },
+        {
+          "text": "ఉద్ధరణ చిహ్నాలు ( \" \" )",
+          "en": "quotation marks"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one telling sentence, one question and one surprise sentence with the right marks."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which name means \"full stop\"?",
+        "options": [
+          {
+            "label": "ఉద్ధరణ చిహ్నాలు ( \" \" )"
+          },
+          {
+            "label": "అల్ప విరామం ( , )"
+          },
+          {
+            "label": "పూర్ణ బిందువు ( . )"
+          }
+        ],
+        "answer": "పూర్ణ బిందువు ( . )",
+        "hintLadder": [
+          "Think of: full stop.",
+          "It begins with ప.",
+          "Say it: Poorna binduvu ( . )."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which name means \"comma\"?",
+        "options": [
+          {
+            "label": "ఉద్ధరణ చిహ్నాలు ( \" \" )"
+          },
+          {
+            "label": "అల్ప విరామం ( , )"
+          },
+          {
+            "label": "ఆశ్చర్యార్థక చిహ్నం ( ! )"
+          }
+        ],
+        "answer": "అల్ప విరామం ( , )",
+        "hintLadder": [
+          "Think of: comma.",
+          "It begins with అ.",
+          "Say it: Alpa viraamam ( , )."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which name means \"question mark\"?",
+        "options": [
+          {
+            "label": "ప్రశ్నార్థక చిహ్నం ( ? )"
+          },
+          {
+            "label": "అల్ప విరామం ( , )"
+          },
+          {
+            "label": "ఆశ్చర్యార్థక చిహ్నం ( ! )"
+          }
+        ],
+        "answer": "ప్రశ్నార్థక చిహ్నం ( ? )",
+        "hintLadder": [
+          "Think of: question mark.",
+          "It begins with ప.",
+          "Say it: Prashnaarthaka chihnam ( ? )."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ఆశ్చర్యార్థక చిహ్నం ( ! ) (Aashcharyaarthaka chihnam ( ! )) mean?",
+        "options": [
+          {
+            "label": "full stop"
+          },
+          {
+            "label": "comma"
+          },
+          {
+            "label": "exclamation mark"
+          }
+        ],
+        "answer": "exclamation mark",
+        "hintLadder": [
+          "Say it aloud: Aashcharyaarthaka chihnam ( ! ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ఉద్ధరణ చిహ్నాలు ( \" \" ) (Uddharana chihnaalu ( \" \" )) mean?",
+        "options": [
+          {
+            "label": "full stop"
+          },
+          {
+            "label": "quotation marks"
+          },
+          {
+            "label": "exclamation mark"
+          }
+        ],
+        "answer": "quotation marks",
+        "hintLadder": [
+          "Say it aloud: Uddharana chihnaalu ( \" \" ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does పూర్ణ బిందువు ( . ) (Poorna binduvu ( . )) mean?",
+        "options": [
+          {
+            "label": "full stop"
+          },
+          {
+            "label": "exclamation mark"
+          },
+          {
+            "label": "quotation marks"
+          }
+        ],
+        "answer": "full stop",
+        "hintLadder": [
+          "Say it aloud: Poorna binduvu ( . ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the name of the mark . (.)?",
+        "options": [
+          {
+            "label": "ప్రశ్నార్థక చిహ్నం"
+          },
+          {
+            "label": "ఆశ్చర్యార్థక చిహ్నం"
+          },
+          {
+            "label": "పూర్ణ బిందువు"
+          }
+        ],
+        "answer": "పూర్ణ బిందువు",
+        "hintLadder": [
+          ". means \"full stop\".",
+          "Think: \"full stop\".",
+          "Say it: Poorna binduvu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "What is the name of the mark , (,)?",
+        "options": [
+          {
+            "label": "ప్రశ్నార్థక చిహ్నం"
+          },
+          {
+            "label": "అల్ప విరామం"
+          },
+          {
+            "label": "పూర్ణ బిందువు"
+          }
+        ],
+        "answer": "అల్ప విరామం",
+        "hintLadder": [
+          ", means \"comma\".",
+          "Think: \"comma\".",
+          "Say it: Alpa viraamam."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the name of the mark ? (?)?",
+        "options": [
+          {
+            "label": "ప్రశ్నార్థక చిహ్నం"
+          },
+          {
+            "label": "ఉద్ధరణ చిహ్నాలు"
+          },
+          {
+            "label": "పూర్ణ బిందువు"
+          }
+        ],
+        "answer": "ప్రశ్నార్థక చిహ్నం",
+        "hintLadder": [
+          "? means \"question mark\".",
+          "Think: \"question mark\".",
+          "Say it: Prashnaarthaka chihnam."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the name of the mark ! (!)?",
+        "options": [
+          {
+            "label": "ప్రశ్నార్థక చిహ్నం"
+          },
+          {
+            "label": "ఉద్ధరణ చిహ్నాలు"
+          },
+          {
+            "label": "ఆశ్చర్యార్థక చిహ్నం"
+          }
+        ],
+        "answer": "ఆశ్చర్యార్థక చిహ్నం",
+        "hintLadder": [
+          "! means \"exclamation mark\".",
+          "Think: \"exclamation mark\".",
+          "Say it: Aashcharyaarthaka chihnam."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does అల్ప విరామం ( , ) (Alpa viraamam ( , )) mean?",
+        "options": [
+          {
+            "label": "exclamation mark"
+          },
+          {
+            "label": "comma"
+          },
+          {
+            "label": "question mark"
+          }
+        ],
+        "answer": "comma",
+        "hintLadder": [
+          "Say it aloud: Alpa viraamam ( , ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What is the name of the mark \" \" (\" \")?",
+        "options": [
+          {
+            "label": "ఉద్ధరణ చిహ్నాలు"
+          },
+          {
+            "label": "పూర్ణ బిందువు"
+          },
+          {
+            "label": "అల్ప విరామం"
+          }
+        ],
+        "answer": "ఉద్ధరణ చిహ్నాలు",
+        "hintLadder": [
+          "\" \" means \"quotation marks\".",
+          "Think: \"quotation marks\".",
+          "Say it: Uddharana chihnaalu."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does ప్రశ్నార్థక చిహ్నం ( ? ) (Prashnaarthaka chihnam ( ? )) mean?",
+        "options": [
+          {
+            "label": "quotation marks"
+          },
+          {
+            "label": "full stop"
+          },
+          {
+            "label": "question mark"
+          }
+        ],
+        "answer": "question mark",
+        "hintLadder": [
+          "Say it aloud: Prashnaarthaka chihnam ( ? ).",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which name means \"exclamation mark\"?",
+        "options": [
+          {
+            "label": "ఉద్ధరణ చిహ్నాలు ( \" \" )"
+          },
+          {
+            "label": "ఆశ్చర్యార్థక చిహ్నం ( ! )"
+          },
+          {
+            "label": "ప్రశ్నార్థక చిహ్నం ( ? )"
+          }
+        ],
+        "answer": "ఆశ్చర్యార్థక చిహ్నం ( ! )",
+        "hintLadder": [
+          "Think of: exclamation mark.",
+          "It begins with ఆ.",
+          "Say it: Aashcharyaarthaka chihnam ( ! )."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone a sentence from a book and name each punctuation mark in it.",
+  "revisionCard": {
+    "summary": ". full stop, , comma, ? question, ! surprise, \" \" someone's exact words.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Telugu · Writing: punctuation",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 320
+}

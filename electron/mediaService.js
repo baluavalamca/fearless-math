@@ -377,6 +377,28 @@ async function sarvamTranscribe({ audioBase64, mime, language, anyProvider }) {
   }
 }
 
+/* ---------------- Sarvam Translate (English word -> Telugu / Hindi) ---------------- */
+/** Translate a short English word or phrase with Sarvam (built for Indian languages). Used to
+ *  set the Telugu / Hindi words on AI-made chapter lessons. Reuses the Sarvam voice key.
+ *  `target` is "te-IN" or "hi-IN". Returns the translation or null. */
+async function sarvamTranslate(text, target) {
+  const key = decryptKey(settings.voice.keyStored);
+  if (!key || !text) return null;
+  try {
+    const res = await fetch("https://api.sarvam.ai/translate", {
+      method: "POST",
+      headers: { "api-subscription-key": key, "Content-Type": "application/json" },
+      body: JSON.stringify({ input: String(text).slice(0, 200), source_language_code: "en-IN", target_language_code: target, model: "sarvam-translate:v1", mode: "formal" }),
+    });
+    if (!res.ok) return null;
+    const j = await res.json();
+    return (j?.translated_text || "").trim() || null;
+  } catch (e) {
+    console.warn("sarvam translate failed:", String(e?.message || e)); // the word is then left out
+    return null;
+  }
+}
+
 /** Clear cached posters and/or voice audio. */
 function clearCache(what = "all") {
   let removed = 0;
@@ -388,4 +410,4 @@ function clearCache(what = "all") {
 
 function hasSarvamKey() { return !!settings.voice.keyStored; }
 
-module.exports = { init, configure, status, getCachedImage, generateImage, sarvamTTS, sarvamTranscribe, sarvamOcr, ocrText, hasSarvamKey, clearCache };
+module.exports = { init, configure, status, getCachedImage, generateImage, sarvamTTS, sarvamTranscribe, sarvamOcr, sarvamTranslate, ocrText, hasSarvamKey, clearCache };

@@ -1,0 +1,578 @@
+{
+  "id": "hin-01-anusvar",
+  "subject": "hindi",
+  "name": "अनुस्वार ( ं ), चंद्रबिंदु ( ँ ), विसर्ग ( ः )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-01-o-au-matra"
+  ],
+  "whatIsIt": "ं (अनुस्वार) adds an 'n/m' sound: पतंग. ँ (चंद्रबिंदु) makes the sound come through the nose: चाँद. ः (विसर्ग) is a soft 'h': दुःख.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "पतंग",
+          "lang": "hi",
+          "say": "Patang",
+          "en": "kite",
+          "emoji": "🪁"
+        },
+        {
+          "text": "बंदर",
+          "lang": "hi",
+          "say": "Bandar",
+          "en": "monkey",
+          "emoji": "🐒"
+        },
+        {
+          "text": "शंख",
+          "lang": "hi",
+          "say": "Shankh",
+          "en": "conch",
+          "emoji": "🐚"
+        },
+        {
+          "text": "चाँद",
+          "lang": "hi",
+          "say": "Chaand",
+          "en": "moon",
+          "emoji": "🌙"
+        },
+        {
+          "text": "आँख",
+          "lang": "hi",
+          "say": "Aankh",
+          "en": "eye",
+          "emoji": "👁️"
+        },
+        {
+          "text": "साँप",
+          "lang": "hi",
+          "say": "Saamp",
+          "en": "snake",
+          "emoji": "🐍"
+        },
+        {
+          "text": "ऊँट",
+          "lang": "hi",
+          "say": "Oont",
+          "en": "camel",
+          "emoji": "🐫"
+        },
+        {
+          "text": "दुःख",
+          "lang": "hi",
+          "say": "Duhkh",
+          "en": "sorrow",
+          "emoji": "😢"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "ं ँ ः",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "कं",
+          "खं",
+          "गं",
+          "घं",
+          "चं"
+        ],
+        [
+          "कँ",
+          "खँ",
+          "गँ",
+          "घँ",
+          "चँ"
+        ],
+        [
+          "कः",
+          "खः",
+          "गः",
+          "घः",
+          "चः"
+        ]
+      ],
+      "note": "Row 1: ं (kaṁ). Row 2: ँ nasal (kã). Row 3: ः soft h (kah)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🪁",
+          "en": "kite",
+          "hi": "पतंग",
+          "hiSay": "Patang"
+        },
+        {
+          "emoji": "🐒",
+          "en": "monkey",
+          "hi": "बंदर",
+          "hiSay": "Bandar"
+        },
+        {
+          "emoji": "🐚",
+          "en": "conch",
+          "hi": "शंख",
+          "hiSay": "Shankh"
+        },
+        {
+          "emoji": "🌙",
+          "en": "moon",
+          "hi": "चाँद",
+          "hiSay": "Chaand"
+        },
+        {
+          "emoji": "👁️",
+          "en": "eye",
+          "hi": "आँख",
+          "hiSay": "Aankh"
+        },
+        {
+          "emoji": "🐍",
+          "en": "snake",
+          "hi": "साँप",
+          "hiSay": "Saamp"
+        },
+        {
+          "emoji": "🐫",
+          "en": "camel",
+          "hi": "ऊँट",
+          "hiSay": "Oont"
+        },
+        {
+          "emoji": "😢",
+          "en": "sorrow",
+          "hi": "दुःख",
+          "hiSay": "Duhkh"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🪁 kite = ___",
+          "options": [
+            "आँख",
+            "शंख",
+            "पतंग"
+          ],
+          "answer": "पतंग"
+        },
+        {
+          "text": "🐒 monkey = ___",
+          "options": [
+            "साँप",
+            "बंदर",
+            "दुःख"
+          ],
+          "answer": "बंदर"
+        },
+        {
+          "text": "🐚 conch = ___",
+          "options": [
+            "शंख",
+            "चाँद",
+            "पतंग"
+          ],
+          "answer": "शंख"
+        },
+        {
+          "text": "🌙 moon = ___",
+          "options": [
+            "ऊँट",
+            "आँख",
+            "चाँद"
+          ],
+          "answer": "चाँद"
+        },
+        {
+          "text": "👁️ eye = ___",
+          "options": [
+            "दुःख",
+            "आँख",
+            "बंदर"
+          ],
+          "answer": "आँख"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "आसमान में चाँद।",
+          "en": "The moon in the sky."
+        },
+        {
+          "text": "बंदर ने पतंग पकड़ी।",
+          "en": "The monkey caught the kite."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write पतंग, चाँद and दुःख and circle the sign in each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🪁 Which word means \"kite\"?",
+        "options": [
+          {
+            "label": "आँख"
+          },
+          {
+            "label": "शंख"
+          },
+          {
+            "label": "पतंग"
+          }
+        ],
+        "answer": "पतंग",
+        "hintLadder": [
+          "Think of: kite.",
+          "It begins with प.",
+          "Say it: Patang."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐒 Which word means \"monkey\"?",
+        "options": [
+          {
+            "label": "साँप"
+          },
+          {
+            "label": "बंदर"
+          },
+          {
+            "label": "दुःख"
+          }
+        ],
+        "answer": "बंदर",
+        "hintLadder": [
+          "Think of: monkey.",
+          "It begins with ब.",
+          "Say it: Bandar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐚 Which word means \"conch\"?",
+        "options": [
+          {
+            "label": "शंख"
+          },
+          {
+            "label": "चाँद"
+          },
+          {
+            "label": "पतंग"
+          }
+        ],
+        "answer": "शंख",
+        "hintLadder": [
+          "Think of: conch.",
+          "It begins with श.",
+          "Say it: Shankh."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does चाँद (Chaand) mean?",
+        "options": [
+          {
+            "label": "camel"
+          },
+          {
+            "label": "eye"
+          },
+          {
+            "label": "moon"
+          }
+        ],
+        "answer": "moon",
+        "hintLadder": [
+          "Say it aloud: Chaand.",
+          "Think of the picture 🌙.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does आँख (Aankh) mean?",
+        "options": [
+          {
+            "label": "sorrow"
+          },
+          {
+            "label": "eye"
+          },
+          {
+            "label": "monkey"
+          }
+        ],
+        "answer": "eye",
+        "hintLadder": [
+          "Say it aloud: Aankh.",
+          "Think of the picture 👁️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does साँप (Saamp) mean?",
+        "options": [
+          {
+            "label": "snake"
+          },
+          {
+            "label": "eye"
+          },
+          {
+            "label": "conch"
+          }
+        ],
+        "answer": "snake",
+        "hintLadder": [
+          "Say it aloud: Saamp.",
+          "Think of the picture 🐍.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in पतंग (Patang)?",
+        "options": [
+          {
+            "label": "औ की मात्रा ( ◌ौ )"
+          },
+          {
+            "label": "ई की मात्रा ( ◌ी )"
+          },
+          {
+            "label": "अनुस्वार ( ◌ं )"
+          }
+        ],
+        "answer": "अनुस्वार ( ◌ं )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Patang.",
+          "It is the अनुस्वार ( ◌ं ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🐍 Which word means \"snake\"?",
+        "options": [
+          {
+            "label": "बंदर"
+          },
+          {
+            "label": "साँप"
+          },
+          {
+            "label": "चाँद"
+          }
+        ],
+        "answer": "साँप",
+        "hintLadder": [
+          "Think of: snake.",
+          "It begins with स.",
+          "Say it: Saamp."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in बंदर (Bandar)?",
+        "options": [
+          {
+            "label": "अनुस्वार ( ◌ं )"
+          },
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "ओ की मात्रा ( ◌ो )"
+          }
+        ],
+        "answer": "अनुस्वार ( ◌ं )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Bandar.",
+          "It is the अनुस्वार ( ◌ं ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in चाँद (Chaand)?",
+        "options": [
+          {
+            "label": "औ की मात्रा ( ◌ौ )"
+          },
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "चंद्रबिंदु ( ◌ँ )"
+          }
+        ],
+        "answer": "चंद्रबिंदु ( ◌ँ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Chaand.",
+          "It is the चंद्रबिंदु ( ◌ँ ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🐫 Which word means \"camel\"?",
+        "options": [
+          {
+            "label": "चाँद"
+          },
+          {
+            "label": "ऊँट"
+          },
+          {
+            "label": "साँप"
+          }
+        ],
+        "answer": "ऊँट",
+        "hintLadder": [
+          "Think of: camel.",
+          "It begins with ऊ.",
+          "Say it: Oont."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ऊँट (Oont) mean?",
+        "options": [
+          {
+            "label": "camel"
+          },
+          {
+            "label": "monkey"
+          },
+          {
+            "label": "sorrow"
+          }
+        ],
+        "answer": "camel",
+        "hintLadder": [
+          "Say it aloud: Oont.",
+          "Think of the picture 🐫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in आँख (Aankh)?",
+        "options": [
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "ओ की मात्रा ( ◌ो )"
+          },
+          {
+            "label": "चंद्रबिंदु ( ◌ँ )"
+          }
+        ],
+        "answer": "चंद्रबिंदु ( ◌ँ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Aankh.",
+          "It is the चंद्रबिंदु ( ◌ँ ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "😢 Which word means \"sorrow\"?",
+        "options": [
+          {
+            "label": "साँप"
+          },
+          {
+            "label": "दुःख"
+          },
+          {
+            "label": "पतंग"
+          }
+        ],
+        "answer": "दुःख",
+        "hintLadder": [
+          "Think of: sorrow.",
+          "It begins with द.",
+          "Say it: Duhkh."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read पतंग, चाँद and दुःख and name each sign.",
+  "revisionCard": {
+    "summary": "ं अनुस्वार: पतंग, बंदर, शंख. ँ चंद्रबिंदु: चाँद, आँख, साँप, ऊँट. ः विसर्ग: दुःख.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · मात्राएँ: अं, अँ, अः",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 160
+}

@@ -1,0 +1,617 @@
+{
+  "id": "hin-05-ashuddhi",
+  "subject": "hindi",
+  "name": "अशुद्धि शोधन · Correct Spelling",
+  "grade": 5,
+  "strand": "writing",
+  "prerequisites": [],
+  "whatIsIt": "Some words are often misspelt. Learn the correct form: आशीर्वाद (not आर्शीवाद), परीक्षा (not परीक्छा).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "आशीर्वाद",
+          "lang": "hi",
+          "say": "Aasheervaad",
+          "en": "blessing",
+          "emoji": "🙏"
+        },
+        {
+          "text": "परीक्षा",
+          "lang": "hi",
+          "say": "Pareekshaa",
+          "en": "exam",
+          "emoji": "📝"
+        },
+        {
+          "text": "उज्ज्वल",
+          "lang": "hi",
+          "say": "Ujjval",
+          "en": "bright",
+          "emoji": "✨"
+        },
+        {
+          "text": "कवि",
+          "lang": "hi",
+          "say": "Kavi",
+          "en": "poet",
+          "emoji": "✍️"
+        },
+        {
+          "text": "सीमा",
+          "lang": "hi",
+          "say": "Seemaa",
+          "en": "border"
+        },
+        {
+          "text": "पृथ्वी",
+          "lang": "hi",
+          "say": "Prithvee",
+          "en": "earth",
+          "emoji": "🌍"
+        },
+        {
+          "text": "अध्यापिका",
+          "lang": "hi",
+          "say": "Adhyaapikaa",
+          "en": "teacher (woman)",
+          "emoji": "🧑‍🏫"
+        },
+        {
+          "text": "बीमारी",
+          "lang": "hi",
+          "say": "Beemaaree",
+          "en": "illness",
+          "emoji": "🤒"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Look carefully",
+      "lang": "hi",
+      "rule": "Check the मात्रा (ि or ी), the half letters (ज्ज्व) and where र goes (र्वा). Say the word slowly while you write.",
+      "examples": [
+        {
+          "text": "आशीर्वाद",
+          "say": "Aasheervaad",
+          "en": "blessing"
+        },
+        {
+          "text": "उज्ज्वल",
+          "say": "Ujjval",
+          "en": "bright"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🙏",
+          "en": "blessing",
+          "hi": "आशीर्वाद",
+          "hiSay": "Aasheervaad"
+        },
+        {
+          "emoji": "📝",
+          "en": "exam",
+          "hi": "परीक्षा",
+          "hiSay": "Pareekshaa"
+        },
+        {
+          "emoji": "✨",
+          "en": "bright",
+          "hi": "उज्ज्वल",
+          "hiSay": "Ujjval"
+        },
+        {
+          "emoji": "✍️",
+          "en": "poet",
+          "hi": "कवि",
+          "hiSay": "Kavi"
+        },
+        {
+          "en": "border",
+          "hi": "सीमा",
+          "hiSay": "Seemaa"
+        },
+        {
+          "emoji": "🌍",
+          "en": "earth",
+          "hi": "पृथ्वी",
+          "hiSay": "Prithvee"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "en": "teacher (woman)",
+          "hi": "अध्यापिका",
+          "hiSay": "Adhyaapikaa"
+        },
+        {
+          "emoji": "🤒",
+          "en": "illness",
+          "hi": "बीमारी",
+          "hiSay": "Beemaaree"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Wrong and right",
+      "prompt": "Tap a wrong spelling, then the right one.",
+      "pairs": [
+        {
+          "left": "आर्शीवाद",
+          "right": "आशीर्वाद"
+        },
+        {
+          "left": "परीक्छा",
+          "right": "परीक्षा"
+        },
+        {
+          "left": "उज्वल",
+          "right": "उज्ज्वल"
+        },
+        {
+          "left": "कवी",
+          "right": "कवि"
+        },
+        {
+          "left": "सिमा",
+          "right": "सीमा"
+        },
+        {
+          "left": "प्रिथ्वी",
+          "right": "पृथ्वी"
+        },
+        {
+          "left": "अध्यापीका",
+          "right": "अध्यापिका"
+        },
+        {
+          "left": "बिमारी",
+          "right": "बीमारी"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the correct spelling.",
+      "items": [
+        {
+          "text": "आर्शीवाद (blessing (wrong)) → ___",
+          "options": [
+            "सीमा",
+            "उज्ज्वल",
+            "आशीर्वाद"
+          ],
+          "answer": "आशीर्वाद"
+        },
+        {
+          "text": "परीक्छा (exam (wrong)) → ___",
+          "options": [
+            "पृथ्वी",
+            "परीक्षा",
+            "बीमारी"
+          ],
+          "answer": "परीक्षा"
+        },
+        {
+          "text": "उज्वल (bright (wrong)) → ___",
+          "options": [
+            "उज्ज्वल",
+            "कवि",
+            "आशीर्वाद"
+          ],
+          "answer": "उज्ज्वल"
+        },
+        {
+          "text": "कवी (poet (wrong)) → ___",
+          "options": [
+            "अध्यापिका",
+            "सीमा",
+            "कवि"
+          ],
+          "answer": "कवि"
+        },
+        {
+          "text": "सिमा (border (wrong)) → ___",
+          "options": [
+            "बीमारी",
+            "सीमा",
+            "परीक्षा"
+          ],
+          "answer": "सीमा"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "आशीर्वाद",
+          "en": "blessing"
+        },
+        {
+          "text": "परीक्षा",
+          "en": "exam"
+        },
+        {
+          "text": "उज्ज्वल",
+          "en": "bright"
+        },
+        {
+          "text": "कवि",
+          "en": "poet"
+        },
+        {
+          "text": "सीमा",
+          "en": "border"
+        },
+        {
+          "text": "पृथ्वी",
+          "en": "earth"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write each correct word three times: आशीर्वाद, परीक्षा, उज्ज्वल, पृथ्वी."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🙏 Which word means \"blessing\"?",
+        "options": [
+          {
+            "label": "सीमा"
+          },
+          {
+            "label": "उज्ज्वल"
+          },
+          {
+            "label": "आशीर्वाद"
+          }
+        ],
+        "answer": "आशीर्वाद",
+        "hintLadder": [
+          "Think of: blessing.",
+          "It begins with आ.",
+          "Say it: Aasheervaad."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "📝 Which word means \"exam\"?",
+        "options": [
+          {
+            "label": "पृथ्वी"
+          },
+          {
+            "label": "परीक्षा"
+          },
+          {
+            "label": "बीमारी"
+          }
+        ],
+        "answer": "परीक्षा",
+        "hintLadder": [
+          "Think of: exam.",
+          "It begins with प.",
+          "Say it: Pareekshaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "✨ Which word means \"bright\"?",
+        "options": [
+          {
+            "label": "उज्ज्वल"
+          },
+          {
+            "label": "कवि"
+          },
+          {
+            "label": "आशीर्वाद"
+          }
+        ],
+        "answer": "उज्ज्वल",
+        "hintLadder": [
+          "Think of: bright.",
+          "It begins with उ.",
+          "Say it: Ujjval."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does कवि (Kavi) mean?",
+        "options": [
+          {
+            "label": "teacher (woman)"
+          },
+          {
+            "label": "border"
+          },
+          {
+            "label": "poet"
+          }
+        ],
+        "answer": "poet",
+        "hintLadder": [
+          "Say it aloud: Kavi.",
+          "Think of the picture ✍️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does सीमा (Seemaa) mean?",
+        "options": [
+          {
+            "label": "illness"
+          },
+          {
+            "label": "border"
+          },
+          {
+            "label": "exam"
+          }
+        ],
+        "answer": "border",
+        "hintLadder": [
+          "Say it aloud: Seemaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does पृथ्वी (Prithvee) mean?",
+        "options": [
+          {
+            "label": "earth"
+          },
+          {
+            "label": "border"
+          },
+          {
+            "label": "bright"
+          }
+        ],
+        "answer": "earth",
+        "hintLadder": [
+          "Say it aloud: Prithvee.",
+          "Think of the picture 🌍.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the correct spelling of आर्शीवाद (Aarsheevaad)?",
+        "options": [
+          {
+            "label": "परीक्षा"
+          },
+          {
+            "label": "अध्यापिका"
+          },
+          {
+            "label": "आशीर्वाद"
+          }
+        ],
+        "answer": "आशीर्वाद",
+        "hintLadder": [
+          "आर्शीवाद means \"blessing (wrong)\".",
+          "Think: \"blessing\".",
+          "Say it: Aasheervaad."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🌍 Which word means \"earth\"?",
+        "options": [
+          {
+            "label": "परीक्षा"
+          },
+          {
+            "label": "पृथ्वी"
+          },
+          {
+            "label": "कवि"
+          }
+        ],
+        "answer": "पृथ्वी",
+        "hintLadder": [
+          "Think of: earth.",
+          "It begins with प.",
+          "Say it: Prithvee."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the correct spelling of परीक्छा (Pareekchhaa)?",
+        "options": [
+          {
+            "label": "परीक्षा"
+          },
+          {
+            "label": "बीमारी"
+          },
+          {
+            "label": "पृथ्वी"
+          }
+        ],
+        "answer": "परीक्षा",
+        "hintLadder": [
+          "परीक्छा means \"exam (wrong)\".",
+          "Think: \"exam\".",
+          "Say it: Pareekshaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the correct spelling of कवी (Kavee)?",
+        "options": [
+          {
+            "label": "उज्ज्वल"
+          },
+          {
+            "label": "आशीर्वाद"
+          },
+          {
+            "label": "कवि"
+          }
+        ],
+        "answer": "कवि",
+        "hintLadder": [
+          "कवी means \"poet (wrong)\".",
+          "Think: \"poet\".",
+          "Say it: Kavi."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🧑‍🏫 Which word means \"teacher (woman)\"?",
+        "options": [
+          {
+            "label": "कवि"
+          },
+          {
+            "label": "अध्यापिका"
+          },
+          {
+            "label": "पृथ्वी"
+          }
+        ],
+        "answer": "अध्यापिका",
+        "hintLadder": [
+          "Think of: teacher (woman).",
+          "It begins with अ.",
+          "Say it: Adhyaapikaa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does अध्यापिका (Adhyaapikaa) mean?",
+        "options": [
+          {
+            "label": "teacher (woman)"
+          },
+          {
+            "label": "exam"
+          },
+          {
+            "label": "illness"
+          }
+        ],
+        "answer": "teacher (woman)",
+        "hintLadder": [
+          "Say it aloud: Adhyaapikaa.",
+          "Think of the picture 🧑‍🏫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the correct spelling of सिमा (Simaa)?",
+        "options": [
+          {
+            "label": "पृथ्वी"
+          },
+          {
+            "label": "उज्ज्वल"
+          },
+          {
+            "label": "सीमा"
+          }
+        ],
+        "answer": "सीमा",
+        "hintLadder": [
+          "सिमा means \"border (wrong)\".",
+          "Think: \"border\".",
+          "Say it: Seemaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🤒 Which word means \"illness\"?",
+        "options": [
+          {
+            "label": "पृथ्वी"
+          },
+          {
+            "label": "बीमारी"
+          },
+          {
+            "label": "आशीर्वाद"
+          }
+        ],
+        "answer": "बीमारी",
+        "hintLadder": [
+          "Think of: illness.",
+          "It begins with ब.",
+          "Say it: Beemaaree."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Spell four of these words aloud for someone and show the tricky part.",
+  "revisionCard": {
+    "summary": "आशीर्वाद, परीक्षा, उज्ज्वल, कवि, सीमा, पृथ्वी, अध्यापिका, बीमारी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · लेखन: शुद्ध वर्तनी",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 530
+}

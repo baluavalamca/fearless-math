@@ -1,0 +1,581 @@
+{
+  "id": "hin-00-colours",
+  "subject": "hindi",
+  "cls": "PP1",
+  "name": "रंग · Colours",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The names of colours in Hindi: लाल (red), पीला (yellow), हरा (green) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "लाल",
+          "lang": "hi",
+          "say": "Laal",
+          "en": "red",
+          "emoji": "🍅"
+        },
+        {
+          "text": "पीला",
+          "lang": "hi",
+          "say": "Peelaa",
+          "en": "yellow",
+          "emoji": "🍌"
+        },
+        {
+          "text": "हरा",
+          "lang": "hi",
+          "say": "Haraa",
+          "en": "green",
+          "emoji": "🍃"
+        },
+        {
+          "text": "नीला",
+          "lang": "hi",
+          "say": "Neelaa",
+          "en": "blue",
+          "emoji": "🌊"
+        },
+        {
+          "text": "सफ़ेद",
+          "lang": "hi",
+          "say": "Safed",
+          "en": "white",
+          "emoji": "🥛"
+        },
+        {
+          "text": "काला",
+          "lang": "hi",
+          "say": "Kaalaa",
+          "en": "black",
+          "emoji": "🐦‍⬛"
+        },
+        {
+          "text": "नारंगी",
+          "lang": "hi",
+          "say": "Naarangee",
+          "en": "orange",
+          "emoji": "🥕"
+        },
+        {
+          "text": "गुलाबी",
+          "lang": "hi",
+          "say": "Gulaabee",
+          "en": "pink",
+          "emoji": "🌸"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Saying a colour",
+      "lang": "hi",
+      "rule": "To say what colour something is: ___ ___ है. Example: पत्ता हरा है (the leaf is green).",
+      "examples": [
+        {
+          "text": "पत्ता हरा है।",
+          "say": "Pattaa haraa hai.",
+          "en": "The leaf is green."
+        },
+        {
+          "text": "दूध सफ़ेद है।",
+          "say": "Doodh safed hai.",
+          "en": "Milk is white."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🍅",
+          "en": "red",
+          "hi": "लाल",
+          "hiSay": "Laal"
+        },
+        {
+          "emoji": "🍌",
+          "en": "yellow",
+          "hi": "पीला",
+          "hiSay": "Peelaa"
+        },
+        {
+          "emoji": "🍃",
+          "en": "green",
+          "hi": "हरा",
+          "hiSay": "Haraa"
+        },
+        {
+          "emoji": "🌊",
+          "en": "blue",
+          "hi": "नीला",
+          "hiSay": "Neelaa"
+        },
+        {
+          "emoji": "🥛",
+          "en": "white",
+          "hi": "सफ़ेद",
+          "hiSay": "Safed"
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "en": "black",
+          "hi": "काला",
+          "hiSay": "Kaalaa"
+        },
+        {
+          "emoji": "🥕",
+          "en": "orange",
+          "hi": "नारंगी",
+          "hiSay": "Naarangee"
+        },
+        {
+          "emoji": "🌸",
+          "en": "pink",
+          "hi": "गुलाबी",
+          "hiSay": "Gulaabee"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🍅 red = ___",
+          "options": [
+            "सफ़ेद",
+            "हरा",
+            "लाल"
+          ],
+          "answer": "लाल"
+        },
+        {
+          "text": "🍌 yellow = ___",
+          "options": [
+            "काला",
+            "पीला",
+            "गुलाबी"
+          ],
+          "answer": "पीला"
+        },
+        {
+          "text": "🍃 green = ___",
+          "options": [
+            "हरा",
+            "नीला",
+            "लाल"
+          ],
+          "answer": "हरा"
+        },
+        {
+          "text": "🌊 blue = ___",
+          "options": [
+            "नारंगी",
+            "सफ़ेद",
+            "नीला"
+          ],
+          "answer": "नीला"
+        },
+        {
+          "text": "🥛 white = ___",
+          "options": [
+            "गुलाबी",
+            "सफ़ेद",
+            "पीला"
+          ],
+          "answer": "सफ़ेद"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "लाल",
+          "en": "red"
+        },
+        {
+          "text": "पीला",
+          "en": "yellow"
+        },
+        {
+          "text": "हरा",
+          "en": "green"
+        },
+        {
+          "text": "नीला",
+          "en": "blue"
+        },
+        {
+          "text": "सफ़ेद",
+          "en": "white"
+        },
+        {
+          "text": "काला",
+          "en": "black"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Find three things at home and say their colour in Hindi."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🍅 Which word means \"red\"?",
+        "options": [
+          {
+            "label": "सफ़ेद"
+          },
+          {
+            "label": "हरा"
+          },
+          {
+            "label": "लाल"
+          }
+        ],
+        "answer": "लाल",
+        "hintLadder": [
+          "Think of: red.",
+          "It begins with ल.",
+          "Say it: Laal."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍌 Which word means \"yellow\"?",
+        "options": [
+          {
+            "label": "काला"
+          },
+          {
+            "label": "पीला"
+          },
+          {
+            "label": "गुलाबी"
+          }
+        ],
+        "answer": "पीला",
+        "hintLadder": [
+          "Think of: yellow.",
+          "It begins with प.",
+          "Say it: Peelaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🍃 Which word means \"green\"?",
+        "options": [
+          {
+            "label": "हरा"
+          },
+          {
+            "label": "नीला"
+          },
+          {
+            "label": "लाल"
+          }
+        ],
+        "answer": "हरा",
+        "hintLadder": [
+          "Think of: green.",
+          "It begins with ह.",
+          "Say it: Haraa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does नीला (Neelaa) mean?",
+        "options": [
+          {
+            "label": "orange"
+          },
+          {
+            "label": "white"
+          },
+          {
+            "label": "blue"
+          }
+        ],
+        "answer": "blue",
+        "hintLadder": [
+          "Say it aloud: Neelaa.",
+          "Think of the picture 🌊.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does सफ़ेद (Safed) mean?",
+        "options": [
+          {
+            "label": "pink"
+          },
+          {
+            "label": "white"
+          },
+          {
+            "label": "yellow"
+          }
+        ],
+        "answer": "white",
+        "hintLadder": [
+          "Say it aloud: Safed.",
+          "Think of the picture 🥛.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does काला (Kaalaa) mean?",
+        "options": [
+          {
+            "label": "black"
+          },
+          {
+            "label": "white"
+          },
+          {
+            "label": "green"
+          }
+        ],
+        "answer": "black",
+        "hintLadder": [
+          "Say it aloud: Kaalaa.",
+          "Think of the picture 🐦‍⬛.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🐦‍⬛ Which word means \"black\"?",
+        "options": [
+          {
+            "label": "लाल"
+          },
+          {
+            "label": "नारंगी"
+          },
+          {
+            "label": "काला"
+          }
+        ],
+        "answer": "काला",
+        "hintLadder": [
+          "Think of: black.",
+          "It begins with क.",
+          "Say it: Kaalaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🥕 Which word means \"orange\"?",
+        "options": [
+          {
+            "label": "पीला"
+          },
+          {
+            "label": "नारंगी"
+          },
+          {
+            "label": "नीला"
+          }
+        ],
+        "answer": "नारंगी",
+        "hintLadder": [
+          "Think of: orange.",
+          "It begins with न.",
+          "Say it: Naarangee."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🌸 Which word means \"pink\"?",
+        "options": [
+          {
+            "label": "गुलाबी"
+          },
+          {
+            "label": "नारंगी"
+          },
+          {
+            "label": "सफ़ेद"
+          }
+        ],
+        "answer": "गुलाबी",
+        "hintLadder": [
+          "Think of: pink.",
+          "It begins with ग.",
+          "Say it: Gulaabee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does नारंगी (Naarangee) mean?",
+        "options": [
+          {
+            "label": "green"
+          },
+          {
+            "label": "red"
+          },
+          {
+            "label": "orange"
+          }
+        ],
+        "answer": "orange",
+        "hintLadder": [
+          "Say it aloud: Naarangee.",
+          "Think of the picture 🥕.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does गुलाबी (Gulaabee) mean?",
+        "options": [
+          {
+            "label": "blue"
+          },
+          {
+            "label": "pink"
+          },
+          {
+            "label": "black"
+          }
+        ],
+        "answer": "pink",
+        "hintLadder": [
+          "Say it aloud: Gulaabee.",
+          "Think of the picture 🌸.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does लाल (Laal) mean?",
+        "options": [
+          {
+            "label": "red"
+          },
+          {
+            "label": "green"
+          },
+          {
+            "label": "pink"
+          }
+        ],
+        "answer": "red",
+        "hintLadder": [
+          "Say it aloud: Laal.",
+          "Think of the picture 🍅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does पीला (Peelaa) mean?",
+        "options": [
+          {
+            "label": "black"
+          },
+          {
+            "label": "blue"
+          },
+          {
+            "label": "yellow"
+          }
+        ],
+        "answer": "yellow",
+        "hintLadder": [
+          "Say it aloud: Peelaa.",
+          "Think of the picture 🍌.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does हरा (Haraa) mean?",
+        "options": [
+          {
+            "label": "orange"
+          },
+          {
+            "label": "green"
+          },
+          {
+            "label": "red"
+          }
+        ],
+        "answer": "green",
+        "hintLadder": [
+          "Say it aloud: Haraa.",
+          "Think of the picture 🍃.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Point to five things at home and tell someone their colours in Hindi.",
+  "revisionCard": {
+    "summary": "लाल red, पीला yellow, हरा green, नीला blue, सफ़ेद white, काला black.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Hindi · Words: colours",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 30
+}

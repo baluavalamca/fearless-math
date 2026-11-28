@@ -1,0 +1,615 @@
+{
+  "id": "hin-02-opposites",
+  "subject": "hindi",
+  "name": "विलोम शब्द · Opposites",
+  "grade": 2,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Opposite words (विलोम शब्द) mean very different things: बड़ा (big) – छोटा (small).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "बड़ा · छोटा",
+          "lang": "hi",
+          "say": "Baraa · Chhotaa",
+          "en": "big · small",
+          "emoji": "🐘"
+        },
+        {
+          "text": "दिन · रात",
+          "lang": "hi",
+          "say": "Din · Raat",
+          "en": "day · night",
+          "emoji": "☀️"
+        },
+        {
+          "text": "गरम · ठंडा",
+          "lang": "hi",
+          "say": "Garam · Thandaa",
+          "en": "hot · cold",
+          "emoji": "🔥"
+        },
+        {
+          "text": "ऊपर · नीचे",
+          "lang": "hi",
+          "say": "Oopar · Neeche",
+          "en": "up · down"
+        },
+        {
+          "text": "अंदर · बाहर",
+          "lang": "hi",
+          "say": "Andar · Baahar",
+          "en": "inside · outside"
+        },
+        {
+          "text": "अच्छा · बुरा",
+          "lang": "hi",
+          "say": "Achchhaa · Buraa",
+          "en": "good · bad"
+        },
+        {
+          "text": "ज़्यादा · कम",
+          "lang": "hi",
+          "say": "Zyaadaa · Kam",
+          "en": "more · less"
+        },
+        {
+          "text": "आगे · पीछे",
+          "lang": "hi",
+          "say": "Aage · Peechhe",
+          "en": "front · behind"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Pairs of opposites",
+      "lang": "hi",
+      "rule": "Learn opposites in pairs. If something is not बड़ा (big), it may be छोटा (small).",
+      "examples": [
+        {
+          "text": "हाथी बड़ा है।",
+          "say": "Haathee baraa hai.",
+          "en": "The elephant is big."
+        },
+        {
+          "text": "चींटी छोटी है।",
+          "say": "Cheentee chhotee hai.",
+          "en": "The ant is small."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🐘",
+          "en": "big",
+          "hi": "बड़ा",
+          "hiSay": "Baraa"
+        },
+        {
+          "emoji": "🐜",
+          "en": "small",
+          "hi": "छोटा",
+          "hiSay": "Chhotaa"
+        },
+        {
+          "emoji": "☀️",
+          "en": "day",
+          "hi": "दिन",
+          "hiSay": "Din"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "hi": "रात",
+          "hiSay": "Raat"
+        },
+        {
+          "emoji": "🔥",
+          "en": "hot",
+          "hi": "गरम",
+          "hiSay": "Garam"
+        },
+        {
+          "emoji": "🧊",
+          "en": "cold",
+          "hi": "ठंडा",
+          "hiSay": "Thandaa"
+        },
+        {
+          "en": "inside",
+          "hi": "अंदर",
+          "hiSay": "Andar"
+        },
+        {
+          "en": "outside",
+          "hi": "बाहर",
+          "hiSay": "Baahar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Find the opposite",
+      "prompt": "Tap a word, then tap its opposite.",
+      "pairs": [
+        {
+          "emoji": "🐘",
+          "left": "बड़ा",
+          "right": "छोटा"
+        },
+        {
+          "emoji": "☀️",
+          "left": "दिन",
+          "right": "रात"
+        },
+        {
+          "emoji": "🔥",
+          "left": "गरम",
+          "right": "ठंडा"
+        },
+        {
+          "left": "ऊपर",
+          "right": "नीचे"
+        },
+        {
+          "left": "अंदर",
+          "right": "बाहर"
+        },
+        {
+          "left": "अच्छा",
+          "right": "बुरा"
+        },
+        {
+          "left": "ज़्यादा",
+          "right": "कम"
+        },
+        {
+          "left": "आगे",
+          "right": "पीछे"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the opposite word.",
+      "items": [
+        {
+          "text": "बड़ा (big) → ___",
+          "options": [
+            "बाहर",
+            "ठंडा",
+            "छोटा"
+          ],
+          "answer": "छोटा"
+        },
+        {
+          "text": "दिन (day) → ___",
+          "options": [
+            "बुरा",
+            "रात",
+            "पीछे"
+          ],
+          "answer": "रात"
+        },
+        {
+          "text": "गरम (hot) → ___",
+          "options": [
+            "ठंडा",
+            "नीचे",
+            "छोटा"
+          ],
+          "answer": "ठंडा"
+        },
+        {
+          "text": "ऊपर (up) → ___",
+          "options": [
+            "कम",
+            "बाहर",
+            "नीचे"
+          ],
+          "answer": "नीचे"
+        },
+        {
+          "text": "अंदर (inside) → ___",
+          "options": [
+            "पीछे",
+            "बाहर",
+            "रात"
+          ],
+          "answer": "बाहर"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "बड़ा",
+          "en": "big"
+        },
+        {
+          "text": "छोटा",
+          "en": "small"
+        },
+        {
+          "text": "दिन",
+          "en": "day"
+        },
+        {
+          "text": "रात",
+          "en": "night"
+        },
+        {
+          "text": "गरम",
+          "en": "hot"
+        },
+        {
+          "text": "ठंडा",
+          "en": "cold"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write three pairs of opposites and draw a picture for one pair."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐘 Which word means \"big\"?",
+        "options": [
+          {
+            "label": "गरम"
+          },
+          {
+            "label": "दिन"
+          },
+          {
+            "label": "बड़ा"
+          }
+        ],
+        "answer": "बड़ा",
+        "hintLadder": [
+          "Think of: big.",
+          "It begins with ब.",
+          "Say it: Baraa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐜 Which word means \"small\"?",
+        "options": [
+          {
+            "label": "ठंडा"
+          },
+          {
+            "label": "छोटा"
+          },
+          {
+            "label": "बाहर"
+          }
+        ],
+        "answer": "छोटा",
+        "hintLadder": [
+          "Think of: small.",
+          "It begins with छ.",
+          "Say it: Chhotaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "☀️ Which word means \"day\"?",
+        "options": [
+          {
+            "label": "दिन"
+          },
+          {
+            "label": "रात"
+          },
+          {
+            "label": "बड़ा"
+          }
+        ],
+        "answer": "दिन",
+        "hintLadder": [
+          "Think of: day.",
+          "It begins with द.",
+          "Say it: Din."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does रात (Raat) mean?",
+        "options": [
+          {
+            "label": "inside"
+          },
+          {
+            "label": "hot"
+          },
+          {
+            "label": "night"
+          }
+        ],
+        "answer": "night",
+        "hintLadder": [
+          "Say it aloud: Raat.",
+          "Think of the picture 🌙.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does गरम (Garam) mean?",
+        "options": [
+          {
+            "label": "outside"
+          },
+          {
+            "label": "hot"
+          },
+          {
+            "label": "small"
+          }
+        ],
+        "answer": "hot",
+        "hintLadder": [
+          "Say it aloud: Garam.",
+          "Think of the picture 🔥.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ठंडा (Thandaa) mean?",
+        "options": [
+          {
+            "label": "cold"
+          },
+          {
+            "label": "hot"
+          },
+          {
+            "label": "day"
+          }
+        ],
+        "answer": "cold",
+        "hintLadder": [
+          "Say it aloud: Thandaa.",
+          "Think of the picture 🧊.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the opposite of बड़ा (Baraa)?",
+        "options": [
+          {
+            "label": "रात"
+          },
+          {
+            "label": "कम"
+          },
+          {
+            "label": "छोटा"
+          }
+        ],
+        "answer": "छोटा",
+        "hintLadder": [
+          "बड़ा means \"big\".",
+          "Think: \"small\".",
+          "Say it: Chhotaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🧊 Which word means \"cold\"?",
+        "options": [
+          {
+            "label": "छोटा"
+          },
+          {
+            "label": "ठंडा"
+          },
+          {
+            "label": "रात"
+          }
+        ],
+        "answer": "ठंडा",
+        "hintLadder": [
+          "Think of: cold.",
+          "It begins with ठ.",
+          "Say it: Thandaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the opposite of दिन (Din)?",
+        "options": [
+          {
+            "label": "रात"
+          },
+          {
+            "label": "पीछे"
+          },
+          {
+            "label": "बुरा"
+          }
+        ],
+        "answer": "रात",
+        "hintLadder": [
+          "दिन means \"day\".",
+          "Think: \"night\".",
+          "Say it: Raat."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the opposite of ऊपर (Oopar)?",
+        "options": [
+          {
+            "label": "ठंडा"
+          },
+          {
+            "label": "छोटा"
+          },
+          {
+            "label": "नीचे"
+          }
+        ],
+        "answer": "नीचे",
+        "hintLadder": [
+          "ऊपर means \"up\".",
+          "Think: \"down\".",
+          "Say it: Neeche."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which word means \"inside\"?",
+        "options": [
+          {
+            "label": "रात"
+          },
+          {
+            "label": "अंदर"
+          },
+          {
+            "label": "ठंडा"
+          }
+        ],
+        "answer": "अंदर",
+        "hintLadder": [
+          "Think of: inside.",
+          "It begins with अ.",
+          "Say it: Andar."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does अंदर (Andar) mean?",
+        "options": [
+          {
+            "label": "inside"
+          },
+          {
+            "label": "small"
+          },
+          {
+            "label": "outside"
+          }
+        ],
+        "answer": "inside",
+        "hintLadder": [
+          "Say it aloud: Andar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the opposite of अंदर (Andar)?",
+        "options": [
+          {
+            "label": "बुरा"
+          },
+          {
+            "label": "ठंडा"
+          },
+          {
+            "label": "बाहर"
+          }
+        ],
+        "answer": "बाहर",
+        "hintLadder": [
+          "अंदर means \"inside\".",
+          "Think: \"outside\".",
+          "Say it: Baahar."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"outside\"?",
+        "options": [
+          {
+            "label": "ठंडा"
+          },
+          {
+            "label": "बाहर"
+          },
+          {
+            "label": "बड़ा"
+          }
+        ],
+        "answer": "बाहर",
+        "hintLadder": [
+          "Think of: outside.",
+          "It begins with ब.",
+          "Say it: Baahar."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say a Hindi word and ask someone at home for its opposite, then swap.",
+  "revisionCard": {
+    "summary": "बड़ा–छोटा, दिन–रात, गरम–ठंडा, ऊपर–नीचे, अंदर–बाहर, अच्छा–बुरा.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · Words: opposites",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 240
+}

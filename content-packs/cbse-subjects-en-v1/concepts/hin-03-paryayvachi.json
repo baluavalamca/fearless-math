@@ -1,0 +1,627 @@
+{
+  "id": "hin-03-paryayvachi",
+  "subject": "hindi",
+  "name": "पर्यायवाची शब्द · Same-Meaning Words",
+  "grade": 3,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "पर्यायवाची शब्द are different words with the same meaning: पानी = जल (water).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "पानी · जल",
+          "lang": "hi",
+          "say": "Paanee · Jal",
+          "en": "water · water",
+          "emoji": "💧"
+        },
+        {
+          "text": "सूरज · सूर्य",
+          "lang": "hi",
+          "say": "Sooraj · Soory",
+          "en": "sun · sun",
+          "emoji": "☀️"
+        },
+        {
+          "text": "फूल · पुष्प",
+          "lang": "hi",
+          "say": "Phool · Pushp",
+          "en": "flower · flower",
+          "emoji": "🌸"
+        },
+        {
+          "text": "पेड़ · वृक्ष",
+          "lang": "hi",
+          "say": "Per · Vriksh",
+          "en": "tree · tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "आसमान · आकाश",
+          "lang": "hi",
+          "say": "Aasmaan · Aakaash",
+          "en": "sky · sky",
+          "emoji": "🌌"
+        },
+        {
+          "text": "घर · गृह",
+          "lang": "hi",
+          "say": "Ghar · Grih",
+          "en": "house · house",
+          "emoji": "🏠"
+        },
+        {
+          "text": "माँ · माता",
+          "lang": "hi",
+          "say": "Maan · Maataa",
+          "en": "mother · mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "चाँद · चंद्रमा",
+          "lang": "hi",
+          "say": "Chaand · Chandramaa",
+          "en": "moon · moon",
+          "emoji": "🌙"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Same meaning, different word",
+      "lang": "hi",
+      "rule": "Books and poems often use a second word for the same thing. Knowing both helps you read more.",
+      "examples": [
+        {
+          "text": "पानी = जल",
+          "say": "Paanee = jal",
+          "en": "water"
+        },
+        {
+          "text": "पेड़ = वृक्ष",
+          "say": "Per = vriksh",
+          "en": "tree"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "💧",
+          "en": "water",
+          "hi": "पानी",
+          "hiSay": "Paanee"
+        },
+        {
+          "emoji": "☀️",
+          "en": "sun",
+          "hi": "सूरज",
+          "hiSay": "Sooraj"
+        },
+        {
+          "emoji": "🌸",
+          "en": "flower",
+          "hi": "फूल",
+          "hiSay": "Phool"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "hi": "पेड़",
+          "hiSay": "Per"
+        },
+        {
+          "emoji": "🌌",
+          "en": "sky",
+          "hi": "आसमान",
+          "hiSay": "Aasmaan"
+        },
+        {
+          "emoji": "🏠",
+          "en": "house",
+          "hi": "घर",
+          "hiSay": "Ghar"
+        },
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "hi": "माँ",
+          "hiSay": "Maan"
+        },
+        {
+          "emoji": "🌙",
+          "en": "moon",
+          "hi": "चाँद",
+          "hiSay": "Chaand"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Same meaning",
+      "prompt": "Tap a word, then the word with the same meaning.",
+      "pairs": [
+        {
+          "emoji": "💧",
+          "left": "पानी",
+          "right": "जल"
+        },
+        {
+          "emoji": "☀️",
+          "left": "सूरज",
+          "right": "सूर्य"
+        },
+        {
+          "emoji": "🌸",
+          "left": "फूल",
+          "right": "पुष्प"
+        },
+        {
+          "emoji": "🌳",
+          "left": "पेड़",
+          "right": "वृक्ष"
+        },
+        {
+          "emoji": "🌌",
+          "left": "आसमान",
+          "right": "आकाश"
+        },
+        {
+          "emoji": "🏠",
+          "left": "घर",
+          "right": "गृह"
+        },
+        {
+          "emoji": "👩",
+          "left": "माँ",
+          "right": "माता"
+        },
+        {
+          "emoji": "🌙",
+          "left": "चाँद",
+          "right": "चंद्रमा"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the word with the same meaning.",
+      "items": [
+        {
+          "text": "पानी (water) → ___",
+          "options": [
+            "आकाश",
+            "पुष्प",
+            "जल"
+          ],
+          "answer": "जल"
+        },
+        {
+          "text": "सूरज (sun) → ___",
+          "options": [
+            "गृह",
+            "सूर्य",
+            "चंद्रमा"
+          ],
+          "answer": "सूर्य"
+        },
+        {
+          "text": "फूल (flower) → ___",
+          "options": [
+            "पुष्प",
+            "वृक्ष",
+            "जल"
+          ],
+          "answer": "पुष्प"
+        },
+        {
+          "text": "पेड़ (tree) → ___",
+          "options": [
+            "माता",
+            "आकाश",
+            "वृक्ष"
+          ],
+          "answer": "वृक्ष"
+        },
+        {
+          "text": "आसमान (sky) → ___",
+          "options": [
+            "चंद्रमा",
+            "आकाश",
+            "सूर्य"
+          ],
+          "answer": "आकाश"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "पानी",
+          "en": "water"
+        },
+        {
+          "text": "सूरज",
+          "en": "sun"
+        },
+        {
+          "text": "फूल",
+          "en": "flower"
+        },
+        {
+          "text": "पेड़",
+          "en": "tree"
+        },
+        {
+          "text": "आसमान",
+          "en": "sky"
+        },
+        {
+          "text": "घर",
+          "en": "house"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four pairs of पर्यायवाची शब्द."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "💧 Which word means \"water\"?",
+        "options": [
+          {
+            "label": "आसमान"
+          },
+          {
+            "label": "फूल"
+          },
+          {
+            "label": "पानी"
+          }
+        ],
+        "answer": "पानी",
+        "hintLadder": [
+          "Think of: water.",
+          "It begins with प.",
+          "Say it: Paanee."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "☀️ Which word means \"sun\"?",
+        "options": [
+          {
+            "label": "घर"
+          },
+          {
+            "label": "सूरज"
+          },
+          {
+            "label": "चाँद"
+          }
+        ],
+        "answer": "सूरज",
+        "hintLadder": [
+          "Think of: sun.",
+          "It begins with स.",
+          "Say it: Sooraj."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🌸 Which word means \"flower\"?",
+        "options": [
+          {
+            "label": "फूल"
+          },
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "पानी"
+          }
+        ],
+        "answer": "फूल",
+        "hintLadder": [
+          "Think of: flower.",
+          "It begins with फ.",
+          "Say it: Phool."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does पेड़ (Per) mean?",
+        "options": [
+          {
+            "label": "mother"
+          },
+          {
+            "label": "sky"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "tree",
+        "hintLadder": [
+          "Say it aloud: Per.",
+          "Think of the picture 🌳.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does आसमान (Aasmaan) mean?",
+        "options": [
+          {
+            "label": "moon"
+          },
+          {
+            "label": "sky"
+          },
+          {
+            "label": "sun"
+          }
+        ],
+        "answer": "sky",
+        "hintLadder": [
+          "Say it aloud: Aasmaan.",
+          "Think of the picture 🌌.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does घर (Ghar) mean?",
+        "options": [
+          {
+            "label": "house"
+          },
+          {
+            "label": "sky"
+          },
+          {
+            "label": "flower"
+          }
+        ],
+        "answer": "house",
+        "hintLadder": [
+          "Say it aloud: Ghar.",
+          "Think of the picture 🏠.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means the same as पानी (Paanee)?",
+        "options": [
+          {
+            "label": "सूर्य"
+          },
+          {
+            "label": "माता"
+          },
+          {
+            "label": "जल"
+          }
+        ],
+        "answer": "जल",
+        "hintLadder": [
+          "पानी means \"water\".",
+          "Think: \"water\".",
+          "Say it: Jal."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🏠 Which word means \"house\"?",
+        "options": [
+          {
+            "label": "सूरज"
+          },
+          {
+            "label": "घर"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "घर",
+        "hintLadder": [
+          "Think of: house.",
+          "It begins with घ.",
+          "Say it: Ghar."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means the same as सूरज (Sooraj)?",
+        "options": [
+          {
+            "label": "सूर्य"
+          },
+          {
+            "label": "चंद्रमा"
+          },
+          {
+            "label": "गृह"
+          }
+        ],
+        "answer": "सूर्य",
+        "hintLadder": [
+          "सूरज means \"sun\".",
+          "Think: \"sun\".",
+          "Say it: Soory."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which word means the same as पेड़ (Per)?",
+        "options": [
+          {
+            "label": "पुष्प"
+          },
+          {
+            "label": "जल"
+          },
+          {
+            "label": "वृक्ष"
+          }
+        ],
+        "answer": "वृक्ष",
+        "hintLadder": [
+          "पेड़ means \"tree\".",
+          "Think: \"tree\".",
+          "Say it: Vriksh."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "👩 Which word means \"mother\"?",
+        "options": [
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "माँ"
+          },
+          {
+            "label": "घर"
+          }
+        ],
+        "answer": "माँ",
+        "hintLadder": [
+          "Think of: mother.",
+          "It begins with म.",
+          "Say it: Maan."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does माँ (Maan) mean?",
+        "options": [
+          {
+            "label": "mother"
+          },
+          {
+            "label": "sun"
+          },
+          {
+            "label": "moon"
+          }
+        ],
+        "answer": "mother",
+        "hintLadder": [
+          "Say it aloud: Maan.",
+          "Think of the picture 👩.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which word means the same as आसमान (Aasmaan)?",
+        "options": [
+          {
+            "label": "गृह"
+          },
+          {
+            "label": "पुष्प"
+          },
+          {
+            "label": "आकाश"
+          }
+        ],
+        "answer": "आकाश",
+        "hintLadder": [
+          "आसमान means \"sky\".",
+          "Think: \"sky\".",
+          "Say it: Aakaash."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🌙 Which word means \"moon\"?",
+        "options": [
+          {
+            "label": "घर"
+          },
+          {
+            "label": "चाँद"
+          },
+          {
+            "label": "पानी"
+          }
+        ],
+        "answer": "चाँद",
+        "hintLadder": [
+          "Think of: moon.",
+          "It begins with च.",
+          "Say it: Chaand."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say a Hindi word and ask someone for another word with the same meaning.",
+  "revisionCard": {
+    "summary": "पानी–जल, सूरज–सूर्य, फूल–पुष्प, पेड़–वृक्ष, आसमान–आकाश, चाँद–चंद्रमा.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Hindi · शब्द: पर्यायवाची",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 330
+}

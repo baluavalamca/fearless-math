@@ -95,6 +95,62 @@ spaced revision as maths:
   lessons (tagged). Built by `node tools/pp/build.js` from the checked word lists in `tools/pp/`
   (pictures must be bundled; pronunciation from `electron/translit.js`); edit the lists, not the JSON.
   PP1 and PP2 share level 0 and a concept says which with `cls`.
+- **Telugu and Hindi foundation, PP1 → Class 2** (`docs/FOUNDATION-TELUGU-HINDI.md`: the full list,
+  29 Telugu and 32 Hindi lessons, all built): greetings, numbers 1–20 with Telugu / Devanagari digits,
+  colours, body, family, animals, food, days, months and seasons; letters; first words without signs;
+  every vowel sign (దీర్ఘం … విసర్గ, ఆ … అః chart గుణింతాలు; आ … अः, बारहखड़ी); doubled and joined letters
+  (ద్విత్వ / సంయుక్త, ఒత్తులు, పొల్లు; आधे अक्षर, क्ष त्र ज्ञ श्र, र के रूप, ड़ ढ़); opposites, one/many,
+  boy/girl words (Hindi), naming/doing words, question words, first sentences. Word lists:
+  `tools/pp/foundation.js`; generator: `tools/pp/local-lesson.js` (sign, pair and group questions,
+  every question different). Lessons appear in teaching order (`order`), and letter lessons unlock in sequence.
+- **Telugu and Hindi, Classes 3–5** (same doc, second half: 22 Telugu and 25 Hindi lessons, all built,
+  word lists in `tools/pp/primary.js`): parts of speech (nouns, pronouns, describing words and their kinds),
+  synonyms, opposites, one word for many, punctuation, numbers 21–30, directions and time, gender, number,
+  tenses, persons, idioms, parts of a letter, sandhi / समास, prefixes and suffixes, case endings
+  (విభక్తులు, कारक), kinds of sentences, verbs with and without an object, proverbs, correct spelling.
+
+## In every subject lesson
+
+- **🔊 Read this page** on every lesson screen reads all of its text aloud, English, Telugu and Hindi each in
+  its own voice (Sarvam when a key is saved, else the computer's voices): `ReadPageButton` / `sayMixed` in
+  `src/homework/voice.tsx`.
+- **✨ Show me more examples**: Robo writes 3 new everyday examples for the screen the child is on
+  (`electron/moreContent.js`; only the lesson's text is sent).
+- **🎯 Practice more**: endless new rounds made offline from the lesson's own words, matches, sorting,
+  fill-ins, timelines and questions (`src/flow/morePractice.ts`), plus **✨ Robo's new questions** on the topic,
+  kept only when the answer checker can mark them.
+- **Gamification**: XP for exploring each screen, correct answers (more on the first try), extra rounds and
+  mastery; explored-screen stars, combo streaks, a celebration at the end. Lesson XP adds to the home level bar
+  (`src/flow/xp.ts`). It rewards effort, never speed.
+- **Map**: every topic has a ▶ Learn / ▶ Continue / ⭐ Revise button, and Back from a lesson returns to the same
+  topic list and scroll position.
+
+## NCERT books for every class (CBSE subjects)
+
+Every class from 1 to 12 lists its CBSE subjects and the current NCERT textbooks (2026-27) with
+their chapters: 146 books, about 1,050 chapters. Titles were read from each book's own contents
+page on ncert.nic.in. In a class, a subject shows **📚 Your NCERT books**. A chapter that has a
+FearlessMath lesson shows **▶ Learn**; the others show **🔬 Ask Robo**, which now answers any
+school subject, not only maths. The subject chips show the child's own class first, and
+**More subjects** shows the rest.
+
+- Subjects added: Sanskrit, Arts, Physical Education & Well-being, Skill & Vocational Education.
+  Hindi now runs to Class 12. Telugu is shown as the state board's book (not NCERT).
+- Data: edit `tools/syllabus/ncert.js` (books, units as `# Unit` lines, chapters; `LINKS` in
+  `tools/syllabus/build.js` ties a lesson to its chapter), then run `node tools/syllabus/build.js`
+  to write `schema/syllabus.json`. Tests fail if the two drift apart.
+- **✨ Make this lesson** on any non-maths chapter: the AI tutor writes a full lesson in that subject's
+  own flow (EVS look-do-learn, science 5E, social inquiry, language listen-learn-use) and the shared
+  practice → mastery + teach-back → spaced revision. Each lesson goes through the content checker
+  (`tools/validate-content.js`, the same rules as the built-in lessons; one rewrite with its errors),
+  then a strict teacher review (factual problems → one more rewrite with them listed). Telugu / Hindi
+  words come from Sarvam Translate when a Sarvam key is set (else a second model check), and their
+  pronunciation is computed letter by letter. Story and poem chapters never retell a plot the model
+  doesn't know for certain: they practise theme words and one language point instead. The lesson is
+  saved (opens instantly next time, keeps progress) and says on screen that Robo made it.
+  Code: `electron/chapterLessons.js`; only the chapter's place in the syllabus is sent to the AI.
+- A few books show only their chapter count (some Hindi and Sanskrit books, Santoor 4 and most maths
+  books) until their list is checked.
 
 ## Pictures (credits)
 

@@ -9,6 +9,8 @@ const media = require("./mediaService");
 const video = require("./videoService");
 const mistakeFamilies = require("./mistakeFamilies");
 const homework = require("./homeworkService");
+const chapters = require("./chapterLessons");
+const more = require("./moreContent");
 
 // Some Windows GPU driver / virtual-display combinations leave the Chromium
 // compositor unable to flush a frame to the actual window surface — the DOM
@@ -411,6 +413,48 @@ function registerIpc() {
   ipcMain.handle("ai:ask", (_e, { question, history }) => {
     const grade = profile ? profile.grade : 5;
     return ai.askTutor({ question, grade, history });
+  });
+
+  // Chapter lessons: the AI tutor writes a lesson for one NCERT chapter in its subject's flow;
+  // the content checker must pass before it is saved (user-concepts, like Create a Lesson).
+  // Only the chapter's place in the syllabus is sent, never the child's name or progress.
+  const making = new Map();
+  ipcMain.handle("chapter:make", async (_e, info) => {
+    const id = chapters.idOf(info.code, info.n);
+    if (content.concepts.has(id)) return { ok: true, id };
+    if (!ai.isUsable()) return { ok: false, reason: "disabled" };
+    if (!making.has(id)) {
+      making.set(id, chapters.makeChapterLesson(info, {
+        callProvider: ai.callProvider, extractJson: ai.extractJson, model: ai.studyModel(),
+        example: (flow) => content.concepts.get(chapters.EXAMPLE_OF[flow]),
+        translate: media.hasSarvamKey() ? media.sarvamTranslate : undefined,
+      }).then((r) => {
+        if (r.ok) { persistUserConcept(r.lesson); content.concepts.set(r.lesson.id, r.lesson); }
+        return r.ok ? { ok: true, id: r.lesson.id, attempts: r.attempts } : r;
+      }).catch((e) => ({ ok: false, reason: String(e && e.message || e).slice(0, 200) }))
+        .finally(() => making.delete(id)));
+    }
+    return making.get(id);
+  });
+  // More examples / more questions for a subject lesson (AI tutor; only lesson text is sent).
+  ipcMain.handle("lesson:moreExamples", async (_e, { conceptId, stepIndex }) => {
+    const c = resolveConcept(conceptId);
+    if (!c) return { ok: false, reason: "unknown" };
+    if (!ai.isUsable()) return { ok: false, reason: "disabled" };
+    try { return await more.moreExamples(c, (c.steps || [])[stepIndex], { callProvider: ai.callProvider, extractJson: ai.extractJson, model: ai.studyModel() }); }
+    catch (e) { return { ok: false, reason: String(e && e.message || e).slice(0, 200) }; }
+  });
+  ipcMain.handle("lesson:moreQuestions", async (_e, { conceptId, n, seed }) => {
+    const c = resolveConcept(conceptId);
+    if (!c) return { ok: false, reason: "unknown" };
+    if (!ai.isUsable()) return { ok: false, reason: "disabled" };
+    try { return await more.moreQuestions(c, Math.min(Math.max(Number(n) || 6, 3), 10), Number(seed) || Date.now(), { callProvider: ai.callProvider, extractJson: ai.extractJson, model: ai.studyModel() }); }
+    catch (e) { return { ok: false, reason: String(e && e.message || e).slice(0, 200) }; }
+  });
+  ipcMain.handle("chapter:remove", (_e, id) => {
+    if (!/^ncert-[a-z0-9]+-\d+$/.test(String(id))) return { ok: false };
+    removeUserConcept(id); content.concepts.delete(id);
+    return { ok: true };
   });
 
   // Photo/camera homework solver — OCR + solve/coach on a photographed homework

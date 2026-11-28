@@ -1,0 +1,615 @@
+{
+  "id": "hin-03-vilom-2",
+  "subject": "hindi",
+  "name": "विलोम शब्द 2 · More Opposites",
+  "grade": 3,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "More pairs of opposite words: सच (truth) – झूठ (lie), जीत (win) – हार (loss).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "सच · झूठ",
+          "lang": "hi",
+          "say": "Sach · Jhooth",
+          "en": "truth · lie"
+        },
+        {
+          "text": "आना · जाना",
+          "lang": "hi",
+          "say": "Aanaa · Jaanaa",
+          "en": "to come · to go"
+        },
+        {
+          "text": "हँसना · रोना",
+          "lang": "hi",
+          "say": "Hansanaa · Ronaa",
+          "en": "to laugh · to cry",
+          "emoji": "😀"
+        },
+        {
+          "text": "जीत · हार",
+          "lang": "hi",
+          "say": "Jeet · Haar",
+          "en": "win · loss",
+          "emoji": "🏆"
+        },
+        {
+          "text": "नया · पुराना",
+          "lang": "hi",
+          "say": "Nayaa · Puraanaa",
+          "en": "new · old"
+        },
+        {
+          "text": "मीठा · कड़वा",
+          "lang": "hi",
+          "say": "Meethaa · Karvaa",
+          "en": "sweet · bitter",
+          "emoji": "🍬"
+        },
+        {
+          "text": "सुबह · शाम",
+          "lang": "hi",
+          "say": "Subah · Shaam",
+          "en": "morning · evening",
+          "emoji": "🌅"
+        },
+        {
+          "text": "अमीर · गरीब",
+          "lang": "hi",
+          "say": "Ameer · Gareeb",
+          "en": "rich · poor"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Pairs of opposites",
+      "lang": "hi",
+      "rule": "Remember opposites in pairs; one helps you remember the other.",
+      "examples": [
+        {
+          "text": "सदा सच बोलो।",
+          "say": "Sadaa sach bolo.",
+          "en": "Always tell the truth."
+        },
+        {
+          "text": "आम मीठा है, करेला कड़वा है।",
+          "say": "Aam meethaa hai, karelaa karvaa hai.",
+          "en": "Mango is sweet, bitter gourd is bitter."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "truth",
+          "hi": "सच",
+          "hiSay": "Sach"
+        },
+        {
+          "en": "to come",
+          "hi": "आना",
+          "hiSay": "Aanaa"
+        },
+        {
+          "emoji": "😀",
+          "en": "to laugh",
+          "hi": "हँसना",
+          "hiSay": "Hansanaa"
+        },
+        {
+          "emoji": "🏆",
+          "en": "win",
+          "hi": "जीत",
+          "hiSay": "Jeet"
+        },
+        {
+          "en": "new",
+          "hi": "नया",
+          "hiSay": "Nayaa"
+        },
+        {
+          "emoji": "🍬",
+          "en": "sweet",
+          "hi": "मीठा",
+          "hiSay": "Meethaa"
+        },
+        {
+          "emoji": "🌅",
+          "en": "morning",
+          "hi": "सुबह",
+          "hiSay": "Subah"
+        },
+        {
+          "en": "rich",
+          "hi": "अमीर",
+          "hiSay": "Ameer"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Find the opposite",
+      "prompt": "Tap a word, then its opposite.",
+      "pairs": [
+        {
+          "left": "सच",
+          "right": "झूठ"
+        },
+        {
+          "left": "आना",
+          "right": "जाना"
+        },
+        {
+          "emoji": "😀",
+          "left": "हँसना",
+          "right": "रोना"
+        },
+        {
+          "emoji": "🏆",
+          "left": "जीत",
+          "right": "हार"
+        },
+        {
+          "left": "नया",
+          "right": "पुराना"
+        },
+        {
+          "emoji": "🍬",
+          "left": "मीठा",
+          "right": "कड़वा"
+        },
+        {
+          "emoji": "🌅",
+          "left": "सुबह",
+          "right": "शाम"
+        },
+        {
+          "left": "अमीर",
+          "right": "गरीब"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the opposite word.",
+      "items": [
+        {
+          "text": "सच (truth) → ___",
+          "options": [
+            "पुराना",
+            "रोना",
+            "झूठ"
+          ],
+          "answer": "झूठ"
+        },
+        {
+          "text": "आना (to come) → ___",
+          "options": [
+            "कड़वा",
+            "जाना",
+            "गरीब"
+          ],
+          "answer": "जाना"
+        },
+        {
+          "text": "हँसना (to laugh) → ___",
+          "options": [
+            "रोना",
+            "हार",
+            "झूठ"
+          ],
+          "answer": "रोना"
+        },
+        {
+          "text": "जीत (win) → ___",
+          "options": [
+            "शाम",
+            "पुराना",
+            "हार"
+          ],
+          "answer": "हार"
+        },
+        {
+          "text": "नया (new) → ___",
+          "options": [
+            "गरीब",
+            "पुराना",
+            "जाना"
+          ],
+          "answer": "पुराना"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "सच",
+          "en": "truth"
+        },
+        {
+          "text": "आना",
+          "en": "to come"
+        },
+        {
+          "text": "हँसना",
+          "en": "to laugh"
+        },
+        {
+          "text": "जीत",
+          "en": "win"
+        },
+        {
+          "text": "नया",
+          "en": "new"
+        },
+        {
+          "text": "मीठा",
+          "en": "sweet"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four pairs of opposites and use one pair in a sentence."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"truth\"?",
+        "options": [
+          {
+            "label": "नया"
+          },
+          {
+            "label": "हँसना"
+          },
+          {
+            "label": "सच"
+          }
+        ],
+        "answer": "सच",
+        "hintLadder": [
+          "Think of: truth.",
+          "It begins with स.",
+          "Say it: Sach."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"to come\"?",
+        "options": [
+          {
+            "label": "मीठा"
+          },
+          {
+            "label": "आना"
+          },
+          {
+            "label": "अमीर"
+          }
+        ],
+        "answer": "आना",
+        "hintLadder": [
+          "Think of: to come.",
+          "It begins with आ.",
+          "Say it: Aanaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "😀 Which word means \"to laugh\"?",
+        "options": [
+          {
+            "label": "हँसना"
+          },
+          {
+            "label": "जीत"
+          },
+          {
+            "label": "सच"
+          }
+        ],
+        "answer": "हँसना",
+        "hintLadder": [
+          "Think of: to laugh.",
+          "It begins with ह.",
+          "Say it: Hansanaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does जीत (Jeet) mean?",
+        "options": [
+          {
+            "label": "morning"
+          },
+          {
+            "label": "new"
+          },
+          {
+            "label": "win"
+          }
+        ],
+        "answer": "win",
+        "hintLadder": [
+          "Say it aloud: Jeet.",
+          "Think of the picture 🏆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does नया (Nayaa) mean?",
+        "options": [
+          {
+            "label": "rich"
+          },
+          {
+            "label": "new"
+          },
+          {
+            "label": "to come"
+          }
+        ],
+        "answer": "new",
+        "hintLadder": [
+          "Say it aloud: Nayaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does मीठा (Meethaa) mean?",
+        "options": [
+          {
+            "label": "sweet"
+          },
+          {
+            "label": "new"
+          },
+          {
+            "label": "to laugh"
+          }
+        ],
+        "answer": "sweet",
+        "hintLadder": [
+          "Say it aloud: Meethaa.",
+          "Think of the picture 🍬.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the opposite of सच (Sach)?",
+        "options": [
+          {
+            "label": "जाना"
+          },
+          {
+            "label": "शाम"
+          },
+          {
+            "label": "झूठ"
+          }
+        ],
+        "answer": "झूठ",
+        "hintLadder": [
+          "सच means \"truth\".",
+          "Think: \"lie\".",
+          "Say it: Jhooth."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🍬 Which word means \"sweet\"?",
+        "options": [
+          {
+            "label": "आना"
+          },
+          {
+            "label": "मीठा"
+          },
+          {
+            "label": "जीत"
+          }
+        ],
+        "answer": "मीठा",
+        "hintLadder": [
+          "Think of: sweet.",
+          "It begins with म.",
+          "Say it: Meethaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the opposite of आना (Aanaa)?",
+        "options": [
+          {
+            "label": "जाना"
+          },
+          {
+            "label": "गरीब"
+          },
+          {
+            "label": "कड़वा"
+          }
+        ],
+        "answer": "जाना",
+        "hintLadder": [
+          "आना means \"to come\".",
+          "Think: \"to go\".",
+          "Say it: Jaanaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the opposite of जीत (Jeet)?",
+        "options": [
+          {
+            "label": "रोना"
+          },
+          {
+            "label": "झूठ"
+          },
+          {
+            "label": "हार"
+          }
+        ],
+        "answer": "हार",
+        "hintLadder": [
+          "जीत means \"win\".",
+          "Think: \"loss\".",
+          "Say it: Haar."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🌅 Which word means \"morning\"?",
+        "options": [
+          {
+            "label": "जीत"
+          },
+          {
+            "label": "सुबह"
+          },
+          {
+            "label": "मीठा"
+          }
+        ],
+        "answer": "सुबह",
+        "hintLadder": [
+          "Think of: morning.",
+          "It begins with स.",
+          "Say it: Subah."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does सुबह (Subah) mean?",
+        "options": [
+          {
+            "label": "morning"
+          },
+          {
+            "label": "to come"
+          },
+          {
+            "label": "rich"
+          }
+        ],
+        "answer": "morning",
+        "hintLadder": [
+          "Say it aloud: Subah.",
+          "Think of the picture 🌅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the opposite of नया (Nayaa)?",
+        "options": [
+          {
+            "label": "कड़वा"
+          },
+          {
+            "label": "रोना"
+          },
+          {
+            "label": "पुराना"
+          }
+        ],
+        "answer": "पुराना",
+        "hintLadder": [
+          "नया means \"new\".",
+          "Think: \"old\".",
+          "Say it: Puraanaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"rich\"?",
+        "options": [
+          {
+            "label": "मीठा"
+          },
+          {
+            "label": "अमीर"
+          },
+          {
+            "label": "सच"
+          }
+        ],
+        "answer": "अमीर",
+        "hintLadder": [
+          "Think of: rich.",
+          "It begins with अ.",
+          "Say it: Ameer."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Play opposites with someone: you say a word, they say the opposite.",
+  "revisionCard": {
+    "summary": "सच–झूठ, आना–जाना, हँसना–रोना, जीत–हार, नया–पुराना, मीठा–कड़वा.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Hindi · शब्द: विलोम",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 340
+}

@@ -1,0 +1,641 @@
+{
+  "id": "hin-04-sangya-bhed",
+  "subject": "hindi",
+  "name": "संज्ञा के भेद · Kinds of Nouns",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "व्यक्तिवाचक संज्ञा names one special person, place or thing (राम, गंगा). जातिवाचक names a whole kind (लड़का, नदी). भाववाचक names a feeling or quality (खुशी, बचपन).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "राम",
+          "lang": "hi",
+          "say": "Raam",
+          "en": "Ram (a name)"
+        },
+        {
+          "text": "गंगा",
+          "lang": "hi",
+          "say": "Gangaa",
+          "en": "the Ganga (a river)"
+        },
+        {
+          "text": "दिल्ली",
+          "lang": "hi",
+          "say": "Dillee",
+          "en": "Delhi"
+        },
+        {
+          "text": "लड़का",
+          "lang": "hi",
+          "say": "Larkaa",
+          "en": "boy",
+          "emoji": "👦"
+        },
+        {
+          "text": "नदी",
+          "lang": "hi",
+          "say": "Nadee",
+          "en": "river",
+          "emoji": "🏞️"
+        },
+        {
+          "text": "शहर",
+          "lang": "hi",
+          "say": "Shahar",
+          "en": "city",
+          "emoji": "🏙️"
+        },
+        {
+          "text": "खुशी",
+          "lang": "hi",
+          "say": "Khushee",
+          "en": "happiness",
+          "emoji": "😊"
+        },
+        {
+          "text": "बचपन",
+          "lang": "hi",
+          "say": "Bachpan",
+          "en": "childhood"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Three kinds",
+      "lang": "hi",
+      "rule": "One special one → व्यक्तिवाचक. A whole kind → जातिवाचक. Something you feel but cannot touch → भाववाचक.",
+      "examples": [
+        {
+          "text": "गंगा एक नदी है।",
+          "say": "Gangaa ek nadee hai.",
+          "en": "The Ganga is a river. (गंगा: व्यक्तिवाचक, नदी: जातिवाचक)"
+        },
+        {
+          "text": "मुझे बहुत खुशी हुई।",
+          "say": "Mujhe bahut khushee huee.",
+          "en": "I felt very happy. (खुशी: भाववाचक)"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Ram (a name)",
+          "hi": "राम",
+          "hiSay": "Raam"
+        },
+        {
+          "en": "the Ganga (a river)",
+          "hi": "गंगा",
+          "hiSay": "Gangaa"
+        },
+        {
+          "en": "Delhi",
+          "hi": "दिल्ली",
+          "hiSay": "Dillee"
+        },
+        {
+          "emoji": "👦",
+          "en": "boy",
+          "hi": "लड़का",
+          "hiSay": "Larkaa"
+        },
+        {
+          "emoji": "🏞️",
+          "en": "river",
+          "hi": "नदी",
+          "hiSay": "Nadee"
+        },
+        {
+          "emoji": "🏙️",
+          "en": "city",
+          "hi": "शहर",
+          "hiSay": "Shahar"
+        },
+        {
+          "emoji": "😊",
+          "en": "happiness",
+          "hi": "खुशी",
+          "hiSay": "Khushee"
+        },
+        {
+          "en": "childhood",
+          "hi": "बचपन",
+          "hiSay": "Bachpan"
+        },
+        {
+          "en": "sweetness",
+          "hi": "मिठास",
+          "hiSay": "Mithaas"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Which kind of noun?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "vy",
+          "label": "व्यक्तिवाचक (one special name)",
+          "emoji": "⭐"
+        },
+        {
+          "id": "j",
+          "label": "जातिवाचक (a whole kind)",
+          "emoji": "👥"
+        },
+        {
+          "id": "b",
+          "label": "भाववाचक (a feeling or quality)",
+          "emoji": "💭"
+        }
+      ],
+      "items": [
+        {
+          "label": "राम",
+          "group": "vy"
+        },
+        {
+          "label": "गंगा",
+          "group": "vy"
+        },
+        {
+          "label": "दिल्ली",
+          "group": "vy"
+        },
+        {
+          "label": "लड़का",
+          "emoji": "👦",
+          "group": "j"
+        },
+        {
+          "label": "नदी",
+          "emoji": "🏞️",
+          "group": "j"
+        },
+        {
+          "label": "शहर",
+          "emoji": "🏙️",
+          "group": "j"
+        },
+        {
+          "label": "खुशी",
+          "emoji": "😊",
+          "group": "b"
+        },
+        {
+          "label": "बचपन",
+          "group": "b"
+        },
+        {
+          "label": "मिठास",
+          "group": "b"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Ram (a name) = ___",
+          "options": [
+            "नदी",
+            "गंगा",
+            "राम"
+          ],
+          "answer": "राम"
+        },
+        {
+          "text": "the Ganga (a river) = ___",
+          "options": [
+            "नदी",
+            "गंगा",
+            "बचपन"
+          ],
+          "answer": "गंगा"
+        },
+        {
+          "text": "Delhi = ___",
+          "options": [
+            "दिल्ली",
+            "गंगा",
+            "बचपन"
+          ],
+          "answer": "दिल्ली"
+        },
+        {
+          "text": "👦 boy = ___",
+          "options": [
+            "शहर",
+            "गंगा",
+            "लड़का"
+          ],
+          "answer": "लड़का"
+        },
+        {
+          "text": "🏞️ river = ___",
+          "options": [
+            "शहर",
+            "नदी",
+            "मिठास"
+          ],
+          "answer": "नदी"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "राम",
+          "en": "Ram (a name)"
+        },
+        {
+          "text": "गंगा",
+          "en": "the Ganga (a river)"
+        },
+        {
+          "text": "दिल्ली",
+          "en": "Delhi"
+        },
+        {
+          "text": "लड़का",
+          "en": "boy"
+        },
+        {
+          "text": "नदी",
+          "en": "river"
+        },
+        {
+          "text": "शहर",
+          "en": "city"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write two nouns of each kind."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"Ram (a name)\"?",
+        "options": [
+          {
+            "label": "नदी"
+          },
+          {
+            "label": "गंगा"
+          },
+          {
+            "label": "राम"
+          }
+        ],
+        "answer": "राम",
+        "hintLadder": [
+          "Think of: Ram (a name).",
+          "It begins with र.",
+          "Say it: Raam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"the Ganga (a river)\"?",
+        "options": [
+          {
+            "label": "नदी"
+          },
+          {
+            "label": "गंगा"
+          },
+          {
+            "label": "बचपन"
+          }
+        ],
+        "answer": "गंगा",
+        "hintLadder": [
+          "Think of: the Ganga (a river).",
+          "It begins with ग.",
+          "Say it: Gangaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"Delhi\"?",
+        "options": [
+          {
+            "label": "दिल्ली"
+          },
+          {
+            "label": "गंगा"
+          },
+          {
+            "label": "बचपन"
+          }
+        ],
+        "answer": "दिल्ली",
+        "hintLadder": [
+          "Think of: Delhi.",
+          "It begins with द.",
+          "Say it: Dillee."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does लड़का (Larkaa) mean?",
+        "options": [
+          {
+            "label": "city"
+          },
+          {
+            "label": "the Ganga (a river)"
+          },
+          {
+            "label": "boy"
+          }
+        ],
+        "answer": "boy",
+        "hintLadder": [
+          "Say it aloud: Larkaa.",
+          "Think of the picture 👦.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does नदी (Nadee) mean?",
+        "options": [
+          {
+            "label": "city"
+          },
+          {
+            "label": "river"
+          },
+          {
+            "label": "sweetness"
+          }
+        ],
+        "answer": "river",
+        "hintLadder": [
+          "Say it aloud: Nadee.",
+          "Think of the picture 🏞️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does शहर (Shahar) mean?",
+        "options": [
+          {
+            "label": "city"
+          },
+          {
+            "label": "Delhi"
+          },
+          {
+            "label": "sweetness"
+          }
+        ],
+        "answer": "city",
+        "hintLadder": [
+          "Say it aloud: Shahar.",
+          "Think of the picture 🏙️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is राम (Ram (a name)) व्यक्तिवाचक (one special name) or जातिवाचक (a whole kind) or भाववाचक (a feeling or quality)?",
+        "options": [
+          {
+            "label": "भाववाचक (a feeling or quality)"
+          },
+          {
+            "label": "जातिवाचक (a whole kind)"
+          },
+          {
+            "label": "व्यक्तिवाचक (one special name)"
+          }
+        ],
+        "answer": "व्यक्तिवाचक (one special name)",
+        "hintLadder": [
+          "It is the name of one special person, place or thing.",
+          "राम means \"Ram (a name)\".",
+          "It is व्यक्तिवाचक (one special name)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🏙️ Which word means \"city\"?",
+        "options": [
+          {
+            "label": "खुशी"
+          },
+          {
+            "label": "शहर"
+          },
+          {
+            "label": "राम"
+          }
+        ],
+        "answer": "शहर",
+        "hintLadder": [
+          "Think of: city.",
+          "It begins with श.",
+          "Say it: Shahar."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is गंगा (the Ganga (a river)) व्यक्तिवाचक (one special name) or जातिवाचक (a whole kind) or भाववाचक (a feeling or quality)?",
+        "options": [
+          {
+            "label": "व्यक्तिवाचक (one special name)"
+          },
+          {
+            "label": "भाववाचक (a feeling or quality)"
+          },
+          {
+            "label": "जातिवाचक (a whole kind)"
+          }
+        ],
+        "answer": "व्यक्तिवाचक (one special name)",
+        "hintLadder": [
+          "It is the name of one special person, place or thing.",
+          "गंगा means \"the Ganga (a river)\".",
+          "It is व्यक्तिवाचक (one special name)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is लड़का (boy) व्यक्तिवाचक (one special name) or जातिवाचक (a whole kind) or भाववाचक (a feeling or quality)?",
+        "options": [
+          {
+            "label": "व्यक्तिवाचक (one special name)"
+          },
+          {
+            "label": "भाववाचक (a feeling or quality)"
+          },
+          {
+            "label": "जातिवाचक (a whole kind)"
+          }
+        ],
+        "answer": "जातिवाचक (a whole kind)",
+        "hintLadder": [
+          "It names every one of a kind.",
+          "लड़का means \"boy\".",
+          "It is जातिवाचक (a whole kind)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "😊 Which word means \"happiness\"?",
+        "options": [
+          {
+            "label": "बचपन"
+          },
+          {
+            "label": "खुशी"
+          },
+          {
+            "label": "गंगा"
+          }
+        ],
+        "answer": "खुशी",
+        "hintLadder": [
+          "Think of: happiness.",
+          "It begins with ख.",
+          "Say it: Khushee."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does खुशी (Khushee) mean?",
+        "options": [
+          {
+            "label": "happiness"
+          },
+          {
+            "label": "river"
+          },
+          {
+            "label": "the Ganga (a river)"
+          }
+        ],
+        "answer": "happiness",
+        "hintLadder": [
+          "Say it aloud: Khushee.",
+          "Think of the picture 😊.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is नदी (river) व्यक्तिवाचक (one special name) or जातिवाचक (a whole kind) or भाववाचक (a feeling or quality)?",
+        "options": [
+          {
+            "label": "भाववाचक (a feeling or quality)"
+          },
+          {
+            "label": "व्यक्तिवाचक (one special name)"
+          },
+          {
+            "label": "जातिवाचक (a whole kind)"
+          }
+        ],
+        "answer": "जातिवाचक (a whole kind)",
+        "hintLadder": [
+          "It names every one of a kind.",
+          "नदी means \"river\".",
+          "It is जातिवाचक (a whole kind)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"childhood\"?",
+        "options": [
+          {
+            "label": "मिठास"
+          },
+          {
+            "label": "बचपन"
+          },
+          {
+            "label": "दिल्ली"
+          }
+        ],
+        "answer": "बचपन",
+        "hintLadder": [
+          "Think of: childhood.",
+          "It begins with ब.",
+          "Say it: Bachpan."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain the three kinds of संज्ञा to someone with an example each.",
+  "revisionCard": {
+    "summary": "व्यक्तिवाचक: राम, गंगा. जातिवाचक: लड़का, नदी. भाववाचक: खुशी, बचपन, मिठास.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · व्याकरण: संज्ञा के भेद",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 380
+}

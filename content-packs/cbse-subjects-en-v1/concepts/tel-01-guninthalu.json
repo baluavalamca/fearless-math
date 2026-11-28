@@ -3,6 +3,7 @@
   "subject": "telugu",
   "name": "గుణింతాలు · Vowel Signs with క",
   "grade": 1,
+  "order": 165,
   "strand": "akshara",
   "prerequisites": [],
   "whatIsIt": "When a vowel sign joins a consonant, its sound changes: క + ా = కా. Learning all the signs with one letter (the guninthalu) lets us read thousands of words.",

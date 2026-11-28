@@ -1,0 +1,603 @@
+{
+  "id": "hin-05-lokokti",
+  "subject": "hindi",
+  "name": "लोकोक्तियाँ · Proverbs",
+  "grade": 5,
+  "strand": "literature",
+  "prerequisites": [],
+  "whatIsIt": "A लोकोक्ति is a wise saying people have used for a long time: जैसी करनी वैसी भरनी (as you sow, so you reap).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "अधजल गगरी छलकत जाए · कम ज्ञान वाला ज़्यादा दिखावा करता है",
+          "lang": "hi",
+          "say": "Adhjal gagree chhalkat jaae · Kam jnyaan vaalaa zyaadaa dikhaavaa kartaa hai",
+          "en": "a half-full pot spills · those who know little show off most",
+          "emoji": "🏺"
+        },
+        {
+          "text": "जैसी करनी वैसी भरनी · जैसा काम वैसा फल",
+          "lang": "hi",
+          "say": "Jaisee karnee vaisee bharnee · Jaisaa kaam vaisaa phal",
+          "en": "as you do, so you get · as you sow, so you reap"
+        },
+        {
+          "text": "नाच न जाने आँगन टेढ़ा · अपनी कमी के लिए दूसरों को दोष देना",
+          "lang": "hi",
+          "say": "Naach na jaane aangan terhaa · Apnee kamee ke lie doosron ko dosh denaa",
+          "en": "can't dance, blames the crooked yard · blaming others for one's own fault",
+          "emoji": "💃"
+        },
+        {
+          "text": "दूर के ढोल सुहावने · दूर की चीज़ें अच्छी लगती हैं",
+          "lang": "hi",
+          "say": "Door ke dhol suhaavne · Door kee cheezen achchhee lagtee hain",
+          "en": "distant drums sound sweet · far-off things seem better",
+          "emoji": "🪘"
+        },
+        {
+          "text": "एक अनार सौ बीमार · चीज़ एक, चाहने वाले बहुत",
+          "lang": "hi",
+          "say": "Ek anaar sau beemaar · Cheez ek, chaahne vaale bahut",
+          "en": "one pomegranate, a hundred sick · one thing, many who want it"
+        },
+        {
+          "text": "अब पछताए होत क्या जब चिड़िया चुग गई खेत · समय निकल जाने पर पछताना बेकार है",
+          "lang": "hi",
+          "say": "Ab pachhtaae hot kyaa jab chiriyaa chug gaee khet · Samay nikal jaane par pachhtaanaa bekaar hai",
+          "en": "why regret when the birds have eaten the crop · regret after it is too late is useless",
+          "emoji": "🐦"
+        },
+        {
+          "text": "जल में रहकर मगर से बैर · जिसके साथ रहें उससे दुश्मनी ठीक नहीं",
+          "lang": "hi",
+          "say": "Jal men rahkar magar se bair · Jiske saath rahen usse dushmanee theek naheen",
+          "en": "living in water, enemy of the crocodile · don't fight the one you live with",
+          "emoji": "🐊"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "A lesson in a line",
+      "lang": "hi",
+      "rule": "Each लोकोक्ति teaches a lesson. Learn what it means and when people say it.",
+      "examples": [
+        {
+          "text": "जैसी करनी वैसी भरनी।",
+          "say": "Jaisee karnee vaisee bharnee.",
+          "en": "As you act, so you receive."
+        },
+        {
+          "text": "एक अनार सौ बीमार।",
+          "say": "Ek anaar sau beemaar.",
+          "en": "One pomegranate, a hundred sick people: one thing, many who want it."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🏺",
+          "en": "a half-full pot spills",
+          "hi": "अधजल गगरी छलकत जाए",
+          "hiSay": "Adhjal gagree chhalkat jaae"
+        },
+        {
+          "en": "as you do, so you get",
+          "hi": "जैसी करनी वैसी भरनी",
+          "hiSay": "Jaisee karnee vaisee bharnee"
+        },
+        {
+          "emoji": "💃",
+          "en": "can't dance, blames the crooked yard",
+          "hi": "नाच न जाने आँगन टेढ़ा",
+          "hiSay": "Naach na jaane aangan terhaa"
+        },
+        {
+          "emoji": "🪘",
+          "en": "distant drums sound sweet",
+          "hi": "दूर के ढोल सुहावने",
+          "hiSay": "Door ke dhol suhaavne"
+        },
+        {
+          "en": "one pomegranate, a hundred sick",
+          "hi": "एक अनार सौ बीमार",
+          "hiSay": "Ek anaar sau beemaar"
+        },
+        {
+          "emoji": "🐦",
+          "en": "why regret when the birds have eaten the crop",
+          "hi": "अब पछताए होत क्या जब चिड़िया चुग गई खेत",
+          "hiSay": "Ab pachhtaae hot kyaa jab chiriyaa chug gaee khet"
+        },
+        {
+          "emoji": "🐊",
+          "en": "living in water, enemy of the crocodile",
+          "hi": "जल में रहकर मगर से बैर",
+          "hiSay": "Jal men rahkar magar se bair"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Proverb and meaning",
+      "prompt": "Tap a proverb, then its meaning.",
+      "pairs": [
+        {
+          "emoji": "🏺",
+          "left": "अधजल गगरी छलकत जाए",
+          "right": "कम ज्ञान वाला ज़्यादा दिखावा करता है"
+        },
+        {
+          "left": "जैसी करनी वैसी भरनी",
+          "right": "जैसा काम वैसा फल"
+        },
+        {
+          "emoji": "💃",
+          "left": "नाच न जाने आँगन टेढ़ा",
+          "right": "अपनी कमी के लिए दूसरों को दोष देना"
+        },
+        {
+          "emoji": "🪘",
+          "left": "दूर के ढोल सुहावने",
+          "right": "दूर की चीज़ें अच्छी लगती हैं"
+        },
+        {
+          "left": "एक अनार सौ बीमार",
+          "right": "चीज़ एक, चाहने वाले बहुत"
+        },
+        {
+          "emoji": "🐦",
+          "left": "अब पछताए होत क्या जब चिड़िया चुग गई खेत",
+          "right": "समय निकल जाने पर पछताना बेकार है"
+        },
+        {
+          "emoji": "🐊",
+          "left": "जल में रहकर मगर से बैर",
+          "right": "जिसके साथ रहें उससे दुश्मनी ठीक नहीं"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the meaning.",
+      "items": [
+        {
+          "text": "अधजल गगरी छलकत जाए (a half-full pot spills) → ___",
+          "options": [
+            "चीज़ एक, चाहने वाले बहुत",
+            "दूर की चीज़ें अच्छी लगती हैं",
+            "कम ज्ञान वाला ज़्यादा दिखावा करता है"
+          ],
+          "answer": "कम ज्ञान वाला ज़्यादा दिखावा करता है"
+        },
+        {
+          "text": "जैसी करनी वैसी भरनी (as you do, so you get) → ___",
+          "options": [
+            "जिसके साथ रहें उससे दुश्मनी ठीक नहीं",
+            "जैसा काम वैसा फल",
+            "कम ज्ञान वाला ज़्यादा दिखावा करता है"
+          ],
+          "answer": "जैसा काम वैसा फल"
+        },
+        {
+          "text": "नाच न जाने आँगन टेढ़ा (can't dance, blames the crooked yard) → ___",
+          "options": [
+            "अपनी कमी के लिए दूसरों को दोष देना",
+            "चीज़ एक, चाहने वाले बहुत",
+            "दूर की चीज़ें अच्छी लगती हैं"
+          ],
+          "answer": "अपनी कमी के लिए दूसरों को दोष देना"
+        },
+        {
+          "text": "दूर के ढोल सुहावने (distant drums sound sweet) → ___",
+          "options": [
+            "कम ज्ञान वाला ज़्यादा दिखावा करता है",
+            "जिसके साथ रहें उससे दुश्मनी ठीक नहीं",
+            "दूर की चीज़ें अच्छी लगती हैं"
+          ],
+          "answer": "दूर की चीज़ें अच्छी लगती हैं"
+        },
+        {
+          "text": "एक अनार सौ बीमार (one pomegranate, a hundred sick) → ___",
+          "options": [
+            "अपनी कमी के लिए दूसरों को दोष देना",
+            "चीज़ एक, चाहने वाले बहुत",
+            "दूर की चीज़ें अच्छी लगती हैं"
+          ],
+          "answer": "चीज़ एक, चाहने वाले बहुत"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "अधजल गगरी छलकत जाए",
+          "en": "a half-full pot spills"
+        },
+        {
+          "text": "जैसी करनी वैसी भरनी",
+          "en": "as you do, so you get"
+        },
+        {
+          "text": "नाच न जाने आँगन टेढ़ा",
+          "en": "can't dance, blames the crooked yard"
+        },
+        {
+          "text": "दूर के ढोल सुहावने",
+          "en": "distant drums sound sweet"
+        },
+        {
+          "text": "एक अनार सौ बीमार",
+          "en": "one pomegranate, a hundred sick"
+        },
+        {
+          "text": "अब पछताए होत क्या जब चिड़िया चुग गई खेत",
+          "en": "why regret when the birds have eaten the crop"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Choose one लोकोक्ति and write a short story where someone could say it."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🏺 Which proverb means \"a half-full pot spills\"?",
+        "options": [
+          {
+            "label": "एक अनार सौ बीमार"
+          },
+          {
+            "label": "दूर के ढोल सुहावने"
+          },
+          {
+            "label": "अधजल गगरी छलकत जाए"
+          }
+        ],
+        "answer": "अधजल गगरी छलकत जाए",
+        "hintLadder": [
+          "Think of: a half-full pot spills.",
+          "It begins with अ.",
+          "Say it: Adhjal gagree chhalkat jaae."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which proverb means \"as you do, so you get\"?",
+        "options": [
+          {
+            "label": "जल में रहकर मगर से बैर"
+          },
+          {
+            "label": "जैसी करनी वैसी भरनी"
+          },
+          {
+            "label": "अधजल गगरी छलकत जाए"
+          }
+        ],
+        "answer": "जैसी करनी वैसी भरनी",
+        "hintLadder": [
+          "Think of: as you do, so you get.",
+          "It begins with ज.",
+          "Say it: Jaisee karnee vaisee bharnee."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "💃 Which proverb means \"can't dance, blames the crooked yard\"?",
+        "options": [
+          {
+            "label": "नाच न जाने आँगन टेढ़ा"
+          },
+          {
+            "label": "एक अनार सौ बीमार"
+          },
+          {
+            "label": "दूर के ढोल सुहावने"
+          }
+        ],
+        "answer": "नाच न जाने आँगन टेढ़ा",
+        "hintLadder": [
+          "Think of: can't dance, blames the crooked yard.",
+          "It begins with न.",
+          "Say it: Naach na jaane aangan terhaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does दूर के ढोल सुहावने (Door ke dhol suhaavne) mean?",
+        "options": [
+          {
+            "label": "a half-full pot spills"
+          },
+          {
+            "label": "living in water, enemy of the crocodile"
+          },
+          {
+            "label": "distant drums sound sweet"
+          }
+        ],
+        "answer": "distant drums sound sweet",
+        "hintLadder": [
+          "Say it aloud: Door ke dhol suhaavne.",
+          "Think of the picture 🪘.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does एक अनार सौ बीमार (Ek anaar sau beemaar) mean?",
+        "options": [
+          {
+            "label": "can't dance, blames the crooked yard"
+          },
+          {
+            "label": "one pomegranate, a hundred sick"
+          },
+          {
+            "label": "distant drums sound sweet"
+          }
+        ],
+        "answer": "one pomegranate, a hundred sick",
+        "hintLadder": [
+          "Say it aloud: Ek anaar sau beemaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does अब पछताए होत क्या जब चिड़िया चुग गई खेत (Ab pachhtaae hot kyaa jab chiriyaa chug gaee khet) mean?",
+        "options": [
+          {
+            "label": "why regret when the birds have eaten the crop"
+          },
+          {
+            "label": "a half-full pot spills"
+          },
+          {
+            "label": "living in water, enemy of the crocodile"
+          }
+        ],
+        "answer": "why regret when the birds have eaten the crop",
+        "hintLadder": [
+          "Say it aloud: Ab pachhtaae hot kyaa jab chiriyaa chug gaee khet.",
+          "Think of the picture 🐦.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What does this proverb mean: अधजल गगरी छलकत जाए (Adhjal gagree chhalkat jaae)?",
+        "options": [
+          {
+            "label": "चीज़ एक, चाहने वाले बहुत"
+          },
+          {
+            "label": "दूर की चीज़ें अच्छी लगती हैं"
+          },
+          {
+            "label": "कम ज्ञान वाला ज़्यादा दिखावा करता है"
+          }
+        ],
+        "answer": "कम ज्ञान वाला ज़्यादा दिखावा करता है",
+        "hintLadder": [
+          "अधजल गगरी छलकत जाए means \"a half-full pot spills\".",
+          "Think: \"those who know little show off most\".",
+          "Say it: Kam jnyaan vaalaa zyaadaa dikhaavaa kartaa hai."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🐦 Which proverb means \"why regret when the birds have eaten the crop\"?",
+        "options": [
+          {
+            "label": "जल में रहकर मगर से बैर"
+          },
+          {
+            "label": "अब पछताए होत क्या जब चिड़िया चुग गई खेत"
+          },
+          {
+            "label": "अधजल गगरी छलकत जाए"
+          }
+        ],
+        "answer": "अब पछताए होत क्या जब चिड़िया चुग गई खेत",
+        "hintLadder": [
+          "Think of: why regret when the birds have eaten the crop.",
+          "It begins with अ.",
+          "Say it: Ab pachhtaae hot kyaa jab chiriyaa chug gaee khet."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What does this proverb mean: जैसी करनी वैसी भरनी (Jaisee karnee vaisee bharnee)?",
+        "options": [
+          {
+            "label": "जैसा काम वैसा फल"
+          },
+          {
+            "label": "चीज़ एक, चाहने वाले बहुत"
+          },
+          {
+            "label": "दूर की चीज़ें अच्छी लगती हैं"
+          }
+        ],
+        "answer": "जैसा काम वैसा फल",
+        "hintLadder": [
+          "जैसी करनी वैसी भरनी means \"as you do, so you get\".",
+          "Think: \"as you sow, so you reap\".",
+          "Say it: Jaisaa kaam vaisaa phal."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does this proverb mean: दूर के ढोल सुहावने (Door ke dhol suhaavne)?",
+        "options": [
+          {
+            "label": "कम ज्ञान वाला ज़्यादा दिखावा करता है"
+          },
+          {
+            "label": "जिसके साथ रहें उससे दुश्मनी ठीक नहीं"
+          },
+          {
+            "label": "दूर की चीज़ें अच्छी लगती हैं"
+          }
+        ],
+        "answer": "दूर की चीज़ें अच्छी लगती हैं",
+        "hintLadder": [
+          "दूर के ढोल सुहावने means \"distant drums sound sweet\".",
+          "Think: \"far-off things seem better\".",
+          "Say it: Door kee cheezen achchhee lagtee hain."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🐊 Which proverb means \"living in water, enemy of the crocodile\"?",
+        "options": [
+          {
+            "label": "नाच न जाने आँगन टेढ़ा"
+          },
+          {
+            "label": "जल में रहकर मगर से बैर"
+          },
+          {
+            "label": "दूर के ढोल सुहावने"
+          }
+        ],
+        "answer": "जल में रहकर मगर से बैर",
+        "hintLadder": [
+          "Think of: living in water, enemy of the crocodile.",
+          "It begins with ज.",
+          "Say it: Jal men rahkar magar se bair."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does जल में रहकर मगर से बैर (Jal men rahkar magar se bair) mean?",
+        "options": [
+          {
+            "label": "living in water, enemy of the crocodile"
+          },
+          {
+            "label": "a half-full pot spills"
+          },
+          {
+            "label": "why regret when the birds have eaten the crop"
+          }
+        ],
+        "answer": "living in water, enemy of the crocodile",
+        "hintLadder": [
+          "Say it aloud: Jal men rahkar magar se bair.",
+          "Think of the picture 🐊.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does this proverb mean: एक अनार सौ बीमार (Ek anaar sau beemaar)?",
+        "options": [
+          {
+            "label": "दूर की चीज़ें अच्छी लगती हैं"
+          },
+          {
+            "label": "अपनी कमी के लिए दूसरों को दोष देना"
+          },
+          {
+            "label": "चीज़ एक, चाहने वाले बहुत"
+          }
+        ],
+        "answer": "चीज़ एक, चाहने वाले बहुत",
+        "hintLadder": [
+          "एक अनार सौ बीमार means \"one pomegranate, a hundred sick\".",
+          "Think: \"one thing, many who want it\".",
+          "Say it: Cheez ek, chaahne vaale bahut."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does अधजल गगरी छलकत जाए (Adhjal gagree chhalkat jaae) mean?",
+        "options": [
+          {
+            "label": "living in water, enemy of the crocodile"
+          },
+          {
+            "label": "a half-full pot spills"
+          },
+          {
+            "label": "as you do, so you get"
+          }
+        ],
+        "answer": "a half-full pot spills",
+        "hintLadder": [
+          "Say it aloud: Adhjal gagree chhalkat jaae.",
+          "Think of the picture 🏺.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone two Hindi proverbs and when people say them.",
+  "revisionCard": {
+    "summary": "अधजल गगरी छलकत जाए; जैसी करनी वैसी भरनी; नाच न जाने आँगन टेढ़ा; एक अनार सौ बीमार.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · भाषा: लोकोक्तियाँ",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 520
+}

@@ -1,0 +1,599 @@
+{
+  "id": "tel-02-dvitvam",
+  "subject": "telugu",
+  "name": "ద్విత్వాక్షరాలు · Doubled Letters",
+  "grade": 2,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-01-sunna-visarga"
+  ],
+  "whatIsIt": "When the same letter comes twice, the second one is written as a small ఒత్తు below: క్క (kka), మ్మ (mma).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "అమ్మ",
+          "lang": "te",
+          "say": "Amma",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "కుక్క",
+          "lang": "te",
+          "say": "Kukka",
+          "en": "dog",
+          "emoji": "🐕"
+        },
+        {
+          "text": "పిల్లి",
+          "lang": "te",
+          "say": "Pilli",
+          "en": "cat",
+          "emoji": "🐈"
+        },
+        {
+          "text": "చెట్టు",
+          "lang": "te",
+          "say": "Chettu",
+          "en": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "కప్ప",
+          "lang": "te",
+          "say": "Kappa",
+          "en": "frog",
+          "emoji": "🐸"
+        },
+        {
+          "text": "గుడ్డు",
+          "lang": "te",
+          "say": "Guddu",
+          "en": "egg",
+          "emoji": "🥚"
+        },
+        {
+          "text": "అత్త",
+          "lang": "te",
+          "say": "Atta",
+          "en": "aunt (father's sister)"
+        },
+        {
+          "text": "నాన్న",
+          "lang": "te",
+          "say": "Naanna",
+          "en": "father",
+          "emoji": "👨"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Same letter twice",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "క్క",
+          "గ్గ",
+          "చ్చ",
+          "జ్జ",
+          "ట్ట"
+        ],
+        [
+          "డ్డ",
+          "త్త",
+          "ద్ద",
+          "న్న",
+          "ప్ప"
+        ],
+        [
+          "బ్బ",
+          "మ్మ",
+          "య్య",
+          "ల్ల",
+          "వ్వ"
+        ]
+      ],
+      "note": "క + క = క్క. Say the sound a little longer: కుక్క (kuk-ka)."
+    },
+    {
+      "kind": "rule",
+      "title": "The ఒత్తు",
+      "lang": "te",
+      "rule": "A doubled letter is one full letter with its own ఒత్తు (a small form) under it. The sound is held a little longer.",
+      "examples": [
+        {
+          "text": "అమ్మ",
+          "say": "Amma",
+          "en": "mother"
+        },
+        {
+          "text": "కుక్క",
+          "say": "Kukka",
+          "en": "dog"
+        },
+        {
+          "text": "చెట్టు",
+          "say": "Chettu",
+          "en": "tree"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "te": "అమ్మ",
+          "teSay": "Amma"
+        },
+        {
+          "emoji": "🐕",
+          "en": "dog",
+          "te": "కుక్క",
+          "teSay": "Kukka"
+        },
+        {
+          "emoji": "🐈",
+          "en": "cat",
+          "te": "పిల్లి",
+          "teSay": "Pilli"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "te": "చెట్టు",
+          "teSay": "Chettu"
+        },
+        {
+          "emoji": "🐸",
+          "en": "frog",
+          "te": "కప్ప",
+          "teSay": "Kappa"
+        },
+        {
+          "emoji": "🥚",
+          "en": "egg",
+          "te": "గుడ్డు",
+          "teSay": "Guddu"
+        },
+        {
+          "en": "aunt (father's sister)",
+          "te": "అత్త",
+          "teSay": "Atta"
+        },
+        {
+          "emoji": "👨",
+          "en": "father",
+          "te": "నాన్న",
+          "teSay": "Naanna"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👩 mother = ___",
+          "options": [
+            "కప్ప",
+            "పిల్లి",
+            "అమ్మ"
+          ],
+          "answer": "అమ్మ"
+        },
+        {
+          "text": "🐕 dog = ___",
+          "options": [
+            "గుడ్డు",
+            "కుక్క",
+            "నాన్న"
+          ],
+          "answer": "కుక్క"
+        },
+        {
+          "text": "🐈 cat = ___",
+          "options": [
+            "పిల్లి",
+            "చెట్టు",
+            "అమ్మ"
+          ],
+          "answer": "పిల్లి"
+        },
+        {
+          "text": "🌳 tree = ___",
+          "options": [
+            "అత్త",
+            "కప్ప",
+            "చెట్టు"
+          ],
+          "answer": "చెట్టు"
+        },
+        {
+          "text": "🐸 frog = ___",
+          "options": [
+            "నాన్న",
+            "కప్ప",
+            "కుక్క"
+          ],
+          "answer": "కప్ప"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "కుక్క అరుస్తోంది.",
+          "en": "The dog is barking."
+        },
+        {
+          "text": "చెట్టు మీద కప్ప లేదు.",
+          "en": "There is no frog on the tree."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write అమ్మ, కుక్క, చెట్టు and circle the ఒత్తు in each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👩 Which word means \"mother\"?",
+        "options": [
+          {
+            "label": "కప్ప"
+          },
+          {
+            "label": "పిల్లి"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "అమ్మ",
+        "hintLadder": [
+          "Think of: mother.",
+          "It begins with అ.",
+          "Say it: Amma."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐕 Which word means \"dog\"?",
+        "options": [
+          {
+            "label": "గుడ్డు"
+          },
+          {
+            "label": "కుక్క"
+          },
+          {
+            "label": "నాన్న"
+          }
+        ],
+        "answer": "కుక్క",
+        "hintLadder": [
+          "Think of: dog.",
+          "It begins with క.",
+          "Say it: Kukka."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐈 Which word means \"cat\"?",
+        "options": [
+          {
+            "label": "పిల్లి"
+          },
+          {
+            "label": "చెట్టు"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "పిల్లి",
+        "hintLadder": [
+          "Think of: cat.",
+          "It begins with ప.",
+          "Say it: Pilli."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does చెట్టు (Chettu) mean?",
+        "options": [
+          {
+            "label": "aunt (father's sister)"
+          },
+          {
+            "label": "frog"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "tree",
+        "hintLadder": [
+          "Say it aloud: Chettu.",
+          "Think of the picture 🌳.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does కప్ప (Kappa) mean?",
+        "options": [
+          {
+            "label": "father"
+          },
+          {
+            "label": "frog"
+          },
+          {
+            "label": "dog"
+          }
+        ],
+        "answer": "frog",
+        "hintLadder": [
+          "Say it aloud: Kappa.",
+          "Think of the picture 🐸.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does గుడ్డు (Guddu) mean?",
+        "options": [
+          {
+            "label": "egg"
+          },
+          {
+            "label": "frog"
+          },
+          {
+            "label": "cat"
+          }
+        ],
+        "answer": "egg",
+        "hintLadder": [
+          "Say it aloud: Guddu.",
+          "Think of the picture 🥚.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🥚 Which word means \"egg\"?",
+        "options": [
+          {
+            "label": "అమ్మ"
+          },
+          {
+            "label": "అత్త"
+          },
+          {
+            "label": "గుడ్డు"
+          }
+        ],
+        "answer": "గుడ్డు",
+        "hintLadder": [
+          "Think of: egg.",
+          "It begins with గ.",
+          "Say it: Guddu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"aunt (father's sister)\"?",
+        "options": [
+          {
+            "label": "కుక్క"
+          },
+          {
+            "label": "అత్త"
+          },
+          {
+            "label": "చెట్టు"
+          }
+        ],
+        "answer": "అత్త",
+        "hintLadder": [
+          "Think of: aunt (father's sister).",
+          "It begins with అ.",
+          "Say it: Atta."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "👨 Which word means \"father\"?",
+        "options": [
+          {
+            "label": "నాన్న"
+          },
+          {
+            "label": "అత్త"
+          },
+          {
+            "label": "కప్ప"
+          }
+        ],
+        "answer": "నాన్న",
+        "hintLadder": [
+          "Think of: father.",
+          "It begins with న.",
+          "Say it: Naanna."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does అత్త (Atta) mean?",
+        "options": [
+          {
+            "label": "cat"
+          },
+          {
+            "label": "mother"
+          },
+          {
+            "label": "aunt (father's sister)"
+          }
+        ],
+        "answer": "aunt (father's sister)",
+        "hintLadder": [
+          "Say it aloud: Atta.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does నాన్న (Naanna) mean?",
+        "options": [
+          {
+            "label": "tree"
+          },
+          {
+            "label": "father"
+          },
+          {
+            "label": "egg"
+          }
+        ],
+        "answer": "father",
+        "hintLadder": [
+          "Say it aloud: Naanna.",
+          "Think of the picture 👨.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does అమ్మ (Amma) mean?",
+        "options": [
+          {
+            "label": "mother"
+          },
+          {
+            "label": "cat"
+          },
+          {
+            "label": "father"
+          }
+        ],
+        "answer": "mother",
+        "hintLadder": [
+          "Say it aloud: Amma.",
+          "Think of the picture 👩.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does కుక్క (Kukka) mean?",
+        "options": [
+          {
+            "label": "egg"
+          },
+          {
+            "label": "tree"
+          },
+          {
+            "label": "dog"
+          }
+        ],
+        "answer": "dog",
+        "hintLadder": [
+          "Say it aloud: Kukka.",
+          "Think of the picture 🐕.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does పిల్లి (Pilli) mean?",
+        "options": [
+          {
+            "label": "aunt (father's sister)"
+          },
+          {
+            "label": "cat"
+          },
+          {
+            "label": "mother"
+          }
+        ],
+        "answer": "cat",
+        "hintLadder": [
+          "Say it aloud: Pilli.",
+          "Think of the picture 🐈.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read కుక్క, అమ్మ and చెట్టు and show someone each ఒత్తు.",
+  "revisionCard": {
+    "summary": "Same letter twice = ద్విత్వం: క్క (కుక్క), మ్మ (అమ్మ), ట్ట (చెట్టు), ప్ప (కప్ప).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Telugu · ఒత్తులు: ద్విత్వాక్షరాలు",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 190
+}

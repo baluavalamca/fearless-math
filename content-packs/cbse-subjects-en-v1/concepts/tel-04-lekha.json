@@ -1,0 +1,588 @@
+{
+  "id": "tel-04-lekha",
+  "subject": "telugu",
+  "name": "లేఖ భాగాలు · Parts of a Letter",
+  "grade": 4,
+  "strand": "writing",
+  "prerequisites": [],
+  "whatIsIt": "A letter to a friend has parts in order: place and date, greeting (సంబోధన), news, ending (ముగింపు) and the address.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ప్రదేశం · హైదరాబాదు",
+          "lang": "te",
+          "say": "Pradēsham · Haidaraabaadu",
+          "en": "place · Hyderabad"
+        },
+        {
+          "text": "తేదీ · 15-08-2026",
+          "lang": "te",
+          "say": "Tēdee · 15-08-2026",
+          "en": "date · 15 August 2026"
+        },
+        {
+          "text": "సంబోధన · ప్రియమైన మిత్రుడు రవికి,",
+          "lang": "te",
+          "say": "Sambōdhana · Priyamaina mitrudu raviki,",
+          "en": "greeting · Dear friend Ravi,"
+        },
+        {
+          "text": "క్షేమ సమాచారం · నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను.",
+          "lang": "te",
+          "say": "Kshēma samaachaaram · Nēnu kshēmam. nuvvu kshēmamani talustaanu.",
+          "en": "wellbeing · I am well. I hope you are well."
+        },
+        {
+          "text": "విషయం · మా బడిలో క్రీడా దినోత్సవం జరిగింది.",
+          "lang": "te",
+          "say": "Vishayam · Maa badilō kreedaa dinōtsavam jarigindi.",
+          "en": "the news · Our school had a sports day."
+        },
+        {
+          "text": "ముగింపు · ఇట్లు, నీ మిత్రుడు,",
+          "lang": "te",
+          "say": "Mugimpu · Itlu, nee mitrudu,",
+          "en": "ending · Yours, your friend,"
+        },
+        {
+          "text": "చిరునామా · రవి, గాంధీ నగర్, విజయవాడ.",
+          "lang": "te",
+          "say": "Chirunaamaa · Ravi, gaandhee nagar, vijayavaada.",
+          "en": "address · Ravi, Gandhi Nagar, Vijayawada."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "In this order",
+      "lang": "te",
+      "rule": "1. ప్రదేశం, తేదీ (top right). 2. సంబోధన (ప్రియమైన మిత్రుడు …). 3. క్షేమ సమాచారం. 4. విషయం. 5. ముగింపు (ఇట్లు, నీ మిత్రుడు). 6. చిరునామా (on the envelope).",
+      "examples": [
+        {
+          "text": "ప్రియమైన మిత్రుడు రవికి,",
+          "say": "Priyamaina mitrudu raviki,",
+          "en": "Dear friend Ravi,"
+        },
+        {
+          "text": "ఇట్లు, నీ మిత్రుడు,",
+          "say": "Itlu, nee mitrudu,",
+          "en": "Yours, your friend,"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "place",
+          "te": "ప్రదేశం",
+          "teSay": "Pradēsham"
+        },
+        {
+          "en": "date",
+          "te": "తేదీ",
+          "teSay": "Tēdee"
+        },
+        {
+          "en": "greeting",
+          "te": "సంబోధన",
+          "teSay": "Sambōdhana"
+        },
+        {
+          "en": "wellbeing",
+          "te": "క్షేమ సమాచారం",
+          "teSay": "Kshēma samaachaaram"
+        },
+        {
+          "en": "the news",
+          "te": "విషయం",
+          "teSay": "Vishayam"
+        },
+        {
+          "en": "ending",
+          "te": "ముగింపు",
+          "teSay": "Mugimpu"
+        },
+        {
+          "en": "address",
+          "te": "చిరునామా",
+          "teSay": "Chirunaamaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Part and example",
+      "prompt": "Tap a part of the letter, then its example.",
+      "pairs": [
+        {
+          "left": "ప్రదేశం",
+          "right": "హైదరాబాదు"
+        },
+        {
+          "left": "తేదీ",
+          "right": "15-08-2026"
+        },
+        {
+          "left": "సంబోధన",
+          "right": "ప్రియమైన మిత్రుడు రవికి,"
+        },
+        {
+          "left": "క్షేమ సమాచారం",
+          "right": "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+        },
+        {
+          "left": "విషయం",
+          "right": "మా బడిలో క్రీడా దినోత్సవం జరిగింది."
+        },
+        {
+          "left": "ముగింపు",
+          "right": "ఇట్లు, నీ మిత్రుడు,"
+        },
+        {
+          "left": "చిరునామా",
+          "right": "రవి, గాంధీ నగర్, విజయవాడ."
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the example.",
+      "items": [
+        {
+          "text": "ప్రదేశం (place) → ___",
+          "options": [
+            "మా బడిలో క్రీడా దినోత్సవం జరిగింది.",
+            "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను.",
+            "హైదరాబాదు"
+          ],
+          "answer": "హైదరాబాదు"
+        },
+        {
+          "text": "తేదీ (date) → ___",
+          "options": [
+            "రవి, గాంధీ నగర్, విజయవాడ.",
+            "15-08-2026",
+            "హైదరాబాదు"
+          ],
+          "answer": "15-08-2026"
+        },
+        {
+          "text": "సంబోధన (greeting) → ___",
+          "options": [
+            "ప్రియమైన మిత్రుడు రవికి,",
+            "మా బడిలో క్రీడా దినోత్సవం జరిగింది.",
+            "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+          ],
+          "answer": "ప్రియమైన మిత్రుడు రవికి,"
+        },
+        {
+          "text": "క్షేమ సమాచారం (wellbeing) → ___",
+          "options": [
+            "హైదరాబాదు",
+            "రవి, గాంధీ నగర్, విజయవాడ.",
+            "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+          ],
+          "answer": "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+        },
+        {
+          "text": "విషయం (the news) → ___",
+          "options": [
+            "ప్రియమైన మిత్రుడు రవికి,",
+            "మా బడిలో క్రీడా దినోత్సవం జరిగింది.",
+            "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+          ],
+          "answer": "మా బడిలో క్రీడా దినోత్సవం జరిగింది."
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "ప్రదేశం",
+          "en": "place"
+        },
+        {
+          "text": "తేదీ",
+          "en": "date"
+        },
+        {
+          "text": "సంబోధన",
+          "en": "greeting"
+        },
+        {
+          "text": "క్షేమ సమాచారం",
+          "en": "wellbeing"
+        },
+        {
+          "text": "విషయం",
+          "en": "the news"
+        },
+        {
+          "text": "ముగింపు",
+          "en": "ending"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write a short letter to a friend about your school, with all six parts."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which part means \"place\"?",
+        "options": [
+          {
+            "label": "విషయం"
+          },
+          {
+            "label": "క్షేమ సమాచారం"
+          },
+          {
+            "label": "ప్రదేశం"
+          }
+        ],
+        "answer": "ప్రదేశం",
+        "hintLadder": [
+          "Think of: place.",
+          "It begins with ప.",
+          "Say it: Pradēsham."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which part means \"date\"?",
+        "options": [
+          {
+            "label": "చిరునామా"
+          },
+          {
+            "label": "తేదీ"
+          },
+          {
+            "label": "ప్రదేశం"
+          }
+        ],
+        "answer": "తేదీ",
+        "hintLadder": [
+          "Think of: date.",
+          "It begins with త.",
+          "Say it: Tēdee."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which part means \"greeting\"?",
+        "options": [
+          {
+            "label": "సంబోధన"
+          },
+          {
+            "label": "విషయం"
+          },
+          {
+            "label": "క్షేమ సమాచారం"
+          }
+        ],
+        "answer": "సంబోధన",
+        "hintLadder": [
+          "Think of: greeting.",
+          "It begins with స.",
+          "Say it: Sambōdhana."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does క్షేమ సమాచారం (Kshēma samaachaaram) mean?",
+        "options": [
+          {
+            "label": "place"
+          },
+          {
+            "label": "address"
+          },
+          {
+            "label": "wellbeing"
+          }
+        ],
+        "answer": "wellbeing",
+        "hintLadder": [
+          "Say it aloud: Kshēma samaachaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does విషయం (Vishayam) mean?",
+        "options": [
+          {
+            "label": "greeting"
+          },
+          {
+            "label": "the news"
+          },
+          {
+            "label": "wellbeing"
+          }
+        ],
+        "answer": "the news",
+        "hintLadder": [
+          "Say it aloud: Vishayam.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ముగింపు (Mugimpu) mean?",
+        "options": [
+          {
+            "label": "ending"
+          },
+          {
+            "label": "place"
+          },
+          {
+            "label": "address"
+          }
+        ],
+        "answer": "ending",
+        "hintLadder": [
+          "Say it aloud: Mugimpu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which example fits the part ప్రదేశం (Pradēsham)?",
+        "options": [
+          {
+            "label": "మా బడిలో క్రీడా దినోత్సవం జరిగింది."
+          },
+          {
+            "label": "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+          },
+          {
+            "label": "హైదరాబాదు"
+          }
+        ],
+        "answer": "హైదరాబాదు",
+        "hintLadder": [
+          "ప్రదేశం means \"place\".",
+          "Think: \"Hyderabad\".",
+          "Say it: Haidaraabaadu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which part means \"ending\"?",
+        "options": [
+          {
+            "label": "చిరునామా"
+          },
+          {
+            "label": "ముగింపు"
+          },
+          {
+            "label": "ప్రదేశం"
+          }
+        ],
+        "answer": "ముగింపు",
+        "hintLadder": [
+          "Think of: ending.",
+          "It begins with మ.",
+          "Say it: Mugimpu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which example fits the part తేదీ (Tēdee)?",
+        "options": [
+          {
+            "label": "15-08-2026"
+          },
+          {
+            "label": "మా బడిలో క్రీడా దినోత్సవం జరిగింది."
+          },
+          {
+            "label": "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+          }
+        ],
+        "answer": "15-08-2026",
+        "hintLadder": [
+          "తేదీ means \"date\".",
+          "Think: \"15 August 2026\".",
+          "Say it: 15-08-2026."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which example fits the part క్షేమ సమాచారం (Kshēma samaachaaram)?",
+        "options": [
+          {
+            "label": "హైదరాబాదు"
+          },
+          {
+            "label": "రవి, గాంధీ నగర్, విజయవాడ."
+          },
+          {
+            "label": "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+          }
+        ],
+        "answer": "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను.",
+        "hintLadder": [
+          "క్షేమ సమాచారం means \"wellbeing\".",
+          "Think: \"I am well. I hope you are well.\".",
+          "Say it: Nēnu kshēmam. nuvvu kshēmamani talustaanu.."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which part means \"address\"?",
+        "options": [
+          {
+            "label": "సంబోధన"
+          },
+          {
+            "label": "చిరునామా"
+          },
+          {
+            "label": "క్షేమ సమాచారం"
+          }
+        ],
+        "answer": "చిరునామా",
+        "hintLadder": [
+          "Think of: address.",
+          "It begins with చ.",
+          "Say it: Chirunaamaa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does చిరునామా (Chirunaamaa) mean?",
+        "options": [
+          {
+            "label": "address"
+          },
+          {
+            "label": "place"
+          },
+          {
+            "label": "ending"
+          }
+        ],
+        "answer": "address",
+        "hintLadder": [
+          "Say it aloud: Chirunaamaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which example fits the part విషయం (Vishayam)?",
+        "options": [
+          {
+            "label": "నేను క్షేమం. నువ్వు క్షేమమని తలుస్తాను."
+          },
+          {
+            "label": "ప్రియమైన మిత్రుడు రవికి,"
+          },
+          {
+            "label": "మా బడిలో క్రీడా దినోత్సవం జరిగింది."
+          }
+        ],
+        "answer": "మా బడిలో క్రీడా దినోత్సవం జరిగింది.",
+        "hintLadder": [
+          "విషయం means \"the news\".",
+          "Think: \"Our school had a sports day.\".",
+          "Say it: Maa badilō kreedaa dinōtsavam jarigindi.."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does ప్రదేశం (Pradēsham) mean?",
+        "options": [
+          {
+            "label": "address"
+          },
+          {
+            "label": "place"
+          },
+          {
+            "label": "date"
+          }
+        ],
+        "answer": "place",
+        "hintLadder": [
+          "Say it aloud: Pradēsham.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone the parts of a letter in order.",
+  "revisionCard": {
+    "summary": "ప్రదేశం, తేదీ → సంబోధన → క్షేమ సమాచారం → విషయం → ముగింపు → చిరునామా.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Telugu · Writing: a letter",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 410
+}

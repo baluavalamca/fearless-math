@@ -1,0 +1,572 @@
+{
+  "id": "hin-01-o-au-matra",
+  "subject": "hindi",
+  "name": "ओ और औ की मात्रा ( ो ौ )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-01-e-ai-matra"
+  ],
+  "whatIsIt": "ो (ओ की मात्रा) gives 'o': को. ौ (औ की मात्रा) gives 'au': कौ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "मोर",
+          "lang": "hi",
+          "say": "Mor",
+          "en": "peacock",
+          "emoji": "🦚"
+        },
+        {
+          "text": "तोता",
+          "lang": "hi",
+          "say": "Totaa",
+          "en": "parrot",
+          "emoji": "🦜"
+        },
+        {
+          "text": "घोड़ा",
+          "lang": "hi",
+          "say": "Ghoraa",
+          "en": "horse",
+          "emoji": "🐎"
+        },
+        {
+          "text": "ढोल",
+          "lang": "hi",
+          "say": "Dhol",
+          "en": "drum",
+          "emoji": "🪘"
+        },
+        {
+          "text": "कौआ",
+          "lang": "hi",
+          "say": "Kauaa",
+          "en": "crow",
+          "emoji": "🐦‍⬛"
+        },
+        {
+          "text": "नौका",
+          "lang": "hi",
+          "say": "Naukaa",
+          "en": "boat",
+          "emoji": "⛵"
+        },
+        {
+          "text": "सौ",
+          "lang": "hi",
+          "say": "Sau",
+          "en": "hundred",
+          "emoji": "💯"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "ो and ौ",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "को",
+          "खो",
+          "गो",
+          "घो",
+          "चो"
+        ],
+        [
+          "नो",
+          "पो",
+          "बो",
+          "मो",
+          "रो"
+        ],
+        [
+          "कौ",
+          "खौ",
+          "गौ",
+          "घौ",
+          "चौ"
+        ],
+        [
+          "नौ",
+          "पौ",
+          "बौ",
+          "मौ",
+          "रौ"
+        ]
+      ],
+      "note": "ो = ा with one stroke on top (ko). ौ = ा with two strokes (kau)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🦚",
+          "en": "peacock",
+          "hi": "मोर",
+          "hiSay": "Mor"
+        },
+        {
+          "emoji": "🦜",
+          "en": "parrot",
+          "hi": "तोता",
+          "hiSay": "Totaa"
+        },
+        {
+          "emoji": "🐎",
+          "en": "horse",
+          "hi": "घोड़ा",
+          "hiSay": "Ghoraa"
+        },
+        {
+          "emoji": "🪘",
+          "en": "drum",
+          "hi": "ढोल",
+          "hiSay": "Dhol"
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "en": "crow",
+          "hi": "कौआ",
+          "hiSay": "Kauaa"
+        },
+        {
+          "emoji": "⛵",
+          "en": "boat",
+          "hi": "नौका",
+          "hiSay": "Naukaa"
+        },
+        {
+          "emoji": "💯",
+          "en": "hundred",
+          "hi": "सौ",
+          "hiSay": "Sau"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🦚 peacock = ___",
+          "options": [
+            "कौआ",
+            "ढोल",
+            "मोर"
+          ],
+          "answer": "मोर"
+        },
+        {
+          "text": "🦜 parrot = ___",
+          "options": [
+            "सौ",
+            "तोता",
+            "मोर"
+          ],
+          "answer": "तोता"
+        },
+        {
+          "text": "🐎 horse = ___",
+          "options": [
+            "घोड़ा",
+            "कौआ",
+            "ढोल"
+          ],
+          "answer": "घोड़ा"
+        },
+        {
+          "text": "🪘 drum = ___",
+          "options": [
+            "मोर",
+            "सौ",
+            "ढोल"
+          ],
+          "answer": "ढोल"
+        },
+        {
+          "text": "🐦‍⬛ crow = ___",
+          "options": [
+            "घोड़ा",
+            "कौआ",
+            "ढोल"
+          ],
+          "answer": "कौआ"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "मोर नाचा।",
+          "en": "The peacock danced."
+        },
+        {
+          "text": "नौका नदी में है।",
+          "en": "The boat is in the river."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write को, कौ, मो, मौ, तो, तौ."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🦚 Which word means \"peacock\"?",
+        "options": [
+          {
+            "label": "कौआ"
+          },
+          {
+            "label": "ढोल"
+          },
+          {
+            "label": "मोर"
+          }
+        ],
+        "answer": "मोर",
+        "hintLadder": [
+          "Think of: peacock.",
+          "It begins with म.",
+          "Say it: Mor."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🦜 Which word means \"parrot\"?",
+        "options": [
+          {
+            "label": "सौ"
+          },
+          {
+            "label": "तोता"
+          },
+          {
+            "label": "मोर"
+          }
+        ],
+        "answer": "तोता",
+        "hintLadder": [
+          "Think of: parrot.",
+          "It begins with त.",
+          "Say it: Totaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐎 Which word means \"horse\"?",
+        "options": [
+          {
+            "label": "घोड़ा"
+          },
+          {
+            "label": "कौआ"
+          },
+          {
+            "label": "ढोल"
+          }
+        ],
+        "answer": "घोड़ा",
+        "hintLadder": [
+          "Think of: horse.",
+          "It begins with घ.",
+          "Say it: Ghoraa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ढोल (Dhol) mean?",
+        "options": [
+          {
+            "label": "peacock"
+          },
+          {
+            "label": "hundred"
+          },
+          {
+            "label": "drum"
+          }
+        ],
+        "answer": "drum",
+        "hintLadder": [
+          "Say it aloud: Dhol.",
+          "Think of the picture 🪘.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does कौआ (Kauaa) mean?",
+        "options": [
+          {
+            "label": "horse"
+          },
+          {
+            "label": "crow"
+          },
+          {
+            "label": "drum"
+          }
+        ],
+        "answer": "crow",
+        "hintLadder": [
+          "Say it aloud: Kauaa.",
+          "Think of the picture 🐦‍⬛.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does नौका (Naukaa) mean?",
+        "options": [
+          {
+            "label": "boat"
+          },
+          {
+            "label": "peacock"
+          },
+          {
+            "label": "hundred"
+          }
+        ],
+        "answer": "boat",
+        "hintLadder": [
+          "Say it aloud: Naukaa.",
+          "Think of the picture ⛵.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in मोर (Mor)?",
+        "options": [
+          {
+            "label": "अनुस्वार ( ◌ं )"
+          },
+          {
+            "label": "ई की मात्रा ( ◌ी )"
+          },
+          {
+            "label": "ओ की मात्रा ( ◌ो )"
+          }
+        ],
+        "answer": "ओ की मात्रा ( ◌ो )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Mor.",
+          "It is the ओ की मात्रा ( ◌ो ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "⛵ Which word means \"boat\"?",
+        "options": [
+          {
+            "label": "सौ"
+          },
+          {
+            "label": "नौका"
+          },
+          {
+            "label": "मोर"
+          }
+        ],
+        "answer": "नौका",
+        "hintLadder": [
+          "Think of: boat.",
+          "It begins with न.",
+          "Say it: Naukaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in तोता (Totaa)?",
+        "options": [
+          {
+            "label": "ओ की मात्रा ( ◌ो )"
+          },
+          {
+            "label": "ए की मात्रा ( ◌े )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          }
+        ],
+        "answer": "ओ की मात्रा ( ◌ो )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Totaa.",
+          "It is the ओ की मात्रा ( ◌ो ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in ढोल (Dhol)?",
+        "options": [
+          {
+            "label": "ए की मात्रा ( ◌े )"
+          },
+          {
+            "label": "विसर्ग ( ◌ः )"
+          },
+          {
+            "label": "ओ की मात्रा ( ◌ो )"
+          }
+        ],
+        "answer": "ओ की मात्रा ( ◌ो )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Dhol.",
+          "It is the ओ की मात्रा ( ◌ो ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "💯 Which word means \"hundred\"?",
+        "options": [
+          {
+            "label": "घोड़ा"
+          },
+          {
+            "label": "सौ"
+          },
+          {
+            "label": "ढोल"
+          }
+        ],
+        "answer": "सौ",
+        "hintLadder": [
+          "Think of: hundred.",
+          "It begins with स.",
+          "Say it: Sau."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does सौ (Sau) mean?",
+        "options": [
+          {
+            "label": "hundred"
+          },
+          {
+            "label": "peacock"
+          },
+          {
+            "label": "boat"
+          }
+        ],
+        "answer": "hundred",
+        "hintLadder": [
+          "Say it aloud: Sau.",
+          "Think of the picture 💯.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in कौआ (Kauaa)?",
+        "options": [
+          {
+            "label": "उ की मात्रा ( ◌ु )"
+          },
+          {
+            "label": "ओ की मात्रा ( ◌ो )"
+          },
+          {
+            "label": "औ की मात्रा ( ◌ौ )"
+          }
+        ],
+        "answer": "औ की मात्रा ( ◌ौ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Kauaa.",
+          "It is the औ की मात्रा ( ◌ौ ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does मोर (Mor) mean?",
+        "options": [
+          {
+            "label": "hundred"
+          },
+          {
+            "label": "peacock"
+          },
+          {
+            "label": "parrot"
+          }
+        ],
+        "answer": "peacock",
+        "hintLadder": [
+          "Say it aloud: Mor.",
+          "Think of the picture 🦚.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read मोर and कौआ and point to each मात्रा.",
+  "revisionCard": {
+    "summary": "ो = ओ की मात्रा: मोर, तोता, घोड़ा. ौ = औ की मात्रा: कौआ, नौका, सौ.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · मात्राएँ: ओ, औ",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 150
+}

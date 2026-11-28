@@ -1,0 +1,618 @@
+{
+  "id": "tel-04-lingalu",
+  "subject": "telugu",
+  "name": "లింగాలు · Masculine and Feminine",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Words for men and boys are పుంలింగం; for women and girls స్త్రీలింగం; things and animals are usually నపుంసకలింగం.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "అబ్బాయి · అమ్మాయి",
+          "lang": "te",
+          "say": "Abbaayi · Ammaayi",
+          "en": "boy · girl",
+          "emoji": "👦"
+        },
+        {
+          "text": "రాజు · రాణి",
+          "lang": "te",
+          "say": "Raaju · Raani",
+          "en": "king · queen",
+          "emoji": "🤴"
+        },
+        {
+          "text": "తండ్రి · తల్లి",
+          "lang": "te",
+          "say": "Tandri · Talli",
+          "en": "father · mother",
+          "emoji": "👨"
+        },
+        {
+          "text": "అన్న · అక్క",
+          "lang": "te",
+          "say": "Anna · Akka",
+          "en": "elder brother · elder sister"
+        },
+        {
+          "text": "మామ · అత్త",
+          "lang": "te",
+          "say": "Maama · Atta",
+          "en": "uncle · aunt"
+        },
+        {
+          "text": "కొడుకు · కూతురు",
+          "lang": "te",
+          "say": "Koduku · Kooturu",
+          "en": "son · daughter"
+        },
+        {
+          "text": "ఉపాధ్యాయుడు · ఉపాధ్యాయిని",
+          "lang": "te",
+          "say": "Upaadhyaayudu · Upaadhyaayini",
+          "en": "teacher (man) · teacher (woman)",
+          "emoji": "🧑‍🏫"
+        },
+        {
+          "text": "తాత · అవ్వ",
+          "lang": "te",
+          "say": "Taata · Avva",
+          "en": "grandfather · grandmother",
+          "emoji": "👴"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Three genders",
+      "lang": "te",
+      "rule": "పుంలింగం: అతను, రాజు. స్త్రీలింగం: ఆమె, రాణి. నపుంసకలింగం: అది (చెట్టు, పుస్తకం, కుక్క).",
+      "examples": [
+        {
+          "text": "రాజు వచ్చాడు.",
+          "say": "Raaju vachchaadu.",
+          "en": "The king came."
+        },
+        {
+          "text": "రాణి వచ్చింది.",
+          "say": "Raani vachchindi.",
+          "en": "The queen came."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👦",
+          "en": "boy",
+          "te": "అబ్బాయి",
+          "teSay": "Abbaayi"
+        },
+        {
+          "emoji": "🤴",
+          "en": "king",
+          "te": "రాజు",
+          "teSay": "Raaju"
+        },
+        {
+          "emoji": "👨",
+          "en": "father",
+          "te": "తండ్రి",
+          "teSay": "Tandri"
+        },
+        {
+          "en": "elder brother",
+          "te": "అన్న",
+          "teSay": "Anna"
+        },
+        {
+          "en": "uncle",
+          "te": "మామ",
+          "teSay": "Maama"
+        },
+        {
+          "en": "son",
+          "te": "కొడుకు",
+          "teSay": "Koduku"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "en": "teacher (man)",
+          "te": "ఉపాధ్యాయుడు",
+          "teSay": "Upaadhyaayudu"
+        },
+        {
+          "emoji": "👴",
+          "en": "grandfather",
+          "te": "తాత",
+          "teSay": "Taata"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Masculine and feminine",
+      "prompt": "Tap the masculine word, then its feminine word.",
+      "pairs": [
+        {
+          "emoji": "👦",
+          "left": "అబ్బాయి",
+          "right": "అమ్మాయి"
+        },
+        {
+          "emoji": "🤴",
+          "left": "రాజు",
+          "right": "రాణి"
+        },
+        {
+          "emoji": "👨",
+          "left": "తండ్రి",
+          "right": "తల్లి"
+        },
+        {
+          "left": "అన్న",
+          "right": "అక్క"
+        },
+        {
+          "left": "మామ",
+          "right": "అత్త"
+        },
+        {
+          "left": "కొడుకు",
+          "right": "కూతురు"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "left": "ఉపాధ్యాయుడు",
+          "right": "ఉపాధ్యాయిని"
+        },
+        {
+          "emoji": "👴",
+          "left": "తాత",
+          "right": "అవ్వ"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the feminine word.",
+      "items": [
+        {
+          "text": "అబ్బాయి (boy) → ___",
+          "options": [
+            "అత్త",
+            "తల్లి",
+            "అమ్మాయి"
+          ],
+          "answer": "అమ్మాయి"
+        },
+        {
+          "text": "రాజు (king) → ___",
+          "options": [
+            "కూతురు",
+            "రాణి",
+            "అవ్వ"
+          ],
+          "answer": "రాణి"
+        },
+        {
+          "text": "తండ్రి (father) → ___",
+          "options": [
+            "తల్లి",
+            "అక్క",
+            "అమ్మాయి"
+          ],
+          "answer": "తల్లి"
+        },
+        {
+          "text": "అన్న (elder brother) → ___",
+          "options": [
+            "ఉపాధ్యాయిని",
+            "అత్త",
+            "అక్క"
+          ],
+          "answer": "అక్క"
+        },
+        {
+          "text": "మామ (uncle) → ___",
+          "options": [
+            "అవ్వ",
+            "అత్త",
+            "రాణి"
+          ],
+          "answer": "అత్త"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "అబ్బాయి",
+          "en": "boy"
+        },
+        {
+          "text": "రాజు",
+          "en": "king"
+        },
+        {
+          "text": "తండ్రి",
+          "en": "father"
+        },
+        {
+          "text": "అన్న",
+          "en": "elder brother"
+        },
+        {
+          "text": "మామ",
+          "en": "uncle"
+        },
+        {
+          "text": "కొడుకు",
+          "en": "son"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four masculine words and their feminine words."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👦 Which word means \"boy\"?",
+        "options": [
+          {
+            "label": "మామ"
+          },
+          {
+            "label": "తండ్రి"
+          },
+          {
+            "label": "అబ్బాయి"
+          }
+        ],
+        "answer": "అబ్బాయి",
+        "hintLadder": [
+          "Think of: boy.",
+          "It begins with అ.",
+          "Say it: Abbaayi."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🤴 Which word means \"king\"?",
+        "options": [
+          {
+            "label": "కొడుకు"
+          },
+          {
+            "label": "రాజు"
+          },
+          {
+            "label": "తాత"
+          }
+        ],
+        "answer": "రాజు",
+        "hintLadder": [
+          "Think of: king.",
+          "It begins with ర.",
+          "Say it: Raaju."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👨 Which word means \"father\"?",
+        "options": [
+          {
+            "label": "తండ్రి"
+          },
+          {
+            "label": "అన్న"
+          },
+          {
+            "label": "అబ్బాయి"
+          }
+        ],
+        "answer": "తండ్రి",
+        "hintLadder": [
+          "Think of: father.",
+          "It begins with త.",
+          "Say it: Tandri."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does అన్న (Anna) mean?",
+        "options": [
+          {
+            "label": "teacher (man)"
+          },
+          {
+            "label": "uncle"
+          },
+          {
+            "label": "elder brother"
+          }
+        ],
+        "answer": "elder brother",
+        "hintLadder": [
+          "Say it aloud: Anna.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does మామ (Maama) mean?",
+        "options": [
+          {
+            "label": "grandfather"
+          },
+          {
+            "label": "uncle"
+          },
+          {
+            "label": "king"
+          }
+        ],
+        "answer": "uncle",
+        "hintLadder": [
+          "Say it aloud: Maama.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కొడుకు (Koduku) mean?",
+        "options": [
+          {
+            "label": "son"
+          },
+          {
+            "label": "uncle"
+          },
+          {
+            "label": "father"
+          }
+        ],
+        "answer": "son",
+        "hintLadder": [
+          "Say it aloud: Koduku.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the feminine word for అబ్బాయి (Abbaayi)?",
+        "options": [
+          {
+            "label": "రాణి"
+          },
+          {
+            "label": "ఉపాధ్యాయిని"
+          },
+          {
+            "label": "అమ్మాయి"
+          }
+        ],
+        "answer": "అమ్మాయి",
+        "hintLadder": [
+          "అబ్బాయి means \"boy\".",
+          "Think: \"girl\".",
+          "Say it: Ammaayi."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"son\"?",
+        "options": [
+          {
+            "label": "రాజు"
+          },
+          {
+            "label": "కొడుకు"
+          },
+          {
+            "label": "అన్న"
+          }
+        ],
+        "answer": "కొడుకు",
+        "hintLadder": [
+          "Think of: son.",
+          "It begins with క.",
+          "Say it: Koduku."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the feminine word for రాజు (Raaju)?",
+        "options": [
+          {
+            "label": "రాణి"
+          },
+          {
+            "label": "అవ్వ"
+          },
+          {
+            "label": "కూతురు"
+          }
+        ],
+        "answer": "రాణి",
+        "hintLadder": [
+          "రాజు means \"king\".",
+          "Think: \"queen\".",
+          "Say it: Raani."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the feminine word for అన్న (Anna)?",
+        "options": [
+          {
+            "label": "తల్లి"
+          },
+          {
+            "label": "అమ్మాయి"
+          },
+          {
+            "label": "అక్క"
+          }
+        ],
+        "answer": "అక్క",
+        "hintLadder": [
+          "అన్న means \"elder brother\".",
+          "Think: \"elder sister\".",
+          "Say it: Akka."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🧑‍🏫 Which word means \"teacher (man)\"?",
+        "options": [
+          {
+            "label": "అన్న"
+          },
+          {
+            "label": "ఉపాధ్యాయుడు"
+          },
+          {
+            "label": "కొడుకు"
+          }
+        ],
+        "answer": "ఉపాధ్యాయుడు",
+        "hintLadder": [
+          "Think of: teacher (man).",
+          "It begins with ఉ.",
+          "Say it: Upaadhyaayudu."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ఉపాధ్యాయుడు (Upaadhyaayudu) mean?",
+        "options": [
+          {
+            "label": "teacher (man)"
+          },
+          {
+            "label": "king"
+          },
+          {
+            "label": "grandfather"
+          }
+        ],
+        "answer": "teacher (man)",
+        "hintLadder": [
+          "Say it aloud: Upaadhyaayudu.",
+          "Think of the picture 🧑‍🏫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the feminine word for మామ (Maama)?",
+        "options": [
+          {
+            "label": "కూతురు"
+          },
+          {
+            "label": "తల్లి"
+          },
+          {
+            "label": "అత్త"
+          }
+        ],
+        "answer": "అత్త",
+        "hintLadder": [
+          "మామ means \"uncle\".",
+          "Think: \"aunt\".",
+          "Say it: Atta."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "👴 Which word means \"grandfather\"?",
+        "options": [
+          {
+            "label": "కొడుకు"
+          },
+          {
+            "label": "తాత"
+          },
+          {
+            "label": "అబ్బాయి"
+          }
+        ],
+        "answer": "తాత",
+        "hintLadder": [
+          "Think of: grandfather.",
+          "It begins with త.",
+          "Say it: Taata."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone four pairs of masculine and feminine words in Telugu.",
+  "revisionCard": {
+    "summary": "అబ్బాయి–అమ్మాయి, రాజు–రాణి, తండ్రి–తల్లి, కొడుకు–కూతురు, ఉపాధ్యాయుడు–ఉపాధ్యాయిని.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Telugu · Grammar: gender",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 350
+}

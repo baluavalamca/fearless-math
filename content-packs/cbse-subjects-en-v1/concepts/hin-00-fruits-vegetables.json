@@ -1,0 +1,634 @@
+{
+  "id": "hin-00-fruits-vegetables",
+  "subject": "hindi",
+  "cls": "PP1",
+  "name": "फल, सब्ज़ियाँ · Fruits and Vegetables",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Fruits (फल) and vegetables (सब्ज़ियाँ) in Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "आम",
+          "lang": "hi",
+          "say": "Aam",
+          "en": "mango",
+          "emoji": "🥭"
+        },
+        {
+          "text": "केला",
+          "lang": "hi",
+          "say": "Kelaa",
+          "en": "banana",
+          "emoji": "🍌"
+        },
+        {
+          "text": "अंगूर",
+          "lang": "hi",
+          "say": "Angoor",
+          "en": "grapes",
+          "emoji": "🍇"
+        },
+        {
+          "text": "सेब",
+          "lang": "hi",
+          "say": "Seb",
+          "en": "apple",
+          "emoji": "🍎"
+        },
+        {
+          "text": "बैंगन",
+          "lang": "hi",
+          "say": "Baingan",
+          "en": "brinjal",
+          "emoji": "🍆"
+        },
+        {
+          "text": "प्याज़",
+          "lang": "hi",
+          "say": "Pyaaz",
+          "en": "onion",
+          "emoji": "🧅"
+        },
+        {
+          "text": "आलू",
+          "lang": "hi",
+          "say": "Aaloo",
+          "en": "potato",
+          "emoji": "🥔"
+        },
+        {
+          "text": "गाजर",
+          "lang": "hi",
+          "say": "Gaajar",
+          "en": "carrot",
+          "emoji": "🥕"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Fruit or vegetable",
+      "lang": "hi",
+      "rule": "Sweet things we eat raw are usually फल (fruits). Things we cook are usually सब्ज़ियाँ (vegetables).",
+      "examples": [
+        {
+          "text": "आम मीठा है।",
+          "say": "Aam meethaa hai.",
+          "en": "The mango is sweet."
+        },
+        {
+          "text": "माँ ने आलू की सब्ज़ी बनाई।",
+          "say": "Maan ne aaloo kee sabzee banaaee.",
+          "en": "Mother cooked potatoes."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🥭",
+          "en": "mango",
+          "hi": "आम",
+          "hiSay": "Aam"
+        },
+        {
+          "emoji": "🍌",
+          "en": "banana",
+          "hi": "केला",
+          "hiSay": "Kelaa"
+        },
+        {
+          "emoji": "🍇",
+          "en": "grapes",
+          "hi": "अंगूर",
+          "hiSay": "Angoor"
+        },
+        {
+          "emoji": "🍎",
+          "en": "apple",
+          "hi": "सेब",
+          "hiSay": "Seb"
+        },
+        {
+          "emoji": "🍆",
+          "en": "brinjal",
+          "hi": "बैंगन",
+          "hiSay": "Baingan"
+        },
+        {
+          "emoji": "🧅",
+          "en": "onion",
+          "hi": "प्याज़",
+          "hiSay": "Pyaaz"
+        },
+        {
+          "emoji": "🥔",
+          "en": "potato",
+          "hi": "आलू",
+          "hiSay": "Aaloo"
+        },
+        {
+          "emoji": "🥕",
+          "en": "carrot",
+          "hi": "गाजर",
+          "hiSay": "Gaajar"
+        },
+        {
+          "emoji": "🍅",
+          "en": "tomato",
+          "hi": "टमाटर",
+          "hiSay": "Tamaatar"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Fruit or vegetable?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "fruit",
+          "label": "फल (fruit)",
+          "emoji": "🍎"
+        },
+        {
+          "id": "veg",
+          "label": "सब्ज़ी (vegetable)",
+          "emoji": "🥕"
+        }
+      ],
+      "items": [
+        {
+          "label": "आम",
+          "emoji": "🥭",
+          "group": "fruit"
+        },
+        {
+          "label": "केला",
+          "emoji": "🍌",
+          "group": "fruit"
+        },
+        {
+          "label": "अंगूर",
+          "emoji": "🍇",
+          "group": "fruit"
+        },
+        {
+          "label": "सेब",
+          "emoji": "🍎",
+          "group": "fruit"
+        },
+        {
+          "label": "बैंगन",
+          "emoji": "🍆",
+          "group": "veg"
+        },
+        {
+          "label": "प्याज़",
+          "emoji": "🧅",
+          "group": "veg"
+        },
+        {
+          "label": "आलू",
+          "emoji": "🥔",
+          "group": "veg"
+        },
+        {
+          "label": "गाजर",
+          "emoji": "🥕",
+          "group": "veg"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🥭 mango = ___",
+          "options": [
+            "बैंगन",
+            "केला",
+            "आम"
+          ],
+          "answer": "आम"
+        },
+        {
+          "text": "🍌 banana = ___",
+          "options": [
+            "बैंगन",
+            "केला",
+            "गाजर"
+          ],
+          "answer": "केला"
+        },
+        {
+          "text": "🍇 grapes = ___",
+          "options": [
+            "अंगूर",
+            "केला",
+            "गाजर"
+          ],
+          "answer": "अंगूर"
+        },
+        {
+          "text": "🍎 apple = ___",
+          "options": [
+            "प्याज़",
+            "केला",
+            "सेब"
+          ],
+          "answer": "सेब"
+        },
+        {
+          "text": "🍆 brinjal = ___",
+          "options": [
+            "प्याज़",
+            "बैंगन",
+            "टमाटर"
+          ],
+          "answer": "बैंगन"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "आम",
+          "en": "mango"
+        },
+        {
+          "text": "केला",
+          "en": "banana"
+        },
+        {
+          "text": "अंगूर",
+          "en": "grapes"
+        },
+        {
+          "text": "सेब",
+          "en": "apple"
+        },
+        {
+          "text": "बैंगन",
+          "en": "brinjal"
+        },
+        {
+          "text": "प्याज़",
+          "en": "onion"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Name the fruits and vegetables in your kitchen today in Hindi."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🥭 Which word means \"mango\"?",
+        "options": [
+          {
+            "label": "बैंगन"
+          },
+          {
+            "label": "केला"
+          },
+          {
+            "label": "आम"
+          }
+        ],
+        "answer": "आम",
+        "hintLadder": [
+          "Think of: mango.",
+          "It begins with आ.",
+          "Say it: Aam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍌 Which word means \"banana\"?",
+        "options": [
+          {
+            "label": "बैंगन"
+          },
+          {
+            "label": "केला"
+          },
+          {
+            "label": "गाजर"
+          }
+        ],
+        "answer": "केला",
+        "hintLadder": [
+          "Think of: banana.",
+          "It begins with क.",
+          "Say it: Kelaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🍇 Which word means \"grapes\"?",
+        "options": [
+          {
+            "label": "अंगूर"
+          },
+          {
+            "label": "केला"
+          },
+          {
+            "label": "गाजर"
+          }
+        ],
+        "answer": "अंगूर",
+        "hintLadder": [
+          "Think of: grapes.",
+          "It begins with अ.",
+          "Say it: Angoor."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does सेब (Seb) mean?",
+        "options": [
+          {
+            "label": "onion"
+          },
+          {
+            "label": "banana"
+          },
+          {
+            "label": "apple"
+          }
+        ],
+        "answer": "apple",
+        "hintLadder": [
+          "Say it aloud: Seb.",
+          "Think of the picture 🍎.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बैंगन (Baingan) mean?",
+        "options": [
+          {
+            "label": "onion"
+          },
+          {
+            "label": "brinjal"
+          },
+          {
+            "label": "tomato"
+          }
+        ],
+        "answer": "brinjal",
+        "hintLadder": [
+          "Say it aloud: Baingan.",
+          "Think of the picture 🍆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does प्याज़ (Pyaaz) mean?",
+        "options": [
+          {
+            "label": "onion"
+          },
+          {
+            "label": "grapes"
+          },
+          {
+            "label": "tomato"
+          }
+        ],
+        "answer": "onion",
+        "hintLadder": [
+          "Say it aloud: Pyaaz.",
+          "Think of the picture 🧅.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is आम (mango) a fruit (फल) or a vegetable (सब्ज़ी)?",
+        "options": [
+          {
+            "label": "सब्ज़ी (vegetable)"
+          },
+          {
+            "label": "फल (fruit)"
+          }
+        ],
+        "answer": "फल (fruit)",
+        "hintLadder": [
+          "We eat fruits raw and sweet.",
+          "आम means \"mango\".",
+          "It is a fruit (फल)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🧅 Which word means \"onion\"?",
+        "options": [
+          {
+            "label": "आलू"
+          },
+          {
+            "label": "प्याज़"
+          },
+          {
+            "label": "आम"
+          }
+        ],
+        "answer": "प्याज़",
+        "hintLadder": [
+          "Think of: onion.",
+          "It begins with प.",
+          "Say it: Pyaaz."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is केला (banana) a fruit (फल) or a vegetable (सब्ज़ी)?",
+        "options": [
+          {
+            "label": "सब्ज़ी (vegetable)"
+          },
+          {
+            "label": "फल (fruit)"
+          }
+        ],
+        "answer": "फल (fruit)",
+        "hintLadder": [
+          "We eat fruits raw and sweet.",
+          "केला means \"banana\".",
+          "It is a fruit (फल)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is सेब (apple) a fruit (फल) or a vegetable (सब्ज़ी)?",
+        "options": [
+          {
+            "label": "फल (fruit)"
+          },
+          {
+            "label": "सब्ज़ी (vegetable)"
+          }
+        ],
+        "answer": "फल (fruit)",
+        "hintLadder": [
+          "We eat fruits raw and sweet.",
+          "सेब means \"apple\".",
+          "It is a fruit (फल)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🥔 Which word means \"potato\"?",
+        "options": [
+          {
+            "label": "गाजर"
+          },
+          {
+            "label": "आलू"
+          },
+          {
+            "label": "केला"
+          }
+        ],
+        "answer": "आलू",
+        "hintLadder": [
+          "Think of: potato.",
+          "It begins with आ.",
+          "Say it: Aaloo."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does आलू (Aaloo) mean?",
+        "options": [
+          {
+            "label": "potato"
+          },
+          {
+            "label": "brinjal"
+          },
+          {
+            "label": "banana"
+          }
+        ],
+        "answer": "potato",
+        "hintLadder": [
+          "Say it aloud: Aaloo.",
+          "Think of the picture 🥔.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is बैंगन (brinjal) a fruit (फल) or a vegetable (सब्ज़ी)?",
+        "options": [
+          {
+            "label": "फल (fruit)"
+          },
+          {
+            "label": "सब्ज़ी (vegetable)"
+          }
+        ],
+        "answer": "सब्ज़ी (vegetable)",
+        "hintLadder": [
+          "We cook vegetables.",
+          "बैंगन means \"brinjal\".",
+          "It is a vegetable (सब्ज़ी)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🥕 Which word means \"carrot\"?",
+        "options": [
+          {
+            "label": "टमाटर"
+          },
+          {
+            "label": "गाजर"
+          },
+          {
+            "label": "अंगूर"
+          }
+        ],
+        "answer": "गाजर",
+        "hintLadder": [
+          "Think of: carrot.",
+          "It begins with ग.",
+          "Say it: Gaajar."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone two fruits and two vegetables in Hindi.",
+  "revisionCard": {
+    "summary": "आम mango, केला banana, अंगूर grapes, सेब apple; आलू potato, प्याज़ onion, गाजर carrot.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Hindi · Words: food",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 70
+}

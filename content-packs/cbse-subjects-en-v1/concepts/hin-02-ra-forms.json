@@ -1,0 +1,596 @@
+{
+  "id": "hin-02-ra-forms",
+  "subject": "hindi",
+  "name": "र के रूप · Forms of र",
+  "grade": 2,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-02-ksha-tra-gya-shra"
+  ],
+  "whatIsIt": "र changes shape when it joins: below a letter as a slant (प्र, क्र), as a small hook (ट्र), or on top as र् (सूर्य, कुर्सी).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "प्रणाम",
+          "lang": "hi",
+          "say": "Pranaam",
+          "en": "a respectful greeting",
+          "emoji": "🙏"
+        },
+        {
+          "text": "चक्र",
+          "lang": "hi",
+          "say": "Chakr",
+          "en": "wheel",
+          "emoji": "🛞"
+        },
+        {
+          "text": "ट्रक",
+          "lang": "hi",
+          "say": "Trak",
+          "en": "truck",
+          "emoji": "🚚"
+        },
+        {
+          "text": "ट्रेन",
+          "lang": "hi",
+          "say": "Tren",
+          "en": "train",
+          "emoji": "🚆"
+        },
+        {
+          "text": "सूर्य",
+          "lang": "hi",
+          "say": "Soory",
+          "en": "the sun",
+          "emoji": "☀️"
+        },
+        {
+          "text": "कुर्सी",
+          "lang": "hi",
+          "say": "Kursee",
+          "en": "chair",
+          "emoji": "🪑"
+        },
+        {
+          "text": "गर्मी",
+          "lang": "hi",
+          "say": "Garmee",
+          "en": "heat (summer)",
+          "emoji": "🥵"
+        },
+        {
+          "text": "पर्वत",
+          "lang": "hi",
+          "say": "Parvat",
+          "en": "mountain",
+          "emoji": "⛰️"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "र in three shapes",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "प्र",
+          "क्र",
+          "ग्र",
+          "भ्र"
+        ],
+        [
+          "ट्र",
+          "ड्र"
+        ],
+        [
+          "र्य",
+          "र्स",
+          "र्म",
+          "र्व"
+        ]
+      ],
+      "note": "Row 1: र after a letter (pra). Row 2: र after ट or ड (tra). Row 3: र before a letter goes on top (rya, rsa)."
+    },
+    {
+      "kind": "rule",
+      "title": "Where is the र?",
+      "lang": "hi",
+      "rule": "If र comes after a letter, it goes under it: प्र (pra). If र comes before a letter, it goes on top of the next one: सू + र् + य = सूर्य.",
+      "examples": [
+        {
+          "text": "प्रणाम",
+          "say": "Pranaam",
+          "en": "a respectful greeting"
+        },
+        {
+          "text": "ट्रक",
+          "say": "Trak",
+          "en": "truck"
+        },
+        {
+          "text": "सूर्य",
+          "say": "Soory",
+          "en": "the sun"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🙏",
+          "en": "a respectful greeting",
+          "hi": "प्रणाम",
+          "hiSay": "Pranaam"
+        },
+        {
+          "emoji": "🛞",
+          "en": "wheel",
+          "hi": "चक्र",
+          "hiSay": "Chakr"
+        },
+        {
+          "emoji": "🚚",
+          "en": "truck",
+          "hi": "ट्रक",
+          "hiSay": "Trak"
+        },
+        {
+          "emoji": "🚆",
+          "en": "train",
+          "hi": "ट्रेन",
+          "hiSay": "Tren"
+        },
+        {
+          "emoji": "☀️",
+          "en": "the sun",
+          "hi": "सूर्य",
+          "hiSay": "Soory"
+        },
+        {
+          "emoji": "🪑",
+          "en": "chair",
+          "hi": "कुर्सी",
+          "hiSay": "Kursee"
+        },
+        {
+          "emoji": "🥵",
+          "en": "heat (summer)",
+          "hi": "गर्मी",
+          "hiSay": "Garmee"
+        },
+        {
+          "emoji": "⛰️",
+          "en": "mountain",
+          "hi": "पर्वत",
+          "hiSay": "Parvat"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🙏 a respectful greeting = ___",
+          "options": [
+            "सूर्य",
+            "ट्रक",
+            "प्रणाम"
+          ],
+          "answer": "प्रणाम"
+        },
+        {
+          "text": "🛞 wheel = ___",
+          "options": [
+            "कुर्सी",
+            "चक्र",
+            "पर्वत"
+          ],
+          "answer": "चक्र"
+        },
+        {
+          "text": "🚚 truck = ___",
+          "options": [
+            "ट्रक",
+            "ट्रेन",
+            "प्रणाम"
+          ],
+          "answer": "ट्रक"
+        },
+        {
+          "text": "🚆 train = ___",
+          "options": [
+            "गर्मी",
+            "सूर्य",
+            "ट्रेन"
+          ],
+          "answer": "ट्रेन"
+        },
+        {
+          "text": "☀️ the sun = ___",
+          "options": [
+            "पर्वत",
+            "सूर्य",
+            "चक्र"
+          ],
+          "answer": "सूर्य"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "ट्रेन तेज़ चलती है।",
+          "en": "The train goes fast."
+        },
+        {
+          "text": "सूर्य से गर्मी आती है।",
+          "en": "Heat comes from the sun."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write प्रणाम, ट्रक and कुर्सी and circle where र is in each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🙏 Which word means \"a respectful greeting\"?",
+        "options": [
+          {
+            "label": "सूर्य"
+          },
+          {
+            "label": "ट्रक"
+          },
+          {
+            "label": "प्रणाम"
+          }
+        ],
+        "answer": "प्रणाम",
+        "hintLadder": [
+          "Think of: a respectful greeting.",
+          "It begins with प.",
+          "Say it: Pranaam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🛞 Which word means \"wheel\"?",
+        "options": [
+          {
+            "label": "कुर्सी"
+          },
+          {
+            "label": "चक्र"
+          },
+          {
+            "label": "पर्वत"
+          }
+        ],
+        "answer": "चक्र",
+        "hintLadder": [
+          "Think of: wheel.",
+          "It begins with च.",
+          "Say it: Chakr."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🚚 Which word means \"truck\"?",
+        "options": [
+          {
+            "label": "ट्रक"
+          },
+          {
+            "label": "ट्रेन"
+          },
+          {
+            "label": "प्रणाम"
+          }
+        ],
+        "answer": "ट्रक",
+        "hintLadder": [
+          "Think of: truck.",
+          "It begins with ट.",
+          "Say it: Trak."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ट्रेन (Tren) mean?",
+        "options": [
+          {
+            "label": "heat (summer)"
+          },
+          {
+            "label": "the sun"
+          },
+          {
+            "label": "train"
+          }
+        ],
+        "answer": "train",
+        "hintLadder": [
+          "Say it aloud: Tren.",
+          "Think of the picture 🚆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does सूर्य (Soory) mean?",
+        "options": [
+          {
+            "label": "mountain"
+          },
+          {
+            "label": "the sun"
+          },
+          {
+            "label": "wheel"
+          }
+        ],
+        "answer": "the sun",
+        "hintLadder": [
+          "Say it aloud: Soory.",
+          "Think of the picture ☀️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does कुर्सी (Kursee) mean?",
+        "options": [
+          {
+            "label": "chair"
+          },
+          {
+            "label": "the sun"
+          },
+          {
+            "label": "truck"
+          }
+        ],
+        "answer": "chair",
+        "hintLadder": [
+          "Say it aloud: Kursee.",
+          "Think of the picture 🪑.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🪑 Which word means \"chair\"?",
+        "options": [
+          {
+            "label": "प्रणाम"
+          },
+          {
+            "label": "गर्मी"
+          },
+          {
+            "label": "कुर्सी"
+          }
+        ],
+        "answer": "कुर्सी",
+        "hintLadder": [
+          "Think of: chair.",
+          "It begins with क.",
+          "Say it: Kursee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🥵 Which word means \"heat (summer)\"?",
+        "options": [
+          {
+            "label": "चक्र"
+          },
+          {
+            "label": "गर्मी"
+          },
+          {
+            "label": "ट्रेन"
+          }
+        ],
+        "answer": "गर्मी",
+        "hintLadder": [
+          "Think of: heat (summer).",
+          "It begins with ग.",
+          "Say it: Garmee."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "⛰️ Which word means \"mountain\"?",
+        "options": [
+          {
+            "label": "पर्वत"
+          },
+          {
+            "label": "गर्मी"
+          },
+          {
+            "label": "सूर्य"
+          }
+        ],
+        "answer": "पर्वत",
+        "hintLadder": [
+          "Think of: mountain.",
+          "It begins with प.",
+          "Say it: Parvat."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does गर्मी (Garmee) mean?",
+        "options": [
+          {
+            "label": "truck"
+          },
+          {
+            "label": "a respectful greeting"
+          },
+          {
+            "label": "heat (summer)"
+          }
+        ],
+        "answer": "heat (summer)",
+        "hintLadder": [
+          "Say it aloud: Garmee.",
+          "Think of the picture 🥵.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does पर्वत (Parvat) mean?",
+        "options": [
+          {
+            "label": "train"
+          },
+          {
+            "label": "mountain"
+          },
+          {
+            "label": "chair"
+          }
+        ],
+        "answer": "mountain",
+        "hintLadder": [
+          "Say it aloud: Parvat.",
+          "Think of the picture ⛰️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does प्रणाम (Pranaam) mean?",
+        "options": [
+          {
+            "label": "a respectful greeting"
+          },
+          {
+            "label": "truck"
+          },
+          {
+            "label": "mountain"
+          }
+        ],
+        "answer": "a respectful greeting",
+        "hintLadder": [
+          "Say it aloud: Pranaam.",
+          "Think of the picture 🙏.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does चक्र (Chakr) mean?",
+        "options": [
+          {
+            "label": "chair"
+          },
+          {
+            "label": "train"
+          },
+          {
+            "label": "wheel"
+          }
+        ],
+        "answer": "wheel",
+        "hintLadder": [
+          "Say it aloud: Chakr.",
+          "Think of the picture 🛞.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does ट्रक (Trak) mean?",
+        "options": [
+          {
+            "label": "heat (summer)"
+          },
+          {
+            "label": "truck"
+          },
+          {
+            "label": "a respectful greeting"
+          }
+        ],
+        "answer": "truck",
+        "hintLadder": [
+          "Say it aloud: Trak.",
+          "Think of the picture 🚚.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read प्रणाम, ट्रक and सूर्य and show the three shapes of र.",
+  "revisionCard": {
+    "summary": "र under: प्र, क्र (प्रणाम, चक्र). र as a hook: ट्र (ट्रक). र on top: र् (सूर्य, कुर्सी, पर्वत).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · संयुक्त व्यंजन: र के रूप",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 220
+}

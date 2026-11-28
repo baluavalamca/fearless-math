@@ -1,0 +1,579 @@
+{
+  "id": "hin-03-numbers-21-30",
+  "subject": "hindi",
+  "name": "गिनती 21–30 · Numbers",
+  "grade": 3,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Counting from इक्कीस (21) to तीस (30). Hindi number words from 21 have their own forms: learn them by heart.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "इक्कीस",
+          "lang": "hi",
+          "say": "Ikkees",
+          "en": "twenty-one (21)"
+        },
+        {
+          "text": "बाईस",
+          "lang": "hi",
+          "say": "Baaees",
+          "en": "twenty-two (22)"
+        },
+        {
+          "text": "तेईस",
+          "lang": "hi",
+          "say": "Teees",
+          "en": "twenty-three (23)"
+        },
+        {
+          "text": "चौबीस",
+          "lang": "hi",
+          "say": "Chaubees",
+          "en": "twenty-four (24)"
+        },
+        {
+          "text": "पच्चीस",
+          "lang": "hi",
+          "say": "Pachchees",
+          "en": "twenty-five (25)"
+        },
+        {
+          "text": "छब्बीस",
+          "lang": "hi",
+          "say": "Chhabbees",
+          "en": "twenty-six (26)"
+        },
+        {
+          "text": "सत्ताईस",
+          "lang": "hi",
+          "say": "Sattaaees",
+          "en": "twenty-seven (27)"
+        },
+        {
+          "text": "अट्ठाईस",
+          "lang": "hi",
+          "say": "Atthaaees",
+          "en": "twenty-eight (28)"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Hindi digits 21–30",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "२१",
+          "२२",
+          "२३",
+          "२४",
+          "२५"
+        ],
+        [
+          "२६",
+          "२७",
+          "२८",
+          "२९",
+          "३०"
+        ]
+      ],
+      "note": "२१ = 21 … ३० = 30."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "twenty-one (21)",
+          "hi": "इक्कीस",
+          "hiSay": "Ikkees"
+        },
+        {
+          "en": "twenty-two (22)",
+          "hi": "बाईस",
+          "hiSay": "Baaees"
+        },
+        {
+          "en": "twenty-three (23)",
+          "hi": "तेईस",
+          "hiSay": "Teees"
+        },
+        {
+          "en": "twenty-four (24)",
+          "hi": "चौबीस",
+          "hiSay": "Chaubees"
+        },
+        {
+          "en": "twenty-five (25)",
+          "hi": "पच्चीस",
+          "hiSay": "Pachchees"
+        },
+        {
+          "en": "twenty-six (26)",
+          "hi": "छब्बीस",
+          "hiSay": "Chhabbees"
+        },
+        {
+          "en": "twenty-seven (27)",
+          "hi": "सत्ताईस",
+          "hiSay": "Sattaaees"
+        },
+        {
+          "en": "twenty-eight (28)",
+          "hi": "अट्ठाईस",
+          "hiSay": "Atthaaees"
+        },
+        {
+          "en": "twenty-nine (29)",
+          "hi": "उनतीस",
+          "hiSay": "Untees"
+        },
+        {
+          "en": "thirty (30)",
+          "hi": "तीस",
+          "hiSay": "Tees"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "twenty-one (21) = ___",
+          "options": [
+            "पच्चीस",
+            "तीस",
+            "इक्कीस"
+          ],
+          "answer": "इक्कीस"
+        },
+        {
+          "text": "twenty-two (22) = ___",
+          "options": [
+            "चौबीस",
+            "बाईस",
+            "अट्ठाईस"
+          ],
+          "answer": "बाईस"
+        },
+        {
+          "text": "twenty-three (23) = ___",
+          "options": [
+            "तेईस",
+            "इक्कीस",
+            "सत्ताईस"
+          ],
+          "answer": "तेईस"
+        },
+        {
+          "text": "twenty-four (24) = ___",
+          "options": [
+            "पच्चीस",
+            "तीस",
+            "चौबीस"
+          ],
+          "answer": "चौबीस"
+        },
+        {
+          "text": "twenty-five (25) = ___",
+          "options": [
+            "तेईस",
+            "पच्चीस",
+            "अट्ठाईस"
+          ],
+          "answer": "पच्चीस"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "इक्कीस",
+          "en": "twenty-one (21)"
+        },
+        {
+          "text": "बाईस",
+          "en": "twenty-two (22)"
+        },
+        {
+          "text": "तेईस",
+          "en": "twenty-three (23)"
+        },
+        {
+          "text": "चौबीस",
+          "en": "twenty-four (24)"
+        },
+        {
+          "text": "पच्चीस",
+          "en": "twenty-five (25)"
+        },
+        {
+          "text": "छब्बीस",
+          "en": "twenty-six (26)"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write the numbers 21 to 30 in Hindi words."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"twenty-one (21)\"?",
+        "options": [
+          {
+            "label": "पच्चीस"
+          },
+          {
+            "label": "तीस"
+          },
+          {
+            "label": "इक्कीस"
+          }
+        ],
+        "answer": "इक्कीस",
+        "hintLadder": [
+          "Think of: twenty-one (21).",
+          "It begins with इ.",
+          "Say it: Ikkees."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"twenty-two (22)\"?",
+        "options": [
+          {
+            "label": "चौबीस"
+          },
+          {
+            "label": "बाईस"
+          },
+          {
+            "label": "अट्ठाईस"
+          }
+        ],
+        "answer": "बाईस",
+        "hintLadder": [
+          "Think of: twenty-two (22).",
+          "It begins with ब.",
+          "Say it: Baaees."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"twenty-three (23)\"?",
+        "options": [
+          {
+            "label": "तेईस"
+          },
+          {
+            "label": "इक्कीस"
+          },
+          {
+            "label": "सत्ताईस"
+          }
+        ],
+        "answer": "तेईस",
+        "hintLadder": [
+          "Think of: twenty-three (23).",
+          "It begins with त.",
+          "Say it: Teees."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does चौबीस (Chaubees) mean?",
+        "options": [
+          {
+            "label": "twenty-five (25)"
+          },
+          {
+            "label": "thirty (30)"
+          },
+          {
+            "label": "twenty-four (24)"
+          }
+        ],
+        "answer": "twenty-four (24)",
+        "hintLadder": [
+          "Say it aloud: Chaubees.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पच्चीस (Pachchees) mean?",
+        "options": [
+          {
+            "label": "twenty-three (23)"
+          },
+          {
+            "label": "twenty-five (25)"
+          },
+          {
+            "label": "twenty-eight (28)"
+          }
+        ],
+        "answer": "twenty-five (25)",
+        "hintLadder": [
+          "Say it aloud: Pachchees.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does छब्बीस (Chhabbees) mean?",
+        "options": [
+          {
+            "label": "twenty-six (26)"
+          },
+          {
+            "label": "twenty-one (21)"
+          },
+          {
+            "label": "twenty-seven (27)"
+          }
+        ],
+        "answer": "twenty-six (26)",
+        "hintLadder": [
+          "Say it aloud: Chhabbees.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"twenty-six (26)\"?",
+        "options": [
+          {
+            "label": "चौबीस"
+          },
+          {
+            "label": "तीस"
+          },
+          {
+            "label": "छब्बीस"
+          }
+        ],
+        "answer": "छब्बीस",
+        "hintLadder": [
+          "Think of: twenty-six (26).",
+          "It begins with छ.",
+          "Say it: Chhabbees."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"twenty-seven (27)\"?",
+        "options": [
+          {
+            "label": "तेईस"
+          },
+          {
+            "label": "सत्ताईस"
+          },
+          {
+            "label": "अट्ठाईस"
+          }
+        ],
+        "answer": "सत्ताईस",
+        "hintLadder": [
+          "Think of: twenty-seven (27).",
+          "It begins with स.",
+          "Say it: Sattaaees."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"twenty-eight (28)\"?",
+        "options": [
+          {
+            "label": "अट्ठाईस"
+          },
+          {
+            "label": "इक्कीस"
+          },
+          {
+            "label": "छब्बीस"
+          }
+        ],
+        "answer": "अट्ठाईस",
+        "hintLadder": [
+          "Think of: twenty-eight (28).",
+          "It begins with अ.",
+          "Say it: Atthaaees."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does सत्ताईस (Sattaaees) mean?",
+        "options": [
+          {
+            "label": "twenty-four (24)"
+          },
+          {
+            "label": "thirty (30)"
+          },
+          {
+            "label": "twenty-seven (27)"
+          }
+        ],
+        "answer": "twenty-seven (27)",
+        "hintLadder": [
+          "Say it aloud: Sattaaees.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does अट्ठाईस (Atthaaees) mean?",
+        "options": [
+          {
+            "label": "twenty-three (23)"
+          },
+          {
+            "label": "twenty-eight (28)"
+          },
+          {
+            "label": "twenty-seven (27)"
+          }
+        ],
+        "answer": "twenty-eight (28)",
+        "hintLadder": [
+          "Say it aloud: Atthaaees.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"twenty-nine (29)\"?",
+        "options": [
+          {
+            "label": "उनतीस"
+          },
+          {
+            "label": "इक्कीस"
+          },
+          {
+            "label": "छब्बीस"
+          }
+        ],
+        "answer": "उनतीस",
+        "hintLadder": [
+          "Think of: twenty-nine (29).",
+          "It begins with उ.",
+          "Say it: Untees."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does उनतीस (Untees) mean?",
+        "options": [
+          {
+            "label": "twenty-four (24)"
+          },
+          {
+            "label": "thirty (30)"
+          },
+          {
+            "label": "twenty-nine (29)"
+          }
+        ],
+        "answer": "twenty-nine (29)",
+        "hintLadder": [
+          "Say it aloud: Untees.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"thirty (30)\"?",
+        "options": [
+          {
+            "label": "तेईस"
+          },
+          {
+            "label": "तीस"
+          },
+          {
+            "label": "सत्ताईस"
+          }
+        ],
+        "answer": "तीस",
+        "hintLadder": [
+          "Think of: thirty (30).",
+          "It begins with त.",
+          "Say it: Tees."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Count from बीस to तीस in Hindi for someone at home.",
+  "revisionCard": {
+    "summary": "इक्कीस, बाईस, तेईस, चौबीस, पच्चीस, छब्बीस, सत्ताईस, अट्ठाईस, उनतीस, तीस.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Hindi · गिनती 21–30",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 370
+}

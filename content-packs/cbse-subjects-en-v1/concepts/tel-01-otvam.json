@@ -1,0 +1,565 @@
+{
+  "id": "tel-01-otvam",
+  "subject": "telugu",
+  "name": "ఒత్వం ( ొ ), ఓత్వం ( ో ), ఔత్వం ( ౌ )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-01-etvam"
+  ],
+  "whatIsIt": "ొ gives a short 'o' (కొ), ో a long 'ō' (కో), and ౌ the sound 'au' (కౌ).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "కొండ",
+          "lang": "te",
+          "say": "Konda",
+          "en": "hill",
+          "emoji": "⛰️"
+        },
+        {
+          "text": "బొమ్మ",
+          "lang": "te",
+          "say": "Bomma",
+          "en": "toy / doll",
+          "emoji": "🧸"
+        },
+        {
+          "text": "కోతి",
+          "lang": "te",
+          "say": "Kōti",
+          "en": "monkey",
+          "emoji": "🐒"
+        },
+        {
+          "text": "కోడి",
+          "lang": "te",
+          "say": "Kōdi",
+          "en": "hen",
+          "emoji": "🐔"
+        },
+        {
+          "text": "తోట",
+          "lang": "te",
+          "say": "Tōta",
+          "en": "garden",
+          "emoji": "🌷"
+        },
+        {
+          "text": "గౌను",
+          "lang": "te",
+          "say": "Gaunu",
+          "en": "frock (gown)",
+          "emoji": "👗"
+        },
+        {
+          "text": "మౌనం",
+          "lang": "te",
+          "say": "Maunam",
+          "en": "silence",
+          "emoji": "🤫"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "ొ ో ౌ",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "కొ",
+          "గొ",
+          "చొ",
+          "జొ",
+          "టొ"
+        ],
+        [
+          "కో",
+          "గో",
+          "చో",
+          "జో",
+          "టో"
+        ],
+        [
+          "కౌ",
+          "గౌ",
+          "చౌ",
+          "జౌ",
+          "టౌ"
+        ]
+      ],
+      "note": "Row 1: ొ (ko). Row 2: ో (kō). Row 3: ౌ (kau)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "⛰️",
+          "en": "hill",
+          "te": "కొండ",
+          "teSay": "Konda"
+        },
+        {
+          "emoji": "🧸",
+          "en": "toy / doll",
+          "te": "బొమ్మ",
+          "teSay": "Bomma"
+        },
+        {
+          "emoji": "🐒",
+          "en": "monkey",
+          "te": "కోతి",
+          "teSay": "Kōti"
+        },
+        {
+          "emoji": "🐔",
+          "en": "hen",
+          "te": "కోడి",
+          "teSay": "Kōdi"
+        },
+        {
+          "emoji": "🌷",
+          "en": "garden",
+          "te": "తోట",
+          "teSay": "Tōta"
+        },
+        {
+          "emoji": "👗",
+          "en": "frock (gown)",
+          "te": "గౌను",
+          "teSay": "Gaunu"
+        },
+        {
+          "emoji": "🤫",
+          "en": "silence",
+          "te": "మౌనం",
+          "teSay": "Maunam"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "⛰️ hill = ___",
+          "options": [
+            "తోట",
+            "కోడి",
+            "కొండ"
+          ],
+          "answer": "కొండ"
+        },
+        {
+          "text": "🧸 toy / doll = ___",
+          "options": [
+            "మౌనం",
+            "బొమ్మ",
+            "కొండ"
+          ],
+          "answer": "బొమ్మ"
+        },
+        {
+          "text": "🐒 monkey = ___",
+          "options": [
+            "కోతి",
+            "తోట",
+            "కోడి"
+          ],
+          "answer": "కోతి"
+        },
+        {
+          "text": "🐔 hen = ___",
+          "options": [
+            "కొండ",
+            "మౌనం",
+            "కోడి"
+          ],
+          "answer": "కోడి"
+        },
+        {
+          "text": "🌷 garden = ___",
+          "options": [
+            "కోతి",
+            "తోట",
+            "కోడి"
+          ],
+          "answer": "తోట"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "కోతి కొండ మీద ఉంది.",
+          "en": "The monkey is on the hill."
+        },
+        {
+          "text": "తోటలో పూలు ఉన్నాయి.",
+          "en": "There are flowers in the garden."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write కొ, కో, కౌ and తొ, తో, తౌ."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "⛰️ Which word means \"hill\"?",
+        "options": [
+          {
+            "label": "తోట"
+          },
+          {
+            "label": "కోడి"
+          },
+          {
+            "label": "కొండ"
+          }
+        ],
+        "answer": "కొండ",
+        "hintLadder": [
+          "Think of: hill.",
+          "It begins with క.",
+          "Say it: Konda."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🧸 Which word means \"toy / doll\"?",
+        "options": [
+          {
+            "label": "మౌనం"
+          },
+          {
+            "label": "బొమ్మ"
+          },
+          {
+            "label": "కొండ"
+          }
+        ],
+        "answer": "బొమ్మ",
+        "hintLadder": [
+          "Think of: toy / doll.",
+          "It begins with బ.",
+          "Say it: Bomma."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐒 Which word means \"monkey\"?",
+        "options": [
+          {
+            "label": "కోతి"
+          },
+          {
+            "label": "తోట"
+          },
+          {
+            "label": "కోడి"
+          }
+        ],
+        "answer": "కోతి",
+        "hintLadder": [
+          "Think of: monkey.",
+          "It begins with క.",
+          "Say it: Kōti."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does కోడి (Kōdi) mean?",
+        "options": [
+          {
+            "label": "hill"
+          },
+          {
+            "label": "silence"
+          },
+          {
+            "label": "hen"
+          }
+        ],
+        "answer": "hen",
+        "hintLadder": [
+          "Say it aloud: Kōdi.",
+          "Think of the picture 🐔.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does తోట (Tōta) mean?",
+        "options": [
+          {
+            "label": "monkey"
+          },
+          {
+            "label": "garden"
+          },
+          {
+            "label": "hen"
+          }
+        ],
+        "answer": "garden",
+        "hintLadder": [
+          "Say it aloud: Tōta.",
+          "Think of the picture 🌷.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does గౌను (Gaunu) mean?",
+        "options": [
+          {
+            "label": "frock (gown)"
+          },
+          {
+            "label": "hill"
+          },
+          {
+            "label": "silence"
+          }
+        ],
+        "answer": "frock (gown)",
+        "hintLadder": [
+          "Say it aloud: Gaunu.",
+          "Think of the picture 👗.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in కొండ (Konda)?",
+        "options": [
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          },
+          {
+            "label": "గుడి దీర్ఘం ( ◌ీ )"
+          },
+          {
+            "label": "ఒత్వం ( ◌ొ )"
+          }
+        ],
+        "answer": "ఒత్వం ( ◌ొ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Konda.",
+          "It is the ఒత్వం ( ◌ొ ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "👗 Which word means \"frock (gown)\"?",
+        "options": [
+          {
+            "label": "మౌనం"
+          },
+          {
+            "label": "గౌను"
+          },
+          {
+            "label": "కొండ"
+          }
+        ],
+        "answer": "గౌను",
+        "hintLadder": [
+          "Think of: frock (gown).",
+          "It begins with గ.",
+          "Say it: Gaunu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in బొమ్మ (Bomma)?",
+        "options": [
+          {
+            "label": "ఒత్వం ( ◌ొ )"
+          },
+          {
+            "label": "గుడి ( ◌ి )"
+          },
+          {
+            "label": "ఎత్వం ( ◌ె )"
+          }
+        ],
+        "answer": "ఒత్వం ( ◌ొ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Bomma.",
+          "It is the ఒత్వం ( ◌ొ ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in కోడి (Kōdi)?",
+        "options": [
+          {
+            "label": "ఏత్వం ( ◌ే )"
+          },
+          {
+            "label": "విసర్గ ( ◌ః )"
+          },
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          }
+        ],
+        "answer": "ఓత్వం ( ◌ో )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Kōdi.",
+          "It is the ఓత్వం ( ◌ో ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🤫 Which word means \"silence\"?",
+        "options": [
+          {
+            "label": "కోతి"
+          },
+          {
+            "label": "మౌనం"
+          },
+          {
+            "label": "కోడి"
+          }
+        ],
+        "answer": "మౌనం",
+        "hintLadder": [
+          "Think of: silence.",
+          "It begins with మ.",
+          "Say it: Maunam."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does మౌనం (Maunam) mean?",
+        "options": [
+          {
+            "label": "silence"
+          },
+          {
+            "label": "hill"
+          },
+          {
+            "label": "frock (gown)"
+          }
+        ],
+        "answer": "silence",
+        "hintLadder": [
+          "Say it aloud: Maunam.",
+          "Think of the picture 🤫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in తోట (Tōta)?",
+        "options": [
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          },
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          }
+        ],
+        "answer": "ఓత్వం ( ◌ో )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Tōta.",
+          "It is the ఓత్వం ( ◌ో ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does కొండ (Konda) mean?",
+        "options": [
+          {
+            "label": "silence"
+          },
+          {
+            "label": "hill"
+          },
+          {
+            "label": "toy / doll"
+          }
+        ],
+        "answer": "hill",
+        "hintLadder": [
+          "Say it aloud: Konda.",
+          "Think of the picture ⛰️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read కొండ, కోతి and గౌను and point to each sign.",
+  "revisionCard": {
+    "summary": "ొ ఒత్వం (o), ో ఓత్వం (ō), ౌ ఔత్వం (au): కొండ, బొమ్మ, కోతి, తోట, గౌను.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Telugu · గుణింతాలు: ఒత్వం, ఓత్వం, ఔత్వం",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 150
+}

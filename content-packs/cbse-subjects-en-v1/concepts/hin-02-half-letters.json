@@ -1,0 +1,599 @@
+{
+  "id": "hin-02-half-letters",
+  "subject": "hindi",
+  "name": "आधे अक्षर · Half Letters",
+  "grade": 2,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-01-barakhadi"
+  ],
+  "whatIsIt": "A letter without its vowel is written as a half letter and joins the next one: च् + च = च्च (बच्चा), त् + त = त्त (पत्ता).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "बच्चा",
+          "lang": "hi",
+          "say": "Bachchaa",
+          "en": "child",
+          "emoji": "🧒"
+        },
+        {
+          "text": "पत्ता",
+          "lang": "hi",
+          "say": "Pattaa",
+          "en": "leaf",
+          "emoji": "🍃"
+        },
+        {
+          "text": "कुत्ता",
+          "lang": "hi",
+          "say": "Kuttaa",
+          "en": "dog",
+          "emoji": "🐕"
+        },
+        {
+          "text": "चम्मच",
+          "lang": "hi",
+          "say": "Chammach",
+          "en": "spoon",
+          "emoji": "🥄"
+        },
+        {
+          "text": "गुब्बारा",
+          "lang": "hi",
+          "say": "Gubbaaraa",
+          "en": "balloon",
+          "emoji": "🎈"
+        },
+        {
+          "text": "लड्डू",
+          "lang": "hi",
+          "say": "Laddoo",
+          "en": "laddoo (sweet)"
+        },
+        {
+          "text": "रस्सी",
+          "lang": "hi",
+          "say": "Rassee",
+          "en": "rope",
+          "emoji": "🪢"
+        },
+        {
+          "text": "मक्खी",
+          "lang": "hi",
+          "say": "Makkhee",
+          "en": "housefly",
+          "emoji": "🪰"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Half letters joined",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "क्क",
+          "च्च",
+          "त्त",
+          "द्द",
+          "न्न"
+        ],
+        [
+          "प्प",
+          "ब्ब",
+          "म्म",
+          "ल्ल",
+          "स्स"
+        ],
+        [
+          "क्ख",
+          "ड्ड",
+          "ट्ट",
+          "प्य",
+          "स्त"
+        ]
+      ],
+      "note": "Most letters drop their standing line to become half: त → त्. Some (like ड, ट) take a small ् mark instead."
+    },
+    {
+      "kind": "rule",
+      "title": "Half + full",
+      "lang": "hi",
+      "rule": "Say the half letter quickly, then the full one: ब-च्चा (bach-chaa). The half letter has no 'a' sound of its own.",
+      "examples": [
+        {
+          "text": "बच्चा",
+          "say": "Bachchaa",
+          "en": "child"
+        },
+        {
+          "text": "पत्ता",
+          "say": "Pattaa",
+          "en": "leaf"
+        },
+        {
+          "text": "चम्मच",
+          "say": "Chammach",
+          "en": "spoon"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🧒",
+          "en": "child",
+          "hi": "बच्चा",
+          "hiSay": "Bachchaa"
+        },
+        {
+          "emoji": "🍃",
+          "en": "leaf",
+          "hi": "पत्ता",
+          "hiSay": "Pattaa"
+        },
+        {
+          "emoji": "🐕",
+          "en": "dog",
+          "hi": "कुत्ता",
+          "hiSay": "Kuttaa"
+        },
+        {
+          "emoji": "🥄",
+          "en": "spoon",
+          "hi": "चम्मच",
+          "hiSay": "Chammach"
+        },
+        {
+          "emoji": "🎈",
+          "en": "balloon",
+          "hi": "गुब्बारा",
+          "hiSay": "Gubbaaraa"
+        },
+        {
+          "en": "laddoo (sweet)",
+          "hi": "लड्डू",
+          "hiSay": "Laddoo"
+        },
+        {
+          "emoji": "🪢",
+          "en": "rope",
+          "hi": "रस्सी",
+          "hiSay": "Rassee"
+        },
+        {
+          "emoji": "🪰",
+          "en": "housefly",
+          "hi": "मक्खी",
+          "hiSay": "Makkhee"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🧒 child = ___",
+          "options": [
+            "गुब्बारा",
+            "कुत्ता",
+            "बच्चा"
+          ],
+          "answer": "बच्चा"
+        },
+        {
+          "text": "🍃 leaf = ___",
+          "options": [
+            "लड्डू",
+            "पत्ता",
+            "मक्खी"
+          ],
+          "answer": "पत्ता"
+        },
+        {
+          "text": "🐕 dog = ___",
+          "options": [
+            "कुत्ता",
+            "चम्मच",
+            "बच्चा"
+          ],
+          "answer": "कुत्ता"
+        },
+        {
+          "text": "🥄 spoon = ___",
+          "options": [
+            "रस्सी",
+            "गुब्बारा",
+            "चम्मच"
+          ],
+          "answer": "चम्मच"
+        },
+        {
+          "text": "🎈 balloon = ___",
+          "options": [
+            "मक्खी",
+            "गुब्बारा",
+            "पत्ता"
+          ],
+          "answer": "गुब्बारा"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "बच्चा गुब्बारा लाया।",
+          "en": "The child brought a balloon."
+        },
+        {
+          "text": "पेड़ का पत्ता हरा है।",
+          "en": "The tree's leaf is green."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write बच्चा, पत्ता and चम्मच and circle the half letter in each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🧒 Which word means \"child\"?",
+        "options": [
+          {
+            "label": "गुब्बारा"
+          },
+          {
+            "label": "कुत्ता"
+          },
+          {
+            "label": "बच्चा"
+          }
+        ],
+        "answer": "बच्चा",
+        "hintLadder": [
+          "Think of: child.",
+          "It begins with ब.",
+          "Say it: Bachchaa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍃 Which word means \"leaf\"?",
+        "options": [
+          {
+            "label": "लड्डू"
+          },
+          {
+            "label": "पत्ता"
+          },
+          {
+            "label": "मक्खी"
+          }
+        ],
+        "answer": "पत्ता",
+        "hintLadder": [
+          "Think of: leaf.",
+          "It begins with प.",
+          "Say it: Pattaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐕 Which word means \"dog\"?",
+        "options": [
+          {
+            "label": "कुत्ता"
+          },
+          {
+            "label": "चम्मच"
+          },
+          {
+            "label": "बच्चा"
+          }
+        ],
+        "answer": "कुत्ता",
+        "hintLadder": [
+          "Think of: dog.",
+          "It begins with क.",
+          "Say it: Kuttaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does चम्मच (Chammach) mean?",
+        "options": [
+          {
+            "label": "rope"
+          },
+          {
+            "label": "balloon"
+          },
+          {
+            "label": "spoon"
+          }
+        ],
+        "answer": "spoon",
+        "hintLadder": [
+          "Say it aloud: Chammach.",
+          "Think of the picture 🥄.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does गुब्बारा (Gubbaaraa) mean?",
+        "options": [
+          {
+            "label": "housefly"
+          },
+          {
+            "label": "balloon"
+          },
+          {
+            "label": "leaf"
+          }
+        ],
+        "answer": "balloon",
+        "hintLadder": [
+          "Say it aloud: Gubbaaraa.",
+          "Think of the picture 🎈.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does लड्डू (Laddoo) mean?",
+        "options": [
+          {
+            "label": "laddoo (sweet)"
+          },
+          {
+            "label": "balloon"
+          },
+          {
+            "label": "dog"
+          }
+        ],
+        "answer": "laddoo (sweet)",
+        "hintLadder": [
+          "Say it aloud: Laddoo.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"laddoo (sweet)\"?",
+        "options": [
+          {
+            "label": "बच्चा"
+          },
+          {
+            "label": "रस्सी"
+          },
+          {
+            "label": "लड्डू"
+          }
+        ],
+        "answer": "लड्डू",
+        "hintLadder": [
+          "Think of: laddoo (sweet).",
+          "It begins with ल.",
+          "Say it: Laddoo."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🪢 Which word means \"rope\"?",
+        "options": [
+          {
+            "label": "पत्ता"
+          },
+          {
+            "label": "रस्सी"
+          },
+          {
+            "label": "चम्मच"
+          }
+        ],
+        "answer": "रस्सी",
+        "hintLadder": [
+          "Think of: rope.",
+          "It begins with र.",
+          "Say it: Rassee."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🪰 Which word means \"housefly\"?",
+        "options": [
+          {
+            "label": "मक्खी"
+          },
+          {
+            "label": "रस्सी"
+          },
+          {
+            "label": "गुब्बारा"
+          }
+        ],
+        "answer": "मक्खी",
+        "hintLadder": [
+          "Think of: housefly.",
+          "It begins with म.",
+          "Say it: Makkhee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does रस्सी (Rassee) mean?",
+        "options": [
+          {
+            "label": "dog"
+          },
+          {
+            "label": "child"
+          },
+          {
+            "label": "rope"
+          }
+        ],
+        "answer": "rope",
+        "hintLadder": [
+          "Say it aloud: Rassee.",
+          "Think of the picture 🪢.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does मक्खी (Makkhee) mean?",
+        "options": [
+          {
+            "label": "spoon"
+          },
+          {
+            "label": "housefly"
+          },
+          {
+            "label": "laddoo (sweet)"
+          }
+        ],
+        "answer": "housefly",
+        "hintLadder": [
+          "Say it aloud: Makkhee.",
+          "Think of the picture 🪰.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does बच्चा (Bachchaa) mean?",
+        "options": [
+          {
+            "label": "child"
+          },
+          {
+            "label": "dog"
+          },
+          {
+            "label": "housefly"
+          }
+        ],
+        "answer": "child",
+        "hintLadder": [
+          "Say it aloud: Bachchaa.",
+          "Think of the picture 🧒.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does पत्ता (Pattaa) mean?",
+        "options": [
+          {
+            "label": "laddoo (sweet)"
+          },
+          {
+            "label": "spoon"
+          },
+          {
+            "label": "leaf"
+          }
+        ],
+        "answer": "leaf",
+        "hintLadder": [
+          "Say it aloud: Pattaa.",
+          "Think of the picture 🍃.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does कुत्ता (Kuttaa) mean?",
+        "options": [
+          {
+            "label": "rope"
+          },
+          {
+            "label": "dog"
+          },
+          {
+            "label": "child"
+          }
+        ],
+        "answer": "dog",
+        "hintLadder": [
+          "Say it aloud: Kuttaa.",
+          "Think of the picture 🐕.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read बच्चा, पत्ता and रस्सी and show someone the half letter.",
+  "revisionCard": {
+    "summary": "Half letters: च्च (बच्चा), त्त (पत्ता, कुत्ता), म्म (चम्मच), ब्ब (गुब्बारा), स्स (रस्सी).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · संयुक्त व्यंजन: आधे अक्षर",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 200
+}

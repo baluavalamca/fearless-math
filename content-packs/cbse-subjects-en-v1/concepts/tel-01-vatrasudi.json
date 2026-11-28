@@ -1,0 +1,552 @@
+{
+  "id": "tel-01-vatrasudi",
+  "subject": "telugu",
+  "name": "వట్రసుడి ( ృ )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-01-kommu"
+  ],
+  "whatIsIt": "ృ (వట్రసుడి) gives the sound 'ru': క + ృ = కృ (kru).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "గృహం",
+          "lang": "te",
+          "say": "Griham",
+          "en": "house",
+          "emoji": "🏠"
+        },
+        {
+          "text": "మృగం",
+          "lang": "te",
+          "say": "Mrigam",
+          "en": "wild animal",
+          "emoji": "🦁"
+        },
+        {
+          "text": "వృక్షం",
+          "lang": "te",
+          "say": "Vriksham",
+          "en": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "నృత్యం",
+          "lang": "te",
+          "say": "Nrityam",
+          "en": "dance",
+          "emoji": "💃"
+        },
+        {
+          "text": "హృదయం",
+          "lang": "te",
+          "say": "Hridayam",
+          "en": "heart",
+          "emoji": "❤️"
+        },
+        {
+          "text": "కృషి",
+          "lang": "te",
+          "say": "Krishi",
+          "en": "hard work",
+          "emoji": "💪"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Letters with ృ",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "కృ",
+          "గృ",
+          "చృ",
+          "జృ",
+          "టృ"
+        ],
+        [
+          "డృ",
+          "తృ",
+          "దృ",
+          "నృ",
+          "పృ"
+        ],
+        [
+          "బృ",
+          "మృ",
+          "యృ",
+          "రృ",
+          "లృ"
+        ]
+      ],
+      "note": "ృ sounds like 'ru': గృ (gru), మృ (mru)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🏠",
+          "en": "house",
+          "te": "గృహం",
+          "teSay": "Griham"
+        },
+        {
+          "emoji": "🦁",
+          "en": "wild animal",
+          "te": "మృగం",
+          "teSay": "Mrigam"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "te": "వృక్షం",
+          "teSay": "Vriksham"
+        },
+        {
+          "emoji": "💃",
+          "en": "dance",
+          "te": "నృత్యం",
+          "teSay": "Nrityam"
+        },
+        {
+          "emoji": "❤️",
+          "en": "heart",
+          "te": "హృదయం",
+          "teSay": "Hridayam"
+        },
+        {
+          "emoji": "💪",
+          "en": "hard work",
+          "te": "కృషి",
+          "teSay": "Krishi"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🏠 house = ___",
+          "options": [
+            "హృదయం",
+            "మృగం",
+            "గృహం"
+          ],
+          "answer": "గృహం"
+        },
+        {
+          "text": "🦁 wild animal = ___",
+          "options": [
+            "గృహం",
+            "మృగం",
+            "వృక్షం"
+          ],
+          "answer": "మృగం"
+        },
+        {
+          "text": "🌳 tree = ___",
+          "options": [
+            "వృక్షం",
+            "కృషి",
+            "గృహం"
+          ],
+          "answer": "వృక్షం"
+        },
+        {
+          "text": "💃 dance = ___",
+          "options": [
+            "వృక్షం",
+            "గృహం",
+            "నృత్యం"
+          ],
+          "answer": "నృత్యం"
+        },
+        {
+          "text": "❤️ heart = ___",
+          "options": [
+            "మృగం",
+            "హృదయం",
+            "గృహం"
+          ],
+          "answer": "హృదయం"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "వృక్షం పెద్దది.",
+          "en": "The tree is big."
+        },
+        {
+          "text": "నృత్యం అందంగా ఉంది.",
+          "en": "The dance is beautiful."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write కృ, గృ, మృ, వృ, నృ."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🏠 Which word means \"house\"?",
+        "options": [
+          {
+            "label": "హృదయం"
+          },
+          {
+            "label": "మృగం"
+          },
+          {
+            "label": "గృహం"
+          }
+        ],
+        "answer": "గృహం",
+        "hintLadder": [
+          "Think of: house.",
+          "It begins with గ.",
+          "Say it: Griham."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🦁 Which word means \"wild animal\"?",
+        "options": [
+          {
+            "label": "గృహం"
+          },
+          {
+            "label": "మృగం"
+          },
+          {
+            "label": "వృక్షం"
+          }
+        ],
+        "answer": "మృగం",
+        "hintLadder": [
+          "Think of: wild animal.",
+          "It begins with మ.",
+          "Say it: Mrigam."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🌳 Which word means \"tree\"?",
+        "options": [
+          {
+            "label": "వృక్షం"
+          },
+          {
+            "label": "కృషి"
+          },
+          {
+            "label": "గృహం"
+          }
+        ],
+        "answer": "వృక్షం",
+        "hintLadder": [
+          "Think of: tree.",
+          "It begins with వ.",
+          "Say it: Vriksham."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నృత్యం (Nrityam) mean?",
+        "options": [
+          {
+            "label": "tree"
+          },
+          {
+            "label": "house"
+          },
+          {
+            "label": "dance"
+          }
+        ],
+        "answer": "dance",
+        "hintLadder": [
+          "Say it aloud: Nrityam.",
+          "Think of the picture 💃.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does హృదయం (Hridayam) mean?",
+        "options": [
+          {
+            "label": "wild animal"
+          },
+          {
+            "label": "heart"
+          },
+          {
+            "label": "house"
+          }
+        ],
+        "answer": "heart",
+        "hintLadder": [
+          "Say it aloud: Hridayam.",
+          "Think of the picture ❤️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కృషి (Krishi) mean?",
+        "options": [
+          {
+            "label": "hard work"
+          },
+          {
+            "label": "dance"
+          },
+          {
+            "label": "house"
+          }
+        ],
+        "answer": "hard work",
+        "hintLadder": [
+          "Say it aloud: Krishi.",
+          "Think of the picture 💪.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in గృహం (Griham)?",
+        "options": [
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          },
+          {
+            "label": "గుడి దీర్ఘం ( ◌ీ )"
+          },
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          }
+        ],
+        "answer": "వట్రసుడి ( ◌ృ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Griham.",
+          "It is the వట్రసుడి ( ◌ృ ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "💪 Which word means \"hard work\"?",
+        "options": [
+          {
+            "label": "గృహం"
+          },
+          {
+            "label": "కృషి"
+          },
+          {
+            "label": "హృదయం"
+          }
+        ],
+        "answer": "కృషి",
+        "hintLadder": [
+          "Think of: hard work.",
+          "It begins with క.",
+          "Say it: Krishi."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in మృగం (Mrigam)?",
+        "options": [
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "కొమ్ము ( ◌ు )"
+          },
+          {
+            "label": "ఒత్వం ( ◌ొ )"
+          }
+        ],
+        "answer": "వట్రసుడి ( ◌ృ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Mrigam.",
+          "It is the వట్రసుడి ( ◌ృ ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in నృత్యం (Nrityam)?",
+        "options": [
+          {
+            "label": "ఏత్వం ( ◌ే )"
+          },
+          {
+            "label": "విసర్గ ( ◌ః )"
+          },
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          }
+        ],
+        "answer": "వట్రసుడి ( ◌ృ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Nrityam.",
+          "It is the వట్రసుడి ( ◌ృ ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does గృహం (Griham) mean?",
+        "options": [
+          {
+            "label": "wild animal"
+          },
+          {
+            "label": "house"
+          },
+          {
+            "label": "heart"
+          }
+        ],
+        "answer": "house",
+        "hintLadder": [
+          "Say it aloud: Griham.",
+          "Think of the picture 🏠.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which sign is in హృదయం (Hridayam)?",
+        "options": [
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          },
+          {
+            "label": "ఎత్వం ( ◌ె )"
+          }
+        ],
+        "answer": "వట్రసుడి ( ◌ృ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Hridayam.",
+          "It is the వట్రసుడి ( ◌ృ ) sign."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does మృగం (Mrigam) mean?",
+        "options": [
+          {
+            "label": "hard work"
+          },
+          {
+            "label": "house"
+          },
+          {
+            "label": "wild animal"
+          }
+        ],
+        "answer": "wild animal",
+        "hintLadder": [
+          "Say it aloud: Mrigam.",
+          "Think of the picture 🦁.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sign is in కృషి (Krishi)?",
+        "options": [
+          {
+            "label": "విసర్గ ( ◌ః )"
+          },
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "ఐత్వం ( ◌ై )"
+          }
+        ],
+        "answer": "వట్రసుడి ( ◌ృ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Krishi.",
+          "It is the వట్రసుడి ( ◌ృ ) sign."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read గృహం and వృక్షం and show someone the ృ sign.",
+  "revisionCard": {
+    "summary": "ృ = వట్రసుడి (ru): గృహం, మృగం, వృక్షం, నృత్యం, హృదయం.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Telugu · గుణింతాలు: వట్రసుడి",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 130
+}

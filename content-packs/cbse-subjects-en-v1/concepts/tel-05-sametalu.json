@@ -1,0 +1,600 @@
+{
+  "id": "tel-05-sametalu",
+  "subject": "telugu",
+  "name": "సామెతలు · Proverbs",
+  "grade": 5,
+  "strand": "literature",
+  "prerequisites": [],
+  "whatIsIt": "A సామెత is a short wise saying people have used for a long time: అందని ద్రాక్ష పుల్లన.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "అందని ద్రాక్ష పుల్లన · దొరకనిదాన్ని తక్కువ చేసి చెప్పడం",
+          "lang": "te",
+          "say": "Andani draaksha pullana · Dorakanidaanni takkuva chēsi cheppadam",
+          "en": "grapes out of reach are sour · calling what you can't get bad",
+          "emoji": "🍇"
+        },
+        {
+          "text": "ఆలస్యం అమృతం విషం · ఆలస్యం చేస్తే మంచిది కూడా చెడుతుంది",
+          "lang": "te",
+          "say": "Aalasyam amritam visham · Aalasyam chēstē manchidi koodaa chedutundi",
+          "en": "delay turns nectar to poison · delay spoils even good things"
+        },
+        {
+          "text": "నిండు కుండ తొణకదు · నిజమైన జ్ఞాని గర్వపడడు",
+          "lang": "te",
+          "say": "Nindu kunda tonakadu · Nijamaina jnyaani garvapadadu",
+          "en": "a full pot does not spill · the truly wise are humble",
+          "emoji": "🏺"
+        },
+        {
+          "text": "కోటి విద్యలూ కూటి కొరకే · ఏ విద్య నేర్చినా జీవనం కోసమే",
+          "lang": "te",
+          "say": "Kōti vidyaloo kooti korakē · Ē vidya nērchinaa jeevanam kōsamē",
+          "en": "all arts are for food · all learning is for a living"
+        },
+        {
+          "text": "చేతులు కాలాక ఆకులు పట్టుకోవడం · సమయం దాటాక జాగ్రత్త పడటం",
+          "lang": "te",
+          "say": "Chētulu kaalaaka aakulu pattukōvadam · Samayam daataaka jaagratta padatam",
+          "en": "holding leaves after hands are burnt · being careful too late"
+        },
+        {
+          "text": "ఇంట గెలిచి రచ్చ గెలువు · ముందు ఇంట్లో గెలిచి తర్వాత బయట గెలవాలి",
+          "lang": "te",
+          "say": "Inta gelichi rachcha geluvu · Mundu intlō gelichi tarvaata bayata gelavaali",
+          "en": "win at home, then outside · first do well at home, then outside",
+          "emoji": "🏠"
+        },
+        {
+          "text": "కలసి ఉంటే కలదు సుఖం · ఐకమత్యంలో సుఖం ఉంది",
+          "lang": "te",
+          "say": "Kalasi untē kaladu sukham · Aikamatyanlō sukham undi",
+          "en": "together there is happiness · unity brings happiness",
+          "emoji": "🤝"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "A lesson in a line",
+      "lang": "te",
+      "rule": "Each సామెత teaches a lesson. Learn what it means and when people say it.",
+      "examples": [
+        {
+          "text": "నిండు కుండ తొణకదు.",
+          "say": "Nindu kunda tonakadu.",
+          "en": "A full pot does not spill: the truly wise stay calm."
+        },
+        {
+          "text": "కలసి ఉంటే కలదు సుఖం.",
+          "say": "Kalasi untē kaladu sukham.",
+          "en": "Together there is happiness."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🍇",
+          "en": "grapes out of reach are sour",
+          "te": "అందని ద్రాక్ష పుల్లన",
+          "teSay": "Andani draaksha pullana"
+        },
+        {
+          "en": "delay turns nectar to poison",
+          "te": "ఆలస్యం అమృతం విషం",
+          "teSay": "Aalasyam amritam visham"
+        },
+        {
+          "emoji": "🏺",
+          "en": "a full pot does not spill",
+          "te": "నిండు కుండ తొణకదు",
+          "teSay": "Nindu kunda tonakadu"
+        },
+        {
+          "en": "all arts are for food",
+          "te": "కోటి విద్యలూ కూటి కొరకే",
+          "teSay": "Kōti vidyaloo kooti korakē"
+        },
+        {
+          "en": "holding leaves after hands are burnt",
+          "te": "చేతులు కాలాక ఆకులు పట్టుకోవడం",
+          "teSay": "Chētulu kaalaaka aakulu pattukōvadam"
+        },
+        {
+          "emoji": "🏠",
+          "en": "win at home, then outside",
+          "te": "ఇంట గెలిచి రచ్చ గెలువు",
+          "teSay": "Inta gelichi rachcha geluvu"
+        },
+        {
+          "emoji": "🤝",
+          "en": "together there is happiness",
+          "te": "కలసి ఉంటే కలదు సుఖం",
+          "teSay": "Kalasi untē kaladu sukham"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Proverb and meaning",
+      "prompt": "Tap a proverb, then its meaning.",
+      "pairs": [
+        {
+          "emoji": "🍇",
+          "left": "అందని ద్రాక్ష పుల్లన",
+          "right": "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం"
+        },
+        {
+          "left": "ఆలస్యం అమృతం విషం",
+          "right": "ఆలస్యం చేస్తే మంచిది కూడా చెడుతుంది"
+        },
+        {
+          "emoji": "🏺",
+          "left": "నిండు కుండ తొణకదు",
+          "right": "నిజమైన జ్ఞాని గర్వపడడు"
+        },
+        {
+          "left": "కోటి విద్యలూ కూటి కొరకే",
+          "right": "ఏ విద్య నేర్చినా జీవనం కోసమే"
+        },
+        {
+          "left": "చేతులు కాలాక ఆకులు పట్టుకోవడం",
+          "right": "సమయం దాటాక జాగ్రత్త పడటం"
+        },
+        {
+          "emoji": "🏠",
+          "left": "ఇంట గెలిచి రచ్చ గెలువు",
+          "right": "ముందు ఇంట్లో గెలిచి తర్వాత బయట గెలవాలి"
+        },
+        {
+          "emoji": "🤝",
+          "left": "కలసి ఉంటే కలదు సుఖం",
+          "right": "ఐకమత్యంలో సుఖం ఉంది"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the meaning.",
+      "items": [
+        {
+          "text": "అందని ద్రాక్ష పుల్లన (grapes out of reach are sour) → ___",
+          "options": [
+            "సమయం దాటాక జాగ్రత్త పడటం",
+            "ఏ విద్య నేర్చినా జీవనం కోసమే",
+            "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం"
+          ],
+          "answer": "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం"
+        },
+        {
+          "text": "ఆలస్యం అమృతం విషం (delay turns nectar to poison) → ___",
+          "options": [
+            "ఐకమత్యంలో సుఖం ఉంది",
+            "ఆలస్యం చేస్తే మంచిది కూడా చెడుతుంది",
+            "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం"
+          ],
+          "answer": "ఆలస్యం చేస్తే మంచిది కూడా చెడుతుంది"
+        },
+        {
+          "text": "నిండు కుండ తొణకదు (a full pot does not spill) → ___",
+          "options": [
+            "నిజమైన జ్ఞాని గర్వపడడు",
+            "సమయం దాటాక జాగ్రత్త పడటం",
+            "ఏ విద్య నేర్చినా జీవనం కోసమే"
+          ],
+          "answer": "నిజమైన జ్ఞాని గర్వపడడు"
+        },
+        {
+          "text": "కోటి విద్యలూ కూటి కొరకే (all arts are for food) → ___",
+          "options": [
+            "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం",
+            "ఐకమత్యంలో సుఖం ఉంది",
+            "ఏ విద్య నేర్చినా జీవనం కోసమే"
+          ],
+          "answer": "ఏ విద్య నేర్చినా జీవనం కోసమే"
+        },
+        {
+          "text": "చేతులు కాలాక ఆకులు పట్టుకోవడం (holding leaves after hands are burnt) → ___",
+          "options": [
+            "నిజమైన జ్ఞాని గర్వపడడు",
+            "సమయం దాటాక జాగ్రత్త పడటం",
+            "ఏ విద్య నేర్చినా జీవనం కోసమే"
+          ],
+          "answer": "సమయం దాటాక జాగ్రత్త పడటం"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "అందని ద్రాక్ష పుల్లన",
+          "en": "grapes out of reach are sour"
+        },
+        {
+          "text": "ఆలస్యం అమృతం విషం",
+          "en": "delay turns nectar to poison"
+        },
+        {
+          "text": "నిండు కుండ తొణకదు",
+          "en": "a full pot does not spill"
+        },
+        {
+          "text": "కోటి విద్యలూ కూటి కొరకే",
+          "en": "all arts are for food"
+        },
+        {
+          "text": "చేతులు కాలాక ఆకులు పట్టుకోవడం",
+          "en": "holding leaves after hands are burnt"
+        },
+        {
+          "text": "ఇంట గెలిచి రచ్చ గెలువు",
+          "en": "win at home, then outside"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Choose one సామెత and write a short story where someone could say it."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🍇 Which proverb means \"grapes out of reach are sour\"?",
+        "options": [
+          {
+            "label": "చేతులు కాలాక ఆకులు పట్టుకోవడం"
+          },
+          {
+            "label": "కోటి విద్యలూ కూటి కొరకే"
+          },
+          {
+            "label": "అందని ద్రాక్ష పుల్లన"
+          }
+        ],
+        "answer": "అందని ద్రాక్ష పుల్లన",
+        "hintLadder": [
+          "Think of: grapes out of reach are sour.",
+          "It begins with అ.",
+          "Say it: Andani draaksha pullana."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which proverb means \"delay turns nectar to poison\"?",
+        "options": [
+          {
+            "label": "కలసి ఉంటే కలదు సుఖం"
+          },
+          {
+            "label": "ఆలస్యం అమృతం విషం"
+          },
+          {
+            "label": "అందని ద్రాక్ష పుల్లన"
+          }
+        ],
+        "answer": "ఆలస్యం అమృతం విషం",
+        "hintLadder": [
+          "Think of: delay turns nectar to poison.",
+          "It begins with ఆ.",
+          "Say it: Aalasyam amritam visham."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🏺 Which proverb means \"a full pot does not spill\"?",
+        "options": [
+          {
+            "label": "నిండు కుండ తొణకదు"
+          },
+          {
+            "label": "చేతులు కాలాక ఆకులు పట్టుకోవడం"
+          },
+          {
+            "label": "కోటి విద్యలూ కూటి కొరకే"
+          }
+        ],
+        "answer": "నిండు కుండ తొణకదు",
+        "hintLadder": [
+          "Think of: a full pot does not spill.",
+          "It begins with న.",
+          "Say it: Nindu kunda tonakadu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does కోటి విద్యలూ కూటి కొరకే (Kōti vidyaloo kooti korakē) mean?",
+        "options": [
+          {
+            "label": "grapes out of reach are sour"
+          },
+          {
+            "label": "together there is happiness"
+          },
+          {
+            "label": "all arts are for food"
+          }
+        ],
+        "answer": "all arts are for food",
+        "hintLadder": [
+          "Say it aloud: Kōti vidyaloo kooti korakē.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does చేతులు కాలాక ఆకులు పట్టుకోవడం (Chētulu kaalaaka aakulu pattukōvadam) mean?",
+        "options": [
+          {
+            "label": "a full pot does not spill"
+          },
+          {
+            "label": "holding leaves after hands are burnt"
+          },
+          {
+            "label": "all arts are for food"
+          }
+        ],
+        "answer": "holding leaves after hands are burnt",
+        "hintLadder": [
+          "Say it aloud: Chētulu kaalaaka aakulu pattukōvadam.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఇంట గెలిచి రచ్చ గెలువు (Inta gelichi rachcha geluvu) mean?",
+        "options": [
+          {
+            "label": "win at home, then outside"
+          },
+          {
+            "label": "grapes out of reach are sour"
+          },
+          {
+            "label": "together there is happiness"
+          }
+        ],
+        "answer": "win at home, then outside",
+        "hintLadder": [
+          "Say it aloud: Inta gelichi rachcha geluvu.",
+          "Think of the picture 🏠.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What does this proverb mean: అందని ద్రాక్ష పుల్లన (Andani draaksha pullana)?",
+        "options": [
+          {
+            "label": "సమయం దాటాక జాగ్రత్త పడటం"
+          },
+          {
+            "label": "ఏ విద్య నేర్చినా జీవనం కోసమే"
+          },
+          {
+            "label": "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం"
+          }
+        ],
+        "answer": "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం",
+        "hintLadder": [
+          "అందని ద్రాక్ష పుల్లన means \"grapes out of reach are sour\".",
+          "Think: \"calling what you can't get bad\".",
+          "Say it: Dorakanidaanni takkuva chēsi cheppadam."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🏠 Which proverb means \"win at home, then outside\"?",
+        "options": [
+          {
+            "label": "కలసి ఉంటే కలదు సుఖం"
+          },
+          {
+            "label": "ఇంట గెలిచి రచ్చ గెలువు"
+          },
+          {
+            "label": "అందని ద్రాక్ష పుల్లన"
+          }
+        ],
+        "answer": "ఇంట గెలిచి రచ్చ గెలువు",
+        "hintLadder": [
+          "Think of: win at home, then outside.",
+          "It begins with ఇ.",
+          "Say it: Inta gelichi rachcha geluvu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What does this proverb mean: ఆలస్యం అమృతం విషం (Aalasyam amritam visham)?",
+        "options": [
+          {
+            "label": "ఆలస్యం చేస్తే మంచిది కూడా చెడుతుంది"
+          },
+          {
+            "label": "సమయం దాటాక జాగ్రత్త పడటం"
+          },
+          {
+            "label": "ఏ విద్య నేర్చినా జీవనం కోసమే"
+          }
+        ],
+        "answer": "ఆలస్యం చేస్తే మంచిది కూడా చెడుతుంది",
+        "hintLadder": [
+          "ఆలస్యం అమృతం విషం means \"delay turns nectar to poison\".",
+          "Think: \"delay spoils even good things\".",
+          "Say it: Aalasyam chēstē manchidi koodaa chedutundi."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does this proverb mean: కోటి విద్యలూ కూటి కొరకే (Kōti vidyaloo kooti korakē)?",
+        "options": [
+          {
+            "label": "దొరకనిదాన్ని తక్కువ చేసి చెప్పడం"
+          },
+          {
+            "label": "ఐకమత్యంలో సుఖం ఉంది"
+          },
+          {
+            "label": "ఏ విద్య నేర్చినా జీవనం కోసమే"
+          }
+        ],
+        "answer": "ఏ విద్య నేర్చినా జీవనం కోసమే",
+        "hintLadder": [
+          "కోటి విద్యలూ కూటి కొరకే means \"all arts are for food\".",
+          "Think: \"all learning is for a living\".",
+          "Say it: Ē vidya nērchinaa jeevanam kōsamē."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🤝 Which proverb means \"together there is happiness\"?",
+        "options": [
+          {
+            "label": "నిండు కుండ తొణకదు"
+          },
+          {
+            "label": "కలసి ఉంటే కలదు సుఖం"
+          },
+          {
+            "label": "కోటి విద్యలూ కూటి కొరకే"
+          }
+        ],
+        "answer": "కలసి ఉంటే కలదు సుఖం",
+        "hintLadder": [
+          "Think of: together there is happiness.",
+          "It begins with క.",
+          "Say it: Kalasi untē kaladu sukham."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does కలసి ఉంటే కలదు సుఖం (Kalasi untē kaladu sukham) mean?",
+        "options": [
+          {
+            "label": "together there is happiness"
+          },
+          {
+            "label": "grapes out of reach are sour"
+          },
+          {
+            "label": "win at home, then outside"
+          }
+        ],
+        "answer": "together there is happiness",
+        "hintLadder": [
+          "Say it aloud: Kalasi untē kaladu sukham.",
+          "Think of the picture 🤝.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does this proverb mean: చేతులు కాలాక ఆకులు పట్టుకోవడం (Chētulu kaalaaka aakulu pattukōvadam)?",
+        "options": [
+          {
+            "label": "ఏ విద్య నేర్చినా జీవనం కోసమే"
+          },
+          {
+            "label": "నిజమైన జ్ఞాని గర్వపడడు"
+          },
+          {
+            "label": "సమయం దాటాక జాగ్రత్త పడటం"
+          }
+        ],
+        "answer": "సమయం దాటాక జాగ్రత్త పడటం",
+        "hintLadder": [
+          "చేతులు కాలాక ఆకులు పట్టుకోవడం means \"holding leaves after hands are burnt\".",
+          "Think: \"being careful too late\".",
+          "Say it: Samayam daataaka jaagratta padatam."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does అందని ద్రాక్ష పుల్లన (Andani draaksha pullana) mean?",
+        "options": [
+          {
+            "label": "together there is happiness"
+          },
+          {
+            "label": "grapes out of reach are sour"
+          },
+          {
+            "label": "delay turns nectar to poison"
+          }
+        ],
+        "answer": "grapes out of reach are sour",
+        "hintLadder": [
+          "Say it aloud: Andani draaksha pullana.",
+          "Think of the picture 🍇.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone two Telugu proverbs and when people say them.",
+  "revisionCard": {
+    "summary": "అందని ద్రాక్ష పుల్లన; నిండు కుండ తొణకదు; కలసి ఉంటే కలదు సుఖం; ఆలస్యం అమృతం విషం.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Telugu · Language: proverbs",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 440
+}

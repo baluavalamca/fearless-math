@@ -1,0 +1,651 @@
+{
+  "id": "hin-04-visheshan-bhed",
+  "subject": "hindi",
+  "name": "विशेषण के भेद · Kinds of Describing Words",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "गुणवाचक विशेषण tells how something is (लाल, मीठा). संख्यावाचक tells how many (दो, पाँच). परिमाणवाचक tells how much (एक किलो, थोड़ा).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "लाल",
+          "lang": "hi",
+          "say": "Laal",
+          "en": "red",
+          "emoji": "🔴"
+        },
+        {
+          "text": "मीठा",
+          "lang": "hi",
+          "say": "Meethaa",
+          "en": "sweet",
+          "emoji": "🍬"
+        },
+        {
+          "text": "ईमानदार",
+          "lang": "hi",
+          "say": "Eemaandaar",
+          "en": "honest"
+        },
+        {
+          "text": "दो",
+          "lang": "hi",
+          "say": "Do",
+          "en": "two"
+        },
+        {
+          "text": "पाँच",
+          "lang": "hi",
+          "say": "Paanch",
+          "en": "five",
+          "emoji": "🖐️"
+        },
+        {
+          "text": "पहला",
+          "lang": "hi",
+          "say": "Pahlaa",
+          "en": "first",
+          "emoji": "🥇"
+        },
+        {
+          "text": "एक किलो",
+          "lang": "hi",
+          "say": "Ek kilo",
+          "en": "one kilo",
+          "emoji": "⚖️"
+        },
+        {
+          "text": "थोड़ा",
+          "lang": "hi",
+          "say": "Thoraa",
+          "en": "a little"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "How, how many, how much",
+      "lang": "hi",
+      "rule": "Ask: कैसा? → गुणवाचक. कितने? (count) → संख्यावाचक. कितना? (measure) → परिमाणवाचक.",
+      "examples": [
+        {
+          "text": "मीठा आम",
+          "say": "Meethaa aam",
+          "en": "a sweet mango (गुणवाचक)"
+        },
+        {
+          "text": "पाँच आम",
+          "say": "Paanch aam",
+          "en": "five mangoes (संख्यावाचक)"
+        },
+        {
+          "text": "एक किलो आम",
+          "say": "Ek kilo aam",
+          "en": "one kilo of mangoes (परिमाणवाचक)"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🔴",
+          "en": "red",
+          "hi": "लाल",
+          "hiSay": "Laal"
+        },
+        {
+          "emoji": "🍬",
+          "en": "sweet",
+          "hi": "मीठा",
+          "hiSay": "Meethaa"
+        },
+        {
+          "en": "honest",
+          "hi": "ईमानदार",
+          "hiSay": "Eemaandaar"
+        },
+        {
+          "en": "two",
+          "hi": "दो",
+          "hiSay": "Do"
+        },
+        {
+          "emoji": "🖐️",
+          "en": "five",
+          "hi": "पाँच",
+          "hiSay": "Paanch"
+        },
+        {
+          "emoji": "🥇",
+          "en": "first",
+          "hi": "पहला",
+          "hiSay": "Pahlaa"
+        },
+        {
+          "emoji": "⚖️",
+          "en": "one kilo",
+          "hi": "एक किलो",
+          "hiSay": "Ek kilo"
+        },
+        {
+          "en": "a little",
+          "hi": "थोड़ा",
+          "hiSay": "Thoraa"
+        },
+        {
+          "emoji": "🥛",
+          "en": "two litres",
+          "hi": "दो लीटर",
+          "hiSay": "Do leetar"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Which kind?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "g",
+          "label": "गुणवाचक (how it is)",
+          "emoji": "🎨"
+        },
+        {
+          "id": "s",
+          "label": "संख्यावाचक (how many)",
+          "emoji": "🔢"
+        },
+        {
+          "id": "p",
+          "label": "परिमाणवाचक (how much)",
+          "emoji": "⚖️"
+        }
+      ],
+      "items": [
+        {
+          "label": "लाल",
+          "emoji": "🔴",
+          "group": "g"
+        },
+        {
+          "label": "मीठा",
+          "emoji": "🍬",
+          "group": "g"
+        },
+        {
+          "label": "ईमानदार",
+          "group": "g"
+        },
+        {
+          "label": "दो",
+          "group": "s"
+        },
+        {
+          "label": "पाँच",
+          "emoji": "🖐️",
+          "group": "s"
+        },
+        {
+          "label": "पहला",
+          "emoji": "🥇",
+          "group": "s"
+        },
+        {
+          "label": "एक किलो",
+          "emoji": "⚖️",
+          "group": "p"
+        },
+        {
+          "label": "थोड़ा",
+          "group": "p"
+        },
+        {
+          "label": "दो लीटर",
+          "emoji": "🥛",
+          "group": "p"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🔴 red = ___",
+          "options": [
+            "पाँच",
+            "मीठा",
+            "लाल"
+          ],
+          "answer": "लाल"
+        },
+        {
+          "text": "🍬 sweet = ___",
+          "options": [
+            "पाँच",
+            "मीठा",
+            "थोड़ा"
+          ],
+          "answer": "मीठा"
+        },
+        {
+          "text": "honest = ___",
+          "options": [
+            "ईमानदार",
+            "मीठा",
+            "थोड़ा"
+          ],
+          "answer": "ईमानदार"
+        },
+        {
+          "text": "two = ___",
+          "options": [
+            "पहला",
+            "मीठा",
+            "दो"
+          ],
+          "answer": "दो"
+        },
+        {
+          "text": "🖐️ five = ___",
+          "options": [
+            "पहला",
+            "पाँच",
+            "दो लीटर"
+          ],
+          "answer": "पाँच"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "लाल",
+          "en": "red"
+        },
+        {
+          "text": "मीठा",
+          "en": "sweet"
+        },
+        {
+          "text": "ईमानदार",
+          "en": "honest"
+        },
+        {
+          "text": "दो",
+          "en": "two"
+        },
+        {
+          "text": "पाँच",
+          "en": "five"
+        },
+        {
+          "text": "पहला",
+          "en": "first"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Describe your lunch with one word of each kind: मीठा, दो, थोड़ा."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🔴 Which word means \"red\"?",
+        "options": [
+          {
+            "label": "पाँच"
+          },
+          {
+            "label": "मीठा"
+          },
+          {
+            "label": "लाल"
+          }
+        ],
+        "answer": "लाल",
+        "hintLadder": [
+          "Think of: red.",
+          "It begins with ल.",
+          "Say it: Laal."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍬 Which word means \"sweet\"?",
+        "options": [
+          {
+            "label": "पाँच"
+          },
+          {
+            "label": "मीठा"
+          },
+          {
+            "label": "थोड़ा"
+          }
+        ],
+        "answer": "मीठा",
+        "hintLadder": [
+          "Think of: sweet.",
+          "It begins with म.",
+          "Say it: Meethaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"honest\"?",
+        "options": [
+          {
+            "label": "ईमानदार"
+          },
+          {
+            "label": "मीठा"
+          },
+          {
+            "label": "थोड़ा"
+          }
+        ],
+        "answer": "ईमानदार",
+        "hintLadder": [
+          "Think of: honest.",
+          "It begins with ई.",
+          "Say it: Eemaandaar."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does दो (Do) mean?",
+        "options": [
+          {
+            "label": "first"
+          },
+          {
+            "label": "sweet"
+          },
+          {
+            "label": "two"
+          }
+        ],
+        "answer": "two",
+        "hintLadder": [
+          "Say it aloud: Do.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पाँच (Paanch) mean?",
+        "options": [
+          {
+            "label": "first"
+          },
+          {
+            "label": "five"
+          },
+          {
+            "label": "two litres"
+          }
+        ],
+        "answer": "five",
+        "hintLadder": [
+          "Say it aloud: Paanch.",
+          "Think of the picture 🖐️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does पहला (Pahlaa) mean?",
+        "options": [
+          {
+            "label": "first"
+          },
+          {
+            "label": "honest"
+          },
+          {
+            "label": "two litres"
+          }
+        ],
+        "answer": "first",
+        "hintLadder": [
+          "Say it aloud: Pahlaa.",
+          "Think of the picture 🥇.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is लाल (red) गुणवाचक (how it is) or संख्यावाचक (how many) or परिमाणवाचक (how much)?",
+        "options": [
+          {
+            "label": "परिमाणवाचक (how much)"
+          },
+          {
+            "label": "संख्यावाचक (how many)"
+          },
+          {
+            "label": "गुणवाचक (how it is)"
+          }
+        ],
+        "answer": "गुणवाचक (how it is)",
+        "hintLadder": [
+          "It tells colour, taste, shape or nature.",
+          "लाल means \"red\".",
+          "It is गुणवाचक (how it is)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🥇 Which word means \"first\"?",
+        "options": [
+          {
+            "label": "एक किलो"
+          },
+          {
+            "label": "पहला"
+          },
+          {
+            "label": "लाल"
+          }
+        ],
+        "answer": "पहला",
+        "hintLadder": [
+          "Think of: first.",
+          "It begins with प.",
+          "Say it: Pahlaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is मीठा (sweet) गुणवाचक (how it is) or संख्यावाचक (how many) or परिमाणवाचक (how much)?",
+        "options": [
+          {
+            "label": "गुणवाचक (how it is)"
+          },
+          {
+            "label": "परिमाणवाचक (how much)"
+          },
+          {
+            "label": "संख्यावाचक (how many)"
+          }
+        ],
+        "answer": "गुणवाचक (how it is)",
+        "hintLadder": [
+          "It tells colour, taste, shape or nature.",
+          "मीठा means \"sweet\".",
+          "It is गुणवाचक (how it is)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is दो (two) गुणवाचक (how it is) or संख्यावाचक (how many) or परिमाणवाचक (how much)?",
+        "options": [
+          {
+            "label": "गुणवाचक (how it is)"
+          },
+          {
+            "label": "परिमाणवाचक (how much)"
+          },
+          {
+            "label": "संख्यावाचक (how many)"
+          }
+        ],
+        "answer": "संख्यावाचक (how many)",
+        "hintLadder": [
+          "It counts.",
+          "दो means \"two\".",
+          "It is संख्यावाचक (how many)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "⚖️ Which word means \"one kilo\"?",
+        "options": [
+          {
+            "label": "थोड़ा"
+          },
+          {
+            "label": "एक किलो"
+          },
+          {
+            "label": "मीठा"
+          }
+        ],
+        "answer": "एक किलो",
+        "hintLadder": [
+          "Think of: one kilo.",
+          "It begins with ए.",
+          "Say it: Ek kilo."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does एक किलो (Ek kilo) mean?",
+        "options": [
+          {
+            "label": "one kilo"
+          },
+          {
+            "label": "five"
+          },
+          {
+            "label": "sweet"
+          }
+        ],
+        "answer": "one kilo",
+        "hintLadder": [
+          "Say it aloud: Ek kilo.",
+          "Think of the picture ⚖️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is पाँच (five) गुणवाचक (how it is) or संख्यावाचक (how many) or परिमाणवाचक (how much)?",
+        "options": [
+          {
+            "label": "परिमाणवाचक (how much)"
+          },
+          {
+            "label": "गुणवाचक (how it is)"
+          },
+          {
+            "label": "संख्यावाचक (how many)"
+          }
+        ],
+        "answer": "संख्यावाचक (how many)",
+        "hintLadder": [
+          "It counts.",
+          "पाँच means \"five\".",
+          "It is संख्यावाचक (how many)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"a little\"?",
+        "options": [
+          {
+            "label": "दो लीटर"
+          },
+          {
+            "label": "थोड़ा"
+          },
+          {
+            "label": "ईमानदार"
+          }
+        ],
+        "answer": "थोड़ा",
+        "hintLadder": [
+          "Think of: a little.",
+          "It begins with थ.",
+          "Say it: Thoraa."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain कैसा, कितने and कितना with one describing word each.",
+  "revisionCard": {
+    "summary": "गुणवाचक: लाल, मीठा. संख्यावाचक: दो, पाँच, पहला. परिमाणवाचक: एक किलो, थोड़ा, दो लीटर.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · व्याकरण: विशेषण के भेद",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 390
+}

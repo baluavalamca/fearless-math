@@ -57,7 +57,9 @@
     "files": [
       "electron/**/*",
       "dist/**/*",
-      "package.json"
+      "package.json",
+      "schema/**/*",
+      "tools/validate-content.js"
     ],
     "extraResources": [
       {

@@ -1,0 +1,587 @@
+{
+  "id": "tel-00-my-body",
+  "subject": "telugu",
+  "cls": "PP1",
+  "name": "నా శరీరం · My Body",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Parts of the body in Telugu: కళ్ళు (eyes), చెవులు (ears), ముక్కు (nose) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "కళ్ళు",
+          "lang": "te",
+          "say": "Kallu",
+          "en": "eyes",
+          "emoji": "👀"
+        },
+        {
+          "text": "చెవులు",
+          "lang": "te",
+          "say": "Chevulu",
+          "en": "ears",
+          "emoji": "👂"
+        },
+        {
+          "text": "ముక్కు",
+          "lang": "te",
+          "say": "Mukku",
+          "en": "nose",
+          "emoji": "👃"
+        },
+        {
+          "text": "నోరు",
+          "lang": "te",
+          "say": "Nōru",
+          "en": "mouth",
+          "emoji": "👄"
+        },
+        {
+          "text": "పళ్ళు",
+          "lang": "te",
+          "say": "Pallu",
+          "en": "teeth",
+          "emoji": "🦷"
+        },
+        {
+          "text": "నాలుక",
+          "lang": "te",
+          "say": "Naaluka",
+          "en": "tongue",
+          "emoji": "👅"
+        },
+        {
+          "text": "చేతులు",
+          "lang": "te",
+          "say": "Chētulu",
+          "en": "hands",
+          "emoji": "🤲"
+        },
+        {
+          "text": "కాళ్ళు",
+          "lang": "te",
+          "say": "Kaallu",
+          "en": "legs",
+          "emoji": "🦵"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "What it does",
+      "lang": "te",
+      "rule": "We say what each part does: కళ్ళతో చూస్తాం (we see with our eyes), చెవులతో వింటాం (we hear with our ears).",
+      "examples": [
+        {
+          "text": "కళ్ళతో చూస్తాం.",
+          "say": "Kallatō choostaam.",
+          "en": "We see with our eyes."
+        },
+        {
+          "text": "చెవులతో వింటాం.",
+          "say": "Chevulatō vintaam.",
+          "en": "We hear with our ears."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👀",
+          "en": "eyes",
+          "te": "కళ్ళు",
+          "teSay": "Kallu"
+        },
+        {
+          "emoji": "👂",
+          "en": "ears",
+          "te": "చెవులు",
+          "teSay": "Chevulu"
+        },
+        {
+          "emoji": "👃",
+          "en": "nose",
+          "te": "ముక్కు",
+          "teSay": "Mukku"
+        },
+        {
+          "emoji": "👄",
+          "en": "mouth",
+          "te": "నోరు",
+          "teSay": "Nōru"
+        },
+        {
+          "emoji": "🦷",
+          "en": "teeth",
+          "te": "పళ్ళు",
+          "teSay": "Pallu"
+        },
+        {
+          "emoji": "👅",
+          "en": "tongue",
+          "te": "నాలుక",
+          "teSay": "Naaluka"
+        },
+        {
+          "emoji": "🤲",
+          "en": "hands",
+          "te": "చేతులు",
+          "teSay": "Chētulu"
+        },
+        {
+          "emoji": "🦵",
+          "en": "legs",
+          "te": "కాళ్ళు",
+          "teSay": "Kaallu"
+        },
+        {
+          "emoji": "🦶",
+          "en": "feet",
+          "te": "పాదాలు",
+          "teSay": "Paadaalu"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👀 eyes = ___",
+          "options": [
+            "పళ్ళు",
+            "చెవులు",
+            "కళ్ళు"
+          ],
+          "answer": "కళ్ళు"
+        },
+        {
+          "text": "👂 ears = ___",
+          "options": [
+            "పళ్ళు",
+            "చెవులు",
+            "కాళ్ళు"
+          ],
+          "answer": "చెవులు"
+        },
+        {
+          "text": "👃 nose = ___",
+          "options": [
+            "ముక్కు",
+            "చెవులు",
+            "కాళ్ళు"
+          ],
+          "answer": "ముక్కు"
+        },
+        {
+          "text": "👄 mouth = ___",
+          "options": [
+            "నాలుక",
+            "చెవులు",
+            "నోరు"
+          ],
+          "answer": "నోరు"
+        },
+        {
+          "text": "🦷 teeth = ___",
+          "options": [
+            "నాలుక",
+            "పళ్ళు",
+            "పాదాలు"
+          ],
+          "answer": "పళ్ళు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "కళ్ళు",
+          "en": "eyes"
+        },
+        {
+          "text": "చెవులు",
+          "en": "ears"
+        },
+        {
+          "text": "ముక్కు",
+          "en": "nose"
+        },
+        {
+          "text": "నోరు",
+          "en": "mouth"
+        },
+        {
+          "text": "పళ్ళు",
+          "en": "teeth"
+        },
+        {
+          "text": "నాలుక",
+          "en": "tongue"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Play 'touch your …' at home: someone says a body word in Telugu and you touch it."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👀 Which word means \"eyes\"?",
+        "options": [
+          {
+            "label": "పళ్ళు"
+          },
+          {
+            "label": "చెవులు"
+          },
+          {
+            "label": "కళ్ళు"
+          }
+        ],
+        "answer": "కళ్ళు",
+        "hintLadder": [
+          "Think of: eyes.",
+          "It begins with క.",
+          "Say it: Kallu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👂 Which word means \"ears\"?",
+        "options": [
+          {
+            "label": "పళ్ళు"
+          },
+          {
+            "label": "చెవులు"
+          },
+          {
+            "label": "కాళ్ళు"
+          }
+        ],
+        "answer": "చెవులు",
+        "hintLadder": [
+          "Think of: ears.",
+          "It begins with చ.",
+          "Say it: Chevulu."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👃 Which word means \"nose\"?",
+        "options": [
+          {
+            "label": "ముక్కు"
+          },
+          {
+            "label": "చెవులు"
+          },
+          {
+            "label": "కాళ్ళు"
+          }
+        ],
+        "answer": "ముక్కు",
+        "hintLadder": [
+          "Think of: nose.",
+          "It begins with మ.",
+          "Say it: Mukku."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నోరు (Nōru) mean?",
+        "options": [
+          {
+            "label": "tongue"
+          },
+          {
+            "label": "ears"
+          },
+          {
+            "label": "mouth"
+          }
+        ],
+        "answer": "mouth",
+        "hintLadder": [
+          "Say it aloud: Nōru.",
+          "Think of the picture 👄.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does పళ్ళు (Pallu) mean?",
+        "options": [
+          {
+            "label": "tongue"
+          },
+          {
+            "label": "teeth"
+          },
+          {
+            "label": "feet"
+          }
+        ],
+        "answer": "teeth",
+        "hintLadder": [
+          "Say it aloud: Pallu.",
+          "Think of the picture 🦷.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does నాలుక (Naaluka) mean?",
+        "options": [
+          {
+            "label": "tongue"
+          },
+          {
+            "label": "nose"
+          },
+          {
+            "label": "feet"
+          }
+        ],
+        "answer": "tongue",
+        "hintLadder": [
+          "Say it aloud: Naaluka.",
+          "Think of the picture 👅.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "👅 Which word means \"tongue\"?",
+        "options": [
+          {
+            "label": "చేతులు"
+          },
+          {
+            "label": "ముక్కు"
+          },
+          {
+            "label": "నాలుక"
+          }
+        ],
+        "answer": "నాలుక",
+        "hintLadder": [
+          "Think of: tongue.",
+          "It begins with న.",
+          "Say it: Naaluka."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🤲 Which word means \"hands\"?",
+        "options": [
+          {
+            "label": "నాలుక"
+          },
+          {
+            "label": "చేతులు"
+          },
+          {
+            "label": "కళ్ళు"
+          }
+        ],
+        "answer": "చేతులు",
+        "hintLadder": [
+          "Think of: hands.",
+          "It begins with చ.",
+          "Say it: Chētulu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🦵 Which word means \"legs\"?",
+        "options": [
+          {
+            "label": "కాళ్ళు"
+          },
+          {
+            "label": "నోరు"
+          },
+          {
+            "label": "కళ్ళు"
+          }
+        ],
+        "answer": "కాళ్ళు",
+        "hintLadder": [
+          "Think of: legs.",
+          "It begins with క.",
+          "Say it: Kaallu."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does చేతులు (Chētulu) mean?",
+        "options": [
+          {
+            "label": "legs"
+          },
+          {
+            "label": "mouth"
+          },
+          {
+            "label": "hands"
+          }
+        ],
+        "answer": "hands",
+        "hintLadder": [
+          "Say it aloud: Chētulu.",
+          "Think of the picture 🤲.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does కాళ్ళు (Kaallu) mean?",
+        "options": [
+          {
+            "label": "hands"
+          },
+          {
+            "label": "legs"
+          },
+          {
+            "label": "ears"
+          }
+        ],
+        "answer": "legs",
+        "hintLadder": [
+          "Say it aloud: Kaallu.",
+          "Think of the picture 🦵.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "🦶 Which word means \"feet\"?",
+        "options": [
+          {
+            "label": "పాదాలు"
+          },
+          {
+            "label": "పళ్ళు"
+          },
+          {
+            "label": "చెవులు"
+          }
+        ],
+        "answer": "పాదాలు",
+        "hintLadder": [
+          "Think of: feet.",
+          "It begins with ప.",
+          "Say it: Paadaalu."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does పాదాలు (Paadaalu) mean?",
+        "options": [
+          {
+            "label": "legs"
+          },
+          {
+            "label": "teeth"
+          },
+          {
+            "label": "feet"
+          }
+        ],
+        "answer": "feet",
+        "hintLadder": [
+          "Say it aloud: Paadaalu.",
+          "Think of the picture 🦶.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does కళ్ళు (Kallu) mean?",
+        "options": [
+          {
+            "label": "feet"
+          },
+          {
+            "label": "eyes"
+          },
+          {
+            "label": "mouth"
+          }
+        ],
+        "answer": "eyes",
+        "hintLadder": [
+          "Say it aloud: Kallu.",
+          "Think of the picture 👀.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Touch and name six parts of your body in Telugu.",
+  "revisionCard": {
+    "summary": "కళ్ళు eyes, చెవులు ears, ముక్కు nose, నోరు mouth, చేతులు hands, కాళ్ళు legs.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Telugu · Words: parts of the body",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 40
+}

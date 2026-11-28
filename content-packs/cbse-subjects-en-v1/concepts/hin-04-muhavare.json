@@ -1,0 +1,615 @@
+{
+  "id": "hin-04-muhavare",
+  "subject": "hindi",
+  "name": "मुहावरे · Idioms",
+  "grade": 4,
+  "strand": "literature",
+  "prerequisites": [],
+  "whatIsIt": "A मुहावरा is a phrase whose meaning is different from its words: आँखों का तारा = very dear.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "आँखों का तारा · बहुत प्यारा",
+          "lang": "hi",
+          "say": "Aankhon kaa taaraa · Bahut pyaaraa",
+          "en": "star of the eyes · very dear"
+        },
+        {
+          "text": "नौ दो ग्यारह होना · भाग जाना",
+          "lang": "hi",
+          "say": "Nau do gyaarah honaa · Bhaag jaanaa",
+          "en": "nine-two-eleven · to run away"
+        },
+        {
+          "text": "आग बबूला होना · बहुत गुस्सा होना",
+          "lang": "hi",
+          "say": "Aag baboolaa honaa · Bahut gussaa honaa",
+          "en": "become a fire bubble · get very angry",
+          "emoji": "🔥"
+        },
+        {
+          "text": "हाथ बँटाना · मदद करना",
+          "lang": "hi",
+          "say": "Haath bantaanaa · Madad karnaa",
+          "en": "share hands · to help",
+          "emoji": "🤝"
+        },
+        {
+          "text": "मुँह में पानी आना · खाने का मन करना",
+          "lang": "hi",
+          "say": "Munh men paanee aanaa · Khaane kaa man karnaa",
+          "en": "water in the mouth · feel like eating",
+          "emoji": "🤤"
+        },
+        {
+          "text": "पेट में चूहे दौड़ना · बहुत भूख लगना",
+          "lang": "hi",
+          "say": "Pet men choohe daurnaa · Bahut bhookh lagnaa",
+          "en": "mice running in the stomach · be very hungry"
+        },
+        {
+          "text": "ईद का चाँद होना · बहुत दिनों बाद दिखना",
+          "lang": "hi",
+          "say": "Eed kaa chaand honaa · Bahut dinon baad dikhnaa",
+          "en": "be the Eid moon · be seen very rarely",
+          "emoji": "🌙"
+        },
+        {
+          "text": "कान खाना · बहुत शोर करके परेशान करना",
+          "lang": "hi",
+          "say": "Kaan khaanaa · Bahut shor karke pareshaan karnaa",
+          "en": "eat someone's ears · pester with noise"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Not word for word",
+      "lang": "hi",
+      "rule": "Learn the meaning of the whole phrase, not each word. Use it in a sentence to remember it.",
+      "examples": [
+        {
+          "text": "मोहन अपनी माँ की आँखों का तारा है।",
+          "say": "Mohan apnee maan kee aankhon kaa taaraa hai.",
+          "en": "Mohan is very dear to his mother."
+        },
+        {
+          "text": "चोर पुलिस को देखकर नौ दो ग्यारह हो गया।",
+          "say": "Chor pulis ko dekhkar nau do gyaarah ho gayaa.",
+          "en": "The thief ran away on seeing the police."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "star of the eyes",
+          "hi": "आँखों का तारा",
+          "hiSay": "Aankhon kaa taaraa"
+        },
+        {
+          "en": "nine-two-eleven",
+          "hi": "नौ दो ग्यारह होना",
+          "hiSay": "Nau do gyaarah honaa"
+        },
+        {
+          "emoji": "🔥",
+          "en": "become a fire bubble",
+          "hi": "आग बबूला होना",
+          "hiSay": "Aag baboolaa honaa"
+        },
+        {
+          "emoji": "🤝",
+          "en": "share hands",
+          "hi": "हाथ बँटाना",
+          "hiSay": "Haath bantaanaa"
+        },
+        {
+          "emoji": "🤤",
+          "en": "water in the mouth",
+          "hi": "मुँह में पानी आना",
+          "hiSay": "Munh men paanee aanaa"
+        },
+        {
+          "en": "mice running in the stomach",
+          "hi": "पेट में चूहे दौड़ना",
+          "hiSay": "Pet men choohe daurnaa"
+        },
+        {
+          "emoji": "🌙",
+          "en": "be the Eid moon",
+          "hi": "ईद का चाँद होना",
+          "hiSay": "Eed kaa chaand honaa"
+        },
+        {
+          "en": "eat someone's ears",
+          "hi": "कान खाना",
+          "hiSay": "Kaan khaanaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Idiom and meaning",
+      "prompt": "Tap an idiom, then its meaning.",
+      "pairs": [
+        {
+          "left": "आँखों का तारा",
+          "right": "बहुत प्यारा"
+        },
+        {
+          "left": "नौ दो ग्यारह होना",
+          "right": "भाग जाना"
+        },
+        {
+          "emoji": "🔥",
+          "left": "आग बबूला होना",
+          "right": "बहुत गुस्सा होना"
+        },
+        {
+          "emoji": "🤝",
+          "left": "हाथ बँटाना",
+          "right": "मदद करना"
+        },
+        {
+          "emoji": "🤤",
+          "left": "मुँह में पानी आना",
+          "right": "खाने का मन करना"
+        },
+        {
+          "left": "पेट में चूहे दौड़ना",
+          "right": "बहुत भूख लगना"
+        },
+        {
+          "emoji": "🌙",
+          "left": "ईद का चाँद होना",
+          "right": "बहुत दिनों बाद दिखना"
+        },
+        {
+          "left": "कान खाना",
+          "right": "बहुत शोर करके परेशान करना"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the meaning.",
+      "items": [
+        {
+          "text": "आँखों का तारा (star of the eyes) → ___",
+          "options": [
+            "खाने का मन करना",
+            "बहुत गुस्सा होना",
+            "बहुत प्यारा"
+          ],
+          "answer": "बहुत प्यारा"
+        },
+        {
+          "text": "नौ दो ग्यारह होना (nine-two-eleven) → ___",
+          "options": [
+            "बहुत भूख लगना",
+            "भाग जाना",
+            "बहुत शोर करके परेशान करना"
+          ],
+          "answer": "भाग जाना"
+        },
+        {
+          "text": "आग बबूला होना (become a fire bubble) → ___",
+          "options": [
+            "बहुत गुस्सा होना",
+            "मदद करना",
+            "बहुत प्यारा"
+          ],
+          "answer": "बहुत गुस्सा होना"
+        },
+        {
+          "text": "हाथ बँटाना (share hands) → ___",
+          "options": [
+            "बहुत दिनों बाद दिखना",
+            "खाने का मन करना",
+            "मदद करना"
+          ],
+          "answer": "मदद करना"
+        },
+        {
+          "text": "मुँह में पानी आना (water in the mouth) → ___",
+          "options": [
+            "बहुत शोर करके परेशान करना",
+            "खाने का मन करना",
+            "भाग जाना"
+          ],
+          "answer": "खाने का मन करना"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "आँखों का तारा",
+          "en": "star of the eyes"
+        },
+        {
+          "text": "नौ दो ग्यारह होना",
+          "en": "nine-two-eleven"
+        },
+        {
+          "text": "आग बबूला होना",
+          "en": "become a fire bubble"
+        },
+        {
+          "text": "हाथ बँटाना",
+          "en": "share hands"
+        },
+        {
+          "text": "मुँह में पानी आना",
+          "en": "water in the mouth"
+        },
+        {
+          "text": "पेट में चूहे दौड़ना",
+          "en": "mice running in the stomach"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write two sentences, each using one मुहावरा."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which idiom means \"star of the eyes\"?",
+        "options": [
+          {
+            "label": "मुँह में पानी आना"
+          },
+          {
+            "label": "आग बबूला होना"
+          },
+          {
+            "label": "आँखों का तारा"
+          }
+        ],
+        "answer": "आँखों का तारा",
+        "hintLadder": [
+          "Think of: star of the eyes.",
+          "It begins with आ.",
+          "Say it: Aankhon kaa taaraa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which idiom means \"nine-two-eleven\"?",
+        "options": [
+          {
+            "label": "पेट में चूहे दौड़ना"
+          },
+          {
+            "label": "नौ दो ग्यारह होना"
+          },
+          {
+            "label": "कान खाना"
+          }
+        ],
+        "answer": "नौ दो ग्यारह होना",
+        "hintLadder": [
+          "Think of: nine-two-eleven.",
+          "It begins with न.",
+          "Say it: Nau do gyaarah honaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🔥 Which idiom means \"become a fire bubble\"?",
+        "options": [
+          {
+            "label": "आग बबूला होना"
+          },
+          {
+            "label": "हाथ बँटाना"
+          },
+          {
+            "label": "आँखों का तारा"
+          }
+        ],
+        "answer": "आग बबूला होना",
+        "hintLadder": [
+          "Think of: become a fire bubble.",
+          "It begins with आ.",
+          "Say it: Aag baboolaa honaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does हाथ बँटाना (Haath bantaanaa) mean?",
+        "options": [
+          {
+            "label": "be the Eid moon"
+          },
+          {
+            "label": "water in the mouth"
+          },
+          {
+            "label": "share hands"
+          }
+        ],
+        "answer": "share hands",
+        "hintLadder": [
+          "Say it aloud: Haath bantaanaa.",
+          "Think of the picture 🤝.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does मुँह में पानी आना (Munh men paanee aanaa) mean?",
+        "options": [
+          {
+            "label": "eat someone's ears"
+          },
+          {
+            "label": "water in the mouth"
+          },
+          {
+            "label": "nine-two-eleven"
+          }
+        ],
+        "answer": "water in the mouth",
+        "hintLadder": [
+          "Say it aloud: Munh men paanee aanaa.",
+          "Think of the picture 🤤.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does पेट में चूहे दौड़ना (Pet men choohe daurnaa) mean?",
+        "options": [
+          {
+            "label": "mice running in the stomach"
+          },
+          {
+            "label": "water in the mouth"
+          },
+          {
+            "label": "become a fire bubble"
+          }
+        ],
+        "answer": "mice running in the stomach",
+        "hintLadder": [
+          "Say it aloud: Pet men choohe daurnaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What does this idiom mean: आँखों का तारा (Aankhon kaa taaraa)?",
+        "options": [
+          {
+            "label": "भाग जाना"
+          },
+          {
+            "label": "बहुत दिनों बाद दिखना"
+          },
+          {
+            "label": "बहुत प्यारा"
+          }
+        ],
+        "answer": "बहुत प्यारा",
+        "hintLadder": [
+          "आँखों का तारा means \"star of the eyes\".",
+          "Think: \"very dear\".",
+          "Say it: Bahut pyaaraa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which idiom means \"mice running in the stomach\"?",
+        "options": [
+          {
+            "label": "नौ दो ग्यारह होना"
+          },
+          {
+            "label": "पेट में चूहे दौड़ना"
+          },
+          {
+            "label": "हाथ बँटाना"
+          }
+        ],
+        "answer": "पेट में चूहे दौड़ना",
+        "hintLadder": [
+          "Think of: mice running in the stomach.",
+          "It begins with प.",
+          "Say it: Pet men choohe daurnaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What does this idiom mean: नौ दो ग्यारह होना (Nau do gyaarah honaa)?",
+        "options": [
+          {
+            "label": "भाग जाना"
+          },
+          {
+            "label": "बहुत शोर करके परेशान करना"
+          },
+          {
+            "label": "बहुत भूख लगना"
+          }
+        ],
+        "answer": "भाग जाना",
+        "hintLadder": [
+          "नौ दो ग्यारह होना means \"nine-two-eleven\".",
+          "Think: \"to run away\".",
+          "Say it: Bhaag jaanaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does this idiom mean: हाथ बँटाना (Haath bantaanaa)?",
+        "options": [
+          {
+            "label": "बहुत गुस्सा होना"
+          },
+          {
+            "label": "बहुत प्यारा"
+          },
+          {
+            "label": "मदद करना"
+          }
+        ],
+        "answer": "मदद करना",
+        "hintLadder": [
+          "हाथ बँटाना means \"share hands\".",
+          "Think: \"to help\".",
+          "Say it: Madad karnaa."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🌙 Which idiom means \"be the Eid moon\"?",
+        "options": [
+          {
+            "label": "हाथ बँटाना"
+          },
+          {
+            "label": "ईद का चाँद होना"
+          },
+          {
+            "label": "पेट में चूहे दौड़ना"
+          }
+        ],
+        "answer": "ईद का चाँद होना",
+        "hintLadder": [
+          "Think of: be the Eid moon.",
+          "It begins with ई.",
+          "Say it: Eed kaa chaand honaa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ईद का चाँद होना (Eed kaa chaand honaa) mean?",
+        "options": [
+          {
+            "label": "be the Eid moon"
+          },
+          {
+            "label": "nine-two-eleven"
+          },
+          {
+            "label": "eat someone's ears"
+          }
+        ],
+        "answer": "be the Eid moon",
+        "hintLadder": [
+          "Say it aloud: Eed kaa chaand honaa.",
+          "Think of the picture 🌙.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does this idiom mean: मुँह में पानी आना (Munh men paanee aanaa)?",
+        "options": [
+          {
+            "label": "बहुत भूख लगना"
+          },
+          {
+            "label": "बहुत गुस्सा होना"
+          },
+          {
+            "label": "खाने का मन करना"
+          }
+        ],
+        "answer": "खाने का मन करना",
+        "hintLadder": [
+          "मुँह में पानी आना means \"water in the mouth\".",
+          "Think: \"feel like eating\".",
+          "Say it: Khaane kaa man karnaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which idiom means \"eat someone's ears\"?",
+        "options": [
+          {
+            "label": "पेट में चूहे दौड़ना"
+          },
+          {
+            "label": "कान खाना"
+          },
+          {
+            "label": "आँखों का तारा"
+          }
+        ],
+        "answer": "कान खाना",
+        "hintLadder": [
+          "Think of: eat someone's ears.",
+          "It begins with क.",
+          "Say it: Kaan khaanaa."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain two Hindi idioms to someone and use each in a sentence.",
+  "revisionCard": {
+    "summary": "आँखों का तारा = बहुत प्यारा; नौ दो ग्यारह होना = भाग जाना; हाथ बँटाना = मदद करना.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · भाषा: मुहावरे",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 430
+}

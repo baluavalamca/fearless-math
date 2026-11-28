@@ -1,0 +1,573 @@
+{
+  "id": "hin-02-ksha-tra-gya-shra",
+  "subject": "hindi",
+  "name": "क्ष, त्र, ज्ञ, श्र",
+  "grade": 2,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-02-half-letters"
+  ],
+  "whatIsIt": "Four joined letters with their own shapes: क्ष (क् + ष), त्र (त् + र), ज्ञ (ज् + ञ), श्र (श् + र).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "कक्षा",
+          "lang": "hi",
+          "say": "Kakshaa",
+          "en": "class (in school)",
+          "emoji": "🏫"
+        },
+        {
+          "text": "पत्र",
+          "lang": "hi",
+          "say": "Patr",
+          "en": "letter (to post)",
+          "emoji": "✉️"
+        },
+        {
+          "text": "त्रिभुज",
+          "lang": "hi",
+          "say": "Tribhuj",
+          "en": "triangle",
+          "emoji": "🔺"
+        },
+        {
+          "text": "ज्ञान",
+          "lang": "hi",
+          "say": "Jnyaan",
+          "en": "knowledge",
+          "emoji": "📚"
+        },
+        {
+          "text": "श्रमिक",
+          "lang": "hi",
+          "say": "Shramik",
+          "en": "worker",
+          "emoji": "👷"
+        },
+        {
+          "text": "मित्र",
+          "lang": "hi",
+          "say": "Mitr",
+          "en": "friend",
+          "emoji": "🤝"
+        },
+        {
+          "text": "क्षमा",
+          "lang": "hi",
+          "say": "Kshamaa",
+          "en": "forgiveness",
+          "emoji": "🙏"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Special joined letters",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "क्ष",
+          "त्र",
+          "ज्ञ",
+          "श्र"
+        ]
+      ],
+      "note": "क्ष = ksh, त्र = tr, ज्ञ = gy (as most people say it), श्र = shr."
+    },
+    {
+      "kind": "rule",
+      "title": "Two letters, one shape",
+      "lang": "hi",
+      "rule": "These four are two letters joined into a new shape. Learn the shape as one letter.",
+      "examples": [
+        {
+          "text": "कक्षा",
+          "say": "Kakshaa",
+          "en": "class (in school)"
+        },
+        {
+          "text": "पत्र",
+          "say": "Patr",
+          "en": "letter (to post)"
+        },
+        {
+          "text": "ज्ञान",
+          "say": "Jnyaan",
+          "en": "knowledge"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🏫",
+          "en": "class (in school)",
+          "hi": "कक्षा",
+          "hiSay": "Kakshaa"
+        },
+        {
+          "emoji": "✉️",
+          "en": "letter (to post)",
+          "hi": "पत्र",
+          "hiSay": "Patr"
+        },
+        {
+          "emoji": "🔺",
+          "en": "triangle",
+          "hi": "त्रिभुज",
+          "hiSay": "Tribhuj"
+        },
+        {
+          "emoji": "📚",
+          "en": "knowledge",
+          "hi": "ज्ञान",
+          "hiSay": "Jnyaan"
+        },
+        {
+          "emoji": "👷",
+          "en": "worker",
+          "hi": "श्रमिक",
+          "hiSay": "Shramik"
+        },
+        {
+          "emoji": "🤝",
+          "en": "friend",
+          "hi": "मित्र",
+          "hiSay": "Mitr"
+        },
+        {
+          "emoji": "🙏",
+          "en": "forgiveness",
+          "hi": "क्षमा",
+          "hiSay": "Kshamaa"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🏫 class (in school) = ___",
+          "options": [
+            "श्रमिक",
+            "ज्ञान",
+            "कक्षा"
+          ],
+          "answer": "कक्षा"
+        },
+        {
+          "text": "✉️ letter (to post) = ___",
+          "options": [
+            "क्षमा",
+            "पत्र",
+            "कक्षा"
+          ],
+          "answer": "पत्र"
+        },
+        {
+          "text": "🔺 triangle = ___",
+          "options": [
+            "त्रिभुज",
+            "श्रमिक",
+            "ज्ञान"
+          ],
+          "answer": "त्रिभुज"
+        },
+        {
+          "text": "📚 knowledge = ___",
+          "options": [
+            "कक्षा",
+            "क्षमा",
+            "ज्ञान"
+          ],
+          "answer": "ज्ञान"
+        },
+        {
+          "text": "👷 worker = ___",
+          "options": [
+            "त्रिभुज",
+            "श्रमिक",
+            "ज्ञान"
+          ],
+          "answer": "श्रमिक"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "मेरा मित्र कक्षा में है।",
+          "en": "My friend is in the class."
+        },
+        {
+          "text": "मैंने पत्र लिखा।",
+          "en": "I wrote a letter."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write क्ष, त्र, ज्ञ, श्र five times each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🏫 Which word means \"class (in school)\"?",
+        "options": [
+          {
+            "label": "श्रमिक"
+          },
+          {
+            "label": "ज्ञान"
+          },
+          {
+            "label": "कक्षा"
+          }
+        ],
+        "answer": "कक्षा",
+        "hintLadder": [
+          "Think of: class (in school).",
+          "It begins with क.",
+          "Say it: Kakshaa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "✉️ Which word means \"letter (to post)\"?",
+        "options": [
+          {
+            "label": "क्षमा"
+          },
+          {
+            "label": "पत्र"
+          },
+          {
+            "label": "कक्षा"
+          }
+        ],
+        "answer": "पत्र",
+        "hintLadder": [
+          "Think of: letter (to post).",
+          "It begins with प.",
+          "Say it: Patr."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🔺 Which word means \"triangle\"?",
+        "options": [
+          {
+            "label": "त्रिभुज"
+          },
+          {
+            "label": "श्रमिक"
+          },
+          {
+            "label": "ज्ञान"
+          }
+        ],
+        "answer": "त्रिभुज",
+        "hintLadder": [
+          "Think of: triangle.",
+          "It begins with त.",
+          "Say it: Tribhuj."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ज्ञान (Jnyaan) mean?",
+        "options": [
+          {
+            "label": "class (in school)"
+          },
+          {
+            "label": "forgiveness"
+          },
+          {
+            "label": "knowledge"
+          }
+        ],
+        "answer": "knowledge",
+        "hintLadder": [
+          "Say it aloud: Jnyaan.",
+          "Think of the picture 📚.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does श्रमिक (Shramik) mean?",
+        "options": [
+          {
+            "label": "triangle"
+          },
+          {
+            "label": "worker"
+          },
+          {
+            "label": "knowledge"
+          }
+        ],
+        "answer": "worker",
+        "hintLadder": [
+          "Say it aloud: Shramik.",
+          "Think of the picture 👷.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does मित्र (Mitr) mean?",
+        "options": [
+          {
+            "label": "friend"
+          },
+          {
+            "label": "class (in school)"
+          },
+          {
+            "label": "forgiveness"
+          }
+        ],
+        "answer": "friend",
+        "hintLadder": [
+          "Say it aloud: Mitr.",
+          "Think of the picture 🤝.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🤝 Which word means \"friend\"?",
+        "options": [
+          {
+            "label": "ज्ञान"
+          },
+          {
+            "label": "त्रिभुज"
+          },
+          {
+            "label": "मित्र"
+          }
+        ],
+        "answer": "मित्र",
+        "hintLadder": [
+          "Think of: friend.",
+          "It begins with म.",
+          "Say it: Mitr."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🙏 Which word means \"forgiveness\"?",
+        "options": [
+          {
+            "label": "मित्र"
+          },
+          {
+            "label": "क्षमा"
+          },
+          {
+            "label": "कक्षा"
+          }
+        ],
+        "answer": "क्षमा",
+        "hintLadder": [
+          "Think of: forgiveness.",
+          "It begins with क.",
+          "Say it: Kshamaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "📚 Which word means \"knowledge\"?",
+        "options": [
+          {
+            "label": "ज्ञान"
+          },
+          {
+            "label": "श्रमिक"
+          },
+          {
+            "label": "त्रिभुज"
+          }
+        ],
+        "answer": "ज्ञान",
+        "hintLadder": [
+          "Think of: knowledge.",
+          "It begins with ज.",
+          "Say it: Jnyaan."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does क्षमा (Kshamaa) mean?",
+        "options": [
+          {
+            "label": "class (in school)"
+          },
+          {
+            "label": "friend"
+          },
+          {
+            "label": "forgiveness"
+          }
+        ],
+        "answer": "forgiveness",
+        "hintLadder": [
+          "Say it aloud: Kshamaa.",
+          "Think of the picture 🙏.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does कक्षा (Kakshaa) mean?",
+        "options": [
+          {
+            "label": "knowledge"
+          },
+          {
+            "label": "class (in school)"
+          },
+          {
+            "label": "worker"
+          }
+        ],
+        "answer": "class (in school)",
+        "hintLadder": [
+          "Say it aloud: Kakshaa.",
+          "Think of the picture 🏫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does पत्र (Patr) mean?",
+        "options": [
+          {
+            "label": "letter (to post)"
+          },
+          {
+            "label": "class (in school)"
+          },
+          {
+            "label": "forgiveness"
+          }
+        ],
+        "answer": "letter (to post)",
+        "hintLadder": [
+          "Say it aloud: Patr.",
+          "Think of the picture ✉️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does त्रिभुज (Tribhuj) mean?",
+        "options": [
+          {
+            "label": "worker"
+          },
+          {
+            "label": "knowledge"
+          },
+          {
+            "label": "triangle"
+          }
+        ],
+        "answer": "triangle",
+        "hintLadder": [
+          "Say it aloud: Tribhuj.",
+          "Think of the picture 🔺.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "👷 Which word means \"worker\"?",
+        "options": [
+          {
+            "label": "क्षमा"
+          },
+          {
+            "label": "श्रमिक"
+          },
+          {
+            "label": "कक्षा"
+          }
+        ],
+        "answer": "श्रमिक",
+        "hintLadder": [
+          "Think of: worker.",
+          "It begins with श.",
+          "Say it: Shramik."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read कक्षा, पत्र and ज्ञान and say which two letters make each shape.",
+  "revisionCard": {
+    "summary": "क्ष (कक्षा), त्र (पत्र, मित्र, त्रिभुज), ज्ञ (ज्ञान), श्र (श्रमिक).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · संयुक्त व्यंजन: क्ष त्र ज्ञ श्र",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 210
+}

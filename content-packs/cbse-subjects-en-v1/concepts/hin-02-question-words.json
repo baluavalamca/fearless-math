@@ -1,0 +1,541 @@
+{
+  "id": "hin-02-question-words",
+  "subject": "hindi",
+  "name": "प्रश्नवाचक शब्द · Question Words",
+  "grade": 2,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Words to ask questions: क्या (what), कौन (who), कहाँ (where), कब (when), क्यों (why), कैसे (how), कितने (how many).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "क्या",
+          "lang": "hi",
+          "say": "Kyaa",
+          "en": "what"
+        },
+        {
+          "text": "कौन",
+          "lang": "hi",
+          "say": "Kaun",
+          "en": "who"
+        },
+        {
+          "text": "कहाँ",
+          "lang": "hi",
+          "say": "Kahaan",
+          "en": "where"
+        },
+        {
+          "text": "कब",
+          "lang": "hi",
+          "say": "Kab",
+          "en": "when"
+        },
+        {
+          "text": "क्यों",
+          "lang": "hi",
+          "say": "Kyon",
+          "en": "why"
+        },
+        {
+          "text": "कैसे",
+          "lang": "hi",
+          "say": "Kaise",
+          "en": "how"
+        },
+        {
+          "text": "कितने",
+          "lang": "hi",
+          "say": "Kitne",
+          "en": "how many"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Asking in Hindi",
+      "lang": "hi",
+      "rule": "Put the question word in the sentence and end with a question mark: तुम्हारा नाम क्या है? (What is your name?)",
+      "examples": [
+        {
+          "text": "तुम्हारा नाम क्या है?",
+          "say": "Tumhaaraa naam kyaa hai?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "स्कूल कहाँ है?",
+          "say": "Skool kahaan hai?",
+          "en": "Where is the school?"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "what",
+          "hi": "क्या",
+          "hiSay": "Kyaa"
+        },
+        {
+          "en": "who",
+          "hi": "कौन",
+          "hiSay": "Kaun"
+        },
+        {
+          "en": "where",
+          "hi": "कहाँ",
+          "hiSay": "Kahaan"
+        },
+        {
+          "en": "when",
+          "hi": "कब",
+          "hiSay": "Kab"
+        },
+        {
+          "en": "why",
+          "hi": "क्यों",
+          "hiSay": "Kyon"
+        },
+        {
+          "en": "how",
+          "hi": "कैसे",
+          "hiSay": "Kaise"
+        },
+        {
+          "en": "how many",
+          "hi": "कितने",
+          "hiSay": "Kitne"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "what = ___",
+          "options": [
+            "क्यों",
+            "कब",
+            "क्या"
+          ],
+          "answer": "क्या"
+        },
+        {
+          "text": "who = ___",
+          "options": [
+            "कितने",
+            "कौन",
+            "क्या"
+          ],
+          "answer": "कौन"
+        },
+        {
+          "text": "where = ___",
+          "options": [
+            "कहाँ",
+            "क्यों",
+            "कब"
+          ],
+          "answer": "कहाँ"
+        },
+        {
+          "text": "when = ___",
+          "options": [
+            "क्या",
+            "कितने",
+            "कब"
+          ],
+          "answer": "कब"
+        },
+        {
+          "text": "why = ___",
+          "options": [
+            "कहाँ",
+            "क्यों",
+            "कब"
+          ],
+          "answer": "क्यों"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "तुम्हारा नाम क्या है?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "वह कौन है?",
+          "en": "Who is that?"
+        },
+        {
+          "text": "तुम्हारे पास कितनी पेंसिलें हैं?",
+          "en": "How many pencils do you have?"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write three questions to ask a friend, using क्या, कहाँ and कितने."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"what\"?",
+        "options": [
+          {
+            "label": "क्यों"
+          },
+          {
+            "label": "कब"
+          },
+          {
+            "label": "क्या"
+          }
+        ],
+        "answer": "क्या",
+        "hintLadder": [
+          "Think of: what.",
+          "It begins with क.",
+          "Say it: Kyaa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"who\"?",
+        "options": [
+          {
+            "label": "कितने"
+          },
+          {
+            "label": "कौन"
+          },
+          {
+            "label": "क्या"
+          }
+        ],
+        "answer": "कौन",
+        "hintLadder": [
+          "Think of: who.",
+          "It begins with क.",
+          "Say it: Kaun."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"where\"?",
+        "options": [
+          {
+            "label": "कहाँ"
+          },
+          {
+            "label": "क्यों"
+          },
+          {
+            "label": "कब"
+          }
+        ],
+        "answer": "कहाँ",
+        "hintLadder": [
+          "Think of: where.",
+          "It begins with क.",
+          "Say it: Kahaan."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does कब (Kab) mean?",
+        "options": [
+          {
+            "label": "what"
+          },
+          {
+            "label": "how many"
+          },
+          {
+            "label": "when"
+          }
+        ],
+        "answer": "when",
+        "hintLadder": [
+          "Say it aloud: Kab.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does क्यों (Kyon) mean?",
+        "options": [
+          {
+            "label": "where"
+          },
+          {
+            "label": "why"
+          },
+          {
+            "label": "when"
+          }
+        ],
+        "answer": "why",
+        "hintLadder": [
+          "Say it aloud: Kyon.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does कैसे (Kaise) mean?",
+        "options": [
+          {
+            "label": "how"
+          },
+          {
+            "label": "what"
+          },
+          {
+            "label": "how many"
+          }
+        ],
+        "answer": "how",
+        "hintLadder": [
+          "Say it aloud: Kaise.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"how\"?",
+        "options": [
+          {
+            "label": "कब"
+          },
+          {
+            "label": "कहाँ"
+          },
+          {
+            "label": "कैसे"
+          }
+        ],
+        "answer": "कैसे",
+        "hintLadder": [
+          "Think of: how.",
+          "It begins with क.",
+          "Say it: Kaise."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"how many\"?",
+        "options": [
+          {
+            "label": "कैसे"
+          },
+          {
+            "label": "कितने"
+          },
+          {
+            "label": "क्या"
+          }
+        ],
+        "answer": "कितने",
+        "hintLadder": [
+          "Think of: how many.",
+          "It begins with क.",
+          "Say it: Kitne."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"when\"?",
+        "options": [
+          {
+            "label": "कब"
+          },
+          {
+            "label": "क्यों"
+          },
+          {
+            "label": "कहाँ"
+          }
+        ],
+        "answer": "कब",
+        "hintLadder": [
+          "Think of: when.",
+          "It begins with क.",
+          "Say it: Kab."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does कितने (Kitne) mean?",
+        "options": [
+          {
+            "label": "what"
+          },
+          {
+            "label": "how"
+          },
+          {
+            "label": "how many"
+          }
+        ],
+        "answer": "how many",
+        "hintLadder": [
+          "Say it aloud: Kitne.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does क्या (Kyaa) mean?",
+        "options": [
+          {
+            "label": "when"
+          },
+          {
+            "label": "what"
+          },
+          {
+            "label": "why"
+          }
+        ],
+        "answer": "what",
+        "hintLadder": [
+          "Say it aloud: Kyaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does कौन (Kaun) mean?",
+        "options": [
+          {
+            "label": "who"
+          },
+          {
+            "label": "what"
+          },
+          {
+            "label": "how many"
+          }
+        ],
+        "answer": "who",
+        "hintLadder": [
+          "Say it aloud: Kaun.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does कहाँ (Kahaan) mean?",
+        "options": [
+          {
+            "label": "why"
+          },
+          {
+            "label": "when"
+          },
+          {
+            "label": "where"
+          }
+        ],
+        "answer": "where",
+        "hintLadder": [
+          "Say it aloud: Kahaan.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"why\"?",
+        "options": [
+          {
+            "label": "कितने"
+          },
+          {
+            "label": "क्यों"
+          },
+          {
+            "label": "क्या"
+          }
+        ],
+        "answer": "क्यों",
+        "hintLadder": [
+          "Think of: why.",
+          "It begins with क.",
+          "Say it: Kyon."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Ask someone at home three questions in Hindi.",
+  "revisionCard": {
+    "summary": "क्या what, कौन who, कहाँ where, कब when, क्यों why, कैसे how, कितने how many.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · Grammar: question words",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 290
+}

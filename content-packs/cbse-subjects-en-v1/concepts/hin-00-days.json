@@ -1,0 +1,554 @@
+{
+  "id": "hin-00-days",
+  "subject": "hindi",
+  "cls": "PP2",
+  "name": "सप्ताह के दिन · Days of the Week",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The seven days of the week in Hindi, from रविवार (Sunday) to शनिवार (Saturday).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "रविवार",
+          "lang": "hi",
+          "say": "Ravivaar",
+          "en": "Sunday"
+        },
+        {
+          "text": "सोमवार",
+          "lang": "hi",
+          "say": "Somvaar",
+          "en": "Monday"
+        },
+        {
+          "text": "मंगलवार",
+          "lang": "hi",
+          "say": "Mangalvaar",
+          "en": "Tuesday"
+        },
+        {
+          "text": "बुधवार",
+          "lang": "hi",
+          "say": "Budhvaar",
+          "en": "Wednesday"
+        },
+        {
+          "text": "गुरुवार",
+          "lang": "hi",
+          "say": "Guruvaar",
+          "en": "Thursday"
+        },
+        {
+          "text": "शुक्रवार",
+          "lang": "hi",
+          "say": "Shukravaar",
+          "en": "Friday"
+        },
+        {
+          "text": "शनिवार",
+          "lang": "hi",
+          "say": "Shanivaar",
+          "en": "Saturday"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Every day ends in वार",
+      "lang": "hi",
+      "rule": "Each day's name ends in वार: रवि + वार = रविवार.",
+      "examples": [
+        {
+          "text": "आज सोमवार है।",
+          "say": "Aaj somvaar hai.",
+          "en": "Today is Monday."
+        },
+        {
+          "text": "रविवार को छुट्टी है।",
+          "say": "Ravivaar ko chhuttee hai.",
+          "en": "Sunday is a holiday."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Sunday",
+          "hi": "रविवार",
+          "hiSay": "Ravivaar"
+        },
+        {
+          "en": "Monday",
+          "hi": "सोमवार",
+          "hiSay": "Somvaar"
+        },
+        {
+          "en": "Tuesday",
+          "hi": "मंगलवार",
+          "hiSay": "Mangalvaar"
+        },
+        {
+          "en": "Wednesday",
+          "hi": "बुधवार",
+          "hiSay": "Budhvaar"
+        },
+        {
+          "en": "Thursday",
+          "hi": "गुरुवार",
+          "hiSay": "Guruvaar"
+        },
+        {
+          "en": "Friday",
+          "hi": "शुक्रवार",
+          "hiSay": "Shukravaar"
+        },
+        {
+          "en": "Saturday",
+          "hi": "शनिवार",
+          "hiSay": "Shanivaar"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Sunday = ___",
+          "options": [
+            "गुरुवार",
+            "बुधवार",
+            "रविवार"
+          ],
+          "answer": "रविवार"
+        },
+        {
+          "text": "Monday = ___",
+          "options": [
+            "शनिवार",
+            "सोमवार",
+            "रविवार"
+          ],
+          "answer": "सोमवार"
+        },
+        {
+          "text": "Tuesday = ___",
+          "options": [
+            "मंगलवार",
+            "गुरुवार",
+            "बुधवार"
+          ],
+          "answer": "मंगलवार"
+        },
+        {
+          "text": "Wednesday = ___",
+          "options": [
+            "रविवार",
+            "शनिवार",
+            "बुधवार"
+          ],
+          "answer": "बुधवार"
+        },
+        {
+          "text": "Thursday = ___",
+          "options": [
+            "मंगलवार",
+            "गुरुवार",
+            "बुधवार"
+          ],
+          "answer": "गुरुवार"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "रविवार",
+          "en": "Sunday"
+        },
+        {
+          "text": "सोमवार",
+          "en": "Monday"
+        },
+        {
+          "text": "मंगलवार",
+          "en": "Tuesday"
+        },
+        {
+          "text": "बुधवार",
+          "en": "Wednesday"
+        },
+        {
+          "text": "गुरुवार",
+          "en": "Thursday"
+        },
+        {
+          "text": "शुक्रवार",
+          "en": "Friday"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Say today's day in Hindi every morning this week."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"Sunday\"?",
+        "options": [
+          {
+            "label": "गुरुवार"
+          },
+          {
+            "label": "बुधवार"
+          },
+          {
+            "label": "रविवार"
+          }
+        ],
+        "answer": "रविवार",
+        "hintLadder": [
+          "Think of: Sunday.",
+          "It begins with र.",
+          "Say it: Ravivaar."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"Monday\"?",
+        "options": [
+          {
+            "label": "शनिवार"
+          },
+          {
+            "label": "सोमवार"
+          },
+          {
+            "label": "रविवार"
+          }
+        ],
+        "answer": "सोमवार",
+        "hintLadder": [
+          "Think of: Monday.",
+          "It begins with स.",
+          "Say it: Somvaar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"Tuesday\"?",
+        "options": [
+          {
+            "label": "मंगलवार"
+          },
+          {
+            "label": "गुरुवार"
+          },
+          {
+            "label": "बुधवार"
+          }
+        ],
+        "answer": "मंगलवार",
+        "hintLadder": [
+          "Think of: Tuesday.",
+          "It begins with म.",
+          "Say it: Mangalvaar."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does बुधवार (Budhvaar) mean?",
+        "options": [
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          },
+          {
+            "label": "Wednesday"
+          }
+        ],
+        "answer": "Wednesday",
+        "hintLadder": [
+          "Say it aloud: Budhvaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does गुरुवार (Guruvaar) mean?",
+        "options": [
+          {
+            "label": "Tuesday"
+          },
+          {
+            "label": "Thursday"
+          },
+          {
+            "label": "Wednesday"
+          }
+        ],
+        "answer": "Thursday",
+        "hintLadder": [
+          "Say it aloud: Guruvaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does शुक्रवार (Shukravaar) mean?",
+        "options": [
+          {
+            "label": "Friday"
+          },
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          }
+        ],
+        "answer": "Friday",
+        "hintLadder": [
+          "Say it aloud: Shukravaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"Friday\"?",
+        "options": [
+          {
+            "label": "बुधवार"
+          },
+          {
+            "label": "मंगलवार"
+          },
+          {
+            "label": "शुक्रवार"
+          }
+        ],
+        "answer": "शुक्रवार",
+        "hintLadder": [
+          "Think of: Friday.",
+          "It begins with श.",
+          "Say it: Shukravaar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"Saturday\"?",
+        "options": [
+          {
+            "label": "शुक्रवार"
+          },
+          {
+            "label": "शनिवार"
+          },
+          {
+            "label": "रविवार"
+          }
+        ],
+        "answer": "शनिवार",
+        "hintLadder": [
+          "Think of: Saturday.",
+          "It begins with श.",
+          "Say it: Shanivaar."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"Wednesday\"?",
+        "options": [
+          {
+            "label": "बुधवार"
+          },
+          {
+            "label": "गुरुवार"
+          },
+          {
+            "label": "मंगलवार"
+          }
+        ],
+        "answer": "बुधवार",
+        "hintLadder": [
+          "Think of: Wednesday.",
+          "It begins with ब.",
+          "Say it: Budhvaar."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does शनिवार (Shanivaar) mean?",
+        "options": [
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Friday"
+          },
+          {
+            "label": "Saturday"
+          }
+        ],
+        "answer": "Saturday",
+        "hintLadder": [
+          "Say it aloud: Shanivaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does रविवार (Ravivaar) mean?",
+        "options": [
+          {
+            "label": "Wednesday"
+          },
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Thursday"
+          }
+        ],
+        "answer": "Sunday",
+        "hintLadder": [
+          "Say it aloud: Ravivaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does सोमवार (Somvaar) mean?",
+        "options": [
+          {
+            "label": "Monday"
+          },
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          }
+        ],
+        "answer": "Monday",
+        "hintLadder": [
+          "Say it aloud: Somvaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does मंगलवार (Mangalvaar) mean?",
+        "options": [
+          {
+            "label": "Thursday"
+          },
+          {
+            "label": "Wednesday"
+          },
+          {
+            "label": "Tuesday"
+          }
+        ],
+        "answer": "Tuesday",
+        "hintLadder": [
+          "Say it aloud: Mangalvaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"Thursday\"?",
+        "options": [
+          {
+            "label": "शनिवार"
+          },
+          {
+            "label": "गुरुवार"
+          },
+          {
+            "label": "रविवार"
+          }
+        ],
+        "answer": "गुरुवार",
+        "hintLadder": [
+          "Think of: Thursday.",
+          "It begins with ग.",
+          "Say it: Guruvaar."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the seven days in Hindi, starting with रविवार.",
+  "revisionCard": {
+    "summary": "रविवार, सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · Hindi · Words: days of the week",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 90
+}

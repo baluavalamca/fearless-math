@@ -1,0 +1,576 @@
+{
+  "id": "hin-04-disha-samay",
+  "subject": "hindi",
+  "name": "दिशाएँ और समय · Directions and Time of Day",
+  "grade": 4,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The four directions (पूर्व, पश्चिम, उत्तर, दक्षिण) and the times of day (सुबह, दोपहर, शाम, रात).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "पूर्व",
+          "lang": "hi",
+          "say": "Poorv",
+          "en": "east",
+          "emoji": "🌅"
+        },
+        {
+          "text": "पश्चिम",
+          "lang": "hi",
+          "say": "Pashchim",
+          "en": "west",
+          "emoji": "🌇"
+        },
+        {
+          "text": "उत्तर",
+          "lang": "hi",
+          "say": "Uttar",
+          "en": "north"
+        },
+        {
+          "text": "दक्षिण",
+          "lang": "hi",
+          "say": "Dakshin",
+          "en": "south"
+        },
+        {
+          "text": "सुबह",
+          "lang": "hi",
+          "say": "Subah",
+          "en": "morning",
+          "emoji": "🌄"
+        },
+        {
+          "text": "दोपहर",
+          "lang": "hi",
+          "say": "Dophar",
+          "en": "afternoon",
+          "emoji": "☀️"
+        },
+        {
+          "text": "शाम",
+          "lang": "hi",
+          "say": "Shaam",
+          "en": "evening",
+          "emoji": "🌆"
+        },
+        {
+          "text": "रात",
+          "lang": "hi",
+          "say": "Raat",
+          "en": "night",
+          "emoji": "🌙"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "The sun shows the way",
+      "lang": "hi",
+      "rule": "The sun rises in the पूर्व (east) in the सुबह (morning) and sets in the पश्चिम (west) in the शाम (evening).",
+      "examples": [
+        {
+          "text": "सूरज पूर्व में उगता है।",
+          "say": "Sooraj poorv men ugtaa hai.",
+          "en": "The sun rises in the east."
+        },
+        {
+          "text": "सूरज पश्चिम में डूबता है।",
+          "say": "Sooraj pashchim men doobtaa hai.",
+          "en": "The sun sets in the west."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🌅",
+          "en": "east",
+          "hi": "पूर्व",
+          "hiSay": "Poorv"
+        },
+        {
+          "emoji": "🌇",
+          "en": "west",
+          "hi": "पश्चिम",
+          "hiSay": "Pashchim"
+        },
+        {
+          "en": "north",
+          "hi": "उत्तर",
+          "hiSay": "Uttar"
+        },
+        {
+          "en": "south",
+          "hi": "दक्षिण",
+          "hiSay": "Dakshin"
+        },
+        {
+          "emoji": "🌄",
+          "en": "morning",
+          "hi": "सुबह",
+          "hiSay": "Subah"
+        },
+        {
+          "emoji": "☀️",
+          "en": "afternoon",
+          "hi": "दोपहर",
+          "hiSay": "Dophar"
+        },
+        {
+          "emoji": "🌆",
+          "en": "evening",
+          "hi": "शाम",
+          "hiSay": "Shaam"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "hi": "रात",
+          "hiSay": "Raat"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🌅 east = ___",
+          "options": [
+            "सुबह",
+            "उत्तर",
+            "पूर्व"
+          ],
+          "answer": "पूर्व"
+        },
+        {
+          "text": "🌇 west = ___",
+          "options": [
+            "दोपहर",
+            "पश्चिम",
+            "रात"
+          ],
+          "answer": "पश्चिम"
+        },
+        {
+          "text": "north = ___",
+          "options": [
+            "उत्तर",
+            "दक्षिण",
+            "पूर्व"
+          ],
+          "answer": "उत्तर"
+        },
+        {
+          "text": "south = ___",
+          "options": [
+            "शाम",
+            "सुबह",
+            "दक्षिण"
+          ],
+          "answer": "दक्षिण"
+        },
+        {
+          "text": "🌄 morning = ___",
+          "options": [
+            "रात",
+            "सुबह",
+            "पश्चिम"
+          ],
+          "answer": "सुबह"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "पूर्व",
+          "en": "east"
+        },
+        {
+          "text": "पश्चिम",
+          "en": "west"
+        },
+        {
+          "text": "उत्तर",
+          "en": "north"
+        },
+        {
+          "text": "दक्षिण",
+          "en": "south"
+        },
+        {
+          "text": "सुबह",
+          "en": "morning"
+        },
+        {
+          "text": "दोपहर",
+          "en": "afternoon"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Stand in the morning sun: which direction are you facing? Write the four directions."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🌅 Which word means \"east\"?",
+        "options": [
+          {
+            "label": "सुबह"
+          },
+          {
+            "label": "उत्तर"
+          },
+          {
+            "label": "पूर्व"
+          }
+        ],
+        "answer": "पूर्व",
+        "hintLadder": [
+          "Think of: east.",
+          "It begins with प.",
+          "Say it: Poorv."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🌇 Which word means \"west\"?",
+        "options": [
+          {
+            "label": "दोपहर"
+          },
+          {
+            "label": "पश्चिम"
+          },
+          {
+            "label": "रात"
+          }
+        ],
+        "answer": "पश्चिम",
+        "hintLadder": [
+          "Think of: west.",
+          "It begins with प.",
+          "Say it: Pashchim."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"north\"?",
+        "options": [
+          {
+            "label": "उत्तर"
+          },
+          {
+            "label": "दक्षिण"
+          },
+          {
+            "label": "पूर्व"
+          }
+        ],
+        "answer": "उत्तर",
+        "hintLadder": [
+          "Think of: north.",
+          "It begins with उ.",
+          "Say it: Uttar."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does दक्षिण (Dakshin) mean?",
+        "options": [
+          {
+            "label": "evening"
+          },
+          {
+            "label": "morning"
+          },
+          {
+            "label": "south"
+          }
+        ],
+        "answer": "south",
+        "hintLadder": [
+          "Say it aloud: Dakshin.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does सुबह (Subah) mean?",
+        "options": [
+          {
+            "label": "night"
+          },
+          {
+            "label": "morning"
+          },
+          {
+            "label": "west"
+          }
+        ],
+        "answer": "morning",
+        "hintLadder": [
+          "Say it aloud: Subah.",
+          "Think of the picture 🌄.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does दोपहर (Dophar) mean?",
+        "options": [
+          {
+            "label": "afternoon"
+          },
+          {
+            "label": "morning"
+          },
+          {
+            "label": "north"
+          }
+        ],
+        "answer": "afternoon",
+        "hintLadder": [
+          "Say it aloud: Dophar.",
+          "Think of the picture ☀️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "☀️ Which word means \"afternoon\"?",
+        "options": [
+          {
+            "label": "पूर्व"
+          },
+          {
+            "label": "शाम"
+          },
+          {
+            "label": "दोपहर"
+          }
+        ],
+        "answer": "दोपहर",
+        "hintLadder": [
+          "Think of: afternoon.",
+          "It begins with द.",
+          "Say it: Dophar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🌆 Which word means \"evening\"?",
+        "options": [
+          {
+            "label": "पश्चिम"
+          },
+          {
+            "label": "शाम"
+          },
+          {
+            "label": "दक्षिण"
+          }
+        ],
+        "answer": "शाम",
+        "hintLadder": [
+          "Think of: evening.",
+          "It begins with श.",
+          "Say it: Shaam."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🌙 Which word means \"night\"?",
+        "options": [
+          {
+            "label": "रात"
+          },
+          {
+            "label": "शाम"
+          },
+          {
+            "label": "सुबह"
+          }
+        ],
+        "answer": "रात",
+        "hintLadder": [
+          "Think of: night.",
+          "It begins with र.",
+          "Say it: Raat."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does शाम (Shaam) mean?",
+        "options": [
+          {
+            "label": "north"
+          },
+          {
+            "label": "east"
+          },
+          {
+            "label": "evening"
+          }
+        ],
+        "answer": "evening",
+        "hintLadder": [
+          "Say it aloud: Shaam.",
+          "Think of the picture 🌆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does रात (Raat) mean?",
+        "options": [
+          {
+            "label": "south"
+          },
+          {
+            "label": "night"
+          },
+          {
+            "label": "afternoon"
+          }
+        ],
+        "answer": "night",
+        "hintLadder": [
+          "Say it aloud: Raat.",
+          "Think of the picture 🌙.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does पूर्व (Poorv) mean?",
+        "options": [
+          {
+            "label": "east"
+          },
+          {
+            "label": "north"
+          },
+          {
+            "label": "night"
+          }
+        ],
+        "answer": "east",
+        "hintLadder": [
+          "Say it aloud: Poorv.",
+          "Think of the picture 🌅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does पश्चिम (Pashchim) mean?",
+        "options": [
+          {
+            "label": "afternoon"
+          },
+          {
+            "label": "south"
+          },
+          {
+            "label": "west"
+          }
+        ],
+        "answer": "west",
+        "hintLadder": [
+          "Say it aloud: Pashchim.",
+          "Think of the picture 🌇.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does उत्तर (Uttar) mean?",
+        "options": [
+          {
+            "label": "evening"
+          },
+          {
+            "label": "north"
+          },
+          {
+            "label": "east"
+          }
+        ],
+        "answer": "north",
+        "hintLadder": [
+          "Say it aloud: Uttar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone where the sun rises and name all four directions in Hindi.",
+  "revisionCard": {
+    "summary": "पूर्व east, पश्चिम west, उत्तर north, दक्षिण south; सुबह, दोपहर, शाम, रात.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · शब्द: दिशाएँ और समय",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 440
+}

@@ -1,0 +1,619 @@
+{
+  "id": "tel-03-visheshanalu",
+  "subject": "telugu",
+  "name": "విశేషణాలు · Describing Words",
+  "grade": 3,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A విశేషణం tells what a noun is like: ఎర్రని పువ్వు (red flower), పెద్ద ఇల్లు (big house).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ఎర్రని",
+          "lang": "te",
+          "say": "Errani",
+          "en": "red",
+          "emoji": "🔴"
+        },
+        {
+          "text": "పెద్ద",
+          "lang": "te",
+          "say": "Pedda",
+          "en": "big",
+          "emoji": "🐘"
+        },
+        {
+          "text": "తియ్యని",
+          "lang": "te",
+          "say": "Tiyyani",
+          "en": "sweet",
+          "emoji": "🍬"
+        },
+        {
+          "text": "అందమైన",
+          "lang": "te",
+          "say": "Andamaina",
+          "en": "beautiful",
+          "emoji": "🌸"
+        },
+        {
+          "text": "పువ్వు",
+          "lang": "te",
+          "say": "Puvvu",
+          "en": "flower",
+          "emoji": "🌺"
+        },
+        {
+          "text": "ఇల్లు",
+          "lang": "te",
+          "say": "Illu",
+          "en": "house",
+          "emoji": "🏠"
+        },
+        {
+          "text": "మామిడిపండు",
+          "lang": "te",
+          "say": "Maamidipandu",
+          "en": "mango",
+          "emoji": "🥭"
+        },
+        {
+          "text": "బొమ్మ",
+          "lang": "te",
+          "say": "Bomma",
+          "en": "doll / toy",
+          "emoji": "🧸"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Before the noun",
+      "lang": "te",
+      "rule": "In Telugu the describing word comes before the naming word: ఎర్రని + పువ్వు = ఎర్రని పువ్వు.",
+      "examples": [
+        {
+          "text": "ఎర్రని పువ్వు",
+          "say": "Errani puvvu",
+          "en": "a red flower"
+        },
+        {
+          "text": "తియ్యని మామిడిపండు",
+          "say": "Tiyyani maamidipandu",
+          "en": "a sweet mango"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🔴",
+          "en": "red",
+          "te": "ఎర్రని",
+          "teSay": "Errani"
+        },
+        {
+          "emoji": "🐘",
+          "en": "big",
+          "te": "పెద్ద",
+          "teSay": "Pedda"
+        },
+        {
+          "emoji": "🍬",
+          "en": "sweet",
+          "te": "తియ్యని",
+          "teSay": "Tiyyani"
+        },
+        {
+          "emoji": "🌸",
+          "en": "beautiful",
+          "te": "అందమైన",
+          "teSay": "Andamaina"
+        },
+        {
+          "emoji": "🌺",
+          "en": "flower",
+          "te": "పువ్వు",
+          "teSay": "Puvvu"
+        },
+        {
+          "emoji": "🏠",
+          "en": "house",
+          "te": "ఇల్లు",
+          "teSay": "Illu"
+        },
+        {
+          "emoji": "🥭",
+          "en": "mango",
+          "te": "మామిడిపండు",
+          "teSay": "Maamidipandu"
+        },
+        {
+          "emoji": "🧸",
+          "en": "doll / toy",
+          "te": "బొమ్మ",
+          "teSay": "Bomma"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Describing or naming?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "v",
+          "label": "విశేషణం (describing word)",
+          "emoji": "🎨"
+        },
+        {
+          "id": "n",
+          "label": "నామవాచకం (naming word)",
+          "emoji": "🏷️"
+        }
+      ],
+      "items": [
+        {
+          "label": "ఎర్రని",
+          "emoji": "🔴",
+          "group": "v"
+        },
+        {
+          "label": "పెద్ద",
+          "emoji": "🐘",
+          "group": "v"
+        },
+        {
+          "label": "తియ్యని",
+          "emoji": "🍬",
+          "group": "v"
+        },
+        {
+          "label": "అందమైన",
+          "emoji": "🌸",
+          "group": "v"
+        },
+        {
+          "label": "పువ్వు",
+          "emoji": "🌺",
+          "group": "n"
+        },
+        {
+          "label": "ఇల్లు",
+          "emoji": "🏠",
+          "group": "n"
+        },
+        {
+          "label": "మామిడిపండు",
+          "emoji": "🥭",
+          "group": "n"
+        },
+        {
+          "label": "బొమ్మ",
+          "emoji": "🧸",
+          "group": "n"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🔴 red = ___",
+          "options": [
+            "పువ్వు",
+            "తియ్యని",
+            "ఎర్రని"
+          ],
+          "answer": "ఎర్రని"
+        },
+        {
+          "text": "🐘 big = ___",
+          "options": [
+            "ఇల్లు",
+            "పెద్ద",
+            "బొమ్మ"
+          ],
+          "answer": "పెద్ద"
+        },
+        {
+          "text": "🍬 sweet = ___",
+          "options": [
+            "తియ్యని",
+            "అందమైన",
+            "ఎర్రని"
+          ],
+          "answer": "తియ్యని"
+        },
+        {
+          "text": "🌸 beautiful = ___",
+          "options": [
+            "మామిడిపండు",
+            "పువ్వు",
+            "అందమైన"
+          ],
+          "answer": "అందమైన"
+        },
+        {
+          "text": "🌺 flower = ___",
+          "options": [
+            "బొమ్మ",
+            "పువ్వు",
+            "పెద్ద"
+          ],
+          "answer": "పువ్వు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "ఎర్రని పువ్వు",
+          "en": "a red flower"
+        },
+        {
+          "text": "పెద్ద ఇల్లు",
+          "en": "a big house"
+        },
+        {
+          "text": "తియ్యని మామిడిపండు",
+          "en": "a sweet mango"
+        },
+        {
+          "text": "అందమైన బొమ్మ",
+          "en": "a beautiful doll"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four things with a describing word before each: తెల్లని పాలు …"
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🔴 Which word means \"red\"?",
+        "options": [
+          {
+            "label": "పువ్వు"
+          },
+          {
+            "label": "తియ్యని"
+          },
+          {
+            "label": "ఎర్రని"
+          }
+        ],
+        "answer": "ఎర్రని",
+        "hintLadder": [
+          "Think of: red.",
+          "It begins with ఎ.",
+          "Say it: Errani."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐘 Which word means \"big\"?",
+        "options": [
+          {
+            "label": "ఇల్లు"
+          },
+          {
+            "label": "పెద్ద"
+          },
+          {
+            "label": "బొమ్మ"
+          }
+        ],
+        "answer": "పెద్ద",
+        "hintLadder": [
+          "Think of: big.",
+          "It begins with ప.",
+          "Say it: Pedda."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🍬 Which word means \"sweet\"?",
+        "options": [
+          {
+            "label": "తియ్యని"
+          },
+          {
+            "label": "అందమైన"
+          },
+          {
+            "label": "ఎర్రని"
+          }
+        ],
+        "answer": "తియ్యని",
+        "hintLadder": [
+          "Think of: sweet.",
+          "It begins with త.",
+          "Say it: Tiyyani."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does అందమైన (Andamaina) mean?",
+        "options": [
+          {
+            "label": "mango"
+          },
+          {
+            "label": "flower"
+          },
+          {
+            "label": "beautiful"
+          }
+        ],
+        "answer": "beautiful",
+        "hintLadder": [
+          "Say it aloud: Andamaina.",
+          "Think of the picture 🌸.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does పువ్వు (Puvvu) mean?",
+        "options": [
+          {
+            "label": "doll / toy"
+          },
+          {
+            "label": "flower"
+          },
+          {
+            "label": "big"
+          }
+        ],
+        "answer": "flower",
+        "hintLadder": [
+          "Say it aloud: Puvvu.",
+          "Think of the picture 🌺.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఇల్లు (Illu) mean?",
+        "options": [
+          {
+            "label": "house"
+          },
+          {
+            "label": "flower"
+          },
+          {
+            "label": "sweet"
+          }
+        ],
+        "answer": "house",
+        "hintLadder": [
+          "Say it aloud: Illu.",
+          "Think of the picture 🏠.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is ఎర్రని (red) a describing word (విశేషణం) or a naming word (నామవాచకం)?",
+        "options": [
+          {
+            "label": "నామవాచకం (naming word)"
+          },
+          {
+            "label": "విశేషణం (describing word)"
+          }
+        ],
+        "answer": "విశేషణం (describing word)",
+        "hintLadder": [
+          "A describing word tells what something is like.",
+          "ఎర్రని means \"red\".",
+          "It is a describing word (విశేషణం)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🏠 Which word means \"house\"?",
+        "options": [
+          {
+            "label": "పెద్ద"
+          },
+          {
+            "label": "ఇల్లు"
+          },
+          {
+            "label": "అందమైన"
+          }
+        ],
+        "answer": "ఇల్లు",
+        "hintLadder": [
+          "Think of: house.",
+          "It begins with ఇ.",
+          "Say it: Illu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is పెద్ద (big) a describing word (విశేషణం) or a naming word (నామవాచకం)?",
+        "options": [
+          {
+            "label": "నామవాచకం (naming word)"
+          },
+          {
+            "label": "విశేషణం (describing word)"
+          }
+        ],
+        "answer": "విశేషణం (describing word)",
+        "hintLadder": [
+          "A describing word tells what something is like.",
+          "పెద్ద means \"big\".",
+          "It is a describing word (విశేషణం)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is అందమైన (beautiful) a describing word (విశేషణం) or a naming word (నామవాచకం)?",
+        "options": [
+          {
+            "label": "విశేషణం (describing word)"
+          },
+          {
+            "label": "నామవాచకం (naming word)"
+          }
+        ],
+        "answer": "విశేషణం (describing word)",
+        "hintLadder": [
+          "A describing word tells what something is like.",
+          "అందమైన means \"beautiful\".",
+          "It is a describing word (విశేషణం)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🥭 Which word means \"mango\"?",
+        "options": [
+          {
+            "label": "అందమైన"
+          },
+          {
+            "label": "మామిడిపండు"
+          },
+          {
+            "label": "ఇల్లు"
+          }
+        ],
+        "answer": "మామిడిపండు",
+        "hintLadder": [
+          "Think of: mango.",
+          "It begins with మ.",
+          "Say it: Maamidipandu."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does మామిడిపండు (Maamidipandu) mean?",
+        "options": [
+          {
+            "label": "mango"
+          },
+          {
+            "label": "big"
+          },
+          {
+            "label": "doll / toy"
+          }
+        ],
+        "answer": "mango",
+        "hintLadder": [
+          "Say it aloud: Maamidipandu.",
+          "Think of the picture 🥭.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is పువ్వు (flower) a describing word (విశేషణం) or a naming word (నామవాచకం)?",
+        "options": [
+          {
+            "label": "విశేషణం (describing word)"
+          },
+          {
+            "label": "నామవాచకం (naming word)"
+          }
+        ],
+        "answer": "నామవాచకం (naming word)",
+        "hintLadder": [
+          "A naming word is a person, place or thing.",
+          "పువ్వు means \"flower\".",
+          "It is a naming word (నామవాచకం)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🧸 Which word means \"doll / toy\"?",
+        "options": [
+          {
+            "label": "ఇల్లు"
+          },
+          {
+            "label": "బొమ్మ"
+          },
+          {
+            "label": "ఎర్రని"
+          }
+        ],
+        "answer": "బొమ్మ",
+        "hintLadder": [
+          "Think of: doll / toy.",
+          "It begins with బ.",
+          "Say it: Bomma."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Describe three things at home in Telugu with a describing word each.",
+  "revisionCard": {
+    "summary": "విశేషణం describes a noun and comes before it: ఎర్రని పువ్వు, పెద్ద ఇల్లు.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Telugu · Grammar: adjectives",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 290
+}

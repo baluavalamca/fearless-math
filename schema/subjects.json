@@ -245,7 +245,9 @@
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "flow": "language",
     "lang": "hi",
@@ -716,5 +718,145 @@
       }
     },
     "flow": "social"
+  },
+  "sanskrit": {
+    "name": "Sanskrit · संस्कृतम्",
+    "icon": "📿",
+    "classes": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "flow": "language",
+    "lang": "sa",
+    "strands": {
+      "akshara": {
+        "name": "Letters & Sounds",
+        "icon": "🔠",
+        "world": "Akshara Garden"
+      },
+      "grammar": {
+        "name": "Grammar",
+        "icon": "📐",
+        "world": "Vyakarana Hall"
+      },
+      "reading": {
+        "name": "Reading",
+        "icon": "📖",
+        "world": "Reading Room"
+      },
+      "literature": {
+        "name": "Shlokas & Stories",
+        "icon": "📜",
+        "world": "Story Tree"
+      }
+    }
+  },
+  "arts": {
+    "name": "Arts",
+    "icon": "🎨",
+    "classes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "flow": "evs",
+    "strands": {
+      "visual-arts": {
+        "name": "Visual Arts",
+        "icon": "🖌️",
+        "world": "Art Studio"
+      },
+      "music": {
+        "name": "Music",
+        "icon": "🎵",
+        "world": "Music Room"
+      },
+      "dance": {
+        "name": "Dance & Movement",
+        "icon": "💃",
+        "world": "Dance Floor"
+      },
+      "theatre": {
+        "name": "Theatre",
+        "icon": "🎭",
+        "world": "Stage"
+      }
+    }
+  },
+  "pe": {
+    "name": "Physical Education & Well-being",
+    "icon": "⚽",
+    "classes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "flow": "evs",
+    "strands": {
+      "fitness": {
+        "name": "Fitness & Movement",
+        "icon": "🏃",
+        "world": "Playground"
+      },
+      "games": {
+        "name": "Games & Sports",
+        "icon": "🏏",
+        "world": "Sports Field"
+      },
+      "yoga": {
+        "name": "Yoga",
+        "icon": "🧘",
+        "world": "Yoga Garden"
+      },
+      "health": {
+        "name": "Health",
+        "icon": "❤️",
+        "world": "Health Corner"
+      }
+    }
+  },
+  "vocational": {
+    "name": "Skill & Vocational Education",
+    "icon": "🛠️",
+    "classes": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "flow": "evs",
+    "strands": {
+      "life-forms": {
+        "name": "Work with Life Forms",
+        "icon": "🌱",
+        "world": "Garden Lab"
+      },
+      "machines-materials": {
+        "name": "Work with Machines & Materials",
+        "icon": "⚙️",
+        "world": "Maker Lab"
+      },
+      "human-services": {
+        "name": "Work in Human Services",
+        "icon": "🤝",
+        "world": "Service Hub"
+      }
+    }
   }
 }

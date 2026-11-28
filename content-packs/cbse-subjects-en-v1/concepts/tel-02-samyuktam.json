@@ -1,0 +1,601 @@
+{
+  "id": "tel-02-samyuktam",
+  "subject": "telugu",
+  "name": "సంయుక్తాక్షరాలు, పొల్లు · Joined Letters",
+  "grade": 2,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-02-dvitvam"
+  ],
+  "whatIsIt": "Two different letters can join: స + త = స్త (పుస్తకం). Common ఒత్తులు: ్ర (ra), ్య (ya), ్వ (va). A letter with no vowel at all is written with పొల్లు: క్.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "చక్రం",
+          "lang": "te",
+          "say": "Chakram",
+          "en": "wheel",
+          "emoji": "🛞"
+        },
+        {
+          "text": "పుస్తకం",
+          "lang": "te",
+          "say": "Pustakam",
+          "en": "book",
+          "emoji": "📖"
+        },
+        {
+          "text": "సూర్యుడు",
+          "lang": "te",
+          "say": "Sooryudu",
+          "en": "the sun",
+          "emoji": "☀️"
+        },
+        {
+          "text": "ప్రయాణం",
+          "lang": "te",
+          "say": "Prayaanam",
+          "en": "journey",
+          "emoji": "🚆"
+        },
+        {
+          "text": "మిత్రుడు",
+          "lang": "te",
+          "say": "Mitrudu",
+          "en": "friend",
+          "emoji": "🤝"
+        },
+        {
+          "text": "శ్రమ",
+          "lang": "te",
+          "say": "Shrama",
+          "en": "hard work",
+          "emoji": "💪"
+        },
+        {
+          "text": "విద్య",
+          "lang": "te",
+          "say": "Vidya",
+          "en": "education",
+          "emoji": "🎒"
+        },
+        {
+          "text": "స్వరం",
+          "lang": "te",
+          "say": "Svaram",
+          "en": "voice",
+          "emoji": "🎤"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Joined letters",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "క్ర",
+          "ప్ర",
+          "త్ర",
+          "శ్ర"
+        ],
+        [
+          "ద్య",
+          "ర్య",
+          "క్య"
+        ],
+        [
+          "స్వ",
+          "ద్వ",
+          "త్వ"
+        ],
+        [
+          "స్త",
+          "ష్ట",
+          "క్ష"
+        ]
+      ],
+      "note": "Row 1: ర-ఒత్తు ్ర. Row 2: య-ఒత్తు ్య. Row 3: వ-ఒత్తు ్వ. Row 4: other pairs."
+    },
+    {
+      "kind": "rule",
+      "title": "Two letters, one sound",
+      "lang": "te",
+      "rule": "In a joined letter, say the first sound quickly and run straight into the second: చ-క్రం (cha-kram). పొల్లు (్) shows a letter with no vowel, as in క్ or న్.",
+      "examples": [
+        {
+          "text": "చక్రం",
+          "say": "Chakram",
+          "en": "wheel"
+        },
+        {
+          "text": "పుస్తకం",
+          "say": "Pustakam",
+          "en": "book"
+        },
+        {
+          "text": "సూర్యుడు",
+          "say": "Sooryudu",
+          "en": "the sun"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🛞",
+          "en": "wheel",
+          "te": "చక్రం",
+          "teSay": "Chakram"
+        },
+        {
+          "emoji": "📖",
+          "en": "book",
+          "te": "పుస్తకం",
+          "teSay": "Pustakam"
+        },
+        {
+          "emoji": "☀️",
+          "en": "the sun",
+          "te": "సూర్యుడు",
+          "teSay": "Sooryudu"
+        },
+        {
+          "emoji": "🚆",
+          "en": "journey",
+          "te": "ప్రయాణం",
+          "teSay": "Prayaanam"
+        },
+        {
+          "emoji": "🤝",
+          "en": "friend",
+          "te": "మిత్రుడు",
+          "teSay": "Mitrudu"
+        },
+        {
+          "emoji": "💪",
+          "en": "hard work",
+          "te": "శ్రమ",
+          "teSay": "Shrama"
+        },
+        {
+          "emoji": "🎒",
+          "en": "education",
+          "te": "విద్య",
+          "teSay": "Vidya"
+        },
+        {
+          "emoji": "🎤",
+          "en": "voice",
+          "te": "స్వరం",
+          "teSay": "Svaram"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🛞 wheel = ___",
+          "options": [
+            "మిత్రుడు",
+            "సూర్యుడు",
+            "చక్రం"
+          ],
+          "answer": "చక్రం"
+        },
+        {
+          "text": "📖 book = ___",
+          "options": [
+            "శ్రమ",
+            "పుస్తకం",
+            "స్వరం"
+          ],
+          "answer": "పుస్తకం"
+        },
+        {
+          "text": "☀️ the sun = ___",
+          "options": [
+            "సూర్యుడు",
+            "ప్రయాణం",
+            "చక్రం"
+          ],
+          "answer": "సూర్యుడు"
+        },
+        {
+          "text": "🚆 journey = ___",
+          "options": [
+            "విద్య",
+            "మిత్రుడు",
+            "ప్రయాణం"
+          ],
+          "answer": "ప్రయాణం"
+        },
+        {
+          "text": "🤝 friend = ___",
+          "options": [
+            "స్వరం",
+            "మిత్రుడు",
+            "పుస్తకం"
+          ],
+          "answer": "మిత్రుడు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "నేను పుస్తకం చదువుతాను.",
+          "en": "I read a book."
+        },
+        {
+          "text": "సూర్యుడు ఉదయించాడు.",
+          "en": "The sun has risen."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write చక్రం, పుస్తకం and సూర్యుడు and underline each joined letter."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🛞 Which word means \"wheel\"?",
+        "options": [
+          {
+            "label": "మిత్రుడు"
+          },
+          {
+            "label": "సూర్యుడు"
+          },
+          {
+            "label": "చక్రం"
+          }
+        ],
+        "answer": "చక్రం",
+        "hintLadder": [
+          "Think of: wheel.",
+          "It begins with చ.",
+          "Say it: Chakram."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "📖 Which word means \"book\"?",
+        "options": [
+          {
+            "label": "శ్రమ"
+          },
+          {
+            "label": "పుస్తకం"
+          },
+          {
+            "label": "స్వరం"
+          }
+        ],
+        "answer": "పుస్తకం",
+        "hintLadder": [
+          "Think of: book.",
+          "It begins with ప.",
+          "Say it: Pustakam."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "☀️ Which word means \"the sun\"?",
+        "options": [
+          {
+            "label": "సూర్యుడు"
+          },
+          {
+            "label": "ప్రయాణం"
+          },
+          {
+            "label": "చక్రం"
+          }
+        ],
+        "answer": "సూర్యుడు",
+        "hintLadder": [
+          "Think of: the sun.",
+          "It begins with స.",
+          "Say it: Sooryudu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ప్రయాణం (Prayaanam) mean?",
+        "options": [
+          {
+            "label": "education"
+          },
+          {
+            "label": "friend"
+          },
+          {
+            "label": "journey"
+          }
+        ],
+        "answer": "journey",
+        "hintLadder": [
+          "Say it aloud: Prayaanam.",
+          "Think of the picture 🚆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does మిత్రుడు (Mitrudu) mean?",
+        "options": [
+          {
+            "label": "voice"
+          },
+          {
+            "label": "friend"
+          },
+          {
+            "label": "book"
+          }
+        ],
+        "answer": "friend",
+        "hintLadder": [
+          "Say it aloud: Mitrudu.",
+          "Think of the picture 🤝.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does శ్రమ (Shrama) mean?",
+        "options": [
+          {
+            "label": "hard work"
+          },
+          {
+            "label": "friend"
+          },
+          {
+            "label": "the sun"
+          }
+        ],
+        "answer": "hard work",
+        "hintLadder": [
+          "Say it aloud: Shrama.",
+          "Think of the picture 💪.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "💪 Which word means \"hard work\"?",
+        "options": [
+          {
+            "label": "చక్రం"
+          },
+          {
+            "label": "విద్య"
+          },
+          {
+            "label": "శ్రమ"
+          }
+        ],
+        "answer": "శ్రమ",
+        "hintLadder": [
+          "Think of: hard work.",
+          "It begins with శ.",
+          "Say it: Shrama."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🎒 Which word means \"education\"?",
+        "options": [
+          {
+            "label": "పుస్తకం"
+          },
+          {
+            "label": "విద్య"
+          },
+          {
+            "label": "ప్రయాణం"
+          }
+        ],
+        "answer": "విద్య",
+        "hintLadder": [
+          "Think of: education.",
+          "It begins with వ.",
+          "Say it: Vidya."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🎤 Which word means \"voice\"?",
+        "options": [
+          {
+            "label": "స్వరం"
+          },
+          {
+            "label": "విద్య"
+          },
+          {
+            "label": "మిత్రుడు"
+          }
+        ],
+        "answer": "స్వరం",
+        "hintLadder": [
+          "Think of: voice.",
+          "It begins with స.",
+          "Say it: Svaram."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does విద్య (Vidya) mean?",
+        "options": [
+          {
+            "label": "the sun"
+          },
+          {
+            "label": "wheel"
+          },
+          {
+            "label": "education"
+          }
+        ],
+        "answer": "education",
+        "hintLadder": [
+          "Say it aloud: Vidya.",
+          "Think of the picture 🎒.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does స్వరం (Svaram) mean?",
+        "options": [
+          {
+            "label": "journey"
+          },
+          {
+            "label": "voice"
+          },
+          {
+            "label": "hard work"
+          }
+        ],
+        "answer": "voice",
+        "hintLadder": [
+          "Say it aloud: Svaram.",
+          "Think of the picture 🎤.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does చక్రం (Chakram) mean?",
+        "options": [
+          {
+            "label": "wheel"
+          },
+          {
+            "label": "the sun"
+          },
+          {
+            "label": "voice"
+          }
+        ],
+        "answer": "wheel",
+        "hintLadder": [
+          "Say it aloud: Chakram.",
+          "Think of the picture 🛞.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does పుస్తకం (Pustakam) mean?",
+        "options": [
+          {
+            "label": "hard work"
+          },
+          {
+            "label": "journey"
+          },
+          {
+            "label": "book"
+          }
+        ],
+        "answer": "book",
+        "hintLadder": [
+          "Say it aloud: Pustakam.",
+          "Think of the picture 📖.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does సూర్యుడు (Sooryudu) mean?",
+        "options": [
+          {
+            "label": "education"
+          },
+          {
+            "label": "the sun"
+          },
+          {
+            "label": "wheel"
+          }
+        ],
+        "answer": "the sun",
+        "hintLadder": [
+          "Say it aloud: Sooryudu.",
+          "Think of the picture ☀️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read పుస్తకం and సూర్యుడు and show which two letters joined.",
+  "revisionCard": {
+    "summary": "Joined letters: ్ర (చక్రం, ప్రయాణం), ్య (సూర్యుడు, విద్య), ్వ (స్వరం), స్త (పుస్తకం). పొల్లు ్ = no vowel.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Telugu · ఒత్తులు: సంయుక్తాక్షరాలు, పొల్లు",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 200
+}

@@ -46,6 +46,10 @@ function conceptCard(c) {
     subject: c.subject || "maths",
     // PP1 / PP2 share level 0; `cls` tells them apart (null for other classes).
     cls: c.cls || null,
+    // Teaching order inside a class (letters and signs are learned in a set order), else by id.
+    order: Number.isFinite(c.order) ? c.order : null,
+    // Lessons the AI tutor wrote for an NCERT chapter (checked, not yet reviewed by a teacher).
+    aiMade: /^AI tutor/.test((c.meta && c.meta.authoredBy) || ""),
     prerequisites: c.prerequisites,
     world: c.gameMission?.world || null,
     character: c.gameMission?.character || null,

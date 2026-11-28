@@ -1,0 +1,566 @@
+{
+  "id": "tel-01-deergham",
+  "subject": "telugu",
+  "name": "దీర్ఘం ( ా ) · The Long 'aa' Sign",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-00-hallulu-2"
+  ],
+  "whatIsIt": "The sign ా (దీర్ఘం) makes a letter's sound long: క → కా, ప → పా.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "తాత",
+          "lang": "te",
+          "say": "Taata",
+          "en": "grandfather",
+          "emoji": "👴"
+        },
+        {
+          "text": "మామ",
+          "lang": "te",
+          "say": "Maama",
+          "en": "uncle (mother's brother)"
+        },
+        {
+          "text": "పాప",
+          "lang": "te",
+          "say": "Paapa",
+          "en": "baby girl",
+          "emoji": "👶"
+        },
+        {
+          "text": "వాన",
+          "lang": "te",
+          "say": "Vaana",
+          "en": "rain",
+          "emoji": "🌧️"
+        },
+        {
+          "text": "బాట",
+          "lang": "te",
+          "say": "Baata",
+          "en": "path"
+        },
+        {
+          "text": "మాట",
+          "lang": "te",
+          "say": "Maata",
+          "en": "word (spoken)",
+          "emoji": "💬"
+        },
+        {
+          "text": "పాట",
+          "lang": "te",
+          "say": "Paata",
+          "en": "song",
+          "emoji": "🎵"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Letters with ా",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "కా",
+          "గా",
+          "చా",
+          "జా",
+          "టా"
+        ],
+        [
+          "డా",
+          "తా",
+          "దా",
+          "నా",
+          "పా"
+        ],
+        [
+          "బా",
+          "మా",
+          "యా",
+          "రా",
+          "లా"
+        ],
+        [
+          "వా",
+          "సా",
+          "హా"
+        ]
+      ],
+      "note": "క + ా = కా. Say the 'aa' long."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👴",
+          "en": "grandfather",
+          "te": "తాత",
+          "teSay": "Taata"
+        },
+        {
+          "en": "uncle (mother's brother)",
+          "te": "మామ",
+          "teSay": "Maama"
+        },
+        {
+          "emoji": "👶",
+          "en": "baby girl",
+          "te": "పాప",
+          "teSay": "Paapa"
+        },
+        {
+          "emoji": "🌧️",
+          "en": "rain",
+          "te": "వాన",
+          "teSay": "Vaana"
+        },
+        {
+          "en": "path",
+          "te": "బాట",
+          "teSay": "Baata"
+        },
+        {
+          "emoji": "💬",
+          "en": "word (spoken)",
+          "te": "మాట",
+          "teSay": "Maata"
+        },
+        {
+          "emoji": "🎵",
+          "en": "song",
+          "te": "పాట",
+          "teSay": "Paata"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👴 grandfather = ___",
+          "options": [
+            "బాట",
+            "వాన",
+            "తాత"
+          ],
+          "answer": "తాత"
+        },
+        {
+          "text": "uncle (mother's brother) = ___",
+          "options": [
+            "పాట",
+            "మామ",
+            "తాత"
+          ],
+          "answer": "మామ"
+        },
+        {
+          "text": "👶 baby girl = ___",
+          "options": [
+            "పాప",
+            "బాట",
+            "వాన"
+          ],
+          "answer": "పాప"
+        },
+        {
+          "text": "🌧️ rain = ___",
+          "options": [
+            "తాత",
+            "పాట",
+            "వాన"
+          ],
+          "answer": "వాన"
+        },
+        {
+          "text": "path = ___",
+          "options": [
+            "పాప",
+            "బాట",
+            "వాన"
+          ],
+          "answer": "బాట"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "తాత పాట పాడాడు.",
+          "en": "Grandfather sang a song."
+        },
+        {
+          "text": "వాన పడుతోంది.",
+          "en": "It is raining."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write కా, గా, తా, పా, మా five times each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👴 Which word means \"grandfather\"?",
+        "options": [
+          {
+            "label": "బాట"
+          },
+          {
+            "label": "వాన"
+          },
+          {
+            "label": "తాత"
+          }
+        ],
+        "answer": "తాత",
+        "hintLadder": [
+          "Think of: grandfather.",
+          "It begins with త.",
+          "Say it: Taata."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"uncle (mother's brother)\"?",
+        "options": [
+          {
+            "label": "పాట"
+          },
+          {
+            "label": "మామ"
+          },
+          {
+            "label": "తాత"
+          }
+        ],
+        "answer": "మామ",
+        "hintLadder": [
+          "Think of: uncle (mother's brother).",
+          "It begins with మ.",
+          "Say it: Maama."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👶 Which word means \"baby girl\"?",
+        "options": [
+          {
+            "label": "పాప"
+          },
+          {
+            "label": "బాట"
+          },
+          {
+            "label": "వాన"
+          }
+        ],
+        "answer": "పాప",
+        "hintLadder": [
+          "Think of: baby girl.",
+          "It begins with ప.",
+          "Say it: Paapa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does వాన (Vaana) mean?",
+        "options": [
+          {
+            "label": "grandfather"
+          },
+          {
+            "label": "song"
+          },
+          {
+            "label": "rain"
+          }
+        ],
+        "answer": "rain",
+        "hintLadder": [
+          "Say it aloud: Vaana.",
+          "Think of the picture 🌧️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does బాట (Baata) mean?",
+        "options": [
+          {
+            "label": "baby girl"
+          },
+          {
+            "label": "path"
+          },
+          {
+            "label": "rain"
+          }
+        ],
+        "answer": "path",
+        "hintLadder": [
+          "Say it aloud: Baata.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does మాట (Maata) mean?",
+        "options": [
+          {
+            "label": "word (spoken)"
+          },
+          {
+            "label": "grandfather"
+          },
+          {
+            "label": "song"
+          }
+        ],
+        "answer": "word (spoken)",
+        "hintLadder": [
+          "Say it aloud: Maata.",
+          "Think of the picture 💬.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in తాత (Taata)?",
+        "options": [
+          {
+            "label": "ఒత్వం ( ◌ొ )"
+          },
+          {
+            "label": "గుడి ( ◌ి )"
+          },
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          }
+        ],
+        "answer": "దీర్ఘం ( ◌ా )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Taata.",
+          "It is the దీర్ఘం ( ◌ా ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "💬 Which word means \"word (spoken)\"?",
+        "options": [
+          {
+            "label": "పాట"
+          },
+          {
+            "label": "మాట"
+          },
+          {
+            "label": "తాత"
+          }
+        ],
+        "answer": "మాట",
+        "hintLadder": [
+          "Think of: word (spoken).",
+          "It begins with మ.",
+          "Say it: Maata."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in మామ (Maama)?",
+        "options": [
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          },
+          {
+            "label": "గుడి దీర్ఘం ( ◌ీ )"
+          },
+          {
+            "label": "ఏత్వం ( ◌ే )"
+          }
+        ],
+        "answer": "దీర్ఘం ( ◌ా )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Maama.",
+          "It is the దీర్ఘం ( ◌ా ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in వాన (Vaana)?",
+        "options": [
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          },
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          }
+        ],
+        "answer": "దీర్ఘం ( ◌ా )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Vaana.",
+          "It is the దీర్ఘం ( ◌ా ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🎵 Which word means \"song\"?",
+        "options": [
+          {
+            "label": "పాప"
+          },
+          {
+            "label": "పాట"
+          },
+          {
+            "label": "వాన"
+          }
+        ],
+        "answer": "పాట",
+        "hintLadder": [
+          "Think of: song.",
+          "It begins with ప.",
+          "Say it: Paata."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does పాట (Paata) mean?",
+        "options": [
+          {
+            "label": "song"
+          },
+          {
+            "label": "grandfather"
+          },
+          {
+            "label": "word (spoken)"
+          }
+        ],
+        "answer": "song",
+        "hintLadder": [
+          "Say it aloud: Paata.",
+          "Think of the picture 🎵.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in బాట (Baata)?",
+        "options": [
+          {
+            "label": "గుడి ( ◌ి )"
+          },
+          {
+            "label": "ఎత్వం ( ◌ె )"
+          },
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          }
+        ],
+        "answer": "దీర్ఘం ( ◌ా )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Baata.",
+          "It is the దీర్ఘం ( ◌ా ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does తాత (Taata) mean?",
+        "options": [
+          {
+            "label": "song"
+          },
+          {
+            "label": "grandfather"
+          },
+          {
+            "label": "uncle (mother's brother)"
+          }
+        ],
+        "answer": "grandfather",
+        "hintLadder": [
+          "Say it aloud: Taata.",
+          "Think of the picture 👴.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone the ా sign and read తాత, పాప and వాన.",
+  "revisionCard": {
+    "summary": "ా is దీర్ఘం: క కా, ప పా, మ మా. తాత, మామ, పాప, వాన, పాట.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Telugu · గుణింతాలు: దీర్ఘం",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 100
+}

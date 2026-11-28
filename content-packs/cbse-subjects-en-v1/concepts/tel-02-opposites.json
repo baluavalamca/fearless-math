@@ -1,0 +1,615 @@
+{
+  "id": "tel-02-opposites",
+  "subject": "telugu",
+  "name": "వ్యతిరేక పదాలు · Opposites",
+  "grade": 2,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Opposite words (వ్యతిరేక పదాలు) mean very different things: పెద్ద (big) – చిన్న (small).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "పెద్ద · చిన్న",
+          "lang": "te",
+          "say": "Pedda · Chinna",
+          "en": "big · small",
+          "emoji": "🐘"
+        },
+        {
+          "text": "పగలు · రాత్రి",
+          "lang": "te",
+          "say": "Pagalu · Raatri",
+          "en": "day · night",
+          "emoji": "☀️"
+        },
+        {
+          "text": "వేడి · చల్లని",
+          "lang": "te",
+          "say": "Vēdi · Challani",
+          "en": "hot · cold",
+          "emoji": "🔥"
+        },
+        {
+          "text": "పైన · కింద",
+          "lang": "te",
+          "say": "Paina · Kinda",
+          "en": "above · below"
+        },
+        {
+          "text": "లోపల · బయట",
+          "lang": "te",
+          "say": "Lōpala · Bayata",
+          "en": "inside · outside"
+        },
+        {
+          "text": "మంచి · చెడు",
+          "lang": "te",
+          "say": "Manchi · Chedu",
+          "en": "good · bad"
+        },
+        {
+          "text": "ఎక్కువ · తక్కువ",
+          "lang": "te",
+          "say": "Ekkuva · Takkuva",
+          "en": "more · less"
+        },
+        {
+          "text": "ముందు · వెనుక",
+          "lang": "te",
+          "say": "Mundu · Venuka",
+          "en": "front · behind"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Pairs of opposites",
+      "lang": "te",
+      "rule": "Learn opposites in pairs. If something is not పెద్ద (big), it may be చిన్న (small).",
+      "examples": [
+        {
+          "text": "ఏనుగు పెద్దది.",
+          "say": "Ēnugu peddadi.",
+          "en": "The elephant is big."
+        },
+        {
+          "text": "చీమ చిన్నది.",
+          "say": "Cheema chinnadi.",
+          "en": "The ant is small."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🐘",
+          "en": "big",
+          "te": "పెద్ద",
+          "teSay": "Pedda"
+        },
+        {
+          "emoji": "🐜",
+          "en": "small",
+          "te": "చిన్న",
+          "teSay": "Chinna"
+        },
+        {
+          "emoji": "☀️",
+          "en": "day",
+          "te": "పగలు",
+          "teSay": "Pagalu"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "te": "రాత్రి",
+          "teSay": "Raatri"
+        },
+        {
+          "emoji": "🔥",
+          "en": "hot",
+          "te": "వేడి",
+          "teSay": "Vēdi"
+        },
+        {
+          "emoji": "🧊",
+          "en": "cold",
+          "te": "చల్లని",
+          "teSay": "Challani"
+        },
+        {
+          "en": "inside",
+          "te": "లోపల",
+          "teSay": "Lōpala"
+        },
+        {
+          "en": "outside",
+          "te": "బయట",
+          "teSay": "Bayata"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Find the opposite",
+      "prompt": "Tap a word, then tap its opposite.",
+      "pairs": [
+        {
+          "emoji": "🐘",
+          "left": "పెద్ద",
+          "right": "చిన్న"
+        },
+        {
+          "emoji": "☀️",
+          "left": "పగలు",
+          "right": "రాత్రి"
+        },
+        {
+          "emoji": "🔥",
+          "left": "వేడి",
+          "right": "చల్లని"
+        },
+        {
+          "left": "పైన",
+          "right": "కింద"
+        },
+        {
+          "left": "లోపల",
+          "right": "బయట"
+        },
+        {
+          "left": "మంచి",
+          "right": "చెడు"
+        },
+        {
+          "left": "ఎక్కువ",
+          "right": "తక్కువ"
+        },
+        {
+          "left": "ముందు",
+          "right": "వెనుక"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the opposite word.",
+      "items": [
+        {
+          "text": "పెద్ద (big) → ___",
+          "options": [
+            "బయట",
+            "చల్లని",
+            "చిన్న"
+          ],
+          "answer": "చిన్న"
+        },
+        {
+          "text": "పగలు (day) → ___",
+          "options": [
+            "చెడు",
+            "రాత్రి",
+            "వెనుక"
+          ],
+          "answer": "రాత్రి"
+        },
+        {
+          "text": "వేడి (hot) → ___",
+          "options": [
+            "చల్లని",
+            "కింద",
+            "చిన్న"
+          ],
+          "answer": "చల్లని"
+        },
+        {
+          "text": "పైన (above) → ___",
+          "options": [
+            "తక్కువ",
+            "బయట",
+            "కింద"
+          ],
+          "answer": "కింద"
+        },
+        {
+          "text": "లోపల (inside) → ___",
+          "options": [
+            "వెనుక",
+            "బయట",
+            "రాత్రి"
+          ],
+          "answer": "బయట"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "పెద్ద",
+          "en": "big"
+        },
+        {
+          "text": "చిన్న",
+          "en": "small"
+        },
+        {
+          "text": "పగలు",
+          "en": "day"
+        },
+        {
+          "text": "రాత్రి",
+          "en": "night"
+        },
+        {
+          "text": "వేడి",
+          "en": "hot"
+        },
+        {
+          "text": "చల్లని",
+          "en": "cold"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write three pairs of opposites and draw a picture for one pair."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐘 Which word means \"big\"?",
+        "options": [
+          {
+            "label": "వేడి"
+          },
+          {
+            "label": "పగలు"
+          },
+          {
+            "label": "పెద్ద"
+          }
+        ],
+        "answer": "పెద్ద",
+        "hintLadder": [
+          "Think of: big.",
+          "It begins with ప.",
+          "Say it: Pedda."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐜 Which word means \"small\"?",
+        "options": [
+          {
+            "label": "చల్లని"
+          },
+          {
+            "label": "చిన్న"
+          },
+          {
+            "label": "బయట"
+          }
+        ],
+        "answer": "చిన్న",
+        "hintLadder": [
+          "Think of: small.",
+          "It begins with చ.",
+          "Say it: Chinna."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "☀️ Which word means \"day\"?",
+        "options": [
+          {
+            "label": "పగలు"
+          },
+          {
+            "label": "రాత్రి"
+          },
+          {
+            "label": "పెద్ద"
+          }
+        ],
+        "answer": "పగలు",
+        "hintLadder": [
+          "Think of: day.",
+          "It begins with ప.",
+          "Say it: Pagalu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does రాత్రి (Raatri) mean?",
+        "options": [
+          {
+            "label": "inside"
+          },
+          {
+            "label": "hot"
+          },
+          {
+            "label": "night"
+          }
+        ],
+        "answer": "night",
+        "hintLadder": [
+          "Say it aloud: Raatri.",
+          "Think of the picture 🌙.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does వేడి (Vēdi) mean?",
+        "options": [
+          {
+            "label": "outside"
+          },
+          {
+            "label": "hot"
+          },
+          {
+            "label": "small"
+          }
+        ],
+        "answer": "hot",
+        "hintLadder": [
+          "Say it aloud: Vēdi.",
+          "Think of the picture 🔥.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does చల్లని (Challani) mean?",
+        "options": [
+          {
+            "label": "cold"
+          },
+          {
+            "label": "hot"
+          },
+          {
+            "label": "day"
+          }
+        ],
+        "answer": "cold",
+        "hintLadder": [
+          "Say it aloud: Challani.",
+          "Think of the picture 🧊.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the opposite of పెద్ద (Pedda)?",
+        "options": [
+          {
+            "label": "రాత్రి"
+          },
+          {
+            "label": "తక్కువ"
+          },
+          {
+            "label": "చిన్న"
+          }
+        ],
+        "answer": "చిన్న",
+        "hintLadder": [
+          "పెద్ద means \"big\".",
+          "Think: \"small\".",
+          "Say it: Chinna."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🧊 Which word means \"cold\"?",
+        "options": [
+          {
+            "label": "చిన్న"
+          },
+          {
+            "label": "చల్లని"
+          },
+          {
+            "label": "రాత్రి"
+          }
+        ],
+        "answer": "చల్లని",
+        "hintLadder": [
+          "Think of: cold.",
+          "It begins with చ.",
+          "Say it: Challani."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the opposite of పగలు (Pagalu)?",
+        "options": [
+          {
+            "label": "రాత్రి"
+          },
+          {
+            "label": "వెనుక"
+          },
+          {
+            "label": "చెడు"
+          }
+        ],
+        "answer": "రాత్రి",
+        "hintLadder": [
+          "పగలు means \"day\".",
+          "Think: \"night\".",
+          "Say it: Raatri."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the opposite of పైన (Paina)?",
+        "options": [
+          {
+            "label": "చల్లని"
+          },
+          {
+            "label": "చిన్న"
+          },
+          {
+            "label": "కింద"
+          }
+        ],
+        "answer": "కింద",
+        "hintLadder": [
+          "పైన means \"above\".",
+          "Think: \"below\".",
+          "Say it: Kinda."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which word means \"inside\"?",
+        "options": [
+          {
+            "label": "రాత్రి"
+          },
+          {
+            "label": "లోపల"
+          },
+          {
+            "label": "చల్లని"
+          }
+        ],
+        "answer": "లోపల",
+        "hintLadder": [
+          "Think of: inside.",
+          "It begins with ల.",
+          "Say it: Lōpala."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does లోపల (Lōpala) mean?",
+        "options": [
+          {
+            "label": "inside"
+          },
+          {
+            "label": "small"
+          },
+          {
+            "label": "outside"
+          }
+        ],
+        "answer": "inside",
+        "hintLadder": [
+          "Say it aloud: Lōpala.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the opposite of లోపల (Lōpala)?",
+        "options": [
+          {
+            "label": "చెడు"
+          },
+          {
+            "label": "చల్లని"
+          },
+          {
+            "label": "బయట"
+          }
+        ],
+        "answer": "బయట",
+        "hintLadder": [
+          "లోపల means \"inside\".",
+          "Think: \"outside\".",
+          "Say it: Bayata."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"outside\"?",
+        "options": [
+          {
+            "label": "చల్లని"
+          },
+          {
+            "label": "బయట"
+          },
+          {
+            "label": "పెద్ద"
+          }
+        ],
+        "answer": "బయట",
+        "hintLadder": [
+          "Think of: outside.",
+          "It begins with బ.",
+          "Say it: Bayata."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say a Telugu word and ask someone at home for its opposite, then swap.",
+  "revisionCard": {
+    "summary": "పెద్ద–చిన్న, పగలు–రాత్రి, వేడి–చల్లని, పైన–కింద, లోపల–బయట, మంచి–చెడు.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Telugu · Words: opposites",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 210
+}

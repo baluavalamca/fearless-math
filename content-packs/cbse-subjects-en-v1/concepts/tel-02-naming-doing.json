@@ -1,0 +1,627 @@
+{
+  "id": "tel-02-naming-doing",
+  "subject": "telugu",
+  "name": "నామవాచకం, క్రియ · Naming and Doing Words",
+  "grade": 2,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A నామవాచకం names a person, place or thing (అమ్మ, బడి, పుస్తకం). A క్రియ tells what we do (చదువు, ఆడు).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "అమ్మ",
+          "lang": "te",
+          "say": "Amma",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "పుస్తకం",
+          "lang": "te",
+          "say": "Pustakam",
+          "en": "book",
+          "emoji": "📖"
+        },
+        {
+          "text": "బడి",
+          "lang": "te",
+          "say": "Badi",
+          "en": "school",
+          "emoji": "🏫"
+        },
+        {
+          "text": "చెట్టు",
+          "lang": "te",
+          "say": "Chettu",
+          "en": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "చదువు",
+          "lang": "te",
+          "say": "Chaduvu",
+          "en": "read",
+          "emoji": "📚"
+        },
+        {
+          "text": "రాయి",
+          "lang": "te",
+          "say": "Raayi",
+          "en": "write",
+          "emoji": "✍️"
+        },
+        {
+          "text": "ఆడు",
+          "lang": "te",
+          "say": "Aadu",
+          "en": "play",
+          "emoji": "⚽"
+        },
+        {
+          "text": "పాడు",
+          "lang": "te",
+          "say": "Paadu",
+          "en": "sing",
+          "emoji": "🎤"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Who and what they do",
+      "lang": "te",
+      "rule": "In a sentence the నామవాచకం says who or what, and the క్రియ says what they do: పాప (who) ఆడుతుంది (does).",
+      "examples": [
+        {
+          "text": "పాప ఆడుతుంది.",
+          "say": "Paapa aadutundi.",
+          "en": "The baby plays."
+        },
+        {
+          "text": "రవి పుస్తకం చదువుతాడు.",
+          "say": "Ravi pustakam chaduvutaadu.",
+          "en": "Ravi reads a book."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "te": "అమ్మ",
+          "teSay": "Amma"
+        },
+        {
+          "emoji": "📖",
+          "en": "book",
+          "te": "పుస్తకం",
+          "teSay": "Pustakam"
+        },
+        {
+          "emoji": "🏫",
+          "en": "school",
+          "te": "బడి",
+          "teSay": "Badi"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "te": "చెట్టు",
+          "teSay": "Chettu"
+        },
+        {
+          "emoji": "📚",
+          "en": "read",
+          "te": "చదువు",
+          "teSay": "Chaduvu"
+        },
+        {
+          "emoji": "✍️",
+          "en": "write",
+          "te": "రాయి",
+          "teSay": "Raayi"
+        },
+        {
+          "emoji": "⚽",
+          "en": "play",
+          "te": "ఆడు",
+          "teSay": "Aadu"
+        },
+        {
+          "emoji": "🎤",
+          "en": "sing",
+          "te": "పాడు",
+          "teSay": "Paadu"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Naming or doing?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "noun",
+          "label": "నామవాచకం (naming word)",
+          "emoji": "🏷️"
+        },
+        {
+          "id": "verb",
+          "label": "క్రియ (doing word)",
+          "emoji": "🏃"
+        }
+      ],
+      "items": [
+        {
+          "label": "అమ్మ",
+          "emoji": "👩",
+          "group": "noun"
+        },
+        {
+          "label": "పుస్తకం",
+          "emoji": "📖",
+          "group": "noun"
+        },
+        {
+          "label": "బడి",
+          "emoji": "🏫",
+          "group": "noun"
+        },
+        {
+          "label": "చెట్టు",
+          "emoji": "🌳",
+          "group": "noun"
+        },
+        {
+          "label": "చదువు",
+          "emoji": "📚",
+          "group": "verb"
+        },
+        {
+          "label": "రాయి",
+          "emoji": "✍️",
+          "group": "verb"
+        },
+        {
+          "label": "ఆడు",
+          "emoji": "⚽",
+          "group": "verb"
+        },
+        {
+          "label": "పాడు",
+          "emoji": "🎤",
+          "group": "verb"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👩 mother = ___",
+          "options": [
+            "చదువు",
+            "బడి",
+            "అమ్మ"
+          ],
+          "answer": "అమ్మ"
+        },
+        {
+          "text": "📖 book = ___",
+          "options": [
+            "రాయి",
+            "పుస్తకం",
+            "పాడు"
+          ],
+          "answer": "పుస్తకం"
+        },
+        {
+          "text": "🏫 school = ___",
+          "options": [
+            "బడి",
+            "చెట్టు",
+            "అమ్మ"
+          ],
+          "answer": "బడి"
+        },
+        {
+          "text": "🌳 tree = ___",
+          "options": [
+            "ఆడు",
+            "చదువు",
+            "చెట్టు"
+          ],
+          "answer": "చెట్టు"
+        },
+        {
+          "text": "📚 read = ___",
+          "options": [
+            "పాడు",
+            "చదువు",
+            "పుస్తకం"
+          ],
+          "answer": "చదువు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "అమ్మ",
+          "en": "mother"
+        },
+        {
+          "text": "పుస్తకం",
+          "en": "book"
+        },
+        {
+          "text": "బడి",
+          "en": "school"
+        },
+        {
+          "text": "చెట్టు",
+          "en": "tree"
+        },
+        {
+          "text": "చదువు",
+          "en": "read"
+        },
+        {
+          "text": "రాయి",
+          "en": "write"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one sentence with a naming word and a doing word, like పాప ఆడుతుంది."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👩 Which word means \"mother\"?",
+        "options": [
+          {
+            "label": "చదువు"
+          },
+          {
+            "label": "బడి"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "అమ్మ",
+        "hintLadder": [
+          "Think of: mother.",
+          "It begins with అ.",
+          "Say it: Amma."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "📖 Which word means \"book\"?",
+        "options": [
+          {
+            "label": "రాయి"
+          },
+          {
+            "label": "పుస్తకం"
+          },
+          {
+            "label": "పాడు"
+          }
+        ],
+        "answer": "పుస్తకం",
+        "hintLadder": [
+          "Think of: book.",
+          "It begins with ప.",
+          "Say it: Pustakam."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🏫 Which word means \"school\"?",
+        "options": [
+          {
+            "label": "బడి"
+          },
+          {
+            "label": "చెట్టు"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "బడి",
+        "hintLadder": [
+          "Think of: school.",
+          "It begins with బ.",
+          "Say it: Badi."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does చెట్టు (Chettu) mean?",
+        "options": [
+          {
+            "label": "play"
+          },
+          {
+            "label": "read"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "tree",
+        "hintLadder": [
+          "Say it aloud: Chettu.",
+          "Think of the picture 🌳.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does చదువు (Chaduvu) mean?",
+        "options": [
+          {
+            "label": "sing"
+          },
+          {
+            "label": "read"
+          },
+          {
+            "label": "book"
+          }
+        ],
+        "answer": "read",
+        "hintLadder": [
+          "Say it aloud: Chaduvu.",
+          "Think of the picture 📚.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does రాయి (Raayi) mean?",
+        "options": [
+          {
+            "label": "write"
+          },
+          {
+            "label": "read"
+          },
+          {
+            "label": "school"
+          }
+        ],
+        "answer": "write",
+        "hintLadder": [
+          "Say it aloud: Raayi.",
+          "Think of the picture ✍️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is అమ్మ (mother) a naming word (నామవాచకం) or a doing word (క్రియ)?",
+        "options": [
+          {
+            "label": "క్రియ (doing word)"
+          },
+          {
+            "label": "నామవాచకం (naming word)"
+          }
+        ],
+        "answer": "నామవాచకం (naming word)",
+        "hintLadder": [
+          "A naming word is a person, place or thing.",
+          "అమ్మ means \"mother\".",
+          "It is a naming word (నామవాచకం)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "✍️ Which word means \"write\"?",
+        "options": [
+          {
+            "label": "పుస్తకం"
+          },
+          {
+            "label": "రాయి"
+          },
+          {
+            "label": "చెట్టు"
+          }
+        ],
+        "answer": "రాయి",
+        "hintLadder": [
+          "Think of: write.",
+          "It begins with ర.",
+          "Say it: Raayi."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is పుస్తకం (book) a naming word (నామవాచకం) or a doing word (క్రియ)?",
+        "options": [
+          {
+            "label": "క్రియ (doing word)"
+          },
+          {
+            "label": "నామవాచకం (naming word)"
+          }
+        ],
+        "answer": "నామవాచకం (naming word)",
+        "hintLadder": [
+          "A naming word is a person, place or thing.",
+          "పుస్తకం means \"book\".",
+          "It is a naming word (నామవాచకం)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is చెట్టు (tree) a naming word (నామవాచకం) or a doing word (క్రియ)?",
+        "options": [
+          {
+            "label": "నామవాచకం (naming word)"
+          },
+          {
+            "label": "క్రియ (doing word)"
+          }
+        ],
+        "answer": "నామవాచకం (naming word)",
+        "hintLadder": [
+          "A naming word is a person, place or thing.",
+          "చెట్టు means \"tree\".",
+          "It is a naming word (నామవాచకం)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "⚽ Which word means \"play\"?",
+        "options": [
+          {
+            "label": "చెట్టు"
+          },
+          {
+            "label": "ఆడు"
+          },
+          {
+            "label": "రాయి"
+          }
+        ],
+        "answer": "ఆడు",
+        "hintLadder": [
+          "Think of: play.",
+          "It begins with ఆ.",
+          "Say it: Aadu."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ఆడు (Aadu) mean?",
+        "options": [
+          {
+            "label": "play"
+          },
+          {
+            "label": "book"
+          },
+          {
+            "label": "sing"
+          }
+        ],
+        "answer": "play",
+        "hintLadder": [
+          "Say it aloud: Aadu.",
+          "Think of the picture ⚽.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is చదువు (read) a naming word (నామవాచకం) or a doing word (క్రియ)?",
+        "options": [
+          {
+            "label": "నామవాచకం (naming word)"
+          },
+          {
+            "label": "క్రియ (doing word)"
+          }
+        ],
+        "answer": "క్రియ (doing word)",
+        "hintLadder": [
+          "A doing word is something you do.",
+          "చదువు means \"read\".",
+          "It is a doing word (క్రియ)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🎤 Which word means \"sing\"?",
+        "options": [
+          {
+            "label": "రాయి"
+          },
+          {
+            "label": "పాడు"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "పాడు",
+        "hintLadder": [
+          "Think of: sing.",
+          "It begins with ప.",
+          "Say it: Paadu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone three naming words and three doing words in Telugu.",
+  "revisionCard": {
+    "summary": "నామవాచకం = naming word (అమ్మ, బడి). క్రియ = doing word (చదువు, ఆడు).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Telugu · Grammar: నామవాచకం, క్రియ",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 240
+}

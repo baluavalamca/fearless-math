@@ -1,0 +1,603 @@
+{
+  "id": "tel-05-sakarmaka",
+  "subject": "telugu",
+  "name": "సకర్మక, అకర్మక క్రియలు · Verbs With and Without an Object",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A సకర్మక క్రియ acts on something (రవి పుస్తకం చదివాడు: reads what? a book). An అకర్మక క్రియ needs no object (పాప నవ్వింది).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "రవి పుస్తకం చదివాడు.",
+          "lang": "te",
+          "say": "Ravi pustakam chadivaadu.",
+          "en": "Ravi read a book."
+        },
+        {
+          "text": "అమ్మ అన్నం వండింది.",
+          "lang": "te",
+          "say": "Amma annam vandindi.",
+          "en": "Mother cooked rice."
+        },
+        {
+          "text": "పాప బొమ్మ గీసింది.",
+          "lang": "te",
+          "say": "Paapa bomma geesindi.",
+          "en": "The girl drew a picture."
+        },
+        {
+          "text": "రైతు పొలం దున్నాడు.",
+          "lang": "te",
+          "say": "Raitu polam dunnaadu.",
+          "en": "The farmer ploughed the field."
+        },
+        {
+          "text": "పాప నవ్వింది.",
+          "lang": "te",
+          "say": "Paapa navvindi.",
+          "en": "The girl laughed."
+        },
+        {
+          "text": "పక్షి ఎగిరింది.",
+          "lang": "te",
+          "say": "Pakshi egirindi.",
+          "en": "The bird flew."
+        },
+        {
+          "text": "బాబు నిద్రపోయాడు.",
+          "lang": "te",
+          "say": "Baabu nidrapōyaadu.",
+          "en": "The boy slept."
+        },
+        {
+          "text": "కుక్క పరిగెత్తింది.",
+          "lang": "te",
+          "say": "Kukka parigettindi.",
+          "en": "The dog ran."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Ask 'what?'",
+      "lang": "te",
+      "rule": "Ask ఏమి? (what?) after the verb. If there is an answer (పుస్తకం), the verb is సకర్మక. If not, it is అకర్మక.",
+      "examples": [
+        {
+          "text": "అమ్మ అన్నం వండింది.",
+          "say": "Amma annam vandindi.",
+          "en": "Mother cooked rice. (what? rice → సకర్మక)"
+        },
+        {
+          "text": "పక్షి ఎగిరింది.",
+          "say": "Pakshi egirindi.",
+          "en": "The bird flew. (no 'what' → అకర్మక)"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Ravi read a book.",
+          "te": "రవి పుస్తకం చదివాడు.",
+          "teSay": "Ravi pustakam chadivaadu."
+        },
+        {
+          "en": "Mother cooked rice.",
+          "te": "అమ్మ అన్నం వండింది.",
+          "teSay": "Amma annam vandindi."
+        },
+        {
+          "en": "The girl drew a picture.",
+          "te": "పాప బొమ్మ గీసింది.",
+          "teSay": "Paapa bomma geesindi."
+        },
+        {
+          "en": "The farmer ploughed the field.",
+          "te": "రైతు పొలం దున్నాడు.",
+          "teSay": "Raitu polam dunnaadu."
+        },
+        {
+          "en": "The girl laughed.",
+          "te": "పాప నవ్వింది.",
+          "teSay": "Paapa navvindi."
+        },
+        {
+          "en": "The bird flew.",
+          "te": "పక్షి ఎగిరింది.",
+          "teSay": "Pakshi egirindi."
+        },
+        {
+          "en": "The boy slept.",
+          "te": "బాబు నిద్రపోయాడు.",
+          "teSay": "Baabu nidrapōyaadu."
+        },
+        {
+          "en": "The dog ran.",
+          "te": "కుక్క పరిగెత్తింది.",
+          "teSay": "Kukka parigettindi."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "With or without an object?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "s",
+          "label": "సకర్మక (with object)",
+          "emoji": "📦"
+        },
+        {
+          "id": "a",
+          "label": "అకర్మక (no object)",
+          "emoji": "🕊️"
+        }
+      ],
+      "items": [
+        {
+          "label": "రవి పుస్తకం చదివాడు.",
+          "group": "s"
+        },
+        {
+          "label": "అమ్మ అన్నం వండింది.",
+          "group": "s"
+        },
+        {
+          "label": "పాప బొమ్మ గీసింది.",
+          "group": "s"
+        },
+        {
+          "label": "రైతు పొలం దున్నాడు.",
+          "group": "s"
+        },
+        {
+          "label": "పాప నవ్వింది.",
+          "group": "a"
+        },
+        {
+          "label": "పక్షి ఎగిరింది.",
+          "group": "a"
+        },
+        {
+          "label": "బాబు నిద్రపోయాడు.",
+          "group": "a"
+        },
+        {
+          "label": "కుక్క పరిగెత్తింది.",
+          "group": "a"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Ravi read a book. = ___",
+          "options": [
+            "పాప నవ్వింది.",
+            "పాప బొమ్మ గీసింది.",
+            "రవి పుస్తకం చదివాడు."
+          ],
+          "answer": "రవి పుస్తకం చదివాడు."
+        },
+        {
+          "text": "Mother cooked rice. = ___",
+          "options": [
+            "పక్షి ఎగిరింది.",
+            "అమ్మ అన్నం వండింది.",
+            "కుక్క పరిగెత్తింది."
+          ],
+          "answer": "అమ్మ అన్నం వండింది."
+        },
+        {
+          "text": "The girl drew a picture. = ___",
+          "options": [
+            "పాప బొమ్మ గీసింది.",
+            "రైతు పొలం దున్నాడు.",
+            "రవి పుస్తకం చదివాడు."
+          ],
+          "answer": "పాప బొమ్మ గీసింది."
+        },
+        {
+          "text": "The farmer ploughed the field. = ___",
+          "options": [
+            "బాబు నిద్రపోయాడు.",
+            "పాప నవ్వింది.",
+            "రైతు పొలం దున్నాడు."
+          ],
+          "answer": "రైతు పొలం దున్నాడు."
+        },
+        {
+          "text": "The girl laughed. = ___",
+          "options": [
+            "కుక్క పరిగెత్తింది.",
+            "పాప నవ్వింది.",
+            "అమ్మ అన్నం వండింది."
+          ],
+          "answer": "పాప నవ్వింది."
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "రవి పుస్తకం చదివాడు.",
+          "en": "Ravi read a book."
+        },
+        {
+          "text": "అమ్మ అన్నం వండింది.",
+          "en": "Mother cooked rice."
+        },
+        {
+          "text": "పాప బొమ్మ గీసింది.",
+          "en": "The girl drew a picture."
+        },
+        {
+          "text": "రైతు పొలం దున్నాడు.",
+          "en": "The farmer ploughed the field."
+        },
+        {
+          "text": "పాప నవ్వింది.",
+          "en": "The girl laughed."
+        },
+        {
+          "text": "పక్షి ఎగిరింది.",
+          "en": "The bird flew."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write two sentences with సకర్మక verbs and two with అకర్మక verbs."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which sentence means \"Ravi read a book.\"?",
+        "options": [
+          {
+            "label": "పాప నవ్వింది."
+          },
+          {
+            "label": "పాప బొమ్మ గీసింది."
+          },
+          {
+            "label": "రవి పుస్తకం చదివాడు."
+          }
+        ],
+        "answer": "రవి పుస్తకం చదివాడు.",
+        "hintLadder": [
+          "Think of: Ravi read a book..",
+          "It begins with ర.",
+          "Say it: Ravi pustakam chadivaadu.."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which sentence means \"Mother cooked rice.\"?",
+        "options": [
+          {
+            "label": "పక్షి ఎగిరింది."
+          },
+          {
+            "label": "అమ్మ అన్నం వండింది."
+          },
+          {
+            "label": "కుక్క పరిగెత్తింది."
+          }
+        ],
+        "answer": "అమ్మ అన్నం వండింది.",
+        "hintLadder": [
+          "Think of: Mother cooked rice..",
+          "It begins with అ.",
+          "Say it: Amma annam vandindi.."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which sentence means \"The girl drew a picture.\"?",
+        "options": [
+          {
+            "label": "పాప బొమ్మ గీసింది."
+          },
+          {
+            "label": "రైతు పొలం దున్నాడు."
+          },
+          {
+            "label": "రవి పుస్తకం చదివాడు."
+          }
+        ],
+        "answer": "పాప బొమ్మ గీసింది.",
+        "hintLadder": [
+          "Think of: The girl drew a picture..",
+          "It begins with ప.",
+          "Say it: Paapa bomma geesindi.."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does రైతు పొలం దున్నాడు. (Raitu polam dunnaadu.) mean?",
+        "options": [
+          {
+            "label": "The boy slept."
+          },
+          {
+            "label": "The girl laughed."
+          },
+          {
+            "label": "The farmer ploughed the field."
+          }
+        ],
+        "answer": "The farmer ploughed the field.",
+        "hintLadder": [
+          "Say it aloud: Raitu polam dunnaadu..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does పాప నవ్వింది. (Paapa navvindi.) mean?",
+        "options": [
+          {
+            "label": "The dog ran."
+          },
+          {
+            "label": "The girl laughed."
+          },
+          {
+            "label": "Mother cooked rice."
+          }
+        ],
+        "answer": "The girl laughed.",
+        "hintLadder": [
+          "Say it aloud: Paapa navvindi..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does పక్షి ఎగిరింది. (Pakshi egirindi.) mean?",
+        "options": [
+          {
+            "label": "The bird flew."
+          },
+          {
+            "label": "The girl laughed."
+          },
+          {
+            "label": "The girl drew a picture."
+          }
+        ],
+        "answer": "The bird flew.",
+        "hintLadder": [
+          "Say it aloud: Pakshi egirindi..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is రవి పుస్తకం చదివాడు. (Ravi read a book.) with an object (సకర్మక) or without an object (అకర్మక)?",
+        "options": [
+          {
+            "label": "అకర్మక (no object)"
+          },
+          {
+            "label": "సకర్మక (with object)"
+          }
+        ],
+        "answer": "సకర్మక (with object)",
+        "hintLadder": [
+          "Ask 'what?': there is an answer.",
+          "రవి పుస్తకం చదివాడు. means \"Ravi read a book.\".",
+          "It is with an object (సకర్మక)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which sentence means \"The bird flew.\"?",
+        "options": [
+          {
+            "label": "అమ్మ అన్నం వండింది."
+          },
+          {
+            "label": "పక్షి ఎగిరింది."
+          },
+          {
+            "label": "రైతు పొలం దున్నాడు."
+          }
+        ],
+        "answer": "పక్షి ఎగిరింది.",
+        "hintLadder": [
+          "Think of: The bird flew..",
+          "It begins with ప.",
+          "Say it: Pakshi egirindi.."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is అమ్మ అన్నం వండింది. (Mother cooked rice.) with an object (సకర్మక) or without an object (అకర్మక)?",
+        "options": [
+          {
+            "label": "అకర్మక (no object)"
+          },
+          {
+            "label": "సకర్మక (with object)"
+          }
+        ],
+        "answer": "సకర్మక (with object)",
+        "hintLadder": [
+          "Ask 'what?': there is an answer.",
+          "అమ్మ అన్నం వండింది. means \"Mother cooked rice.\".",
+          "It is with an object (సకర్మక)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is రైతు పొలం దున్నాడు. (The farmer ploughed the field.) with an object (సకర్మక) or without an object (అకర్మక)?",
+        "options": [
+          {
+            "label": "సకర్మక (with object)"
+          },
+          {
+            "label": "అకర్మక (no object)"
+          }
+        ],
+        "answer": "సకర్మక (with object)",
+        "hintLadder": [
+          "Ask 'what?': there is an answer.",
+          "రైతు పొలం దున్నాడు. means \"The farmer ploughed the field.\".",
+          "It is with an object (సకర్మక)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which sentence means \"The boy slept.\"?",
+        "options": [
+          {
+            "label": "రైతు పొలం దున్నాడు."
+          },
+          {
+            "label": "బాబు నిద్రపోయాడు."
+          },
+          {
+            "label": "పక్షి ఎగిరింది."
+          }
+        ],
+        "answer": "బాబు నిద్రపోయాడు.",
+        "hintLadder": [
+          "Think of: The boy slept..",
+          "It begins with బ.",
+          "Say it: Baabu nidrapōyaadu.."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does బాబు నిద్రపోయాడు. (Baabu nidrapōyaadu.) mean?",
+        "options": [
+          {
+            "label": "The boy slept."
+          },
+          {
+            "label": "Mother cooked rice."
+          },
+          {
+            "label": "The dog ran."
+          }
+        ],
+        "answer": "The boy slept.",
+        "hintLadder": [
+          "Say it aloud: Baabu nidrapōyaadu..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is పాప నవ్వింది. (The girl laughed.) with an object (సకర్మక) or without an object (అకర్మక)?",
+        "options": [
+          {
+            "label": "సకర్మక (with object)"
+          },
+          {
+            "label": "అకర్మక (no object)"
+          }
+        ],
+        "answer": "అకర్మక (no object)",
+        "hintLadder": [
+          "Ask 'what?': there is no answer.",
+          "పాప నవ్వింది. means \"The girl laughed.\".",
+          "It is without an object (అకర్మక)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sentence means \"The dog ran.\"?",
+        "options": [
+          {
+            "label": "పక్షి ఎగిరింది."
+          },
+          {
+            "label": "కుక్క పరిగెత్తింది."
+          },
+          {
+            "label": "రవి పుస్తకం చదివాడు."
+          }
+        ],
+        "answer": "కుక్క పరిగెత్తింది.",
+        "hintLadder": [
+          "Think of: The dog ran..",
+          "It begins with క.",
+          "Say it: Kukka parigettindi.."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Explain the 'what?' test to someone with one sentence of each kind.",
+  "revisionCard": {
+    "summary": "సకర్మక: has an object (పుస్తకం చదివాడు). అకర్మక: no object (నవ్వింది, ఎగిరింది).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Telugu · Grammar: transitive and intransitive verbs",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 460
+}

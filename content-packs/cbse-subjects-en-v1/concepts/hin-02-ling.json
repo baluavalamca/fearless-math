@@ -1,0 +1,627 @@
+{
+  "id": "hin-02-ling",
+  "subject": "hindi",
+  "name": "लिंग · Boy and Girl Words",
+  "grade": 2,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Hindi words are पुल्लिंग (masculine) or स्त्रीलिंग (feminine): लड़का (boy) – लड़की (girl), शेर – शेरनी.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "लड़का · लड़की",
+          "lang": "hi",
+          "say": "Larkaa · Larkee",
+          "en": "boy · girl",
+          "emoji": "👦"
+        },
+        {
+          "text": "घोड़ा · घोड़ी",
+          "lang": "hi",
+          "say": "Ghoraa · Ghoree",
+          "en": "horse · mare",
+          "emoji": "🐎"
+        },
+        {
+          "text": "शेर · शेरनी",
+          "lang": "hi",
+          "say": "Sher · Shernee",
+          "en": "lion · lioness",
+          "emoji": "🦁"
+        },
+        {
+          "text": "मोर · मोरनी",
+          "lang": "hi",
+          "say": "Mor · Mornee",
+          "en": "peacock · peahen",
+          "emoji": "🦚"
+        },
+        {
+          "text": "राजा · रानी",
+          "lang": "hi",
+          "say": "Raajaa · Raanee",
+          "en": "king · queen",
+          "emoji": "🤴"
+        },
+        {
+          "text": "बेटा · बेटी",
+          "lang": "hi",
+          "say": "Betaa · Betee",
+          "en": "son · daughter"
+        },
+        {
+          "text": "दादा · दादी",
+          "lang": "hi",
+          "say": "Daadaa · Daadee",
+          "en": "grandfather · grandmother",
+          "emoji": "👴"
+        },
+        {
+          "text": "बकरा · बकरी",
+          "lang": "hi",
+          "say": "Bakraa · Bakree",
+          "en": "he-goat · she-goat",
+          "emoji": "🐐"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "How words change",
+      "lang": "hi",
+      "rule": "-आ often becomes -ई: लड़का → लड़की, घोड़ा → घोड़ी. Some add -नी: शेर → शेरनी, मोर → मोरनी. Some are different words: राजा → रानी.",
+      "examples": [
+        {
+          "text": "लड़की",
+          "say": "Larkee",
+          "en": "girl"
+        },
+        {
+          "text": "शेरनी",
+          "say": "Shernee",
+          "en": "lioness"
+        },
+        {
+          "text": "रानी",
+          "say": "Raanee",
+          "en": "queen"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👦",
+          "en": "boy",
+          "hi": "लड़का",
+          "hiSay": "Larkaa"
+        },
+        {
+          "emoji": "👧",
+          "en": "girl",
+          "hi": "लड़की",
+          "hiSay": "Larkee"
+        },
+        {
+          "emoji": "🤴",
+          "en": "king",
+          "hi": "राजा",
+          "hiSay": "Raajaa"
+        },
+        {
+          "emoji": "👸",
+          "en": "queen",
+          "hi": "रानी",
+          "hiSay": "Raanee"
+        },
+        {
+          "emoji": "🦁",
+          "en": "lion",
+          "hi": "शेर",
+          "hiSay": "Sher"
+        },
+        {
+          "en": "lioness",
+          "hi": "शेरनी",
+          "hiSay": "Shernee"
+        },
+        {
+          "en": "son",
+          "hi": "बेटा",
+          "hiSay": "Betaa"
+        },
+        {
+          "en": "daughter",
+          "hi": "बेटी",
+          "hiSay": "Betee"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Boy word and girl word",
+      "prompt": "Tap the masculine word, then its feminine word.",
+      "pairs": [
+        {
+          "emoji": "👦",
+          "left": "लड़का",
+          "right": "लड़की"
+        },
+        {
+          "emoji": "🐎",
+          "left": "घोड़ा",
+          "right": "घोड़ी"
+        },
+        {
+          "emoji": "🦁",
+          "left": "शेर",
+          "right": "शेरनी"
+        },
+        {
+          "emoji": "🦚",
+          "left": "मोर",
+          "right": "मोरनी"
+        },
+        {
+          "emoji": "🤴",
+          "left": "राजा",
+          "right": "रानी"
+        },
+        {
+          "left": "बेटा",
+          "right": "बेटी"
+        },
+        {
+          "emoji": "👴",
+          "left": "दादा",
+          "right": "दादी"
+        },
+        {
+          "emoji": "🐐",
+          "left": "बकरा",
+          "right": "बकरी"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the feminine word.",
+      "items": [
+        {
+          "text": "लड़का (boy) → ___",
+          "options": [
+            "रानी",
+            "शेरनी",
+            "लड़की"
+          ],
+          "answer": "लड़की"
+        },
+        {
+          "text": "घोड़ा (horse) → ___",
+          "options": [
+            "बेटी",
+            "घोड़ी",
+            "बकरी"
+          ],
+          "answer": "घोड़ी"
+        },
+        {
+          "text": "शेर (lion) → ___",
+          "options": [
+            "शेरनी",
+            "मोरनी",
+            "लड़की"
+          ],
+          "answer": "शेरनी"
+        },
+        {
+          "text": "मोर (peacock) → ___",
+          "options": [
+            "दादी",
+            "रानी",
+            "मोरनी"
+          ],
+          "answer": "मोरनी"
+        },
+        {
+          "text": "राजा (king) → ___",
+          "options": [
+            "बकरी",
+            "रानी",
+            "घोड़ी"
+          ],
+          "answer": "रानी"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "लड़का",
+          "en": "boy"
+        },
+        {
+          "text": "लड़की",
+          "en": "girl"
+        },
+        {
+          "text": "राजा",
+          "en": "king"
+        },
+        {
+          "text": "रानी",
+          "en": "queen"
+        },
+        {
+          "text": "शेर",
+          "en": "lion"
+        },
+        {
+          "text": "शेरनी",
+          "en": "lioness"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four pairs: लड़का–लड़की, राजा–रानी and two more."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👦 Which word means \"boy\"?",
+        "options": [
+          {
+            "label": "शेर"
+          },
+          {
+            "label": "राजा"
+          },
+          {
+            "label": "लड़का"
+          }
+        ],
+        "answer": "लड़का",
+        "hintLadder": [
+          "Think of: boy.",
+          "It begins with ल.",
+          "Say it: Larkaa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👧 Which word means \"girl\"?",
+        "options": [
+          {
+            "label": "शेरनी"
+          },
+          {
+            "label": "लड़की"
+          },
+          {
+            "label": "बेटी"
+          }
+        ],
+        "answer": "लड़की",
+        "hintLadder": [
+          "Think of: girl.",
+          "It begins with ल.",
+          "Say it: Larkee."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🤴 Which word means \"king\"?",
+        "options": [
+          {
+            "label": "राजा"
+          },
+          {
+            "label": "रानी"
+          },
+          {
+            "label": "लड़का"
+          }
+        ],
+        "answer": "राजा",
+        "hintLadder": [
+          "Think of: king.",
+          "It begins with र.",
+          "Say it: Raajaa."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does रानी (Raanee) mean?",
+        "options": [
+          {
+            "label": "son"
+          },
+          {
+            "label": "lion"
+          },
+          {
+            "label": "queen"
+          }
+        ],
+        "answer": "queen",
+        "hintLadder": [
+          "Say it aloud: Raanee.",
+          "Think of the picture 👸.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does शेर (Sher) mean?",
+        "options": [
+          {
+            "label": "daughter"
+          },
+          {
+            "label": "lion"
+          },
+          {
+            "label": "girl"
+          }
+        ],
+        "answer": "lion",
+        "hintLadder": [
+          "Say it aloud: Sher.",
+          "Think of the picture 🦁.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does शेरनी (Shernee) mean?",
+        "options": [
+          {
+            "label": "lioness"
+          },
+          {
+            "label": "lion"
+          },
+          {
+            "label": "king"
+          }
+        ],
+        "answer": "lioness",
+        "hintLadder": [
+          "Say it aloud: Shernee.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the feminine word for लड़का (Larkaa)?",
+        "options": [
+          {
+            "label": "घोड़ी"
+          },
+          {
+            "label": "दादी"
+          },
+          {
+            "label": "लड़की"
+          }
+        ],
+        "answer": "लड़की",
+        "hintLadder": [
+          "लड़का means \"boy\".",
+          "Think: \"girl\".",
+          "Say it: Larkee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"lioness\"?",
+        "options": [
+          {
+            "label": "लड़की"
+          },
+          {
+            "label": "शेरनी"
+          },
+          {
+            "label": "रानी"
+          }
+        ],
+        "answer": "शेरनी",
+        "hintLadder": [
+          "Think of: lioness.",
+          "It begins with श.",
+          "Say it: Shernee."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the feminine word for घोड़ा (Ghoraa)?",
+        "options": [
+          {
+            "label": "घोड़ी"
+          },
+          {
+            "label": "बकरी"
+          },
+          {
+            "label": "बेटी"
+          }
+        ],
+        "answer": "घोड़ी",
+        "hintLadder": [
+          "घोड़ा means \"horse\".",
+          "Think: \"mare\".",
+          "Say it: Ghoree."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the feminine word for मोर (Mor)?",
+        "options": [
+          {
+            "label": "शेरनी"
+          },
+          {
+            "label": "लड़की"
+          },
+          {
+            "label": "मोरनी"
+          }
+        ],
+        "answer": "मोरनी",
+        "hintLadder": [
+          "मोर means \"peacock\".",
+          "Think: \"peahen\".",
+          "Say it: Mornee."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which word means \"son\"?",
+        "options": [
+          {
+            "label": "रानी"
+          },
+          {
+            "label": "बेटा"
+          },
+          {
+            "label": "शेरनी"
+          }
+        ],
+        "answer": "बेटा",
+        "hintLadder": [
+          "Think of: son.",
+          "It begins with ब.",
+          "Say it: Betaa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does बेटा (Betaa) mean?",
+        "options": [
+          {
+            "label": "son"
+          },
+          {
+            "label": "girl"
+          },
+          {
+            "label": "daughter"
+          }
+        ],
+        "answer": "son",
+        "hintLadder": [
+          "Say it aloud: Betaa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the feminine word for राजा (Raajaa)?",
+        "options": [
+          {
+            "label": "बेटी"
+          },
+          {
+            "label": "शेरनी"
+          },
+          {
+            "label": "रानी"
+          }
+        ],
+        "answer": "रानी",
+        "hintLadder": [
+          "राजा means \"king\".",
+          "Think: \"queen\".",
+          "Say it: Raanee."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"daughter\"?",
+        "options": [
+          {
+            "label": "शेरनी"
+          },
+          {
+            "label": "बेटी"
+          },
+          {
+            "label": "लड़का"
+          }
+        ],
+        "answer": "बेटी",
+        "hintLadder": [
+          "Think of: daughter.",
+          "It begins with ब.",
+          "Say it: Betee."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say four masculine words and their feminine words to someone at home.",
+  "revisionCard": {
+    "summary": "लड़का–लड़की, घोड़ा–घोड़ी, शेर–शेरनी, मोर–मोरनी, राजा–रानी, बेटा–बेटी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · Grammar: लिंग",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 260
+}

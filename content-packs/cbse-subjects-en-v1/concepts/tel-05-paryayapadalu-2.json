@@ -1,0 +1,627 @@
+{
+  "id": "tel-05-paryayapadalu-2",
+  "subject": "telugu",
+  "name": "పర్యాయపదాలు 2 · More Same-Meaning Words",
+  "grade": 5,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "More words with the same meaning: సముద్రం = సాగరం (sea), కొండ = పర్వతం (mountain).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "సముద్రం · సాగరం",
+          "lang": "te",
+          "say": "Samudram · Saagaram",
+          "en": "sea · sea",
+          "emoji": "🌊"
+        },
+        {
+          "text": "కొండ · పర్వతం",
+          "lang": "te",
+          "say": "Konda · Parvatam",
+          "en": "mountain · mountain",
+          "emoji": "⛰️"
+        },
+        {
+          "text": "గాలి · వాయువు",
+          "lang": "te",
+          "say": "Gaali · Vaayuvu",
+          "en": "air / wind · air / wind",
+          "emoji": "🌬️"
+        },
+        {
+          "text": "నిప్పు · అగ్ని",
+          "lang": "te",
+          "say": "Nippu · Agni",
+          "en": "fire · fire",
+          "emoji": "🔥"
+        },
+        {
+          "text": "భూమి · పుడమి",
+          "lang": "te",
+          "say": "Bhoomi · Pudami",
+          "en": "earth · earth",
+          "emoji": "🌍"
+        },
+        {
+          "text": "బంగారం · కనకం",
+          "lang": "te",
+          "say": "Bangaaram · Kanakam",
+          "en": "gold · gold",
+          "emoji": "🥇"
+        },
+        {
+          "text": "స్నేహితుడు · మిత్రుడు",
+          "lang": "te",
+          "say": "Snēhitudu · Mitrudu",
+          "en": "friend · friend",
+          "emoji": "🤝"
+        },
+        {
+          "text": "రాత్రి · రేయి",
+          "lang": "te",
+          "say": "Raatri · Rēyi",
+          "en": "night · night",
+          "emoji": "🌙"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Richer words",
+      "lang": "te",
+      "rule": "Poems and stories use these words often. Using them makes your writing richer.",
+      "examples": [
+        {
+          "text": "సముద్రం = సాగరం",
+          "say": "Samudram = saagaram",
+          "en": "sea"
+        },
+        {
+          "text": "స్నేహితుడు = మిత్రుడు",
+          "say": "Snēhitudu = mitrudu",
+          "en": "friend"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🌊",
+          "en": "sea",
+          "te": "సముద్రం",
+          "teSay": "Samudram"
+        },
+        {
+          "emoji": "⛰️",
+          "en": "mountain",
+          "te": "కొండ",
+          "teSay": "Konda"
+        },
+        {
+          "emoji": "🌬️",
+          "en": "air / wind",
+          "te": "గాలి",
+          "teSay": "Gaali"
+        },
+        {
+          "emoji": "🔥",
+          "en": "fire",
+          "te": "నిప్పు",
+          "teSay": "Nippu"
+        },
+        {
+          "emoji": "🌍",
+          "en": "earth",
+          "te": "భూమి",
+          "teSay": "Bhoomi"
+        },
+        {
+          "emoji": "🥇",
+          "en": "gold",
+          "te": "బంగారం",
+          "teSay": "Bangaaram"
+        },
+        {
+          "emoji": "🤝",
+          "en": "friend",
+          "te": "స్నేహితుడు",
+          "teSay": "Snēhitudu"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "te": "రాత్రి",
+          "teSay": "Raatri"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Same meaning",
+      "prompt": "Tap a word, then the word with the same meaning.",
+      "pairs": [
+        {
+          "emoji": "🌊",
+          "left": "సముద్రం",
+          "right": "సాగరం"
+        },
+        {
+          "emoji": "⛰️",
+          "left": "కొండ",
+          "right": "పర్వతం"
+        },
+        {
+          "emoji": "🌬️",
+          "left": "గాలి",
+          "right": "వాయువు"
+        },
+        {
+          "emoji": "🔥",
+          "left": "నిప్పు",
+          "right": "అగ్ని"
+        },
+        {
+          "emoji": "🌍",
+          "left": "భూమి",
+          "right": "పుడమి"
+        },
+        {
+          "emoji": "🥇",
+          "left": "బంగారం",
+          "right": "కనకం"
+        },
+        {
+          "emoji": "🤝",
+          "left": "స్నేహితుడు",
+          "right": "మిత్రుడు"
+        },
+        {
+          "emoji": "🌙",
+          "left": "రాత్రి",
+          "right": "రేయి"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the word with the same meaning.",
+      "items": [
+        {
+          "text": "సముద్రం (sea) → ___",
+          "options": [
+            "పుడమి",
+            "వాయువు",
+            "సాగరం"
+          ],
+          "answer": "సాగరం"
+        },
+        {
+          "text": "కొండ (mountain) → ___",
+          "options": [
+            "కనకం",
+            "పర్వతం",
+            "రేయి"
+          ],
+          "answer": "పర్వతం"
+        },
+        {
+          "text": "గాలి (air / wind) → ___",
+          "options": [
+            "వాయువు",
+            "అగ్ని",
+            "సాగరం"
+          ],
+          "answer": "వాయువు"
+        },
+        {
+          "text": "నిప్పు (fire) → ___",
+          "options": [
+            "మిత్రుడు",
+            "పుడమి",
+            "అగ్ని"
+          ],
+          "answer": "అగ్ని"
+        },
+        {
+          "text": "భూమి (earth) → ___",
+          "options": [
+            "రేయి",
+            "పుడమి",
+            "పర్వతం"
+          ],
+          "answer": "పుడమి"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "సముద్రం",
+          "en": "sea"
+        },
+        {
+          "text": "కొండ",
+          "en": "mountain"
+        },
+        {
+          "text": "గాలి",
+          "en": "air / wind"
+        },
+        {
+          "text": "నిప్పు",
+          "en": "fire"
+        },
+        {
+          "text": "భూమి",
+          "en": "earth"
+        },
+        {
+          "text": "బంగారం",
+          "en": "gold"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four sentences, each using a word from this lesson's second column."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🌊 Which word means \"sea\"?",
+        "options": [
+          {
+            "label": "భూమి"
+          },
+          {
+            "label": "గాలి"
+          },
+          {
+            "label": "సముద్రం"
+          }
+        ],
+        "answer": "సముద్రం",
+        "hintLadder": [
+          "Think of: sea.",
+          "It begins with స.",
+          "Say it: Samudram."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "⛰️ Which word means \"mountain\"?",
+        "options": [
+          {
+            "label": "బంగారం"
+          },
+          {
+            "label": "కొండ"
+          },
+          {
+            "label": "రాత్రి"
+          }
+        ],
+        "answer": "కొండ",
+        "hintLadder": [
+          "Think of: mountain.",
+          "It begins with క.",
+          "Say it: Konda."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🌬️ Which word means \"air / wind\"?",
+        "options": [
+          {
+            "label": "గాలి"
+          },
+          {
+            "label": "నిప్పు"
+          },
+          {
+            "label": "సముద్రం"
+          }
+        ],
+        "answer": "గాలి",
+        "hintLadder": [
+          "Think of: air / wind.",
+          "It begins with గ.",
+          "Say it: Gaali."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నిప్పు (Nippu) mean?",
+        "options": [
+          {
+            "label": "friend"
+          },
+          {
+            "label": "earth"
+          },
+          {
+            "label": "fire"
+          }
+        ],
+        "answer": "fire",
+        "hintLadder": [
+          "Say it aloud: Nippu.",
+          "Think of the picture 🔥.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does భూమి (Bhoomi) mean?",
+        "options": [
+          {
+            "label": "night"
+          },
+          {
+            "label": "earth"
+          },
+          {
+            "label": "mountain"
+          }
+        ],
+        "answer": "earth",
+        "hintLadder": [
+          "Say it aloud: Bhoomi.",
+          "Think of the picture 🌍.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does బంగారం (Bangaaram) mean?",
+        "options": [
+          {
+            "label": "gold"
+          },
+          {
+            "label": "earth"
+          },
+          {
+            "label": "air / wind"
+          }
+        ],
+        "answer": "gold",
+        "hintLadder": [
+          "Say it aloud: Bangaaram.",
+          "Think of the picture 🥇.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means the same as సముద్రం (Samudram)?",
+        "options": [
+          {
+            "label": "పర్వతం"
+          },
+          {
+            "label": "మిత్రుడు"
+          },
+          {
+            "label": "సాగరం"
+          }
+        ],
+        "answer": "సాగరం",
+        "hintLadder": [
+          "సముద్రం means \"sea\".",
+          "Think: \"sea\".",
+          "Say it: Saagaram."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🥇 Which word means \"gold\"?",
+        "options": [
+          {
+            "label": "కొండ"
+          },
+          {
+            "label": "బంగారం"
+          },
+          {
+            "label": "నిప్పు"
+          }
+        ],
+        "answer": "బంగారం",
+        "hintLadder": [
+          "Think of: gold.",
+          "It begins with బ.",
+          "Say it: Bangaaram."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means the same as కొండ (Konda)?",
+        "options": [
+          {
+            "label": "పర్వతం"
+          },
+          {
+            "label": "రేయి"
+          },
+          {
+            "label": "కనకం"
+          }
+        ],
+        "answer": "పర్వతం",
+        "hintLadder": [
+          "కొండ means \"mountain\".",
+          "Think: \"mountain\".",
+          "Say it: Parvatam."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which word means the same as నిప్పు (Nippu)?",
+        "options": [
+          {
+            "label": "వాయువు"
+          },
+          {
+            "label": "సాగరం"
+          },
+          {
+            "label": "అగ్ని"
+          }
+        ],
+        "answer": "అగ్ని",
+        "hintLadder": [
+          "నిప్పు means \"fire\".",
+          "Think: \"fire\".",
+          "Say it: Agni."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🤝 Which word means \"friend\"?",
+        "options": [
+          {
+            "label": "నిప్పు"
+          },
+          {
+            "label": "స్నేహితుడు"
+          },
+          {
+            "label": "బంగారం"
+          }
+        ],
+        "answer": "స్నేహితుడు",
+        "hintLadder": [
+          "Think of: friend.",
+          "It begins with స.",
+          "Say it: Snēhitudu."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does స్నేహితుడు (Snēhitudu) mean?",
+        "options": [
+          {
+            "label": "friend"
+          },
+          {
+            "label": "mountain"
+          },
+          {
+            "label": "night"
+          }
+        ],
+        "answer": "friend",
+        "hintLadder": [
+          "Say it aloud: Snēhitudu.",
+          "Think of the picture 🤝.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which word means the same as భూమి (Bhoomi)?",
+        "options": [
+          {
+            "label": "కనకం"
+          },
+          {
+            "label": "వాయువు"
+          },
+          {
+            "label": "పుడమి"
+          }
+        ],
+        "answer": "పుడమి",
+        "hintLadder": [
+          "భూమి means \"earth\".",
+          "Think: \"earth\".",
+          "Say it: Pudami."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🌙 Which word means \"night\"?",
+        "options": [
+          {
+            "label": "బంగారం"
+          },
+          {
+            "label": "రాత్రి"
+          },
+          {
+            "label": "సముద్రం"
+          }
+        ],
+        "answer": "రాత్రి",
+        "hintLadder": [
+          "Think of: night.",
+          "It begins with ర.",
+          "Say it: Raatri."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say a word and ask someone for its పర్యాయపదం, then swap.",
+  "revisionCard": {
+    "summary": "సముద్రం–సాగరం, కొండ–పర్వతం, గాలి–వాయువు, నిప్పు–అగ్ని, స్నేహితుడు–మిత్రుడు.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Telugu · Words: synonyms",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 470
+}

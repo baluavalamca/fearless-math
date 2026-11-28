@@ -1,0 +1,564 @@
+{
+  "id": "hin-02-months-seasons",
+  "subject": "hindi",
+  "name": "महीने, ऋतुएँ · Months and Seasons",
+  "grade": 2,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The twelve Indian months, from चैत्र to फाल्गुन, and the six ऋतुएँ (seasons).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "चैत्र",
+          "lang": "hi",
+          "say": "Chaitr",
+          "en": "Chaitra (1st month, Mar–Apr)"
+        },
+        {
+          "text": "वैशाख",
+          "lang": "hi",
+          "say": "Vaishaakh",
+          "en": "Vaishakh (2nd month)"
+        },
+        {
+          "text": "ज्येष्ठ",
+          "lang": "hi",
+          "say": "Jyeshth",
+          "en": "Jyeshtha (3rd month)"
+        },
+        {
+          "text": "आषाढ़",
+          "lang": "hi",
+          "say": "Aashaarh",
+          "en": "Ashadh (4th month)"
+        },
+        {
+          "text": "श्रावण",
+          "lang": "hi",
+          "say": "Shraavan",
+          "en": "Shravan (5th month)"
+        },
+        {
+          "text": "भाद्रपद",
+          "lang": "hi",
+          "say": "Bhaadrapad",
+          "en": "Bhadrapad (6th month)"
+        },
+        {
+          "text": "आश्विन",
+          "lang": "hi",
+          "say": "Aashvin",
+          "en": "Ashvin (7th month)"
+        },
+        {
+          "text": "कार्तिक",
+          "lang": "hi",
+          "say": "Kaartik",
+          "en": "Kartik (8th month)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Six seasons, two months each",
+      "lang": "hi",
+      "rule": "Each ऋतु lasts two months: वसंत (spring), ग्रीष्म (summer), वर्षा (rains), शरद (autumn), हेमंत (early winter), शिशिर (late winter).",
+      "examples": [
+        {
+          "text": "वसंत में फूल खिलते हैं।",
+          "say": "Vasant men phool khilte hain.",
+          "en": "Flowers bloom in spring."
+        },
+        {
+          "text": "वर्षा ऋतु में बारिश होती है।",
+          "say": "Varshaa ritu men baarish hotee hai.",
+          "en": "It rains in the rainy season."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Chaitra (1st month, Mar–Apr)",
+          "hi": "चैत्र",
+          "hiSay": "Chaitr"
+        },
+        {
+          "en": "Vaishakh (2nd month)",
+          "hi": "वैशाख",
+          "hiSay": "Vaishaakh"
+        },
+        {
+          "en": "Jyeshtha (3rd month)",
+          "hi": "ज्येष्ठ",
+          "hiSay": "Jyeshth"
+        },
+        {
+          "en": "Ashadh (4th month)",
+          "hi": "आषाढ़",
+          "hiSay": "Aashaarh"
+        },
+        {
+          "en": "Shravan (5th month)",
+          "hi": "श्रावण",
+          "hiSay": "Shraavan"
+        },
+        {
+          "en": "Bhadrapad (6th month)",
+          "hi": "भाद्रपद",
+          "hiSay": "Bhaadrapad"
+        },
+        {
+          "en": "Ashvin (7th month)",
+          "hi": "आश्विन",
+          "hiSay": "Aashvin"
+        },
+        {
+          "en": "Kartik (8th month)",
+          "hi": "कार्तिक",
+          "hiSay": "Kaartik"
+        },
+        {
+          "en": "Margashirsha (9th month)",
+          "hi": "मार्गशीर्ष",
+          "hiSay": "Maargasheersh"
+        },
+        {
+          "en": "Paush (10th month)",
+          "hi": "पौष",
+          "hiSay": "Paush"
+        },
+        {
+          "en": "Magh (11th month)",
+          "hi": "माघ",
+          "hiSay": "Maagh"
+        },
+        {
+          "en": "Phalgun (12th month)",
+          "hi": "फाल्गुन",
+          "hiSay": "Phaalgun"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Chaitra (1st month, Mar–Apr) = ___",
+          "options": [
+            "श्रावण",
+            "पौष",
+            "चैत्र"
+          ],
+          "answer": "चैत्र"
+        },
+        {
+          "text": "Vaishakh (2nd month) = ___",
+          "options": [
+            "चैत्र",
+            "वैशाख",
+            "कार्तिक"
+          ],
+          "answer": "वैशाख"
+        },
+        {
+          "text": "Jyeshtha (3rd month) = ___",
+          "options": [
+            "ज्येष्ठ",
+            "माघ",
+            "श्रावण"
+          ],
+          "answer": "ज्येष्ठ"
+        },
+        {
+          "text": "Ashadh (4th month) = ___",
+          "options": [
+            "वैशाख",
+            "कार्तिक",
+            "आषाढ़"
+          ],
+          "answer": "आषाढ़"
+        },
+        {
+          "text": "Shravan (5th month) = ___",
+          "options": [
+            "माघ",
+            "श्रावण",
+            "भाद्रपद"
+          ],
+          "answer": "श्रावण"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "वसंत, ग्रीष्म, वर्षा, शरद, हेमंत, शिशिर।",
+          "en": "The six seasons: spring, summer, rains, autumn, early winter, late winter."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write the six ऋतुएँ and draw one season."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"Chaitra (1st month, Mar–Apr)\"?",
+        "options": [
+          {
+            "label": "श्रावण"
+          },
+          {
+            "label": "पौष"
+          },
+          {
+            "label": "चैत्र"
+          }
+        ],
+        "answer": "चैत्र",
+        "hintLadder": [
+          "Think of: Chaitra (1st month, Mar–Apr).",
+          "It begins with च.",
+          "Say it: Chaitr."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"Vaishakh (2nd month)\"?",
+        "options": [
+          {
+            "label": "चैत्र"
+          },
+          {
+            "label": "वैशाख"
+          },
+          {
+            "label": "कार्तिक"
+          }
+        ],
+        "answer": "वैशाख",
+        "hintLadder": [
+          "Think of: Vaishakh (2nd month).",
+          "It begins with व.",
+          "Say it: Vaishaakh."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"Jyeshtha (3rd month)\"?",
+        "options": [
+          {
+            "label": "ज्येष्ठ"
+          },
+          {
+            "label": "माघ"
+          },
+          {
+            "label": "श्रावण"
+          }
+        ],
+        "answer": "ज्येष्ठ",
+        "hintLadder": [
+          "Think of: Jyeshtha (3rd month).",
+          "It begins with ज.",
+          "Say it: Jyeshth."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does आषाढ़ (Aashaarh) mean?",
+        "options": [
+          {
+            "label": "Vaishakh (2nd month)"
+          },
+          {
+            "label": "Kartik (8th month)"
+          },
+          {
+            "label": "Ashadh (4th month)"
+          }
+        ],
+        "answer": "Ashadh (4th month)",
+        "hintLadder": [
+          "Say it aloud: Aashaarh.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does श्रावण (Shraavan) mean?",
+        "options": [
+          {
+            "label": "Magh (11th month)"
+          },
+          {
+            "label": "Shravan (5th month)"
+          },
+          {
+            "label": "Bhadrapad (6th month)"
+          }
+        ],
+        "answer": "Shravan (5th month)",
+        "hintLadder": [
+          "Say it aloud: Shraavan.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does भाद्रपद (Bhaadrapad) mean?",
+        "options": [
+          {
+            "label": "Bhadrapad (6th month)"
+          },
+          {
+            "label": "Margashirsha (9th month)"
+          },
+          {
+            "label": "Vaishakh (2nd month)"
+          }
+        ],
+        "answer": "Bhadrapad (6th month)",
+        "hintLadder": [
+          "Say it aloud: Bhaadrapad.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"Bhadrapad (6th month)\"?",
+        "options": [
+          {
+            "label": "फाल्गुन"
+          },
+          {
+            "label": "श्रावण"
+          },
+          {
+            "label": "भाद्रपद"
+          }
+        ],
+        "answer": "भाद्रपद",
+        "hintLadder": [
+          "Think of: Bhadrapad (6th month).",
+          "It begins with भ.",
+          "Say it: Bhaadrapad."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"Ashvin (7th month)\"?",
+        "options": [
+          {
+            "label": "मार्गशीर्ष"
+          },
+          {
+            "label": "आश्विन"
+          },
+          {
+            "label": "ज्येष्ठ"
+          }
+        ],
+        "answer": "आश्विन",
+        "hintLadder": [
+          "Think of: Ashvin (7th month).",
+          "It begins with आ.",
+          "Say it: Aashvin."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"Kartik (8th month)\"?",
+        "options": [
+          {
+            "label": "कार्तिक"
+          },
+          {
+            "label": "भाद्रपद"
+          },
+          {
+            "label": "फाल्गुन"
+          }
+        ],
+        "answer": "कार्तिक",
+        "hintLadder": [
+          "Think of: Kartik (8th month).",
+          "It begins with क.",
+          "Say it: Kaartik."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does आश्विन (Aashvin) mean?",
+        "options": [
+          {
+            "label": "Paush (10th month)"
+          },
+          {
+            "label": "Jyeshtha (3rd month)"
+          },
+          {
+            "label": "Ashvin (7th month)"
+          }
+        ],
+        "answer": "Ashvin (7th month)",
+        "hintLadder": [
+          "Say it aloud: Aashvin.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does कार्तिक (Kaartik) mean?",
+        "options": [
+          {
+            "label": "Bhadrapad (6th month)"
+          },
+          {
+            "label": "Kartik (8th month)"
+          },
+          {
+            "label": "Chaitra (1st month, Mar–Apr)"
+          }
+        ],
+        "answer": "Kartik (8th month)",
+        "hintLadder": [
+          "Say it aloud: Kaartik.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"Margashirsha (9th month)\"?",
+        "options": [
+          {
+            "label": "मार्गशीर्ष"
+          },
+          {
+            "label": "आषाढ़"
+          },
+          {
+            "label": "पौष"
+          }
+        ],
+        "answer": "मार्गशीर्ष",
+        "hintLadder": [
+          "Think of: Margashirsha (9th month).",
+          "It begins with म.",
+          "Say it: Maargasheersh."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does मार्गशीर्ष (Maargasheersh) mean?",
+        "options": [
+          {
+            "label": "Ashvin (7th month)"
+          },
+          {
+            "label": "Chaitra (1st month, Mar–Apr)"
+          },
+          {
+            "label": "Margashirsha (9th month)"
+          }
+        ],
+        "answer": "Margashirsha (9th month)",
+        "hintLadder": [
+          "Say it aloud: Maargasheersh.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"Paush (10th month)\"?",
+        "options": [
+          {
+            "label": "आषाढ़"
+          },
+          {
+            "label": "पौष"
+          },
+          {
+            "label": "माघ"
+          }
+        ],
+        "answer": "पौष",
+        "hintLadder": [
+          "Think of: Paush (10th month).",
+          "It begins with प.",
+          "Say it: Paush."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the six seasons in Hindi and the first month, चैत्र.",
+  "revisionCard": {
+    "summary": "Months: चैत्र … फाल्गुन (12). Seasons: वसंत, ग्रीष्म, वर्षा, शरद, हेमंत, शिशिर.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · Words: Indian months and seasons",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 270
+}

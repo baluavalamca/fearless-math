@@ -1,0 +1,621 @@
+{
+  "id": "tel-04-oka-padam",
+  "subject": "telugu",
+  "name": "ఒక్క పదం · One Word for Many",
+  "grade": 4,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "One word can say what a whole phrase says: వ్యవసాయం చేసేవాడు = రైతు (farmer).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "వ్యవసాయం చేసేవాడు · రైతు",
+          "lang": "te",
+          "say": "Vyavasaayam chēsēvaadu · Raitu",
+          "en": "one who farms · farmer",
+          "emoji": "🧑‍🌾"
+        },
+        {
+          "text": "పాఠాలు చెప్పేవారు · ఉపాధ్యాయుడు",
+          "lang": "te",
+          "say": "Paathaalu cheppēvaaru · Upaadhyaayudu",
+          "en": "one who teaches · teacher",
+          "emoji": "🧑‍🏫"
+        },
+        {
+          "text": "చదువుకునేవాడు · విద్యార్థి",
+          "lang": "te",
+          "say": "Chaduvukunēvaadu · Vidyaarthi",
+          "en": "one who studies · student",
+          "emoji": "🎒"
+        },
+        {
+          "text": "బట్టలు కుట్టేవాడు · దర్జీ",
+          "lang": "te",
+          "say": "Battalu kuttēvaadu · Darjee",
+          "en": "one who stitches clothes · tailor",
+          "emoji": "🧵"
+        },
+        {
+          "text": "కుండలు చేసేవాడు · కుమ్మరి",
+          "lang": "te",
+          "say": "Kundalu chēsēvaadu · Kummari",
+          "en": "one who makes pots · potter",
+          "emoji": "🏺"
+        },
+        {
+          "text": "మరణం లేనివాడు · అమరుడు",
+          "lang": "te",
+          "say": "Maranam lēnivaadu · Amarudu",
+          "en": "one who never dies · immortal"
+        },
+        {
+          "text": "తల్లిదండ్రులు లేనివాడు · అనాథ",
+          "lang": "te",
+          "say": "Tallidandrulu lēnivaadu · Anaatha",
+          "en": "one who has no parents · orphan"
+        },
+        {
+          "text": "ఉత్తరాలు అందించేవాడు · తపాలా బంట్రోతు",
+          "lang": "te",
+          "say": "Uttaraalu andinchēvaadu · Tapaalaa bantrōtu",
+          "en": "one who delivers letters · postman",
+          "emoji": "📮"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it short",
+      "lang": "te",
+      "rule": "Learning these words makes your writing short and clear.",
+      "examples": [
+        {
+          "text": "వ్యవసాయం చేసేవాడు = రైతు",
+          "say": "Vyavasaayam chēsēvaadu = raitu",
+          "en": "one who farms = farmer"
+        },
+        {
+          "text": "కుండలు చేసేవాడు = కుమ్మరి",
+          "say": "Kundalu chēsēvaadu = kummari",
+          "en": "one who makes pots = potter"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🧑‍🌾",
+          "en": "one who farms",
+          "te": "వ్యవసాయం చేసేవాడు",
+          "teSay": "Vyavasaayam chēsēvaadu"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "en": "one who teaches",
+          "te": "పాఠాలు చెప్పేవారు",
+          "teSay": "Paathaalu cheppēvaaru"
+        },
+        {
+          "emoji": "🎒",
+          "en": "one who studies",
+          "te": "చదువుకునేవాడు",
+          "teSay": "Chaduvukunēvaadu"
+        },
+        {
+          "emoji": "🧵",
+          "en": "one who stitches clothes",
+          "te": "బట్టలు కుట్టేవాడు",
+          "teSay": "Battalu kuttēvaadu"
+        },
+        {
+          "emoji": "🏺",
+          "en": "one who makes pots",
+          "te": "కుండలు చేసేవాడు",
+          "teSay": "Kundalu chēsēvaadu"
+        },
+        {
+          "en": "one who never dies",
+          "te": "మరణం లేనివాడు",
+          "teSay": "Maranam lēnivaadu"
+        },
+        {
+          "en": "one who has no parents",
+          "te": "తల్లిదండ్రులు లేనివాడు",
+          "teSay": "Tallidandrulu lēnivaadu"
+        },
+        {
+          "emoji": "📮",
+          "en": "one who delivers letters",
+          "te": "ఉత్తరాలు అందించేవాడు",
+          "teSay": "Uttaraalu andinchēvaadu"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Phrase and word",
+      "prompt": "Tap a phrase, then the one word for it.",
+      "pairs": [
+        {
+          "emoji": "🧑‍🌾",
+          "left": "వ్యవసాయం చేసేవాడు",
+          "right": "రైతు"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "left": "పాఠాలు చెప్పేవారు",
+          "right": "ఉపాధ్యాయుడు"
+        },
+        {
+          "emoji": "🎒",
+          "left": "చదువుకునేవాడు",
+          "right": "విద్యార్థి"
+        },
+        {
+          "emoji": "🧵",
+          "left": "బట్టలు కుట్టేవాడు",
+          "right": "దర్జీ"
+        },
+        {
+          "emoji": "🏺",
+          "left": "కుండలు చేసేవాడు",
+          "right": "కుమ్మరి"
+        },
+        {
+          "left": "మరణం లేనివాడు",
+          "right": "అమరుడు"
+        },
+        {
+          "left": "తల్లిదండ్రులు లేనివాడు",
+          "right": "అనాథ"
+        },
+        {
+          "emoji": "📮",
+          "left": "ఉత్తరాలు అందించేవాడు",
+          "right": "తపాలా బంట్రోతు"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the one word.",
+      "items": [
+        {
+          "text": "వ్యవసాయం చేసేవాడు (one who farms) → ___",
+          "options": [
+            "కుమ్మరి",
+            "విద్యార్థి",
+            "రైతు"
+          ],
+          "answer": "రైతు"
+        },
+        {
+          "text": "పాఠాలు చెప్పేవారు (one who teaches) → ___",
+          "options": [
+            "అమరుడు",
+            "ఉపాధ్యాయుడు",
+            "తపాలా బంట్రోతు"
+          ],
+          "answer": "ఉపాధ్యాయుడు"
+        },
+        {
+          "text": "చదువుకునేవాడు (one who studies) → ___",
+          "options": [
+            "విద్యార్థి",
+            "దర్జీ",
+            "రైతు"
+          ],
+          "answer": "విద్యార్థి"
+        },
+        {
+          "text": "బట్టలు కుట్టేవాడు (one who stitches clothes) → ___",
+          "options": [
+            "అనాథ",
+            "కుమ్మరి",
+            "దర్జీ"
+          ],
+          "answer": "దర్జీ"
+        },
+        {
+          "text": "కుండలు చేసేవాడు (one who makes pots) → ___",
+          "options": [
+            "తపాలా బంట్రోతు",
+            "కుమ్మరి",
+            "ఉపాధ్యాయుడు"
+          ],
+          "answer": "కుమ్మరి"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "వ్యవసాయం చేసేవాడు",
+          "en": "one who farms"
+        },
+        {
+          "text": "పాఠాలు చెప్పేవారు",
+          "en": "one who teaches"
+        },
+        {
+          "text": "చదువుకునేవాడు",
+          "en": "one who studies"
+        },
+        {
+          "text": "బట్టలు కుట్టేవాడు",
+          "en": "one who stitches clothes"
+        },
+        {
+          "text": "కుండలు చేసేవాడు",
+          "en": "one who makes pots"
+        },
+        {
+          "text": "మరణం లేనివాడు",
+          "en": "one who never dies"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four phrases and their one-word answers."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🧑‍🌾 Which phrase means \"one who farms\"?",
+        "options": [
+          {
+            "label": "కుండలు చేసేవాడు"
+          },
+          {
+            "label": "చదువుకునేవాడు"
+          },
+          {
+            "label": "వ్యవసాయం చేసేవాడు"
+          }
+        ],
+        "answer": "వ్యవసాయం చేసేవాడు",
+        "hintLadder": [
+          "Think of: one who farms.",
+          "It begins with వ.",
+          "Say it: Vyavasaayam chēsēvaadu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🧑‍🏫 Which phrase means \"one who teaches\"?",
+        "options": [
+          {
+            "label": "మరణం లేనివాడు"
+          },
+          {
+            "label": "పాఠాలు చెప్పేవారు"
+          },
+          {
+            "label": "ఉత్తరాలు అందించేవాడు"
+          }
+        ],
+        "answer": "పాఠాలు చెప్పేవారు",
+        "hintLadder": [
+          "Think of: one who teaches.",
+          "It begins with ప.",
+          "Say it: Paathaalu cheppēvaaru."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🎒 Which phrase means \"one who studies\"?",
+        "options": [
+          {
+            "label": "చదువుకునేవాడు"
+          },
+          {
+            "label": "బట్టలు కుట్టేవాడు"
+          },
+          {
+            "label": "వ్యవసాయం చేసేవాడు"
+          }
+        ],
+        "answer": "చదువుకునేవాడు",
+        "hintLadder": [
+          "Think of: one who studies.",
+          "It begins with చ.",
+          "Say it: Chaduvukunēvaadu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does బట్టలు కుట్టేవాడు (Battalu kuttēvaadu) mean?",
+        "options": [
+          {
+            "label": "one who has no parents"
+          },
+          {
+            "label": "one who makes pots"
+          },
+          {
+            "label": "one who stitches clothes"
+          }
+        ],
+        "answer": "one who stitches clothes",
+        "hintLadder": [
+          "Say it aloud: Battalu kuttēvaadu.",
+          "Think of the picture 🧵.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does కుండలు చేసేవాడు (Kundalu chēsēvaadu) mean?",
+        "options": [
+          {
+            "label": "one who delivers letters"
+          },
+          {
+            "label": "one who makes pots"
+          },
+          {
+            "label": "one who teaches"
+          }
+        ],
+        "answer": "one who makes pots",
+        "hintLadder": [
+          "Say it aloud: Kundalu chēsēvaadu.",
+          "Think of the picture 🏺.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does మరణం లేనివాడు (Maranam lēnivaadu) mean?",
+        "options": [
+          {
+            "label": "one who never dies"
+          },
+          {
+            "label": "one who makes pots"
+          },
+          {
+            "label": "one who studies"
+          }
+        ],
+        "answer": "one who never dies",
+        "hintLadder": [
+          "Say it aloud: Maranam lēnivaadu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which one word means వ్యవసాయం చేసేవాడు (Vyavasaayam chēsēvaadu)?",
+        "options": [
+          {
+            "label": "ఉపాధ్యాయుడు"
+          },
+          {
+            "label": "అనాథ"
+          },
+          {
+            "label": "రైతు"
+          }
+        ],
+        "answer": "రైతు",
+        "hintLadder": [
+          "వ్యవసాయం చేసేవాడు means \"one who farms\".",
+          "Think: \"farmer\".",
+          "Say it: Raitu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which phrase means \"one who never dies\"?",
+        "options": [
+          {
+            "label": "పాఠాలు చెప్పేవారు"
+          },
+          {
+            "label": "మరణం లేనివాడు"
+          },
+          {
+            "label": "బట్టలు కుట్టేవాడు"
+          }
+        ],
+        "answer": "మరణం లేనివాడు",
+        "hintLadder": [
+          "Think of: one who never dies.",
+          "It begins with మ.",
+          "Say it: Maranam lēnivaadu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which one word means పాఠాలు చెప్పేవారు (Paathaalu cheppēvaaru)?",
+        "options": [
+          {
+            "label": "ఉపాధ్యాయుడు"
+          },
+          {
+            "label": "తపాలా బంట్రోతు"
+          },
+          {
+            "label": "అమరుడు"
+          }
+        ],
+        "answer": "ఉపాధ్యాయుడు",
+        "hintLadder": [
+          "పాఠాలు చెప్పేవారు means \"one who teaches\".",
+          "Think: \"teacher\".",
+          "Say it: Upaadhyaayudu."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which one word means బట్టలు కుట్టేవాడు (Battalu kuttēvaadu)?",
+        "options": [
+          {
+            "label": "విద్యార్థి"
+          },
+          {
+            "label": "రైతు"
+          },
+          {
+            "label": "దర్జీ"
+          }
+        ],
+        "answer": "దర్జీ",
+        "hintLadder": [
+          "బట్టలు కుట్టేవాడు means \"one who stitches clothes\".",
+          "Think: \"tailor\".",
+          "Say it: Darjee."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which phrase means \"one who has no parents\"?",
+        "options": [
+          {
+            "label": "బట్టలు కుట్టేవాడు"
+          },
+          {
+            "label": "తల్లిదండ్రులు లేనివాడు"
+          },
+          {
+            "label": "మరణం లేనివాడు"
+          }
+        ],
+        "answer": "తల్లిదండ్రులు లేనివాడు",
+        "hintLadder": [
+          "Think of: one who has no parents.",
+          "It begins with త.",
+          "Say it: Tallidandrulu lēnivaadu."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does తల్లిదండ్రులు లేనివాడు (Tallidandrulu lēnivaadu) mean?",
+        "options": [
+          {
+            "label": "one who has no parents"
+          },
+          {
+            "label": "one who teaches"
+          },
+          {
+            "label": "one who delivers letters"
+          }
+        ],
+        "answer": "one who has no parents",
+        "hintLadder": [
+          "Say it aloud: Tallidandrulu lēnivaadu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which one word means కుండలు చేసేవాడు (Kundalu chēsēvaadu)?",
+        "options": [
+          {
+            "label": "అమరుడు"
+          },
+          {
+            "label": "విద్యార్థి"
+          },
+          {
+            "label": "కుమ్మరి"
+          }
+        ],
+        "answer": "కుమ్మరి",
+        "hintLadder": [
+          "కుండలు చేసేవాడు means \"one who makes pots\".",
+          "Think: \"potter\".",
+          "Say it: Kummari."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "📮 Which phrase means \"one who delivers letters\"?",
+        "options": [
+          {
+            "label": "మరణం లేనివాడు"
+          },
+          {
+            "label": "ఉత్తరాలు అందించేవాడు"
+          },
+          {
+            "label": "వ్యవసాయం చేసేవాడు"
+          }
+        ],
+        "answer": "ఉత్తరాలు అందించేవాడు",
+        "hintLadder": [
+          "Think of: one who delivers letters.",
+          "It begins with ఉ.",
+          "Say it: Uttaraalu andinchēvaadu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Describe a person's work and let someone guess the one Telugu word.",
+  "revisionCard": {
+    "summary": "రైతు, ఉపాధ్యాయుడు, విద్యార్థి, దర్జీ, కుమ్మరి, అమరుడు, అనాథ, తపాలా బంట్రోతు.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Telugu · Words: one word for a phrase",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 390
+}

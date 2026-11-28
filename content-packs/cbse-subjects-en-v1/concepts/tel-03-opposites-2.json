@@ -1,0 +1,615 @@
+{
+  "id": "tel-03-opposites-2",
+  "subject": "telugu",
+  "name": "వ్యతిరేక పదాలు 2 · More Opposites",
+  "grade": 3,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "More pairs of opposite words: నిజం (truth) – అబద్ధం (lie), గెలుపు (win) – ఓటమి (loss).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "నిజం · అబద్ధం",
+          "lang": "te",
+          "say": "Nijam · Abaddham",
+          "en": "truth · lie"
+        },
+        {
+          "text": "రావడం · పోవడం",
+          "lang": "te",
+          "say": "Raavadam · Pōvadam",
+          "en": "coming · going"
+        },
+        {
+          "text": "నవ్వు · ఏడుపు",
+          "lang": "te",
+          "say": "Navvu · Ēdupu",
+          "en": "laughing · crying",
+          "emoji": "😀"
+        },
+        {
+          "text": "గెలుపు · ఓటమి",
+          "lang": "te",
+          "say": "Gelupu · Ōtami",
+          "en": "win · loss",
+          "emoji": "🏆"
+        },
+        {
+          "text": "కొత్త · పాత",
+          "lang": "te",
+          "say": "Kotta · Paata",
+          "en": "new · old"
+        },
+        {
+          "text": "తీపి · చేదు",
+          "lang": "te",
+          "say": "Teepi · Chēdu",
+          "en": "sweet · bitter",
+          "emoji": "🍬"
+        },
+        {
+          "text": "ఉదయం · సాయంత్రం",
+          "lang": "te",
+          "say": "Udayam · Saayantram",
+          "en": "morning · evening",
+          "emoji": "🌅"
+        },
+        {
+          "text": "ధనికుడు · పేదవాడు",
+          "lang": "te",
+          "say": "Dhanikudu · Pēdavaadu",
+          "en": "rich man · poor man"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Pairs of opposites",
+      "lang": "te",
+      "rule": "Remember opposites in pairs; one helps you remember the other.",
+      "examples": [
+        {
+          "text": "నిజం చెప్పు.",
+          "say": "Nijam cheppu.",
+          "en": "Tell the truth."
+        },
+        {
+          "text": "మామిడిపండు తీపి, కాకరకాయ చేదు.",
+          "say": "Maamidipandu teepi, kaakarakaaya chēdu.",
+          "en": "Mango is sweet, bitter gourd is bitter."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "truth",
+          "te": "నిజం",
+          "teSay": "Nijam"
+        },
+        {
+          "en": "coming",
+          "te": "రావడం",
+          "teSay": "Raavadam"
+        },
+        {
+          "emoji": "😀",
+          "en": "laughing",
+          "te": "నవ్వు",
+          "teSay": "Navvu"
+        },
+        {
+          "emoji": "🏆",
+          "en": "win",
+          "te": "గెలుపు",
+          "teSay": "Gelupu"
+        },
+        {
+          "en": "new",
+          "te": "కొత్త",
+          "teSay": "Kotta"
+        },
+        {
+          "emoji": "🍬",
+          "en": "sweet",
+          "te": "తీపి",
+          "teSay": "Teepi"
+        },
+        {
+          "emoji": "🌅",
+          "en": "morning",
+          "te": "ఉదయం",
+          "teSay": "Udayam"
+        },
+        {
+          "en": "rich man",
+          "te": "ధనికుడు",
+          "teSay": "Dhanikudu"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Find the opposite",
+      "prompt": "Tap a word, then tap its opposite.",
+      "pairs": [
+        {
+          "left": "నిజం",
+          "right": "అబద్ధం"
+        },
+        {
+          "left": "రావడం",
+          "right": "పోవడం"
+        },
+        {
+          "emoji": "😀",
+          "left": "నవ్వు",
+          "right": "ఏడుపు"
+        },
+        {
+          "emoji": "🏆",
+          "left": "గెలుపు",
+          "right": "ఓటమి"
+        },
+        {
+          "left": "కొత్త",
+          "right": "పాత"
+        },
+        {
+          "emoji": "🍬",
+          "left": "తీపి",
+          "right": "చేదు"
+        },
+        {
+          "emoji": "🌅",
+          "left": "ఉదయం",
+          "right": "సాయంత్రం"
+        },
+        {
+          "left": "ధనికుడు",
+          "right": "పేదవాడు"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the opposite word.",
+      "items": [
+        {
+          "text": "నిజం (truth) → ___",
+          "options": [
+            "పాత",
+            "ఏడుపు",
+            "అబద్ధం"
+          ],
+          "answer": "అబద్ధం"
+        },
+        {
+          "text": "రావడం (coming) → ___",
+          "options": [
+            "చేదు",
+            "పోవడం",
+            "పేదవాడు"
+          ],
+          "answer": "పోవడం"
+        },
+        {
+          "text": "నవ్వు (laughing) → ___",
+          "options": [
+            "ఏడుపు",
+            "ఓటమి",
+            "అబద్ధం"
+          ],
+          "answer": "ఏడుపు"
+        },
+        {
+          "text": "గెలుపు (win) → ___",
+          "options": [
+            "సాయంత్రం",
+            "పాత",
+            "ఓటమి"
+          ],
+          "answer": "ఓటమి"
+        },
+        {
+          "text": "కొత్త (new) → ___",
+          "options": [
+            "పేదవాడు",
+            "పాత",
+            "పోవడం"
+          ],
+          "answer": "పాత"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "నిజం",
+          "en": "truth"
+        },
+        {
+          "text": "రావడం",
+          "en": "coming"
+        },
+        {
+          "text": "నవ్వు",
+          "en": "laughing"
+        },
+        {
+          "text": "గెలుపు",
+          "en": "win"
+        },
+        {
+          "text": "కొత్త",
+          "en": "new"
+        },
+        {
+          "text": "తీపి",
+          "en": "sweet"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four pairs of opposites and use one pair in a sentence."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"truth\"?",
+        "options": [
+          {
+            "label": "కొత్త"
+          },
+          {
+            "label": "నవ్వు"
+          },
+          {
+            "label": "నిజం"
+          }
+        ],
+        "answer": "నిజం",
+        "hintLadder": [
+          "Think of: truth.",
+          "It begins with న.",
+          "Say it: Nijam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"coming\"?",
+        "options": [
+          {
+            "label": "తీపి"
+          },
+          {
+            "label": "రావడం"
+          },
+          {
+            "label": "ధనికుడు"
+          }
+        ],
+        "answer": "రావడం",
+        "hintLadder": [
+          "Think of: coming.",
+          "It begins with ర.",
+          "Say it: Raavadam."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "😀 Which word means \"laughing\"?",
+        "options": [
+          {
+            "label": "నవ్వు"
+          },
+          {
+            "label": "గెలుపు"
+          },
+          {
+            "label": "నిజం"
+          }
+        ],
+        "answer": "నవ్వు",
+        "hintLadder": [
+          "Think of: laughing.",
+          "It begins with న.",
+          "Say it: Navvu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does గెలుపు (Gelupu) mean?",
+        "options": [
+          {
+            "label": "morning"
+          },
+          {
+            "label": "new"
+          },
+          {
+            "label": "win"
+          }
+        ],
+        "answer": "win",
+        "hintLadder": [
+          "Say it aloud: Gelupu.",
+          "Think of the picture 🏆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does కొత్త (Kotta) mean?",
+        "options": [
+          {
+            "label": "rich man"
+          },
+          {
+            "label": "new"
+          },
+          {
+            "label": "coming"
+          }
+        ],
+        "answer": "new",
+        "hintLadder": [
+          "Say it aloud: Kotta.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does తీపి (Teepi) mean?",
+        "options": [
+          {
+            "label": "sweet"
+          },
+          {
+            "label": "new"
+          },
+          {
+            "label": "laughing"
+          }
+        ],
+        "answer": "sweet",
+        "hintLadder": [
+          "Say it aloud: Teepi.",
+          "Think of the picture 🍬.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the opposite of నిజం (Nijam)?",
+        "options": [
+          {
+            "label": "పోవడం"
+          },
+          {
+            "label": "సాయంత్రం"
+          },
+          {
+            "label": "అబద్ధం"
+          }
+        ],
+        "answer": "అబద్ధం",
+        "hintLadder": [
+          "నిజం means \"truth\".",
+          "Think: \"lie\".",
+          "Say it: Abaddham."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🍬 Which word means \"sweet\"?",
+        "options": [
+          {
+            "label": "రావడం"
+          },
+          {
+            "label": "తీపి"
+          },
+          {
+            "label": "గెలుపు"
+          }
+        ],
+        "answer": "తీపి",
+        "hintLadder": [
+          "Think of: sweet.",
+          "It begins with త.",
+          "Say it: Teepi."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the opposite of రావడం (Raavadam)?",
+        "options": [
+          {
+            "label": "పోవడం"
+          },
+          {
+            "label": "పేదవాడు"
+          },
+          {
+            "label": "చేదు"
+          }
+        ],
+        "answer": "పోవడం",
+        "hintLadder": [
+          "రావడం means \"coming\".",
+          "Think: \"going\".",
+          "Say it: Pōvadam."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the opposite of గెలుపు (Gelupu)?",
+        "options": [
+          {
+            "label": "ఏడుపు"
+          },
+          {
+            "label": "అబద్ధం"
+          },
+          {
+            "label": "ఓటమి"
+          }
+        ],
+        "answer": "ఓటమి",
+        "hintLadder": [
+          "గెలుపు means \"win\".",
+          "Think: \"loss\".",
+          "Say it: Ōtami."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🌅 Which word means \"morning\"?",
+        "options": [
+          {
+            "label": "గెలుపు"
+          },
+          {
+            "label": "ఉదయం"
+          },
+          {
+            "label": "తీపి"
+          }
+        ],
+        "answer": "ఉదయం",
+        "hintLadder": [
+          "Think of: morning.",
+          "It begins with ఉ.",
+          "Say it: Udayam."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ఉదయం (Udayam) mean?",
+        "options": [
+          {
+            "label": "morning"
+          },
+          {
+            "label": "coming"
+          },
+          {
+            "label": "rich man"
+          }
+        ],
+        "answer": "morning",
+        "hintLadder": [
+          "Say it aloud: Udayam.",
+          "Think of the picture 🌅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the opposite of కొత్త (Kotta)?",
+        "options": [
+          {
+            "label": "చేదు"
+          },
+          {
+            "label": "ఏడుపు"
+          },
+          {
+            "label": "పాత"
+          }
+        ],
+        "answer": "పాత",
+        "hintLadder": [
+          "కొత్త means \"new\".",
+          "Think: \"old\".",
+          "Say it: Paata."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"rich man\"?",
+        "options": [
+          {
+            "label": "తీపి"
+          },
+          {
+            "label": "ధనికుడు"
+          },
+          {
+            "label": "నిజం"
+          }
+        ],
+        "answer": "ధనికుడు",
+        "hintLadder": [
+          "Think of: rich man.",
+          "It begins with ధ.",
+          "Say it: Dhanikudu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Play opposites with someone: you say a word, they say the opposite.",
+  "revisionCard": {
+    "summary": "నిజం–అబద్ధం, గెలుపు–ఓటమి, కొత్త–పాత, తీపి–చేదు, ఉదయం–సాయంత్రం.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Telugu · Words: opposites",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 310
+}

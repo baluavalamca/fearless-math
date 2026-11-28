@@ -1,0 +1,572 @@
+{
+  "id": "tel-01-kommu",
+  "subject": "telugu",
+  "name": "కొమ్ము ( ు ) and కొమ్ము దీర్ఘం ( ూ )",
+  "grade": 1,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-01-gudi"
+  ],
+  "whatIsIt": "ు (కొమ్ము) gives a short 'u': కు. ూ (కొమ్ము దీర్ఘం) gives a long 'oo': కూ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "పులి",
+          "lang": "te",
+          "say": "Puli",
+          "en": "tiger",
+          "emoji": "🐅"
+        },
+        {
+          "text": "గుడి",
+          "lang": "te",
+          "say": "Gudi",
+          "en": "temple",
+          "emoji": "🛕"
+        },
+        {
+          "text": "ముక్కు",
+          "lang": "te",
+          "say": "Mukku",
+          "en": "nose",
+          "emoji": "👃"
+        },
+        {
+          "text": "పూలు",
+          "lang": "te",
+          "say": "Poolu",
+          "en": "flowers",
+          "emoji": "💐"
+        },
+        {
+          "text": "దూడ",
+          "lang": "te",
+          "say": "Dooda",
+          "en": "calf",
+          "emoji": "🐄"
+        },
+        {
+          "text": "సూది",
+          "lang": "te",
+          "say": "Soodi",
+          "en": "needle",
+          "emoji": "🪡"
+        },
+        {
+          "text": "కూర",
+          "lang": "te",
+          "say": "Koora",
+          "en": "curry",
+          "emoji": "🍛"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "ు and ూ",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "కు",
+          "గు",
+          "చు",
+          "జు",
+          "టు"
+        ],
+        [
+          "డు",
+          "తు",
+          "దు",
+          "ను",
+          "పు"
+        ],
+        [
+          "కూ",
+          "గూ",
+          "చూ",
+          "జూ",
+          "టూ"
+        ],
+        [
+          "డూ",
+          "తూ",
+          "దూ",
+          "నూ",
+          "పూ"
+        ]
+      ],
+      "note": "Rows 1–2: short ు (ku). Rows 3–4: long ూ (koo)."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🐅",
+          "en": "tiger",
+          "te": "పులి",
+          "teSay": "Puli"
+        },
+        {
+          "emoji": "🛕",
+          "en": "temple",
+          "te": "గుడి",
+          "teSay": "Gudi"
+        },
+        {
+          "emoji": "👃",
+          "en": "nose",
+          "te": "ముక్కు",
+          "teSay": "Mukku"
+        },
+        {
+          "emoji": "💐",
+          "en": "flowers",
+          "te": "పూలు",
+          "teSay": "Poolu"
+        },
+        {
+          "emoji": "🐄",
+          "en": "calf",
+          "te": "దూడ",
+          "teSay": "Dooda"
+        },
+        {
+          "emoji": "🪡",
+          "en": "needle",
+          "te": "సూది",
+          "teSay": "Soodi"
+        },
+        {
+          "emoji": "🍛",
+          "en": "curry",
+          "te": "కూర",
+          "teSay": "Koora"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🐅 tiger = ___",
+          "options": [
+            "దూడ",
+            "పూలు",
+            "పులి"
+          ],
+          "answer": "పులి"
+        },
+        {
+          "text": "🛕 temple = ___",
+          "options": [
+            "కూర",
+            "గుడి",
+            "పులి"
+          ],
+          "answer": "గుడి"
+        },
+        {
+          "text": "👃 nose = ___",
+          "options": [
+            "ముక్కు",
+            "దూడ",
+            "పూలు"
+          ],
+          "answer": "ముక్కు"
+        },
+        {
+          "text": "💐 flowers = ___",
+          "options": [
+            "పులి",
+            "కూర",
+            "పూలు"
+          ],
+          "answer": "పూలు"
+        },
+        {
+          "text": "🐄 calf = ___",
+          "options": [
+            "ముక్కు",
+            "దూడ",
+            "పూలు"
+          ],
+          "answer": "దూడ"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "పూలు అందంగా ఉన్నాయి.",
+          "en": "The flowers are beautiful."
+        },
+        {
+          "text": "దూడ పాలు తాగుతుంది.",
+          "en": "The calf drinks milk."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write కు, కూ, పు, పూ, ము, మూ."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐅 Which word means \"tiger\"?",
+        "options": [
+          {
+            "label": "దూడ"
+          },
+          {
+            "label": "పూలు"
+          },
+          {
+            "label": "పులి"
+          }
+        ],
+        "answer": "పులి",
+        "hintLadder": [
+          "Think of: tiger.",
+          "It begins with ప.",
+          "Say it: Puli."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🛕 Which word means \"temple\"?",
+        "options": [
+          {
+            "label": "కూర"
+          },
+          {
+            "label": "గుడి"
+          },
+          {
+            "label": "పులి"
+          }
+        ],
+        "answer": "గుడి",
+        "hintLadder": [
+          "Think of: temple.",
+          "It begins with గ.",
+          "Say it: Gudi."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👃 Which word means \"nose\"?",
+        "options": [
+          {
+            "label": "ముక్కు"
+          },
+          {
+            "label": "దూడ"
+          },
+          {
+            "label": "పూలు"
+          }
+        ],
+        "answer": "ముక్కు",
+        "hintLadder": [
+          "Think of: nose.",
+          "It begins with మ.",
+          "Say it: Mukku."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does పూలు (Poolu) mean?",
+        "options": [
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "curry"
+          },
+          {
+            "label": "flowers"
+          }
+        ],
+        "answer": "flowers",
+        "hintLadder": [
+          "Say it aloud: Poolu.",
+          "Think of the picture 💐.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does దూడ (Dooda) mean?",
+        "options": [
+          {
+            "label": "nose"
+          },
+          {
+            "label": "calf"
+          },
+          {
+            "label": "flowers"
+          }
+        ],
+        "answer": "calf",
+        "hintLadder": [
+          "Say it aloud: Dooda.",
+          "Think of the picture 🐄.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does సూది (Soodi) mean?",
+        "options": [
+          {
+            "label": "needle"
+          },
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "curry"
+          }
+        ],
+        "answer": "needle",
+        "hintLadder": [
+          "Say it aloud: Soodi.",
+          "Think of the picture 🪡.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which sign is in పులి (Puli)?",
+        "options": [
+          {
+            "label": "ఔత్వం ( ◌ౌ )"
+          },
+          {
+            "label": "కొమ్ము దీర్ఘం ( ◌ూ )"
+          },
+          {
+            "label": "కొమ్ము ( ◌ు )"
+          }
+        ],
+        "answer": "కొమ్ము ( ◌ు )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Puli.",
+          "It is the కొమ్ము ( ◌ు ) sign."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🪡 Which word means \"needle\"?",
+        "options": [
+          {
+            "label": "కూర"
+          },
+          {
+            "label": "సూది"
+          },
+          {
+            "label": "పులి"
+          }
+        ],
+        "answer": "సూది",
+        "hintLadder": [
+          "Think of: needle.",
+          "It begins with స.",
+          "Say it: Soodi."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which sign is in గుడి (Gudi)?",
+        "options": [
+          {
+            "label": "కొమ్ము ( ◌ు )"
+          },
+          {
+            "label": "వట్రసుడి ( ◌ృ )"
+          },
+          {
+            "label": "ఓత్వం ( ◌ో )"
+          }
+        ],
+        "answer": "కొమ్ము ( ◌ు )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Gudi.",
+          "It is the కొమ్ము ( ◌ు ) sign."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which sign is in పూలు (Poolu)?",
+        "options": [
+          {
+            "label": "ఐత్వం ( ◌ై )"
+          },
+          {
+            "label": "విసర్గ ( ◌ః )"
+          },
+          {
+            "label": "కొమ్ము ( ◌ు )"
+          }
+        ],
+        "answer": "కొమ్ము ( ◌ు )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Poolu.",
+          "It is the కొమ్ము ( ◌ు ) sign."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🍛 Which word means \"curry\"?",
+        "options": [
+          {
+            "label": "ముక్కు"
+          },
+          {
+            "label": "కూర"
+          },
+          {
+            "label": "పూలు"
+          }
+        ],
+        "answer": "కూర",
+        "hintLadder": [
+          "Think of: curry.",
+          "It begins with క.",
+          "Say it: Koora."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does కూర (Koora) mean?",
+        "options": [
+          {
+            "label": "curry"
+          },
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "needle"
+          }
+        ],
+        "answer": "curry",
+        "hintLadder": [
+          "Say it aloud: Koora.",
+          "Think of the picture 🍛.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which sign is in దూడ (Dooda)?",
+        "options": [
+          {
+            "label": "దీర్ఘం ( ◌ా )"
+          },
+          {
+            "label": "ఎత్వం ( ◌ె )"
+          },
+          {
+            "label": "కొమ్ము దీర్ఘం ( ◌ూ )"
+          }
+        ],
+        "answer": "కొమ్ము దీర్ఘం ( ◌ూ )",
+        "hintLadder": [
+          "Look at the marks around the letters.",
+          "Say it slowly: Dooda.",
+          "It is the కొమ్ము దీర్ఘం ( ◌ూ ) sign."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does పులి (Puli) mean?",
+        "options": [
+          {
+            "label": "curry"
+          },
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "temple"
+          }
+        ],
+        "answer": "tiger",
+        "hintLadder": [
+          "Say it aloud: Puli.",
+          "Think of the picture 🐅.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read పులి and పూలు and tell the difference between ు and ూ.",
+  "revisionCard": {
+    "summary": "ు = కొమ్ము (short u), ూ = కొమ్ము దీర్ఘం (long oo). పులి, గుడి, పూలు, దూడ, సూది.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Telugu · గుణింతాలు: కొమ్ము, కొమ్ము దీర్ఘం",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 120
+}

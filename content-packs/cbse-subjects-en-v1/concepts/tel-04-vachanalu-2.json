@@ -1,0 +1,624 @@
+{
+  "id": "tel-04-vachanalu-2",
+  "subject": "telugu",
+  "name": "వచనాలు 2 · More One and Many",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Some words change shape when they become many: కన్ను → కళ్ళు, రాయి → రాళ్ళు.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "కన్ను · కళ్ళు",
+          "lang": "te",
+          "say": "Kannu · Kallu",
+          "en": "eye · eyes",
+          "emoji": "👁️"
+        },
+        {
+          "text": "రాయి · రాళ్ళు",
+          "lang": "te",
+          "say": "Raayi · Raallu",
+          "en": "stone · stones",
+          "emoji": "🪨"
+        },
+        {
+          "text": "కాలు · కాళ్ళు",
+          "lang": "te",
+          "say": "Kaalu · Kaallu",
+          "en": "leg · legs",
+          "emoji": "🦵"
+        },
+        {
+          "text": "నది · నదులు",
+          "lang": "te",
+          "say": "Nadi · Nadulu",
+          "en": "river · rivers",
+          "emoji": "🏞️"
+        },
+        {
+          "text": "బండి · బండ్లు",
+          "lang": "te",
+          "say": "Bandi · Bandlu",
+          "en": "cart · carts"
+        },
+        {
+          "text": "కథ · కథలు",
+          "lang": "te",
+          "say": "Katha · Kathalu",
+          "en": "story · stories",
+          "emoji": "📖"
+        },
+        {
+          "text": "పండుగ · పండుగలు",
+          "lang": "te",
+          "say": "Panduga · Pandugalu",
+          "en": "festival · festivals",
+          "emoji": "🪔"
+        },
+        {
+          "text": "పిట్ట · పిట్టలు",
+          "lang": "te",
+          "say": "Pitta · Pittalu",
+          "en": "small bird · small birds",
+          "emoji": "🐦"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Words that change",
+      "lang": "te",
+      "rule": "Most words add -లు (నది → నదులు). Some change inside: -న్ను → -ళ్ళు (కన్ను → కళ్ళు), -యి → -ళ్ళు (రాయి → రాళ్ళు), -డి → -డ్లు (బండి → బండ్లు).",
+      "examples": [
+        {
+          "text": "కళ్ళు",
+          "say": "Kallu",
+          "en": "eyes"
+        },
+        {
+          "text": "రాళ్ళు",
+          "say": "Raallu",
+          "en": "stones"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👁️",
+          "en": "eye",
+          "te": "కన్ను",
+          "teSay": "Kannu"
+        },
+        {
+          "emoji": "🪨",
+          "en": "stone",
+          "te": "రాయి",
+          "teSay": "Raayi"
+        },
+        {
+          "emoji": "🦵",
+          "en": "leg",
+          "te": "కాలు",
+          "teSay": "Kaalu"
+        },
+        {
+          "emoji": "🏞️",
+          "en": "river",
+          "te": "నది",
+          "teSay": "Nadi"
+        },
+        {
+          "en": "cart",
+          "te": "బండి",
+          "teSay": "Bandi"
+        },
+        {
+          "emoji": "📖",
+          "en": "story",
+          "te": "కథ",
+          "teSay": "Katha"
+        },
+        {
+          "emoji": "🪔",
+          "en": "festival",
+          "te": "పండుగ",
+          "teSay": "Panduga"
+        },
+        {
+          "emoji": "🐦",
+          "en": "small bird",
+          "te": "పిట్ట",
+          "teSay": "Pitta"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "One and many",
+      "prompt": "Tap the word for one, then the word for many.",
+      "pairs": [
+        {
+          "emoji": "👁️",
+          "left": "కన్ను",
+          "right": "కళ్ళు"
+        },
+        {
+          "emoji": "🪨",
+          "left": "రాయి",
+          "right": "రాళ్ళు"
+        },
+        {
+          "emoji": "🦵",
+          "left": "కాలు",
+          "right": "కాళ్ళు"
+        },
+        {
+          "emoji": "🏞️",
+          "left": "నది",
+          "right": "నదులు"
+        },
+        {
+          "left": "బండి",
+          "right": "బండ్లు"
+        },
+        {
+          "emoji": "📖",
+          "left": "కథ",
+          "right": "కథలు"
+        },
+        {
+          "emoji": "🪔",
+          "left": "పండుగ",
+          "right": "పండుగలు"
+        },
+        {
+          "emoji": "🐦",
+          "left": "పిట్ట",
+          "right": "పిట్టలు"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the word for many.",
+      "items": [
+        {
+          "text": "కన్ను (eye) → ___",
+          "options": [
+            "బండ్లు",
+            "కాళ్ళు",
+            "కళ్ళు"
+          ],
+          "answer": "కళ్ళు"
+        },
+        {
+          "text": "రాయి (stone) → ___",
+          "options": [
+            "కథలు",
+            "రాళ్ళు",
+            "పిట్టలు"
+          ],
+          "answer": "రాళ్ళు"
+        },
+        {
+          "text": "కాలు (leg) → ___",
+          "options": [
+            "కాళ్ళు",
+            "నదులు",
+            "కళ్ళు"
+          ],
+          "answer": "కాళ్ళు"
+        },
+        {
+          "text": "నది (river) → ___",
+          "options": [
+            "పండుగలు",
+            "బండ్లు",
+            "నదులు"
+          ],
+          "answer": "నదులు"
+        },
+        {
+          "text": "బండి (cart) → ___",
+          "options": [
+            "పిట్టలు",
+            "బండ్లు",
+            "రాళ్ళు"
+          ],
+          "answer": "బండ్లు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "కన్ను",
+          "en": "eye"
+        },
+        {
+          "text": "రాయి",
+          "en": "stone"
+        },
+        {
+          "text": "కాలు",
+          "en": "leg"
+        },
+        {
+          "text": "నది",
+          "en": "river"
+        },
+        {
+          "text": "బండి",
+          "en": "cart"
+        },
+        {
+          "text": "కథ",
+          "en": "story"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write six words for one thing and change each into many."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👁️ Which word means \"eye\"?",
+        "options": [
+          {
+            "label": "బండి"
+          },
+          {
+            "label": "కాలు"
+          },
+          {
+            "label": "కన్ను"
+          }
+        ],
+        "answer": "కన్ను",
+        "hintLadder": [
+          "Think of: eye.",
+          "It begins with క.",
+          "Say it: Kannu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🪨 Which word means \"stone\"?",
+        "options": [
+          {
+            "label": "కథ"
+          },
+          {
+            "label": "రాయి"
+          },
+          {
+            "label": "పిట్ట"
+          }
+        ],
+        "answer": "రాయి",
+        "hintLadder": [
+          "Think of: stone.",
+          "It begins with ర.",
+          "Say it: Raayi."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🦵 Which word means \"leg\"?",
+        "options": [
+          {
+            "label": "కాలు"
+          },
+          {
+            "label": "నది"
+          },
+          {
+            "label": "కన్ను"
+          }
+        ],
+        "answer": "కాలు",
+        "hintLadder": [
+          "Think of: leg.",
+          "It begins with క.",
+          "Say it: Kaalu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నది (Nadi) mean?",
+        "options": [
+          {
+            "label": "festival"
+          },
+          {
+            "label": "cart"
+          },
+          {
+            "label": "river"
+          }
+        ],
+        "answer": "river",
+        "hintLadder": [
+          "Say it aloud: Nadi.",
+          "Think of the picture 🏞️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does బండి (Bandi) mean?",
+        "options": [
+          {
+            "label": "small bird"
+          },
+          {
+            "label": "cart"
+          },
+          {
+            "label": "stone"
+          }
+        ],
+        "answer": "cart",
+        "hintLadder": [
+          "Say it aloud: Bandi.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కథ (Katha) mean?",
+        "options": [
+          {
+            "label": "story"
+          },
+          {
+            "label": "cart"
+          },
+          {
+            "label": "leg"
+          }
+        ],
+        "answer": "story",
+        "hintLadder": [
+          "Say it aloud: Katha.",
+          "Think of the picture 📖.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the word for many of కన్ను (Kannu)?",
+        "options": [
+          {
+            "label": "రాళ్ళు"
+          },
+          {
+            "label": "పండుగలు"
+          },
+          {
+            "label": "కళ్ళు"
+          }
+        ],
+        "answer": "కళ్ళు",
+        "hintLadder": [
+          "కన్ను means \"eye\".",
+          "Think: \"eyes\".",
+          "Say it: Kallu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "📖 Which word means \"story\"?",
+        "options": [
+          {
+            "label": "రాయి"
+          },
+          {
+            "label": "కథ"
+          },
+          {
+            "label": "నది"
+          }
+        ],
+        "answer": "కథ",
+        "hintLadder": [
+          "Think of: story.",
+          "It begins with క.",
+          "Say it: Katha."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the word for many of రాయి (Raayi)?",
+        "options": [
+          {
+            "label": "రాళ్ళు"
+          },
+          {
+            "label": "పిట్టలు"
+          },
+          {
+            "label": "కథలు"
+          }
+        ],
+        "answer": "రాళ్ళు",
+        "hintLadder": [
+          "రాయి means \"stone\".",
+          "Think: \"stones\".",
+          "Say it: Raallu."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the word for many of నది (Nadi)?",
+        "options": [
+          {
+            "label": "కాళ్ళు"
+          },
+          {
+            "label": "కళ్ళు"
+          },
+          {
+            "label": "నదులు"
+          }
+        ],
+        "answer": "నదులు",
+        "hintLadder": [
+          "నది means \"river\".",
+          "Think: \"rivers\".",
+          "Say it: Nadulu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🪔 Which word means \"festival\"?",
+        "options": [
+          {
+            "label": "నది"
+          },
+          {
+            "label": "పండుగ"
+          },
+          {
+            "label": "కథ"
+          }
+        ],
+        "answer": "పండుగ",
+        "hintLadder": [
+          "Think of: festival.",
+          "It begins with ప.",
+          "Say it: Panduga."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does పండుగ (Panduga) mean?",
+        "options": [
+          {
+            "label": "festival"
+          },
+          {
+            "label": "stone"
+          },
+          {
+            "label": "small bird"
+          }
+        ],
+        "answer": "festival",
+        "hintLadder": [
+          "Say it aloud: Panduga.",
+          "Think of the picture 🪔.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the word for many of బండి (Bandi)?",
+        "options": [
+          {
+            "label": "కథలు"
+          },
+          {
+            "label": "కాళ్ళు"
+          },
+          {
+            "label": "బండ్లు"
+          }
+        ],
+        "answer": "బండ్లు",
+        "hintLadder": [
+          "బండి means \"cart\".",
+          "Think: \"carts\".",
+          "Say it: Bandlu."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🐦 Which word means \"small bird\"?",
+        "options": [
+          {
+            "label": "కథ"
+          },
+          {
+            "label": "పిట్ట"
+          },
+          {
+            "label": "కన్ను"
+          }
+        ],
+        "answer": "పిట్ట",
+        "hintLadder": [
+          "Think of: small bird.",
+          "It begins with ప.",
+          "Say it: Pitta."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone three words that change inside when they become many.",
+  "revisionCard": {
+    "summary": "కన్ను–కళ్ళు, రాయి–రాళ్ళు, కాలు–కాళ్ళు, నది–నదులు, బండి–బండ్లు, కథ–కథలు.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Telugu · Grammar: number",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 360
+}

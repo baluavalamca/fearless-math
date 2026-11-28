@@ -1,0 +1,621 @@
+{
+  "id": "hin-05-samas",
+  "subject": "hindi",
+  "name": "समास · Compound Words",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "समास joins words into one short word. Opening it out is called विग्रह: राजपुत्र = राजा का पुत्र, माता-पिता = माता और पिता.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "माता-पिता · माता और पिता",
+          "lang": "hi",
+          "say": "Maataa-pitaa · Maataa aur pitaa",
+          "en": "parents · mother and father"
+        },
+        {
+          "text": "दिन-रात · दिन और रात",
+          "lang": "hi",
+          "say": "Din-raat · Din aur raat",
+          "en": "day and night · day and night"
+        },
+        {
+          "text": "राजपुत्र · राजा का पुत्र",
+          "lang": "hi",
+          "say": "Raajputr · Raajaa kaa putr",
+          "en": "prince · son of a king",
+          "emoji": "🤴"
+        },
+        {
+          "text": "गंगाजल · गंगा का जल",
+          "lang": "hi",
+          "say": "Gangaajal · Gangaa kaa jal",
+          "en": "Ganga water · water of the Ganga",
+          "emoji": "💧"
+        },
+        {
+          "text": "पाठशाला · पाठ के लिए शाला",
+          "lang": "hi",
+          "say": "Paathshaalaa · Paath ke lie shaalaa",
+          "en": "school · a hall for lessons",
+          "emoji": "🏫"
+        },
+        {
+          "text": "रसोईघर · रसोई के लिए घर",
+          "lang": "hi",
+          "say": "Rasoeeghar · Rasoee ke lie ghar",
+          "en": "kitchen · a room for cooking",
+          "emoji": "🍳"
+        },
+        {
+          "text": "त्रिभुज · तीन भुजाओं का समूह",
+          "lang": "hi",
+          "say": "Tribhuj · Teen bhujaaon kaa samooh",
+          "en": "triangle · a group of three sides",
+          "emoji": "🔺"
+        },
+        {
+          "text": "चौराहा · चार राहों का समूह",
+          "lang": "hi",
+          "say": "Chauraahaa · Chaar raahon kaa samooh",
+          "en": "crossroads · a meeting of four roads",
+          "emoji": "🚦"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Join and open out",
+      "lang": "hi",
+      "rule": "Two or more words become one: रसोई के लिए घर = रसोईघर. Words joined with और often keep a hyphen: दिन-रात.",
+      "examples": [
+        {
+          "text": "पाठशाला = पाठ के लिए शाला",
+          "say": "Paathshaalaa = paath ke lie shaalaa",
+          "en": "school"
+        },
+        {
+          "text": "त्रिभुज = तीन भुजाओं का समूह",
+          "say": "Tribhuj = teen bhujaaon kaa samooh",
+          "en": "triangle"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "parents",
+          "hi": "माता-पिता",
+          "hiSay": "Maataa-pitaa"
+        },
+        {
+          "en": "day and night",
+          "hi": "दिन-रात",
+          "hiSay": "Din-raat"
+        },
+        {
+          "emoji": "🤴",
+          "en": "prince",
+          "hi": "राजपुत्र",
+          "hiSay": "Raajputr"
+        },
+        {
+          "emoji": "💧",
+          "en": "Ganga water",
+          "hi": "गंगाजल",
+          "hiSay": "Gangaajal"
+        },
+        {
+          "emoji": "🏫",
+          "en": "school",
+          "hi": "पाठशाला",
+          "hiSay": "Paathshaalaa"
+        },
+        {
+          "emoji": "🍳",
+          "en": "kitchen",
+          "hi": "रसोईघर",
+          "hiSay": "Rasoeeghar"
+        },
+        {
+          "emoji": "🔺",
+          "en": "triangle",
+          "hi": "त्रिभुज",
+          "hiSay": "Tribhuj"
+        },
+        {
+          "emoji": "🚦",
+          "en": "crossroads",
+          "hi": "चौराहा",
+          "hiSay": "Chauraahaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Word and its विग्रह",
+      "prompt": "Tap a compound word, then its विग्रह.",
+      "pairs": [
+        {
+          "left": "माता-पिता",
+          "right": "माता और पिता"
+        },
+        {
+          "left": "दिन-रात",
+          "right": "दिन और रात"
+        },
+        {
+          "emoji": "🤴",
+          "left": "राजपुत्र",
+          "right": "राजा का पुत्र"
+        },
+        {
+          "emoji": "💧",
+          "left": "गंगाजल",
+          "right": "गंगा का जल"
+        },
+        {
+          "emoji": "🏫",
+          "left": "पाठशाला",
+          "right": "पाठ के लिए शाला"
+        },
+        {
+          "emoji": "🍳",
+          "left": "रसोईघर",
+          "right": "रसोई के लिए घर"
+        },
+        {
+          "emoji": "🔺",
+          "left": "त्रिभुज",
+          "right": "तीन भुजाओं का समूह"
+        },
+        {
+          "emoji": "🚦",
+          "left": "चौराहा",
+          "right": "चार राहों का समूह"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the विग्रह.",
+      "items": [
+        {
+          "text": "माता-पिता (parents) → ___",
+          "options": [
+            "पाठ के लिए शाला",
+            "राजा का पुत्र",
+            "माता और पिता"
+          ],
+          "answer": "माता और पिता"
+        },
+        {
+          "text": "दिन-रात (day and night) → ___",
+          "options": [
+            "रसोई के लिए घर",
+            "दिन और रात",
+            "चार राहों का समूह"
+          ],
+          "answer": "दिन और रात"
+        },
+        {
+          "text": "राजपुत्र (prince) → ___",
+          "options": [
+            "राजा का पुत्र",
+            "गंगा का जल",
+            "माता और पिता"
+          ],
+          "answer": "राजा का पुत्र"
+        },
+        {
+          "text": "गंगाजल (Ganga water) → ___",
+          "options": [
+            "तीन भुजाओं का समूह",
+            "पाठ के लिए शाला",
+            "गंगा का जल"
+          ],
+          "answer": "गंगा का जल"
+        },
+        {
+          "text": "पाठशाला (school) → ___",
+          "options": [
+            "चार राहों का समूह",
+            "पाठ के लिए शाला",
+            "दिन और रात"
+          ],
+          "answer": "पाठ के लिए शाला"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "माता-पिता",
+          "en": "parents"
+        },
+        {
+          "text": "दिन-रात",
+          "en": "day and night"
+        },
+        {
+          "text": "राजपुत्र",
+          "en": "prince"
+        },
+        {
+          "text": "गंगाजल",
+          "en": "Ganga water"
+        },
+        {
+          "text": "पाठशाला",
+          "en": "school"
+        },
+        {
+          "text": "रसोईघर",
+          "en": "kitchen"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write the विग्रह of: पाठशाला, राजपुत्र, त्रिभुज."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"parents\"?",
+        "options": [
+          {
+            "label": "पाठशाला"
+          },
+          {
+            "label": "राजपुत्र"
+          },
+          {
+            "label": "माता-पिता"
+          }
+        ],
+        "answer": "माता-पिता",
+        "hintLadder": [
+          "Think of: parents.",
+          "It begins with म.",
+          "Say it: Maataa-pitaa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"day and night\"?",
+        "options": [
+          {
+            "label": "रसोईघर"
+          },
+          {
+            "label": "दिन-रात"
+          },
+          {
+            "label": "चौराहा"
+          }
+        ],
+        "answer": "दिन-रात",
+        "hintLadder": [
+          "Think of: day and night.",
+          "It begins with द.",
+          "Say it: Din-raat."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🤴 Which word means \"prince\"?",
+        "options": [
+          {
+            "label": "राजपुत्र"
+          },
+          {
+            "label": "गंगाजल"
+          },
+          {
+            "label": "माता-पिता"
+          }
+        ],
+        "answer": "राजपुत्र",
+        "hintLadder": [
+          "Think of: prince.",
+          "It begins with र.",
+          "Say it: Raajputr."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does गंगाजल (Gangaajal) mean?",
+        "options": [
+          {
+            "label": "triangle"
+          },
+          {
+            "label": "school"
+          },
+          {
+            "label": "Ganga water"
+          }
+        ],
+        "answer": "Ganga water",
+        "hintLadder": [
+          "Say it aloud: Gangaajal.",
+          "Think of the picture 💧.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पाठशाला (Paathshaalaa) mean?",
+        "options": [
+          {
+            "label": "crossroads"
+          },
+          {
+            "label": "school"
+          },
+          {
+            "label": "day and night"
+          }
+        ],
+        "answer": "school",
+        "hintLadder": [
+          "Say it aloud: Paathshaalaa.",
+          "Think of the picture 🏫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does रसोईघर (Rasoeeghar) mean?",
+        "options": [
+          {
+            "label": "kitchen"
+          },
+          {
+            "label": "school"
+          },
+          {
+            "label": "prince"
+          }
+        ],
+        "answer": "kitchen",
+        "hintLadder": [
+          "Say it aloud: Rasoeeghar.",
+          "Think of the picture 🍳.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "What is the विग्रह of माता-पिता (Maataa-pitaa)?",
+        "options": [
+          {
+            "label": "दिन और रात"
+          },
+          {
+            "label": "तीन भुजाओं का समूह"
+          },
+          {
+            "label": "माता और पिता"
+          }
+        ],
+        "answer": "माता और पिता",
+        "hintLadder": [
+          "माता-पिता means \"parents\".",
+          "Think: \"mother and father\".",
+          "Say it: Maataa aur pitaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🍳 Which word means \"kitchen\"?",
+        "options": [
+          {
+            "label": "दिन-रात"
+          },
+          {
+            "label": "रसोईघर"
+          },
+          {
+            "label": "गंगाजल"
+          }
+        ],
+        "answer": "रसोईघर",
+        "hintLadder": [
+          "Think of: kitchen.",
+          "It begins with र.",
+          "Say it: Rasoeeghar."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "What is the विग्रह of दिन-रात (Din-raat)?",
+        "options": [
+          {
+            "label": "दिन और रात"
+          },
+          {
+            "label": "चार राहों का समूह"
+          },
+          {
+            "label": "रसोई के लिए घर"
+          }
+        ],
+        "answer": "दिन और रात",
+        "hintLadder": [
+          "दिन-रात means \"day and night\".",
+          "Think: \"day and night\".",
+          "Say it: Din aur raat."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the विग्रह of गंगाजल (Gangaajal)?",
+        "options": [
+          {
+            "label": "राजा का पुत्र"
+          },
+          {
+            "label": "माता और पिता"
+          },
+          {
+            "label": "गंगा का जल"
+          }
+        ],
+        "answer": "गंगा का जल",
+        "hintLadder": [
+          "गंगाजल means \"Ganga water\".",
+          "Think: \"water of the Ganga\".",
+          "Say it: Gangaa kaa jal."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🔺 Which word means \"triangle\"?",
+        "options": [
+          {
+            "label": "गंगाजल"
+          },
+          {
+            "label": "त्रिभुज"
+          },
+          {
+            "label": "रसोईघर"
+          }
+        ],
+        "answer": "त्रिभुज",
+        "hintLadder": [
+          "Think of: triangle.",
+          "It begins with त.",
+          "Say it: Tribhuj."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does त्रिभुज (Tribhuj) mean?",
+        "options": [
+          {
+            "label": "triangle"
+          },
+          {
+            "label": "day and night"
+          },
+          {
+            "label": "crossroads"
+          }
+        ],
+        "answer": "triangle",
+        "hintLadder": [
+          "Say it aloud: Tribhuj.",
+          "Think of the picture 🔺.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is the विग्रह of पाठशाला (Paathshaalaa)?",
+        "options": [
+          {
+            "label": "रसोई के लिए घर"
+          },
+          {
+            "label": "राजा का पुत्र"
+          },
+          {
+            "label": "पाठ के लिए शाला"
+          }
+        ],
+        "answer": "पाठ के लिए शाला",
+        "hintLadder": [
+          "पाठशाला means \"school\".",
+          "Think: \"a hall for lessons\".",
+          "Say it: Paath ke lie shaalaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🚦 Which word means \"crossroads\"?",
+        "options": [
+          {
+            "label": "रसोईघर"
+          },
+          {
+            "label": "चौराहा"
+          },
+          {
+            "label": "माता-पिता"
+          }
+        ],
+        "answer": "चौराहा",
+        "hintLadder": [
+          "Think of: crossroads.",
+          "It begins with च.",
+          "Say it: Chauraahaa."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Open out three समास words for someone at home.",
+  "revisionCard": {
+    "summary": "माता-पिता = माता और पिता; राजपुत्र = राजा का पुत्र; पाठशाला = पाठ के लिए शाला; त्रिभुज = तीन भुजाओं का समूह.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · शब्द-रचना: समास",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 480
+}

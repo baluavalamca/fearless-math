@@ -1,0 +1,603 @@
+{
+  "id": "tel-05-vibhaktulu",
+  "subject": "telugu",
+  "name": "విభక్తులు · Case Endings",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "విభక్తి ప్రత్యయాలు are endings that show how a word is used: రాముడు (డు), రాముని (ని), రాముని చేత (చేత) …",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ప్రథమా విభక్తి · డు, ము, వు, లు",
+          "lang": "te",
+          "say": "Prathamaa vibhakti · Du, mu, vu, lu",
+          "en": "1st case · du, mu, vu, lu"
+        },
+        {
+          "text": "ద్వితీయా విభక్తి · నిన్, నున్, లన్, కూర్చి, గురించి",
+          "lang": "te",
+          "say": "Dviteeyaa vibhakti · Nin, nun, lan, koorchi, gurinchi",
+          "en": "2nd case · nin, nun, lan, koorchi, gurinchi"
+        },
+        {
+          "text": "తృతీయా విభక్తి · చేతన్, చేన్, తోడన్, తోన్",
+          "lang": "te",
+          "say": "Triteeyaa vibhakti · Chētan, chēn, tōdan, tōn",
+          "en": "3rd case · chetan, chen, todan, ton"
+        },
+        {
+          "text": "చతుర్థీ విభక్తి · కొఱకున్, కై",
+          "lang": "te",
+          "say": "Chaturthee vibhakti · Korakun, kai",
+          "en": "4th case · korakun, kai"
+        },
+        {
+          "text": "పంచమీ విభక్తి · వలనన్, కంటెన్, పట్టి",
+          "lang": "te",
+          "say": "Panchamee vibhakti · Valanan, kanten, patti",
+          "en": "5th case · valanan, kanten, patti"
+        },
+        {
+          "text": "షష్ఠీ విభక్తి · కిన్, కున్, యొక్క, లోన్, లోపలన్",
+          "lang": "te",
+          "say": "Shashthee vibhakti · Kin, kun, yokka, lōn, lōpalan",
+          "en": "6th case · kin, kun, yokka, lon, lopalan"
+        },
+        {
+          "text": "సప్తమీ విభక్తి · అందున్, నన్",
+          "lang": "te",
+          "say": "Saptamee vibhakti · Andun, nan",
+          "en": "7th case · andun, nan"
+        },
+        {
+          "text": "సంబోధన ప్రథమా విభక్తి · ఓ, ఓరీ, ఓయీ, ఓసీ",
+          "lang": "te",
+          "say": "Sambōdhana prathamaa vibhakti · Ō, ōree, ōyee, ōsee",
+          "en": "calling case · o, oree, oyee, osee"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Eight cases",
+      "lang": "te",
+      "rule": "Telugu grammar lists eight విభక్తులు, from ప్రథమా to సంబోధన, each with its own endings (ప్రత్యయాలు).",
+      "examples": [
+        {
+          "text": "రాముడు వచ్చాడు.",
+          "say": "Raamudu vachchaadu.",
+          "en": "Rama came. (ప్రథమా: డు)"
+        },
+        {
+          "text": "రాముని కొరకు",
+          "say": "Raamuni koraku",
+          "en": "for Rama (చతుర్థీ: కొఱకు)"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "1st case",
+          "te": "ప్రథమా విభక్తి",
+          "teSay": "Prathamaa vibhakti"
+        },
+        {
+          "en": "2nd case",
+          "te": "ద్వితీయా విభక్తి",
+          "teSay": "Dviteeyaa vibhakti"
+        },
+        {
+          "en": "3rd case",
+          "te": "తృతీయా విభక్తి",
+          "teSay": "Triteeyaa vibhakti"
+        },
+        {
+          "en": "4th case",
+          "te": "చతుర్థీ విభక్తి",
+          "teSay": "Chaturthee vibhakti"
+        },
+        {
+          "en": "5th case",
+          "te": "పంచమీ విభక్తి",
+          "teSay": "Panchamee vibhakti"
+        },
+        {
+          "en": "6th case",
+          "te": "షష్ఠీ విభక్తి",
+          "teSay": "Shashthee vibhakti"
+        },
+        {
+          "en": "7th case",
+          "te": "సప్తమీ విభక్తి",
+          "teSay": "Saptamee vibhakti"
+        },
+        {
+          "en": "calling case",
+          "te": "సంబోధన ప్రథమా విభక్తి",
+          "teSay": "Sambōdhana prathamaa vibhakti"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Case and its endings",
+      "prompt": "Tap a case, then its endings.",
+      "pairs": [
+        {
+          "left": "ప్రథమా విభక్తి",
+          "right": "డు, ము, వు, లు"
+        },
+        {
+          "left": "ద్వితీయా విభక్తి",
+          "right": "నిన్, నున్, లన్, కూర్చి, గురించి"
+        },
+        {
+          "left": "తృతీయా విభక్తి",
+          "right": "చేతన్, చేన్, తోడన్, తోన్"
+        },
+        {
+          "left": "చతుర్థీ విభక్తి",
+          "right": "కొఱకున్, కై"
+        },
+        {
+          "left": "పంచమీ విభక్తి",
+          "right": "వలనన్, కంటెన్, పట్టి"
+        },
+        {
+          "left": "షష్ఠీ విభక్తి",
+          "right": "కిన్, కున్, యొక్క, లోన్, లోపలన్"
+        },
+        {
+          "left": "సప్తమీ విభక్తి",
+          "right": "అందున్, నన్"
+        },
+        {
+          "left": "సంబోధన ప్రథమా విభక్తి",
+          "right": "ఓ, ఓరీ, ఓయీ, ఓసీ"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the endings.",
+      "items": [
+        {
+          "text": "ప్రథమా విభక్తి (1st case) → ___",
+          "options": [
+            "వలనన్, కంటెన్, పట్టి",
+            "చేతన్, చేన్, తోడన్, తోన్",
+            "డు, ము, వు, లు"
+          ],
+          "answer": "డు, ము, వు, లు"
+        },
+        {
+          "text": "ద్వితీయా విభక్తి (2nd case) → ___",
+          "options": [
+            "కిన్, కున్, యొక్క, లోన్, లోపలన్",
+            "నిన్, నున్, లన్, కూర్చి, గురించి",
+            "ఓ, ఓరీ, ఓయీ, ఓసీ"
+          ],
+          "answer": "నిన్, నున్, లన్, కూర్చి, గురించి"
+        },
+        {
+          "text": "తృతీయా విభక్తి (3rd case) → ___",
+          "options": [
+            "చేతన్, చేన్, తోడన్, తోన్",
+            "కొఱకున్, కై",
+            "డు, ము, వు, లు"
+          ],
+          "answer": "చేతన్, చేన్, తోడన్, తోన్"
+        },
+        {
+          "text": "చతుర్థీ విభక్తి (4th case) → ___",
+          "options": [
+            "అందున్, నన్",
+            "వలనన్, కంటెన్, పట్టి",
+            "కొఱకున్, కై"
+          ],
+          "answer": "కొఱకున్, కై"
+        },
+        {
+          "text": "పంచమీ విభక్తి (5th case) → ___",
+          "options": [
+            "ఓ, ఓరీ, ఓయీ, ఓసీ",
+            "వలనన్, కంటెన్, పట్టి",
+            "నిన్, నున్, లన్, కూర్చి, గురించి"
+          ],
+          "answer": "వలనన్, కంటెన్, పట్టి"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "ప్రథమా విభక్తి",
+          "en": "1st case"
+        },
+        {
+          "text": "ద్వితీయా విభక్తి",
+          "en": "2nd case"
+        },
+        {
+          "text": "తృతీయా విభక్తి",
+          "en": "3rd case"
+        },
+        {
+          "text": "చతుర్థీ విభక్తి",
+          "en": "4th case"
+        },
+        {
+          "text": "పంచమీ విభక్తి",
+          "en": "5th case"
+        },
+        {
+          "text": "షష్ఠీ విభక్తి",
+          "en": "6th case"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write the eight విభక్తులు with their endings, like a table."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which case means \"1st case\"?",
+        "options": [
+          {
+            "label": "పంచమీ విభక్తి"
+          },
+          {
+            "label": "తృతీయా విభక్తి"
+          },
+          {
+            "label": "ప్రథమా విభక్తి"
+          }
+        ],
+        "answer": "ప్రథమా విభక్తి",
+        "hintLadder": [
+          "Think of: 1st case.",
+          "It begins with ప.",
+          "Say it: Prathamaa vibhakti."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which case means \"2nd case\"?",
+        "options": [
+          {
+            "label": "షష్ఠీ విభక్తి"
+          },
+          {
+            "label": "ద్వితీయా విభక్తి"
+          },
+          {
+            "label": "సంబోధన ప్రథమా విభక్తి"
+          }
+        ],
+        "answer": "ద్వితీయా విభక్తి",
+        "hintLadder": [
+          "Think of: 2nd case.",
+          "It begins with ద.",
+          "Say it: Dviteeyaa vibhakti."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which case means \"3rd case\"?",
+        "options": [
+          {
+            "label": "తృతీయా విభక్తి"
+          },
+          {
+            "label": "చతుర్థీ విభక్తి"
+          },
+          {
+            "label": "ప్రథమా విభక్తి"
+          }
+        ],
+        "answer": "తృతీయా విభక్తి",
+        "hintLadder": [
+          "Think of: 3rd case.",
+          "It begins with త.",
+          "Say it: Triteeyaa vibhakti."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does చతుర్థీ విభక్తి (Chaturthee vibhakti) mean?",
+        "options": [
+          {
+            "label": "7th case"
+          },
+          {
+            "label": "5th case"
+          },
+          {
+            "label": "4th case"
+          }
+        ],
+        "answer": "4th case",
+        "hintLadder": [
+          "Say it aloud: Chaturthee vibhakti.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does పంచమీ విభక్తి (Panchamee vibhakti) mean?",
+        "options": [
+          {
+            "label": "calling case"
+          },
+          {
+            "label": "5th case"
+          },
+          {
+            "label": "2nd case"
+          }
+        ],
+        "answer": "5th case",
+        "hintLadder": [
+          "Say it aloud: Panchamee vibhakti.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does షష్ఠీ విభక్తి (Shashthee vibhakti) mean?",
+        "options": [
+          {
+            "label": "6th case"
+          },
+          {
+            "label": "5th case"
+          },
+          {
+            "label": "3rd case"
+          }
+        ],
+        "answer": "6th case",
+        "hintLadder": [
+          "Say it aloud: Shashthee vibhakti.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which endings belong to ప్రథమా విభక్తి (Prathamaa vibhakti)?",
+        "options": [
+          {
+            "label": "నిన్, నున్, లన్, కూర్చి, గురించి"
+          },
+          {
+            "label": "అందున్, నన్"
+          },
+          {
+            "label": "డు, ము, వు, లు"
+          }
+        ],
+        "answer": "డు, ము, వు, లు",
+        "hintLadder": [
+          "ప్రథమా విభక్తి means \"1st case\".",
+          "Think: \"du, mu, vu, lu\".",
+          "Say it: Du, mu, vu, lu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which case means \"6th case\"?",
+        "options": [
+          {
+            "label": "ద్వితీయా విభక్తి"
+          },
+          {
+            "label": "షష్ఠీ విభక్తి"
+          },
+          {
+            "label": "చతుర్థీ విభక్తి"
+          }
+        ],
+        "answer": "షష్ఠీ విభక్తి",
+        "hintLadder": [
+          "Think of: 6th case.",
+          "It begins with ష.",
+          "Say it: Shashthee vibhakti."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which endings belong to ద్వితీయా విభక్తి (Dviteeyaa vibhakti)?",
+        "options": [
+          {
+            "label": "నిన్, నున్, లన్, కూర్చి, గురించి"
+          },
+          {
+            "label": "ఓ, ఓరీ, ఓయీ, ఓసీ"
+          },
+          {
+            "label": "కిన్, కున్, యొక్క, లోన్, లోపలన్"
+          }
+        ],
+        "answer": "నిన్, నున్, లన్, కూర్చి, గురించి",
+        "hintLadder": [
+          "ద్వితీయా విభక్తి means \"2nd case\".",
+          "Think: \"nin, nun, lan, koorchi, gurinchi\".",
+          "Say it: Nin, nun, lan, koorchi, gurinchi."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which endings belong to చతుర్థీ విభక్తి (Chaturthee vibhakti)?",
+        "options": [
+          {
+            "label": "చేతన్, చేన్, తోడన్, తోన్"
+          },
+          {
+            "label": "డు, ము, వు, లు"
+          },
+          {
+            "label": "కొఱకున్, కై"
+          }
+        ],
+        "answer": "కొఱకున్, కై",
+        "hintLadder": [
+          "చతుర్థీ విభక్తి means \"4th case\".",
+          "Think: \"korakun, kai\".",
+          "Say it: Korakun, kai."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which case means \"7th case\"?",
+        "options": [
+          {
+            "label": "చతుర్థీ విభక్తి"
+          },
+          {
+            "label": "సప్తమీ విభక్తి"
+          },
+          {
+            "label": "షష్ఠీ విభక్తి"
+          }
+        ],
+        "answer": "సప్తమీ విభక్తి",
+        "hintLadder": [
+          "Think of: 7th case.",
+          "It begins with స.",
+          "Say it: Saptamee vibhakti."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does సప్తమీ విభక్తి (Saptamee vibhakti) mean?",
+        "options": [
+          {
+            "label": "7th case"
+          },
+          {
+            "label": "2nd case"
+          },
+          {
+            "label": "calling case"
+          }
+        ],
+        "answer": "7th case",
+        "hintLadder": [
+          "Say it aloud: Saptamee vibhakti.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which endings belong to పంచమీ విభక్తి (Panchamee vibhakti)?",
+        "options": [
+          {
+            "label": "కిన్, కున్, యొక్క, లోన్, లోపలన్"
+          },
+          {
+            "label": "చేతన్, చేన్, తోడన్, తోన్"
+          },
+          {
+            "label": "వలనన్, కంటెన్, పట్టి"
+          }
+        ],
+        "answer": "వలనన్, కంటెన్, పట్టి",
+        "hintLadder": [
+          "పంచమీ విభక్తి means \"5th case\".",
+          "Think: \"valanan, kanten, patti\".",
+          "Say it: Valanan, kanten, patti."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which case means \"calling case\"?",
+        "options": [
+          {
+            "label": "షష్ఠీ విభక్తి"
+          },
+          {
+            "label": "సంబోధన ప్రథమా విభక్తి"
+          },
+          {
+            "label": "ప్రథమా విభక్తి"
+          }
+        ],
+        "answer": "సంబోధన ప్రథమా విభక్తి",
+        "hintLadder": [
+          "Think of: calling case.",
+          "It begins with స.",
+          "Say it: Sambōdhana prathamaa vibhakti."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Recite the eight విభక్తులు and their endings to someone at home.",
+  "revisionCard": {
+    "summary": "ప్రథమా: డు ము వు లు; ద్వితీయా: నిన్ నున్ లన్; తృతీయా: చేతన్ చేన్ తోడన్ తోన్; చతుర్థీ: కొఱకున్ కై; పంచమీ: వలనన్ కంటెన్ పట్టి; షష్ఠీ: కిన్ కున్ యొక్క లోన్ లోపలన్; సప్తమీ: అందున్ నన్; సంబోధన: ఓ ఓరీ ఓయీ ఓసీ.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Telugu · Grammar: విభక్తి ప్రత్యయాలు",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 430
+}

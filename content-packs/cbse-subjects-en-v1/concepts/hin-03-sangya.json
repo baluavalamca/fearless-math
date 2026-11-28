@@ -1,0 +1,646 @@
+{
+  "id": "hin-03-sangya",
+  "subject": "hindi",
+  "name": "संज्ञा · Person, Place, Thing",
+  "grade": 3,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A संज्ञा names a person (राम), a place (स्कूल) or a thing (किताब).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "राम",
+          "lang": "hi",
+          "say": "Raam",
+          "en": "Ram (a boy's name)"
+        },
+        {
+          "text": "सीता",
+          "lang": "hi",
+          "say": "Seetaa",
+          "en": "Sita (a girl's name)"
+        },
+        {
+          "text": "माँ",
+          "lang": "hi",
+          "say": "Maan",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "स्कूल",
+          "lang": "hi",
+          "say": "Skool",
+          "en": "school",
+          "emoji": "🏫"
+        },
+        {
+          "text": "शहर",
+          "lang": "hi",
+          "say": "Shahar",
+          "en": "city",
+          "emoji": "🏙️"
+        },
+        {
+          "text": "दिल्ली",
+          "lang": "hi",
+          "say": "Dillee",
+          "en": "Delhi"
+        },
+        {
+          "text": "किताब",
+          "lang": "hi",
+          "say": "Kitaab",
+          "en": "book",
+          "emoji": "📖"
+        },
+        {
+          "text": "कलम",
+          "lang": "hi",
+          "say": "Kalam",
+          "en": "pen",
+          "emoji": "🖊️"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Names of people, places and things",
+      "lang": "hi",
+      "rule": "Ask: is it a person, a place or a thing? All three are संज्ञा.",
+      "examples": [
+        {
+          "text": "राम स्कूल गया।",
+          "say": "Raam skool gayaa.",
+          "en": "Ram went to school."
+        },
+        {
+          "text": "सीता ने किताब पढ़ी।",
+          "say": "Seetaa ne kitaab parhee.",
+          "en": "Sita read a book."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Ram (a boy's name)",
+          "hi": "राम",
+          "hiSay": "Raam"
+        },
+        {
+          "en": "Sita (a girl's name)",
+          "hi": "सीता",
+          "hiSay": "Seetaa"
+        },
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "hi": "माँ",
+          "hiSay": "Maan"
+        },
+        {
+          "emoji": "🏫",
+          "en": "school",
+          "hi": "स्कूल",
+          "hiSay": "Skool"
+        },
+        {
+          "emoji": "🏙️",
+          "en": "city",
+          "hi": "शहर",
+          "hiSay": "Shahar"
+        },
+        {
+          "en": "Delhi",
+          "hi": "दिल्ली",
+          "hiSay": "Dillee"
+        },
+        {
+          "emoji": "📖",
+          "en": "book",
+          "hi": "किताब",
+          "hiSay": "Kitaab"
+        },
+        {
+          "emoji": "🖊️",
+          "en": "pen",
+          "hi": "कलम",
+          "hiSay": "Kalam"
+        },
+        {
+          "emoji": "⚽",
+          "en": "ball",
+          "hi": "गेंद",
+          "hiSay": "Gend"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Person, place or thing?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "p",
+          "label": "व्यक्ति (person)",
+          "emoji": "🧑"
+        },
+        {
+          "id": "pl",
+          "label": "स्थान (place)",
+          "emoji": "🗺️"
+        },
+        {
+          "id": "t",
+          "label": "वस्तु (thing)",
+          "emoji": "📦"
+        }
+      ],
+      "items": [
+        {
+          "label": "राम",
+          "group": "p"
+        },
+        {
+          "label": "सीता",
+          "group": "p"
+        },
+        {
+          "label": "माँ",
+          "emoji": "👩",
+          "group": "p"
+        },
+        {
+          "label": "स्कूल",
+          "emoji": "🏫",
+          "group": "pl"
+        },
+        {
+          "label": "शहर",
+          "emoji": "🏙️",
+          "group": "pl"
+        },
+        {
+          "label": "दिल्ली",
+          "group": "pl"
+        },
+        {
+          "label": "किताब",
+          "emoji": "📖",
+          "group": "t"
+        },
+        {
+          "label": "कलम",
+          "emoji": "🖊️",
+          "group": "t"
+        },
+        {
+          "label": "गेंद",
+          "emoji": "⚽",
+          "group": "t"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Ram (a boy's name) = ___",
+          "options": [
+            "शहर",
+            "सीता",
+            "राम"
+          ],
+          "answer": "राम"
+        },
+        {
+          "text": "Sita (a girl's name) = ___",
+          "options": [
+            "शहर",
+            "सीता",
+            "कलम"
+          ],
+          "answer": "सीता"
+        },
+        {
+          "text": "👩 mother = ___",
+          "options": [
+            "माँ",
+            "सीता",
+            "कलम"
+          ],
+          "answer": "माँ"
+        },
+        {
+          "text": "🏫 school = ___",
+          "options": [
+            "दिल्ली",
+            "सीता",
+            "स्कूल"
+          ],
+          "answer": "स्कूल"
+        },
+        {
+          "text": "🏙️ city = ___",
+          "options": [
+            "दिल्ली",
+            "शहर",
+            "गेंद"
+          ],
+          "answer": "शहर"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "राम",
+          "en": "Ram (a boy's name)"
+        },
+        {
+          "text": "सीता",
+          "en": "Sita (a girl's name)"
+        },
+        {
+          "text": "माँ",
+          "en": "mother"
+        },
+        {
+          "text": "स्कूल",
+          "en": "school"
+        },
+        {
+          "text": "शहर",
+          "en": "city"
+        },
+        {
+          "text": "दिल्ली",
+          "en": "Delhi"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write three names of people, three places and three things you know."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"Ram (a boy's name)\"?",
+        "options": [
+          {
+            "label": "शहर"
+          },
+          {
+            "label": "सीता"
+          },
+          {
+            "label": "राम"
+          }
+        ],
+        "answer": "राम",
+        "hintLadder": [
+          "Think of: Ram (a boy's name).",
+          "It begins with र.",
+          "Say it: Raam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"Sita (a girl's name)\"?",
+        "options": [
+          {
+            "label": "शहर"
+          },
+          {
+            "label": "सीता"
+          },
+          {
+            "label": "कलम"
+          }
+        ],
+        "answer": "सीता",
+        "hintLadder": [
+          "Think of: Sita (a girl's name).",
+          "It begins with स.",
+          "Say it: Seetaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👩 Which word means \"mother\"?",
+        "options": [
+          {
+            "label": "माँ"
+          },
+          {
+            "label": "सीता"
+          },
+          {
+            "label": "कलम"
+          }
+        ],
+        "answer": "माँ",
+        "hintLadder": [
+          "Think of: mother.",
+          "It begins with म.",
+          "Say it: Maan."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does स्कूल (Skool) mean?",
+        "options": [
+          {
+            "label": "Delhi"
+          },
+          {
+            "label": "Sita (a girl's name)"
+          },
+          {
+            "label": "school"
+          }
+        ],
+        "answer": "school",
+        "hintLadder": [
+          "Say it aloud: Skool.",
+          "Think of the picture 🏫.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does शहर (Shahar) mean?",
+        "options": [
+          {
+            "label": "Delhi"
+          },
+          {
+            "label": "city"
+          },
+          {
+            "label": "ball"
+          }
+        ],
+        "answer": "city",
+        "hintLadder": [
+          "Say it aloud: Shahar.",
+          "Think of the picture 🏙️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does दिल्ली (Dillee) mean?",
+        "options": [
+          {
+            "label": "Delhi"
+          },
+          {
+            "label": "mother"
+          },
+          {
+            "label": "ball"
+          }
+        ],
+        "answer": "Delhi",
+        "hintLadder": [
+          "Say it aloud: Dillee.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is राम (Ram (a boy's name)) a person (व्यक्ति) or a place (स्थान) or a thing (वस्तु)?",
+        "options": [
+          {
+            "label": "वस्तु (thing)"
+          },
+          {
+            "label": "स्थान (place)"
+          },
+          {
+            "label": "व्यक्ति (person)"
+          }
+        ],
+        "answer": "व्यक्ति (person)",
+        "hintLadder": [
+          "A person is someone.",
+          "राम means \"Ram (a boy's name)\".",
+          "It is a person (व्यक्ति)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"Delhi\"?",
+        "options": [
+          {
+            "label": "किताब"
+          },
+          {
+            "label": "दिल्ली"
+          },
+          {
+            "label": "राम"
+          }
+        ],
+        "answer": "दिल्ली",
+        "hintLadder": [
+          "Think of: Delhi.",
+          "It begins with द.",
+          "Say it: Dillee."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is सीता (Sita (a girl's name)) a person (व्यक्ति) or a place (स्थान) or a thing (वस्तु)?",
+        "options": [
+          {
+            "label": "व्यक्ति (person)"
+          },
+          {
+            "label": "वस्तु (thing)"
+          },
+          {
+            "label": "स्थान (place)"
+          }
+        ],
+        "answer": "व्यक्ति (person)",
+        "hintLadder": [
+          "A person is someone.",
+          "सीता means \"Sita (a girl's name)\".",
+          "It is a person (व्यक्ति)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is स्कूल (school) a person (व्यक्ति) or a place (स्थान) or a thing (वस्तु)?",
+        "options": [
+          {
+            "label": "व्यक्ति (person)"
+          },
+          {
+            "label": "वस्तु (thing)"
+          },
+          {
+            "label": "स्थान (place)"
+          }
+        ],
+        "answer": "स्थान (place)",
+        "hintLadder": [
+          "A place is somewhere you can go.",
+          "स्कूल means \"school\".",
+          "It is a place (स्थान)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "📖 Which word means \"book\"?",
+        "options": [
+          {
+            "label": "कलम"
+          },
+          {
+            "label": "किताब"
+          },
+          {
+            "label": "सीता"
+          }
+        ],
+        "answer": "किताब",
+        "hintLadder": [
+          "Think of: book.",
+          "It begins with क.",
+          "Say it: Kitaab."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does किताब (Kitaab) mean?",
+        "options": [
+          {
+            "label": "book"
+          },
+          {
+            "label": "city"
+          },
+          {
+            "label": "Sita (a girl's name)"
+          }
+        ],
+        "answer": "book",
+        "hintLadder": [
+          "Say it aloud: Kitaab.",
+          "Think of the picture 📖.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is शहर (city) a person (व्यक्ति) or a place (स्थान) or a thing (वस्तु)?",
+        "options": [
+          {
+            "label": "वस्तु (thing)"
+          },
+          {
+            "label": "व्यक्ति (person)"
+          },
+          {
+            "label": "स्थान (place)"
+          }
+        ],
+        "answer": "स्थान (place)",
+        "hintLadder": [
+          "A place is somewhere you can go.",
+          "शहर means \"city\".",
+          "It is a place (स्थान)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🖊️ Which word means \"pen\"?",
+        "options": [
+          {
+            "label": "गेंद"
+          },
+          {
+            "label": "कलम"
+          },
+          {
+            "label": "माँ"
+          }
+        ],
+        "answer": "कलम",
+        "hintLadder": [
+          "Think of: pen.",
+          "It begins with क.",
+          "Say it: Kalam."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Point around you and name a person, a place and a thing in Hindi.",
+  "revisionCard": {
+    "summary": "संज्ञा = name of a person (राम), place (स्कूल) or thing (किताब).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Hindi · व्याकरण: संज्ञा",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 310
+}

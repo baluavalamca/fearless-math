@@ -1,0 +1,625 @@
+{
+  "id": "tel-04-kalalu",
+  "subject": "telugu",
+  "name": "కాలాలు · Tenses",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "The doing word tells when: భూతకాలం (past: తిన్నాను), వర్తమానకాలం (now: తింటున్నాను), భవిష్యత్కాలం (later: తింటాను).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "నేను అన్నం తిన్నాను.",
+          "lang": "te",
+          "say": "Nēnu annam tinnaanu.",
+          "en": "I ate rice."
+        },
+        {
+          "text": "రవి బడికి వెళ్ళాడు.",
+          "lang": "te",
+          "say": "Ravi badiki vellaadu.",
+          "en": "Ravi went to school."
+        },
+        {
+          "text": "పాప పాట పాడింది.",
+          "lang": "te",
+          "say": "Paapa paata paadindi.",
+          "en": "The girl sang a song."
+        },
+        {
+          "text": "నేను అన్నం తింటున్నాను.",
+          "lang": "te",
+          "say": "Nēnu annam tintunnaanu.",
+          "en": "I am eating rice."
+        },
+        {
+          "text": "రవి బడికి వెళ్తున్నాడు.",
+          "lang": "te",
+          "say": "Ravi badiki veltunnaadu.",
+          "en": "Ravi is going to school."
+        },
+        {
+          "text": "పాప పాట పాడుతోంది.",
+          "lang": "te",
+          "say": "Paapa paata paadutōndi.",
+          "en": "The girl is singing a song."
+        },
+        {
+          "text": "నేను రేపు అన్నం తింటాను.",
+          "lang": "te",
+          "say": "Nēnu rēpu annam tintaanu.",
+          "en": "I will eat rice tomorrow."
+        },
+        {
+          "text": "రవి రేపు బడికి వెళ్తాడు.",
+          "lang": "te",
+          "say": "Ravi rēpu badiki veltaadu.",
+          "en": "Ravi will go to school tomorrow."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "When did it happen?",
+      "lang": "te",
+      "rule": "Past: -ఆను / -ఆడు (తిన్నాను, వెళ్ళాడు). Now: -తున్నాను / -తున్నాడు (తింటున్నాను). Later: -తాను / -తాడు (తింటాను, వెళ్తాడు).",
+      "examples": [
+        {
+          "text": "నేను అన్నం తిన్నాను.",
+          "say": "Nēnu annam tinnaanu.",
+          "en": "I ate rice."
+        },
+        {
+          "text": "నేను అన్నం తింటున్నాను.",
+          "say": "Nēnu annam tintunnaanu.",
+          "en": "I am eating rice."
+        },
+        {
+          "text": "నేను రేపు అన్నం తింటాను.",
+          "say": "Nēnu rēpu annam tintaanu.",
+          "en": "I will eat rice tomorrow."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "I ate rice.",
+          "te": "నేను అన్నం తిన్నాను.",
+          "teSay": "Nēnu annam tinnaanu."
+        },
+        {
+          "en": "Ravi went to school.",
+          "te": "రవి బడికి వెళ్ళాడు.",
+          "teSay": "Ravi badiki vellaadu."
+        },
+        {
+          "en": "The girl sang a song.",
+          "te": "పాప పాట పాడింది.",
+          "teSay": "Paapa paata paadindi."
+        },
+        {
+          "en": "I am eating rice.",
+          "te": "నేను అన్నం తింటున్నాను.",
+          "teSay": "Nēnu annam tintunnaanu."
+        },
+        {
+          "en": "Ravi is going to school.",
+          "te": "రవి బడికి వెళ్తున్నాడు.",
+          "teSay": "Ravi badiki veltunnaadu."
+        },
+        {
+          "en": "The girl is singing a song.",
+          "te": "పాప పాట పాడుతోంది.",
+          "teSay": "Paapa paata paadutōndi."
+        },
+        {
+          "en": "I will eat rice tomorrow.",
+          "te": "నేను రేపు అన్నం తింటాను.",
+          "teSay": "Nēnu rēpu annam tintaanu."
+        },
+        {
+          "en": "Ravi will go to school tomorrow.",
+          "te": "రవి రేపు బడికి వెళ్తాడు.",
+          "teSay": "Ravi rēpu badiki veltaadu."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Past, now or later?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "past",
+          "label": "భూతకాలం (past)",
+          "emoji": "⌛"
+        },
+        {
+          "id": "now",
+          "label": "వర్తమానకాలం (now)",
+          "emoji": "▶️"
+        },
+        {
+          "id": "fut",
+          "label": "భవిష్యత్కాలం (later)",
+          "emoji": "🔮"
+        }
+      ],
+      "items": [
+        {
+          "label": "నేను అన్నం తిన్నాను.",
+          "group": "past"
+        },
+        {
+          "label": "రవి బడికి వెళ్ళాడు.",
+          "group": "past"
+        },
+        {
+          "label": "పాప పాట పాడింది.",
+          "group": "past"
+        },
+        {
+          "label": "నేను అన్నం తింటున్నాను.",
+          "group": "now"
+        },
+        {
+          "label": "రవి బడికి వెళ్తున్నాడు.",
+          "group": "now"
+        },
+        {
+          "label": "పాప పాట పాడుతోంది.",
+          "group": "now"
+        },
+        {
+          "label": "నేను రేపు అన్నం తింటాను.",
+          "group": "fut"
+        },
+        {
+          "label": "రవి రేపు బడికి వెళ్తాడు.",
+          "group": "fut"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "I ate rice. = ___",
+          "options": [
+            "రవి బడికి వెళ్తున్నాడు.",
+            "పాప పాట పాడింది.",
+            "నేను అన్నం తిన్నాను."
+          ],
+          "answer": "నేను అన్నం తిన్నాను."
+        },
+        {
+          "text": "Ravi went to school. = ___",
+          "options": [
+            "పాప పాట పాడుతోంది.",
+            "రవి బడికి వెళ్ళాడు.",
+            "రవి రేపు బడికి వెళ్తాడు."
+          ],
+          "answer": "రవి బడికి వెళ్ళాడు."
+        },
+        {
+          "text": "The girl sang a song. = ___",
+          "options": [
+            "పాప పాట పాడింది.",
+            "నేను అన్నం తింటున్నాను.",
+            "నేను అన్నం తిన్నాను."
+          ],
+          "answer": "పాప పాట పాడింది."
+        },
+        {
+          "text": "I am eating rice. = ___",
+          "options": [
+            "నేను రేపు అన్నం తింటాను.",
+            "రవి బడికి వెళ్తున్నాడు.",
+            "నేను అన్నం తింటున్నాను."
+          ],
+          "answer": "నేను అన్నం తింటున్నాను."
+        },
+        {
+          "text": "Ravi is going to school. = ___",
+          "options": [
+            "రవి రేపు బడికి వెళ్తాడు.",
+            "రవి బడికి వెళ్తున్నాడు.",
+            "రవి బడికి వెళ్ళాడు."
+          ],
+          "answer": "రవి బడికి వెళ్తున్నాడు."
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "నేను అన్నం తిన్నాను.",
+          "en": "I ate rice."
+        },
+        {
+          "text": "రవి బడికి వెళ్ళాడు.",
+          "en": "Ravi went to school."
+        },
+        {
+          "text": "పాప పాట పాడింది.",
+          "en": "The girl sang a song."
+        },
+        {
+          "text": "నేను అన్నం తింటున్నాను.",
+          "en": "I am eating rice."
+        },
+        {
+          "text": "రవి బడికి వెళ్తున్నాడు.",
+          "en": "Ravi is going to school."
+        },
+        {
+          "text": "పాప పాట పాడుతోంది.",
+          "en": "The girl is singing a song."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one sentence about yesterday, one about now and one about tomorrow."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which sentence means \"I ate rice.\"?",
+        "options": [
+          {
+            "label": "రవి బడికి వెళ్తున్నాడు."
+          },
+          {
+            "label": "పాప పాట పాడింది."
+          },
+          {
+            "label": "నేను అన్నం తిన్నాను."
+          }
+        ],
+        "answer": "నేను అన్నం తిన్నాను.",
+        "hintLadder": [
+          "Think of: I ate rice..",
+          "It begins with న.",
+          "Say it: Nēnu annam tinnaanu.."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which sentence means \"Ravi went to school.\"?",
+        "options": [
+          {
+            "label": "పాప పాట పాడుతోంది."
+          },
+          {
+            "label": "రవి బడికి వెళ్ళాడు."
+          },
+          {
+            "label": "రవి రేపు బడికి వెళ్తాడు."
+          }
+        ],
+        "answer": "రవి బడికి వెళ్ళాడు.",
+        "hintLadder": [
+          "Think of: Ravi went to school..",
+          "It begins with ర.",
+          "Say it: Ravi badiki vellaadu.."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which sentence means \"The girl sang a song.\"?",
+        "options": [
+          {
+            "label": "పాప పాట పాడింది."
+          },
+          {
+            "label": "నేను అన్నం తింటున్నాను."
+          },
+          {
+            "label": "నేను అన్నం తిన్నాను."
+          }
+        ],
+        "answer": "పాప పాట పాడింది.",
+        "hintLadder": [
+          "Think of: The girl sang a song..",
+          "It begins with ప.",
+          "Say it: Paapa paata paadindi.."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నేను అన్నం తింటున్నాను. (Nēnu annam tintunnaanu.) mean?",
+        "options": [
+          {
+            "label": "I will eat rice tomorrow."
+          },
+          {
+            "label": "Ravi is going to school."
+          },
+          {
+            "label": "I am eating rice."
+          }
+        ],
+        "answer": "I am eating rice.",
+        "hintLadder": [
+          "Say it aloud: Nēnu annam tintunnaanu..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does రవి బడికి వెళ్తున్నాడు. (Ravi badiki veltunnaadu.) mean?",
+        "options": [
+          {
+            "label": "Ravi will go to school tomorrow."
+          },
+          {
+            "label": "Ravi is going to school."
+          },
+          {
+            "label": "Ravi went to school."
+          }
+        ],
+        "answer": "Ravi is going to school.",
+        "hintLadder": [
+          "Say it aloud: Ravi badiki veltunnaadu..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does పాప పాట పాడుతోంది. (Paapa paata paadutōndi.) mean?",
+        "options": [
+          {
+            "label": "The girl is singing a song."
+          },
+          {
+            "label": "Ravi is going to school."
+          },
+          {
+            "label": "The girl sang a song."
+          }
+        ],
+        "answer": "The girl is singing a song.",
+        "hintLadder": [
+          "Say it aloud: Paapa paata paadutōndi..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is నేను అన్నం తిన్నాను. (I ate rice.) past (భూతకాలం) or happening now (వర్తమానకాలం) or later (భవిష్యత్కాలం)?",
+        "options": [
+          {
+            "label": "భవిష్యత్కాలం (later)"
+          },
+          {
+            "label": "వర్తమానకాలం (now)"
+          },
+          {
+            "label": "భూతకాలం (past)"
+          }
+        ],
+        "answer": "భూతకాలం (past)",
+        "hintLadder": [
+          "It already happened.",
+          "నేను అన్నం తిన్నాను. means \"I ate rice.\".",
+          "It is past (భూతకాలం)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which sentence means \"The girl is singing a song.\"?",
+        "options": [
+          {
+            "label": "రవి బడికి వెళ్ళాడు."
+          },
+          {
+            "label": "పాప పాట పాడుతోంది."
+          },
+          {
+            "label": "నేను అన్నం తింటున్నాను."
+          }
+        ],
+        "answer": "పాప పాట పాడుతోంది.",
+        "hintLadder": [
+          "Think of: The girl is singing a song..",
+          "It begins with ప.",
+          "Say it: Paapa paata paadutōndi.."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is రవి బడికి వెళ్ళాడు. (Ravi went to school.) past (భూతకాలం) or happening now (వర్తమానకాలం) or later (భవిష్యత్కాలం)?",
+        "options": [
+          {
+            "label": "భూతకాలం (past)"
+          },
+          {
+            "label": "భవిష్యత్కాలం (later)"
+          },
+          {
+            "label": "వర్తమానకాలం (now)"
+          }
+        ],
+        "answer": "భూతకాలం (past)",
+        "hintLadder": [
+          "It already happened.",
+          "రవి బడికి వెళ్ళాడు. means \"Ravi went to school.\".",
+          "It is past (భూతకాలం)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is నేను అన్నం తింటున్నాను. (I am eating rice.) past (భూతకాలం) or happening now (వర్తమానకాలం) or later (భవిష్యత్కాలం)?",
+        "options": [
+          {
+            "label": "భూతకాలం (past)"
+          },
+          {
+            "label": "భవిష్యత్కాలం (later)"
+          },
+          {
+            "label": "వర్తమానకాలం (now)"
+          }
+        ],
+        "answer": "వర్తమానకాలం (now)",
+        "hintLadder": [
+          "It is happening now.",
+          "నేను అన్నం తింటున్నాను. means \"I am eating rice.\".",
+          "It is happening now (వర్తమానకాలం)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which sentence means \"I will eat rice tomorrow.\"?",
+        "options": [
+          {
+            "label": "నేను అన్నం తింటున్నాను."
+          },
+          {
+            "label": "నేను రేపు అన్నం తింటాను."
+          },
+          {
+            "label": "పాప పాట పాడుతోంది."
+          }
+        ],
+        "answer": "నేను రేపు అన్నం తింటాను.",
+        "hintLadder": [
+          "Think of: I will eat rice tomorrow..",
+          "It begins with న.",
+          "Say it: Nēnu rēpu annam tintaanu.."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does నేను రేపు అన్నం తింటాను. (Nēnu rēpu annam tintaanu.) mean?",
+        "options": [
+          {
+            "label": "I will eat rice tomorrow."
+          },
+          {
+            "label": "Ravi went to school."
+          },
+          {
+            "label": "Ravi will go to school tomorrow."
+          }
+        ],
+        "answer": "I will eat rice tomorrow.",
+        "hintLadder": [
+          "Say it aloud: Nēnu rēpu annam tintaanu..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is రవి బడికి వెళ్తున్నాడు. (Ravi is going to school.) past (భూతకాలం) or happening now (వర్తమానకాలం) or later (భవిష్యత్కాలం)?",
+        "options": [
+          {
+            "label": "భవిష్యత్కాలం (later)"
+          },
+          {
+            "label": "భూతకాలం (past)"
+          },
+          {
+            "label": "వర్తమానకాలం (now)"
+          }
+        ],
+        "answer": "వర్తమానకాలం (now)",
+        "hintLadder": [
+          "It is happening now.",
+          "రవి బడికి వెళ్తున్నాడు. means \"Ravi is going to school.\".",
+          "It is happening now (వర్తమానకాలం)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sentence means \"Ravi will go to school tomorrow.\"?",
+        "options": [
+          {
+            "label": "పాప పాట పాడుతోంది."
+          },
+          {
+            "label": "రవి రేపు బడికి వెళ్తాడు."
+          },
+          {
+            "label": "నేను అన్నం తిన్నాను."
+          }
+        ],
+        "answer": "రవి రేపు బడికి వెళ్తాడు.",
+        "hintLadder": [
+          "Think of: Ravi will go to school tomorrow..",
+          "It begins with ర.",
+          "Say it: Ravi rēpu badiki veltaadu.."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone what you did yesterday, are doing now and will do tomorrow, in Telugu.",
+  "revisionCard": {
+    "summary": "భూతకాలం (past): తిన్నాను. వర్తమానకాలం (now): తింటున్నాను. భవిష్యత్కాలం (later): తింటాను.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Telugu · Grammar: tense",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE Telugu syllabus grammar strands: పర్యాయపదాలు, వ్యతిరేక పదాలు, కాలాలు, భాషాభాగాలు, సంధులు, జాతీయాలు, సామెతలు",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 370
+}

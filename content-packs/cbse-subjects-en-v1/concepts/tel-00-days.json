@@ -1,0 +1,554 @@
+{
+  "id": "tel-00-days",
+  "subject": "telugu",
+  "cls": "PP2",
+  "name": "వారాలు · Days of the Week",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The seven days of the week in Telugu, from ఆదివారం (Sunday) to శనివారం (Saturday).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ఆదివారం",
+          "lang": "te",
+          "say": "Aadivaaram",
+          "en": "Sunday"
+        },
+        {
+          "text": "సోమవారం",
+          "lang": "te",
+          "say": "Sōmavaaram",
+          "en": "Monday"
+        },
+        {
+          "text": "మంగళవారం",
+          "lang": "te",
+          "say": "Mangalavaaram",
+          "en": "Tuesday"
+        },
+        {
+          "text": "బుధవారం",
+          "lang": "te",
+          "say": "Budhavaaram",
+          "en": "Wednesday"
+        },
+        {
+          "text": "గురువారం",
+          "lang": "te",
+          "say": "Guruvaaram",
+          "en": "Thursday"
+        },
+        {
+          "text": "శుక్రవారం",
+          "lang": "te",
+          "say": "Shukravaaram",
+          "en": "Friday"
+        },
+        {
+          "text": "శనివారం",
+          "lang": "te",
+          "say": "Shanivaaram",
+          "en": "Saturday"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Every day ends in వారం",
+      "lang": "te",
+      "rule": "Each day's name ends in వారం (day of the week): ఆది + వారం = ఆదివారం.",
+      "examples": [
+        {
+          "text": "ఈ రోజు సోమవారం.",
+          "say": "Ee rōju sōmavaaram.",
+          "en": "Today is Monday."
+        },
+        {
+          "text": "ఆదివారం సెలవు.",
+          "say": "Aadivaaram selavu.",
+          "en": "Sunday is a holiday."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Sunday",
+          "te": "ఆదివారం",
+          "teSay": "Aadivaaram"
+        },
+        {
+          "en": "Monday",
+          "te": "సోమవారం",
+          "teSay": "Sōmavaaram"
+        },
+        {
+          "en": "Tuesday",
+          "te": "మంగళవారం",
+          "teSay": "Mangalavaaram"
+        },
+        {
+          "en": "Wednesday",
+          "te": "బుధవారం",
+          "teSay": "Budhavaaram"
+        },
+        {
+          "en": "Thursday",
+          "te": "గురువారం",
+          "teSay": "Guruvaaram"
+        },
+        {
+          "en": "Friday",
+          "te": "శుక్రవారం",
+          "teSay": "Shukravaaram"
+        },
+        {
+          "en": "Saturday",
+          "te": "శనివారం",
+          "teSay": "Shanivaaram"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Sunday = ___",
+          "options": [
+            "గురువారం",
+            "బుధవారం",
+            "ఆదివారం"
+          ],
+          "answer": "ఆదివారం"
+        },
+        {
+          "text": "Monday = ___",
+          "options": [
+            "శనివారం",
+            "సోమవారం",
+            "ఆదివారం"
+          ],
+          "answer": "సోమవారం"
+        },
+        {
+          "text": "Tuesday = ___",
+          "options": [
+            "మంగళవారం",
+            "గురువారం",
+            "బుధవారం"
+          ],
+          "answer": "మంగళవారం"
+        },
+        {
+          "text": "Wednesday = ___",
+          "options": [
+            "ఆదివారం",
+            "శనివారం",
+            "బుధవారం"
+          ],
+          "answer": "బుధవారం"
+        },
+        {
+          "text": "Thursday = ___",
+          "options": [
+            "మంగళవారం",
+            "గురువారం",
+            "బుధవారం"
+          ],
+          "answer": "గురువారం"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "ఆదివారం",
+          "en": "Sunday"
+        },
+        {
+          "text": "సోమవారం",
+          "en": "Monday"
+        },
+        {
+          "text": "మంగళవారం",
+          "en": "Tuesday"
+        },
+        {
+          "text": "బుధవారం",
+          "en": "Wednesday"
+        },
+        {
+          "text": "గురువారం",
+          "en": "Thursday"
+        },
+        {
+          "text": "శుక్రవారం",
+          "en": "Friday"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Say today's day in Telugu every morning this week."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"Sunday\"?",
+        "options": [
+          {
+            "label": "గురువారం"
+          },
+          {
+            "label": "బుధవారం"
+          },
+          {
+            "label": "ఆదివారం"
+          }
+        ],
+        "answer": "ఆదివారం",
+        "hintLadder": [
+          "Think of: Sunday.",
+          "It begins with ఆ.",
+          "Say it: Aadivaaram."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"Monday\"?",
+        "options": [
+          {
+            "label": "శనివారం"
+          },
+          {
+            "label": "సోమవారం"
+          },
+          {
+            "label": "ఆదివారం"
+          }
+        ],
+        "answer": "సోమవారం",
+        "hintLadder": [
+          "Think of: Monday.",
+          "It begins with స.",
+          "Say it: Sōmavaaram."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"Tuesday\"?",
+        "options": [
+          {
+            "label": "మంగళవారం"
+          },
+          {
+            "label": "గురువారం"
+          },
+          {
+            "label": "బుధవారం"
+          }
+        ],
+        "answer": "మంగళవారం",
+        "hintLadder": [
+          "Think of: Tuesday.",
+          "It begins with మ.",
+          "Say it: Mangalavaaram."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does బుధవారం (Budhavaaram) mean?",
+        "options": [
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          },
+          {
+            "label": "Wednesday"
+          }
+        ],
+        "answer": "Wednesday",
+        "hintLadder": [
+          "Say it aloud: Budhavaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does గురువారం (Guruvaaram) mean?",
+        "options": [
+          {
+            "label": "Tuesday"
+          },
+          {
+            "label": "Thursday"
+          },
+          {
+            "label": "Wednesday"
+          }
+        ],
+        "answer": "Thursday",
+        "hintLadder": [
+          "Say it aloud: Guruvaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does శుక్రవారం (Shukravaaram) mean?",
+        "options": [
+          {
+            "label": "Friday"
+          },
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          }
+        ],
+        "answer": "Friday",
+        "hintLadder": [
+          "Say it aloud: Shukravaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"Friday\"?",
+        "options": [
+          {
+            "label": "బుధవారం"
+          },
+          {
+            "label": "మంగళవారం"
+          },
+          {
+            "label": "శుక్రవారం"
+          }
+        ],
+        "answer": "శుక్రవారం",
+        "hintLadder": [
+          "Think of: Friday.",
+          "It begins with శ.",
+          "Say it: Shukravaaram."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"Saturday\"?",
+        "options": [
+          {
+            "label": "శుక్రవారం"
+          },
+          {
+            "label": "శనివారం"
+          },
+          {
+            "label": "ఆదివారం"
+          }
+        ],
+        "answer": "శనివారం",
+        "hintLadder": [
+          "Think of: Saturday.",
+          "It begins with శ.",
+          "Say it: Shanivaaram."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"Wednesday\"?",
+        "options": [
+          {
+            "label": "బుధవారం"
+          },
+          {
+            "label": "గురువారం"
+          },
+          {
+            "label": "మంగళవారం"
+          }
+        ],
+        "answer": "బుధవారం",
+        "hintLadder": [
+          "Think of: Wednesday.",
+          "It begins with బ.",
+          "Say it: Budhavaaram."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does శనివారం (Shanivaaram) mean?",
+        "options": [
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Friday"
+          },
+          {
+            "label": "Saturday"
+          }
+        ],
+        "answer": "Saturday",
+        "hintLadder": [
+          "Say it aloud: Shanivaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does ఆదివారం (Aadivaaram) mean?",
+        "options": [
+          {
+            "label": "Wednesday"
+          },
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Thursday"
+          }
+        ],
+        "answer": "Sunday",
+        "hintLadder": [
+          "Say it aloud: Aadivaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does సోమవారం (Sōmavaaram) mean?",
+        "options": [
+          {
+            "label": "Monday"
+          },
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          }
+        ],
+        "answer": "Monday",
+        "hintLadder": [
+          "Say it aloud: Sōmavaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does మంగళవారం (Mangalavaaram) mean?",
+        "options": [
+          {
+            "label": "Thursday"
+          },
+          {
+            "label": "Wednesday"
+          },
+          {
+            "label": "Tuesday"
+          }
+        ],
+        "answer": "Tuesday",
+        "hintLadder": [
+          "Say it aloud: Mangalavaaram.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"Thursday\"?",
+        "options": [
+          {
+            "label": "శనివారం"
+          },
+          {
+            "label": "గురువారం"
+          },
+          {
+            "label": "ఆదివారం"
+          }
+        ],
+        "answer": "గురువారం",
+        "hintLadder": [
+          "Think of: Thursday.",
+          "It begins with గ.",
+          "Say it: Guruvaaram."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the seven days in Telugu, starting with ఆదివారం.",
+  "revisionCard": {
+    "summary": "ఆదివారం, సోమవారం, మంగళవారం, బుధవారం, గురువారం, శుక్రవారం, శనివారం.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · Telugu · Words: days of the week",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 90
+}

@@ -1,0 +1,566 @@
+{
+  "id": "tel-00-numbers-1-10",
+  "subject": "telugu",
+  "cls": "PP1",
+  "name": "అంకెలు 1–10 · Numbers",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Counting from ఒకటి (one) to పది (ten), and the Telugu digits ౧ to ౧౦.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ఒకటి",
+          "lang": "te",
+          "say": "Okati",
+          "en": "one (1)"
+        },
+        {
+          "text": "రెండు",
+          "lang": "te",
+          "say": "Rendu",
+          "en": "two (2)"
+        },
+        {
+          "text": "మూడు",
+          "lang": "te",
+          "say": "Moodu",
+          "en": "three (3)"
+        },
+        {
+          "text": "నాలుగు",
+          "lang": "te",
+          "say": "Naalugu",
+          "en": "four (4)"
+        },
+        {
+          "text": "ఐదు",
+          "lang": "te",
+          "say": "Aidu",
+          "en": "five (5)",
+          "emoji": "🖐️"
+        },
+        {
+          "text": "ఆరు",
+          "lang": "te",
+          "say": "Aaru",
+          "en": "six (6)"
+        },
+        {
+          "text": "ఏడు",
+          "lang": "te",
+          "say": "Ēdu",
+          "en": "seven (7)"
+        },
+        {
+          "text": "ఎనిమిది",
+          "lang": "te",
+          "say": "Enimidi",
+          "en": "eight (8)"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Telugu digits",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "౧",
+          "౨",
+          "౩",
+          "౪",
+          "౫"
+        ],
+        [
+          "౬",
+          "౭",
+          "౮",
+          "౯",
+          "౧౦"
+        ]
+      ],
+      "note": "Telugu has its own digits: ౧ = 1, ౨ = 2 … ౧౦ = 10. We also use 1, 2, 3 every day."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "one (1)",
+          "te": "ఒకటి",
+          "teSay": "Okati"
+        },
+        {
+          "en": "two (2)",
+          "te": "రెండు",
+          "teSay": "Rendu"
+        },
+        {
+          "en": "three (3)",
+          "te": "మూడు",
+          "teSay": "Moodu"
+        },
+        {
+          "en": "four (4)",
+          "te": "నాలుగు",
+          "teSay": "Naalugu"
+        },
+        {
+          "emoji": "🖐️",
+          "en": "five (5)",
+          "te": "ఐదు",
+          "teSay": "Aidu"
+        },
+        {
+          "en": "six (6)",
+          "te": "ఆరు",
+          "teSay": "Aaru"
+        },
+        {
+          "en": "seven (7)",
+          "te": "ఏడు",
+          "teSay": "Ēdu"
+        },
+        {
+          "en": "eight (8)",
+          "te": "ఎనిమిది",
+          "teSay": "Enimidi"
+        },
+        {
+          "en": "nine (9)",
+          "te": "తొమ్మిది",
+          "teSay": "Tommidi"
+        },
+        {
+          "en": "ten (10)",
+          "te": "పది",
+          "teSay": "Padi"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "one (1) = ___",
+          "options": [
+            "ఐదు",
+            "పది",
+            "ఒకటి"
+          ],
+          "answer": "ఒకటి"
+        },
+        {
+          "text": "two (2) = ___",
+          "options": [
+            "నాలుగు",
+            "రెండు",
+            "ఎనిమిది"
+          ],
+          "answer": "రెండు"
+        },
+        {
+          "text": "three (3) = ___",
+          "options": [
+            "మూడు",
+            "ఒకటి",
+            "ఏడు"
+          ],
+          "answer": "మూడు"
+        },
+        {
+          "text": "four (4) = ___",
+          "options": [
+            "ఐదు",
+            "పది",
+            "నాలుగు"
+          ],
+          "answer": "నాలుగు"
+        },
+        {
+          "text": "🖐️ five (5) = ___",
+          "options": [
+            "మూడు",
+            "ఐదు",
+            "ఎనిమిది"
+          ],
+          "answer": "ఐదు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "నాకు రెండు చేతులు ఉన్నాయి.",
+          "en": "I have two hands."
+        },
+        {
+          "text": "ఒక చేతికి ఐదు వేళ్ళు.",
+          "en": "One hand has five fingers."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Count your fingers in Telugu: ఒకటి, రెండు … పది."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"one (1)\"?",
+        "options": [
+          {
+            "label": "ఐదు"
+          },
+          {
+            "label": "పది"
+          },
+          {
+            "label": "ఒకటి"
+          }
+        ],
+        "answer": "ఒకటి",
+        "hintLadder": [
+          "Think of: one (1).",
+          "It begins with ఒ.",
+          "Say it: Okati."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"two (2)\"?",
+        "options": [
+          {
+            "label": "నాలుగు"
+          },
+          {
+            "label": "రెండు"
+          },
+          {
+            "label": "ఎనిమిది"
+          }
+        ],
+        "answer": "రెండు",
+        "hintLadder": [
+          "Think of: two (2).",
+          "It begins with ర.",
+          "Say it: Rendu."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"three (3)\"?",
+        "options": [
+          {
+            "label": "మూడు"
+          },
+          {
+            "label": "ఒకటి"
+          },
+          {
+            "label": "ఏడు"
+          }
+        ],
+        "answer": "మూడు",
+        "hintLadder": [
+          "Think of: three (3).",
+          "It begins with మ.",
+          "Say it: Moodu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నాలుగు (Naalugu) mean?",
+        "options": [
+          {
+            "label": "five (5)"
+          },
+          {
+            "label": "ten (10)"
+          },
+          {
+            "label": "four (4)"
+          }
+        ],
+        "answer": "four (4)",
+        "hintLadder": [
+          "Say it aloud: Naalugu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ఐదు (Aidu) mean?",
+        "options": [
+          {
+            "label": "three (3)"
+          },
+          {
+            "label": "five (5)"
+          },
+          {
+            "label": "eight (8)"
+          }
+        ],
+        "answer": "five (5)",
+        "hintLadder": [
+          "Say it aloud: Aidu.",
+          "Think of the picture 🖐️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఆరు (Aaru) mean?",
+        "options": [
+          {
+            "label": "six (6)"
+          },
+          {
+            "label": "one (1)"
+          },
+          {
+            "label": "seven (7)"
+          }
+        ],
+        "answer": "six (6)",
+        "hintLadder": [
+          "Say it aloud: Aaru.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"six (6)\"?",
+        "options": [
+          {
+            "label": "నాలుగు"
+          },
+          {
+            "label": "పది"
+          },
+          {
+            "label": "ఆరు"
+          }
+        ],
+        "answer": "ఆరు",
+        "hintLadder": [
+          "Think of: six (6).",
+          "It begins with ఆ.",
+          "Say it: Aaru."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"seven (7)\"?",
+        "options": [
+          {
+            "label": "మూడు"
+          },
+          {
+            "label": "ఏడు"
+          },
+          {
+            "label": "ఎనిమిది"
+          }
+        ],
+        "answer": "ఏడు",
+        "hintLadder": [
+          "Think of: seven (7).",
+          "It begins with ఏ.",
+          "Say it: Ēdu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"eight (8)\"?",
+        "options": [
+          {
+            "label": "ఎనిమిది"
+          },
+          {
+            "label": "ఒకటి"
+          },
+          {
+            "label": "ఆరు"
+          }
+        ],
+        "answer": "ఎనిమిది",
+        "hintLadder": [
+          "Think of: eight (8).",
+          "It begins with ఎ.",
+          "Say it: Enimidi."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does ఏడు (Ēdu) mean?",
+        "options": [
+          {
+            "label": "four (4)"
+          },
+          {
+            "label": "ten (10)"
+          },
+          {
+            "label": "seven (7)"
+          }
+        ],
+        "answer": "seven (7)",
+        "hintLadder": [
+          "Say it aloud: Ēdu.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does ఎనిమిది (Enimidi) mean?",
+        "options": [
+          {
+            "label": "three (3)"
+          },
+          {
+            "label": "eight (8)"
+          },
+          {
+            "label": "seven (7)"
+          }
+        ],
+        "answer": "eight (8)",
+        "hintLadder": [
+          "Say it aloud: Enimidi.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"nine (9)\"?",
+        "options": [
+          {
+            "label": "తొమ్మిది"
+          },
+          {
+            "label": "ఒకటి"
+          },
+          {
+            "label": "ఆరు"
+          }
+        ],
+        "answer": "తొమ్మిది",
+        "hintLadder": [
+          "Think of: nine (9).",
+          "It begins with త.",
+          "Say it: Tommidi."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does తొమ్మిది (Tommidi) mean?",
+        "options": [
+          {
+            "label": "four (4)"
+          },
+          {
+            "label": "ten (10)"
+          },
+          {
+            "label": "nine (9)"
+          }
+        ],
+        "answer": "nine (9)",
+        "hintLadder": [
+          "Say it aloud: Tommidi.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"ten (10)\"?",
+        "options": [
+          {
+            "label": "మూడు"
+          },
+          {
+            "label": "పది"
+          },
+          {
+            "label": "ఏడు"
+          }
+        ],
+        "answer": "పది",
+        "hintLadder": [
+          "Think of: ten (10).",
+          "It begins with ప.",
+          "Say it: Padi."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Count from ఒకటి to పది in Telugu for someone at home.",
+  "revisionCard": {
+    "summary": "ఒకటి, రెండు, మూడు, నాలుగు, ఐదు, ఆరు, ఏడు, ఎనిమిది, తొమ్మిది, పది.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Telugu · Numbers 1–10",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 20
+}

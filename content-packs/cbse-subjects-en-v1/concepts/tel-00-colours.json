@@ -1,0 +1,581 @@
+{
+  "id": "tel-00-colours",
+  "subject": "telugu",
+  "cls": "PP1",
+  "name": "రంగులు · Colours",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The names of colours in Telugu: ఎరుపు (red), పసుపు (yellow), ఆకుపచ్చ (green) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ఎరుపు",
+          "lang": "te",
+          "say": "Erupu",
+          "en": "red",
+          "emoji": "🍅"
+        },
+        {
+          "text": "పసుపు",
+          "lang": "te",
+          "say": "Pasupu",
+          "en": "yellow",
+          "emoji": "🍌"
+        },
+        {
+          "text": "ఆకుపచ్చ",
+          "lang": "te",
+          "say": "Aakupachcha",
+          "en": "green",
+          "emoji": "🍃"
+        },
+        {
+          "text": "నీలం",
+          "lang": "te",
+          "say": "Neelam",
+          "en": "blue",
+          "emoji": "🌊"
+        },
+        {
+          "text": "తెలుపు",
+          "lang": "te",
+          "say": "Telupu",
+          "en": "white",
+          "emoji": "🥛"
+        },
+        {
+          "text": "నలుపు",
+          "lang": "te",
+          "say": "Nalupu",
+          "en": "black",
+          "emoji": "🐦‍⬛"
+        },
+        {
+          "text": "నారింజ",
+          "lang": "te",
+          "say": "Naarinja",
+          "en": "orange",
+          "emoji": "🥕"
+        },
+        {
+          "text": "గులాబీ",
+          "lang": "te",
+          "say": "Gulaabee",
+          "en": "pink",
+          "emoji": "🌸"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Saying a colour",
+      "lang": "te",
+      "rule": "To say what colour something is: ___ ___ రంగులో ఉంది (it is in ___ colour). Example: ఆకు ఆకుపచ్చ రంగులో ఉంది.",
+      "examples": [
+        {
+          "text": "ఆకు ఆకుపచ్చ రంగులో ఉంది.",
+          "say": "Aaku aakupachcha rangulō undi.",
+          "en": "The leaf is green."
+        },
+        {
+          "text": "పాలు తెలుపు రంగులో ఉన్నాయి.",
+          "say": "Paalu telupu rangulō unnaayi.",
+          "en": "Milk is white."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🍅",
+          "en": "red",
+          "te": "ఎరుపు",
+          "teSay": "Erupu"
+        },
+        {
+          "emoji": "🍌",
+          "en": "yellow",
+          "te": "పసుపు",
+          "teSay": "Pasupu"
+        },
+        {
+          "emoji": "🍃",
+          "en": "green",
+          "te": "ఆకుపచ్చ",
+          "teSay": "Aakupachcha"
+        },
+        {
+          "emoji": "🌊",
+          "en": "blue",
+          "te": "నీలం",
+          "teSay": "Neelam"
+        },
+        {
+          "emoji": "🥛",
+          "en": "white",
+          "te": "తెలుపు",
+          "teSay": "Telupu"
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "en": "black",
+          "te": "నలుపు",
+          "teSay": "Nalupu"
+        },
+        {
+          "emoji": "🥕",
+          "en": "orange",
+          "te": "నారింజ",
+          "teSay": "Naarinja"
+        },
+        {
+          "emoji": "🌸",
+          "en": "pink",
+          "te": "గులాబీ",
+          "teSay": "Gulaabee"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🍅 red = ___",
+          "options": [
+            "తెలుపు",
+            "ఆకుపచ్చ",
+            "ఎరుపు"
+          ],
+          "answer": "ఎరుపు"
+        },
+        {
+          "text": "🍌 yellow = ___",
+          "options": [
+            "నలుపు",
+            "పసుపు",
+            "గులాబీ"
+          ],
+          "answer": "పసుపు"
+        },
+        {
+          "text": "🍃 green = ___",
+          "options": [
+            "ఆకుపచ్చ",
+            "నీలం",
+            "ఎరుపు"
+          ],
+          "answer": "ఆకుపచ్చ"
+        },
+        {
+          "text": "🌊 blue = ___",
+          "options": [
+            "నారింజ",
+            "తెలుపు",
+            "నీలం"
+          ],
+          "answer": "నీలం"
+        },
+        {
+          "text": "🥛 white = ___",
+          "options": [
+            "గులాబీ",
+            "తెలుపు",
+            "పసుపు"
+          ],
+          "answer": "తెలుపు"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "ఎరుపు",
+          "en": "red"
+        },
+        {
+          "text": "పసుపు",
+          "en": "yellow"
+        },
+        {
+          "text": "ఆకుపచ్చ",
+          "en": "green"
+        },
+        {
+          "text": "నీలం",
+          "en": "blue"
+        },
+        {
+          "text": "తెలుపు",
+          "en": "white"
+        },
+        {
+          "text": "నలుపు",
+          "en": "black"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Find three things at home and say their colour in Telugu."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🍅 Which word means \"red\"?",
+        "options": [
+          {
+            "label": "తెలుపు"
+          },
+          {
+            "label": "ఆకుపచ్చ"
+          },
+          {
+            "label": "ఎరుపు"
+          }
+        ],
+        "answer": "ఎరుపు",
+        "hintLadder": [
+          "Think of: red.",
+          "It begins with ఎ.",
+          "Say it: Erupu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍌 Which word means \"yellow\"?",
+        "options": [
+          {
+            "label": "నలుపు"
+          },
+          {
+            "label": "పసుపు"
+          },
+          {
+            "label": "గులాబీ"
+          }
+        ],
+        "answer": "పసుపు",
+        "hintLadder": [
+          "Think of: yellow.",
+          "It begins with ప.",
+          "Say it: Pasupu."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🍃 Which word means \"green\"?",
+        "options": [
+          {
+            "label": "ఆకుపచ్చ"
+          },
+          {
+            "label": "నీలం"
+          },
+          {
+            "label": "ఎరుపు"
+          }
+        ],
+        "answer": "ఆకుపచ్చ",
+        "hintLadder": [
+          "Think of: green.",
+          "It begins with ఆ.",
+          "Say it: Aakupachcha."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నీలం (Neelam) mean?",
+        "options": [
+          {
+            "label": "orange"
+          },
+          {
+            "label": "white"
+          },
+          {
+            "label": "blue"
+          }
+        ],
+        "answer": "blue",
+        "hintLadder": [
+          "Say it aloud: Neelam.",
+          "Think of the picture 🌊.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does తెలుపు (Telupu) mean?",
+        "options": [
+          {
+            "label": "pink"
+          },
+          {
+            "label": "white"
+          },
+          {
+            "label": "yellow"
+          }
+        ],
+        "answer": "white",
+        "hintLadder": [
+          "Say it aloud: Telupu.",
+          "Think of the picture 🥛.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does నలుపు (Nalupu) mean?",
+        "options": [
+          {
+            "label": "black"
+          },
+          {
+            "label": "white"
+          },
+          {
+            "label": "green"
+          }
+        ],
+        "answer": "black",
+        "hintLadder": [
+          "Say it aloud: Nalupu.",
+          "Think of the picture 🐦‍⬛.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🐦‍⬛ Which word means \"black\"?",
+        "options": [
+          {
+            "label": "ఎరుపు"
+          },
+          {
+            "label": "నారింజ"
+          },
+          {
+            "label": "నలుపు"
+          }
+        ],
+        "answer": "నలుపు",
+        "hintLadder": [
+          "Think of: black.",
+          "It begins with న.",
+          "Say it: Nalupu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🥕 Which word means \"orange\"?",
+        "options": [
+          {
+            "label": "పసుపు"
+          },
+          {
+            "label": "నారింజ"
+          },
+          {
+            "label": "నీలం"
+          }
+        ],
+        "answer": "నారింజ",
+        "hintLadder": [
+          "Think of: orange.",
+          "It begins with న.",
+          "Say it: Naarinja."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🌸 Which word means \"pink\"?",
+        "options": [
+          {
+            "label": "గులాబీ"
+          },
+          {
+            "label": "నారింజ"
+          },
+          {
+            "label": "తెలుపు"
+          }
+        ],
+        "answer": "గులాబీ",
+        "hintLadder": [
+          "Think of: pink.",
+          "It begins with గ.",
+          "Say it: Gulaabee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does నారింజ (Naarinja) mean?",
+        "options": [
+          {
+            "label": "green"
+          },
+          {
+            "label": "red"
+          },
+          {
+            "label": "orange"
+          }
+        ],
+        "answer": "orange",
+        "hintLadder": [
+          "Say it aloud: Naarinja.",
+          "Think of the picture 🥕.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does గులాబీ (Gulaabee) mean?",
+        "options": [
+          {
+            "label": "blue"
+          },
+          {
+            "label": "pink"
+          },
+          {
+            "label": "black"
+          }
+        ],
+        "answer": "pink",
+        "hintLadder": [
+          "Say it aloud: Gulaabee.",
+          "Think of the picture 🌸.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does ఎరుపు (Erupu) mean?",
+        "options": [
+          {
+            "label": "red"
+          },
+          {
+            "label": "green"
+          },
+          {
+            "label": "pink"
+          }
+        ],
+        "answer": "red",
+        "hintLadder": [
+          "Say it aloud: Erupu.",
+          "Think of the picture 🍅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does పసుపు (Pasupu) mean?",
+        "options": [
+          {
+            "label": "black"
+          },
+          {
+            "label": "blue"
+          },
+          {
+            "label": "yellow"
+          }
+        ],
+        "answer": "yellow",
+        "hintLadder": [
+          "Say it aloud: Pasupu.",
+          "Think of the picture 🍌.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does ఆకుపచ్చ (Aakupachcha) mean?",
+        "options": [
+          {
+            "label": "orange"
+          },
+          {
+            "label": "green"
+          },
+          {
+            "label": "red"
+          }
+        ],
+        "answer": "green",
+        "hintLadder": [
+          "Say it aloud: Aakupachcha.",
+          "Think of the picture 🍃.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Point to five things at home and tell someone their colours in Telugu.",
+  "revisionCard": {
+    "summary": "ఎరుపు red, పసుపు yellow, ఆకుపచ్చ green, నీలం blue, తెలుపు white, నలుపు black.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Telugu · Words: colours",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 30
+}

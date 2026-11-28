@@ -1,0 +1,634 @@
+{
+  "id": "hin-04-kaal",
+  "subject": "hindi",
+  "name": "काल · Tenses",
+  "grade": 4,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "The verb tells when: भूतकाल (past: खाया), वर्तमान काल (now: खा रहा हूँ / खाता है), भविष्यत् काल (later: खाऊँगा).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "मैंने खाना खाया।",
+          "lang": "hi",
+          "say": "Mainne khaanaa khaayaa.",
+          "en": "I ate food."
+        },
+        {
+          "text": "राम स्कूल गया।",
+          "lang": "hi",
+          "say": "Raam skool gayaa.",
+          "en": "Ram went to school."
+        },
+        {
+          "text": "सीता ने गाना गाया।",
+          "lang": "hi",
+          "say": "Seetaa ne gaanaa gaayaa.",
+          "en": "Sita sang a song."
+        },
+        {
+          "text": "मैं खाना खा रहा हूँ।",
+          "lang": "hi",
+          "say": "Main khaanaa khaa rahaa hoon.",
+          "en": "I am eating food."
+        },
+        {
+          "text": "राम स्कूल जाता है।",
+          "lang": "hi",
+          "say": "Raam skool jaataa hai.",
+          "en": "Ram goes to school."
+        },
+        {
+          "text": "सीता गाना गा रही है।",
+          "lang": "hi",
+          "say": "Seetaa gaanaa gaa rahee hai.",
+          "en": "Sita is singing a song."
+        },
+        {
+          "text": "मैं खाना खाऊँगा।",
+          "lang": "hi",
+          "say": "Main khaanaa khaaoongaa.",
+          "en": "I will eat food."
+        },
+        {
+          "text": "राम कल स्कूल जाएगा।",
+          "lang": "hi",
+          "say": "Raam kal skool jaaegaa.",
+          "en": "Ram will go to school tomorrow."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "When did it happen?",
+      "lang": "hi",
+      "rule": "Past often ends -आ, -ई, -ए (गया, खाया). Present uses है / हूँ / रहा है. Future uses -गा, -गी, -गे (जाएगा, खाऊँगा).",
+      "examples": [
+        {
+          "text": "मैंने खाना खाया।",
+          "say": "Mainne khaanaa khaayaa.",
+          "en": "I ate food."
+        },
+        {
+          "text": "मैं खाना खा रहा हूँ।",
+          "say": "Main khaanaa khaa rahaa hoon.",
+          "en": "I am eating food."
+        },
+        {
+          "text": "मैं खाना खाऊँगा।",
+          "say": "Main khaanaa khaaoongaa.",
+          "en": "I will eat food."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "I ate food.",
+          "hi": "मैंने खाना खाया।",
+          "hiSay": "Mainne khaanaa khaayaa."
+        },
+        {
+          "en": "Ram went to school.",
+          "hi": "राम स्कूल गया।",
+          "hiSay": "Raam skool gayaa."
+        },
+        {
+          "en": "Sita sang a song.",
+          "hi": "सीता ने गाना गाया।",
+          "hiSay": "Seetaa ne gaanaa gaayaa."
+        },
+        {
+          "en": "I am eating food.",
+          "hi": "मैं खाना खा रहा हूँ।",
+          "hiSay": "Main khaanaa khaa rahaa hoon."
+        },
+        {
+          "en": "Ram goes to school.",
+          "hi": "राम स्कूल जाता है।",
+          "hiSay": "Raam skool jaataa hai."
+        },
+        {
+          "en": "Sita is singing a song.",
+          "hi": "सीता गाना गा रही है।",
+          "hiSay": "Seetaa gaanaa gaa rahee hai."
+        },
+        {
+          "en": "I will eat food.",
+          "hi": "मैं खाना खाऊँगा।",
+          "hiSay": "Main khaanaa khaaoongaa."
+        },
+        {
+          "en": "Ram will go to school tomorrow.",
+          "hi": "राम कल स्कूल जाएगा।",
+          "hiSay": "Raam kal skool jaaegaa."
+        },
+        {
+          "en": "Sita will sing a song.",
+          "hi": "सीता गाना गाएगी।",
+          "hiSay": "Seetaa gaanaa gaaegee."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Past, now or later?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "past",
+          "label": "भूतकाल (past)",
+          "emoji": "⌛"
+        },
+        {
+          "id": "now",
+          "label": "वर्तमान काल (now)",
+          "emoji": "▶️"
+        },
+        {
+          "id": "fut",
+          "label": "भविष्यत् काल (later)",
+          "emoji": "🔮"
+        }
+      ],
+      "items": [
+        {
+          "label": "मैंने खाना खाया।",
+          "group": "past"
+        },
+        {
+          "label": "राम स्कूल गया।",
+          "group": "past"
+        },
+        {
+          "label": "सीता ने गाना गाया।",
+          "group": "past"
+        },
+        {
+          "label": "मैं खाना खा रहा हूँ।",
+          "group": "now"
+        },
+        {
+          "label": "राम स्कूल जाता है।",
+          "group": "now"
+        },
+        {
+          "label": "सीता गाना गा रही है।",
+          "group": "now"
+        },
+        {
+          "label": "मैं खाना खाऊँगा।",
+          "group": "fut"
+        },
+        {
+          "label": "राम कल स्कूल जाएगा।",
+          "group": "fut"
+        },
+        {
+          "label": "सीता गाना गाएगी।",
+          "group": "fut"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "I ate food. = ___",
+          "options": [
+            "राम स्कूल जाता है।",
+            "राम स्कूल गया।",
+            "मैंने खाना खाया।"
+          ],
+          "answer": "मैंने खाना खाया।"
+        },
+        {
+          "text": "Ram went to school. = ___",
+          "options": [
+            "राम स्कूल जाता है।",
+            "राम स्कूल गया।",
+            "राम कल स्कूल जाएगा।"
+          ],
+          "answer": "राम स्कूल गया।"
+        },
+        {
+          "text": "Sita sang a song. = ___",
+          "options": [
+            "सीता ने गाना गाया।",
+            "राम स्कूल गया।",
+            "राम कल स्कूल जाएगा।"
+          ],
+          "answer": "सीता ने गाना गाया।"
+        },
+        {
+          "text": "I am eating food. = ___",
+          "options": [
+            "सीता गाना गा रही है।",
+            "राम स्कूल गया।",
+            "मैं खाना खा रहा हूँ।"
+          ],
+          "answer": "मैं खाना खा रहा हूँ।"
+        },
+        {
+          "text": "Ram goes to school. = ___",
+          "options": [
+            "सीता गाना गा रही है।",
+            "राम स्कूल जाता है।",
+            "सीता गाना गाएगी।"
+          ],
+          "answer": "राम स्कूल जाता है।"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "मैंने खाना खाया।",
+          "en": "I ate food."
+        },
+        {
+          "text": "राम स्कूल गया।",
+          "en": "Ram went to school."
+        },
+        {
+          "text": "सीता ने गाना गाया।",
+          "en": "Sita sang a song."
+        },
+        {
+          "text": "मैं खाना खा रहा हूँ।",
+          "en": "I am eating food."
+        },
+        {
+          "text": "राम स्कूल जाता है।",
+          "en": "Ram goes to school."
+        },
+        {
+          "text": "सीता गाना गा रही है।",
+          "en": "Sita is singing a song."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one sentence about yesterday, one about now and one about tomorrow."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which sentence means \"I ate food.\"?",
+        "options": [
+          {
+            "label": "राम स्कूल जाता है।"
+          },
+          {
+            "label": "राम स्कूल गया।"
+          },
+          {
+            "label": "मैंने खाना खाया।"
+          }
+        ],
+        "answer": "मैंने खाना खाया।",
+        "hintLadder": [
+          "Think of: I ate food..",
+          "It begins with म.",
+          "Say it: Mainne khaanaa khaayaa.."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which sentence means \"Ram went to school.\"?",
+        "options": [
+          {
+            "label": "राम स्कूल जाता है।"
+          },
+          {
+            "label": "राम स्कूल गया।"
+          },
+          {
+            "label": "राम कल स्कूल जाएगा।"
+          }
+        ],
+        "answer": "राम स्कूल गया।",
+        "hintLadder": [
+          "Think of: Ram went to school..",
+          "It begins with र.",
+          "Say it: Raam skool gayaa.."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which sentence means \"Sita sang a song.\"?",
+        "options": [
+          {
+            "label": "सीता ने गाना गाया।"
+          },
+          {
+            "label": "राम स्कूल गया।"
+          },
+          {
+            "label": "राम कल स्कूल जाएगा।"
+          }
+        ],
+        "answer": "सीता ने गाना गाया।",
+        "hintLadder": [
+          "Think of: Sita sang a song..",
+          "It begins with स.",
+          "Say it: Seetaa ne gaanaa gaayaa.."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does मैं खाना खा रहा हूँ। (Main khaanaa khaa rahaa hoon.) mean?",
+        "options": [
+          {
+            "label": "Sita is singing a song."
+          },
+          {
+            "label": "Ram went to school."
+          },
+          {
+            "label": "I am eating food."
+          }
+        ],
+        "answer": "I am eating food.",
+        "hintLadder": [
+          "Say it aloud: Main khaanaa khaa rahaa hoon..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does राम स्कूल जाता है। (Raam skool jaataa hai.) mean?",
+        "options": [
+          {
+            "label": "Sita is singing a song."
+          },
+          {
+            "label": "Ram goes to school."
+          },
+          {
+            "label": "Sita will sing a song."
+          }
+        ],
+        "answer": "Ram goes to school.",
+        "hintLadder": [
+          "Say it aloud: Raam skool jaataa hai..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does सीता गाना गा रही है। (Seetaa gaanaa gaa rahee hai.) mean?",
+        "options": [
+          {
+            "label": "Sita is singing a song."
+          },
+          {
+            "label": "Sita sang a song."
+          },
+          {
+            "label": "Sita will sing a song."
+          }
+        ],
+        "answer": "Sita is singing a song.",
+        "hintLadder": [
+          "Say it aloud: Seetaa gaanaa gaa rahee hai..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is मैंने खाना खाया। (I ate food.) past (भूतकाल) or present (वर्तमान काल) or future (भविष्यत् काल)?",
+        "options": [
+          {
+            "label": "भविष्यत् काल (later)"
+          },
+          {
+            "label": "वर्तमान काल (now)"
+          },
+          {
+            "label": "भूतकाल (past)"
+          }
+        ],
+        "answer": "भूतकाल (past)",
+        "hintLadder": [
+          "It already happened.",
+          "मैंने खाना खाया। means \"I ate food.\".",
+          "It is past (भूतकाल)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which sentence means \"Sita is singing a song.\"?",
+        "options": [
+          {
+            "label": "मैं खाना खाऊँगा।"
+          },
+          {
+            "label": "सीता गाना गा रही है।"
+          },
+          {
+            "label": "मैंने खाना खाया।"
+          }
+        ],
+        "answer": "सीता गाना गा रही है।",
+        "hintLadder": [
+          "Think of: Sita is singing a song..",
+          "It begins with स.",
+          "Say it: Seetaa gaanaa gaa rahee hai.."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is राम स्कूल गया। (Ram went to school.) past (भूतकाल) or present (वर्तमान काल) or future (भविष्यत् काल)?",
+        "options": [
+          {
+            "label": "भूतकाल (past)"
+          },
+          {
+            "label": "भविष्यत् काल (later)"
+          },
+          {
+            "label": "वर्तमान काल (now)"
+          }
+        ],
+        "answer": "भूतकाल (past)",
+        "hintLadder": [
+          "It already happened.",
+          "राम स्कूल गया। means \"Ram went to school.\".",
+          "It is past (भूतकाल)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is मैं खाना खा रहा हूँ। (I am eating food.) past (भूतकाल) or present (वर्तमान काल) or future (भविष्यत् काल)?",
+        "options": [
+          {
+            "label": "भूतकाल (past)"
+          },
+          {
+            "label": "भविष्यत् काल (later)"
+          },
+          {
+            "label": "वर्तमान काल (now)"
+          }
+        ],
+        "answer": "वर्तमान काल (now)",
+        "hintLadder": [
+          "It happens now or usually.",
+          "मैं खाना खा रहा हूँ। means \"I am eating food.\".",
+          "It is present (वर्तमान काल)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which sentence means \"I will eat food.\"?",
+        "options": [
+          {
+            "label": "राम कल स्कूल जाएगा।"
+          },
+          {
+            "label": "मैं खाना खाऊँगा।"
+          },
+          {
+            "label": "राम स्कूल गया।"
+          }
+        ],
+        "answer": "मैं खाना खाऊँगा।",
+        "hintLadder": [
+          "Think of: I will eat food..",
+          "It begins with म.",
+          "Say it: Main khaanaa khaaoongaa.."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does मैं खाना खाऊँगा। (Main khaanaa khaaoongaa.) mean?",
+        "options": [
+          {
+            "label": "I will eat food."
+          },
+          {
+            "label": "Ram goes to school."
+          },
+          {
+            "label": "Ram went to school."
+          }
+        ],
+        "answer": "I will eat food.",
+        "hintLadder": [
+          "Say it aloud: Main khaanaa khaaoongaa..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is राम स्कूल जाता है। (Ram goes to school.) past (भूतकाल) or present (वर्तमान काल) or future (भविष्यत् काल)?",
+        "options": [
+          {
+            "label": "भविष्यत् काल (later)"
+          },
+          {
+            "label": "भूतकाल (past)"
+          },
+          {
+            "label": "वर्तमान काल (now)"
+          }
+        ],
+        "answer": "वर्तमान काल (now)",
+        "hintLadder": [
+          "It happens now or usually.",
+          "राम स्कूल जाता है। means \"Ram goes to school.\".",
+          "It is present (वर्तमान काल)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sentence means \"Ram will go to school tomorrow.\"?",
+        "options": [
+          {
+            "label": "सीता गाना गाएगी।"
+          },
+          {
+            "label": "राम कल स्कूल जाएगा।"
+          },
+          {
+            "label": "सीता ने गाना गाया।"
+          }
+        ],
+        "answer": "राम कल स्कूल जाएगा।",
+        "hintLadder": [
+          "Think of: Ram will go to school tomorrow..",
+          "It begins with र.",
+          "Say it: Raam kal skool jaaegaa.."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone what you did yesterday, are doing now and will do tomorrow, in Hindi.",
+  "revisionCard": {
+    "summary": "भूतकाल: खाया, गया. वर्तमान काल: खाता है, खा रहा है. भविष्यत् काल: खाएगा, जाएगा.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · व्याकरण: काल",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 400
+}

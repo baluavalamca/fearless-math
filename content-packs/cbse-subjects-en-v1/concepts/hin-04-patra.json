@@ -1,0 +1,573 @@
+{
+  "id": "hin-04-patra",
+  "subject": "hindi",
+  "name": "पत्र के अंग · Parts of a Letter",
+  "grade": 4,
+  "strand": "writing",
+  "prerequisites": [],
+  "whatIsIt": "A letter to a friend has parts in order: address and date, greeting (संबोधन), wishes (अभिवादन), the news, and the ending (समाप्ति).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "पता · 12, गांधी नगर, जयपुर",
+          "lang": "hi",
+          "say": "Pataa · 12, gaandhee nagar, jaypur",
+          "en": "address · 12 Gandhi Nagar, Jaipur"
+        },
+        {
+          "text": "तिथि · 15 अगस्त 2026",
+          "lang": "hi",
+          "say": "Tithi · 15 agast 2026",
+          "en": "date · 15 August 2026"
+        },
+        {
+          "text": "संबोधन · प्रिय मित्र राहुल,",
+          "lang": "hi",
+          "say": "Sambodhan · Priy mitr raahul,",
+          "en": "greeting · Dear friend Rahul,"
+        },
+        {
+          "text": "अभिवादन · सप्रेम नमस्ते।",
+          "lang": "hi",
+          "say": "Abhivaadan · Saprem namaste.",
+          "en": "wishes · Loving greetings."
+        },
+        {
+          "text": "मुख्य बात · हमारे स्कूल में खेल दिवस मनाया गया।",
+          "lang": "hi",
+          "say": "Mukhy baat · Hamaare skool men khel divas manaayaa gayaa.",
+          "en": "the news · Our school held a sports day."
+        },
+        {
+          "text": "समाप्ति · तुम्हारा मित्र, अमन",
+          "lang": "hi",
+          "say": "Samaapti · Tumhaaraa mitr, aman",
+          "en": "ending · Your friend, Aman"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "In this order",
+      "lang": "hi",
+      "rule": "1. पता and तिथि (top left). 2. संबोधन (प्रिय मित्र …). 3. अभिवादन (सप्रेम नमस्ते). 4. मुख्य बात. 5. समाप्ति (तुम्हारा मित्र, name).",
+      "examples": [
+        {
+          "text": "प्रिय मित्र राहुल,",
+          "say": "Priy mitr raahul,",
+          "en": "Dear friend Rahul,"
+        },
+        {
+          "text": "तुम्हारा मित्र, अमन",
+          "say": "Tumhaaraa mitr, aman",
+          "en": "Your friend, Aman"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "address",
+          "hi": "पता",
+          "hiSay": "Pataa"
+        },
+        {
+          "en": "date",
+          "hi": "तिथि",
+          "hiSay": "Tithi"
+        },
+        {
+          "en": "greeting",
+          "hi": "संबोधन",
+          "hiSay": "Sambodhan"
+        },
+        {
+          "en": "wishes",
+          "hi": "अभिवादन",
+          "hiSay": "Abhivaadan"
+        },
+        {
+          "en": "the news",
+          "hi": "मुख्य बात",
+          "hiSay": "Mukhy baat"
+        },
+        {
+          "en": "ending",
+          "hi": "समाप्ति",
+          "hiSay": "Samaapti"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Part and example",
+      "prompt": "Tap a part of the letter, then its example.",
+      "pairs": [
+        {
+          "left": "पता",
+          "right": "12, गांधी नगर, जयपुर"
+        },
+        {
+          "left": "तिथि",
+          "right": "15 अगस्त 2026"
+        },
+        {
+          "left": "संबोधन",
+          "right": "प्रिय मित्र राहुल,"
+        },
+        {
+          "left": "अभिवादन",
+          "right": "सप्रेम नमस्ते।"
+        },
+        {
+          "left": "मुख्य बात",
+          "right": "हमारे स्कूल में खेल दिवस मनाया गया।"
+        },
+        {
+          "left": "समाप्ति",
+          "right": "तुम्हारा मित्र, अमन"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the example.",
+      "items": [
+        {
+          "text": "पता (address) → ___",
+          "options": [
+            "हमारे स्कूल में खेल दिवस मनाया गया।",
+            "15 अगस्त 2026",
+            "12, गांधी नगर, जयपुर"
+          ],
+          "answer": "12, गांधी नगर, जयपुर"
+        },
+        {
+          "text": "तिथि (date) → ___",
+          "options": [
+            "12, गांधी नगर, जयपुर",
+            "15 अगस्त 2026",
+            "प्रिय मित्र राहुल,"
+          ],
+          "answer": "15 अगस्त 2026"
+        },
+        {
+          "text": "संबोधन (greeting) → ___",
+          "options": [
+            "प्रिय मित्र राहुल,",
+            "तुम्हारा मित्र, अमन",
+            "12, गांधी नगर, जयपुर"
+          ],
+          "answer": "प्रिय मित्र राहुल,"
+        },
+        {
+          "text": "अभिवादन (wishes) → ___",
+          "options": [
+            "प्रिय मित्र राहुल,",
+            "12, गांधी नगर, जयपुर",
+            "सप्रेम नमस्ते।"
+          ],
+          "answer": "सप्रेम नमस्ते।"
+        },
+        {
+          "text": "मुख्य बात (the news) → ___",
+          "options": [
+            "15 अगस्त 2026",
+            "हमारे स्कूल में खेल दिवस मनाया गया।",
+            "12, गांधी नगर, जयपुर"
+          ],
+          "answer": "हमारे स्कूल में खेल दिवस मनाया गया।"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "पता",
+          "en": "address"
+        },
+        {
+          "text": "तिथि",
+          "en": "date"
+        },
+        {
+          "text": "संबोधन",
+          "en": "greeting"
+        },
+        {
+          "text": "अभिवादन",
+          "en": "wishes"
+        },
+        {
+          "text": "मुख्य बात",
+          "en": "the news"
+        },
+        {
+          "text": "समाप्ति",
+          "en": "ending"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write a short letter to a friend about your school, with all the parts."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which part means \"address\"?",
+        "options": [
+          {
+            "label": "मुख्य बात"
+          },
+          {
+            "label": "तिथि"
+          },
+          {
+            "label": "पता"
+          }
+        ],
+        "answer": "पता",
+        "hintLadder": [
+          "Think of: address.",
+          "It begins with प.",
+          "Say it: Pataa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which part means \"date\"?",
+        "options": [
+          {
+            "label": "पता"
+          },
+          {
+            "label": "तिथि"
+          },
+          {
+            "label": "संबोधन"
+          }
+        ],
+        "answer": "तिथि",
+        "hintLadder": [
+          "Think of: date.",
+          "It begins with त.",
+          "Say it: Tithi."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which part means \"greeting\"?",
+        "options": [
+          {
+            "label": "संबोधन"
+          },
+          {
+            "label": "समाप्ति"
+          },
+          {
+            "label": "पता"
+          }
+        ],
+        "answer": "संबोधन",
+        "hintLadder": [
+          "Think of: greeting.",
+          "It begins with स.",
+          "Say it: Sambodhan."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does अभिवादन (Abhivaadan) mean?",
+        "options": [
+          {
+            "label": "greeting"
+          },
+          {
+            "label": "address"
+          },
+          {
+            "label": "wishes"
+          }
+        ],
+        "answer": "wishes",
+        "hintLadder": [
+          "Say it aloud: Abhivaadan.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does मुख्य बात (Mukhy baat) mean?",
+        "options": [
+          {
+            "label": "date"
+          },
+          {
+            "label": "the news"
+          },
+          {
+            "label": "address"
+          }
+        ],
+        "answer": "the news",
+        "hintLadder": [
+          "Say it aloud: Mukhy baat.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does समाप्ति (Samaapti) mean?",
+        "options": [
+          {
+            "label": "ending"
+          },
+          {
+            "label": "wishes"
+          },
+          {
+            "label": "address"
+          }
+        ],
+        "answer": "ending",
+        "hintLadder": [
+          "Say it aloud: Samaapti.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which example fits the part पता (Pataa)?",
+        "options": [
+          {
+            "label": "प्रिय मित्र राहुल,"
+          },
+          {
+            "label": "15 अगस्त 2026"
+          },
+          {
+            "label": "12, गांधी नगर, जयपुर"
+          }
+        ],
+        "answer": "12, गांधी नगर, जयपुर",
+        "hintLadder": [
+          "पता means \"address\".",
+          "Think: \"12 Gandhi Nagar, Jaipur\".",
+          "Say it: 12, gaandhee nagar, jaypur."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which part means \"ending\"?",
+        "options": [
+          {
+            "label": "पता"
+          },
+          {
+            "label": "समाप्ति"
+          },
+          {
+            "label": "मुख्य बात"
+          }
+        ],
+        "answer": "समाप्ति",
+        "hintLadder": [
+          "Think of: ending.",
+          "It begins with स.",
+          "Say it: Samaapti."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which example fits the part तिथि (Tithi)?",
+        "options": [
+          {
+            "label": "15 अगस्त 2026"
+          },
+          {
+            "label": "सप्रेम नमस्ते।"
+          },
+          {
+            "label": "12, गांधी नगर, जयपुर"
+          }
+        ],
+        "answer": "15 अगस्त 2026",
+        "hintLadder": [
+          "तिथि means \"date\".",
+          "Think: \"15 August 2026\".",
+          "Say it: 15 agast 2026."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which example fits the part अभिवादन (Abhivaadan)?",
+        "options": [
+          {
+            "label": "12, गांधी नगर, जयपुर"
+          },
+          {
+            "label": "15 अगस्त 2026"
+          },
+          {
+            "label": "सप्रेम नमस्ते।"
+          }
+        ],
+        "answer": "सप्रेम नमस्ते।",
+        "hintLadder": [
+          "अभिवादन means \"wishes\".",
+          "Think: \"Loving greetings.\".",
+          "Say it: Saprem namaste.."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does पता (Pataa) mean?",
+        "options": [
+          {
+            "label": "date"
+          },
+          {
+            "label": "address"
+          },
+          {
+            "label": "the news"
+          }
+        ],
+        "answer": "address",
+        "hintLadder": [
+          "Say it aloud: Pataa.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which example fits the part मुख्य बात (Mukhy baat)?",
+        "options": [
+          {
+            "label": "हमारे स्कूल में खेल दिवस मनाया गया।"
+          },
+          {
+            "label": "15 अगस्त 2026"
+          },
+          {
+            "label": "12, गांधी नगर, जयपुर"
+          }
+        ],
+        "answer": "हमारे स्कूल में खेल दिवस मनाया गया।",
+        "hintLadder": [
+          "मुख्य बात means \"the news\".",
+          "Think: \"Our school held a sports day.\".",
+          "Say it: Hamaare skool men khel divas manaayaa gayaa.."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does तिथि (Tithi) mean?",
+        "options": [
+          {
+            "label": "ending"
+          },
+          {
+            "label": "address"
+          },
+          {
+            "label": "date"
+          }
+        ],
+        "answer": "date",
+        "hintLadder": [
+          "Say it aloud: Tithi.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which example fits the part समाप्ति (Samaapti)?",
+        "options": [
+          {
+            "label": "12, गांधी नगर, जयपुर"
+          },
+          {
+            "label": "तुम्हारा मित्र, अमन"
+          },
+          {
+            "label": "प्रिय मित्र राहुल,"
+          }
+        ],
+        "answer": "तुम्हारा मित्र, अमन",
+        "hintLadder": [
+          "समाप्ति means \"ending\".",
+          "Think: \"Your friend, Aman\".",
+          "Say it: Tumhaaraa mitr, aman."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone the parts of a letter in order.",
+  "revisionCard": {
+    "summary": "पता, तिथि → संबोधन → अभिवादन → मुख्य बात → समाप्ति.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 4 · Hindi · लेखन: अनौपचारिक पत्र",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 450
+}

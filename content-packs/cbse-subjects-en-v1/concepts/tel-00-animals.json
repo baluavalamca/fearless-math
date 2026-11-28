@@ -1,0 +1,605 @@
+{
+  "id": "tel-00-animals",
+  "subject": "telugu",
+  "cls": "PP1",
+  "name": "జంతువులు, పక్షులు · Animals and Birds",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Names of animals and birds in Telugu: ఆవు (cow), కుక్క (dog), చిలుక (parrot) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ఆవు",
+          "lang": "te",
+          "say": "Aavu",
+          "en": "cow",
+          "emoji": "🐄"
+        },
+        {
+          "text": "కుక్క",
+          "lang": "te",
+          "say": "Kukka",
+          "en": "dog",
+          "emoji": "🐕"
+        },
+        {
+          "text": "పిల్లి",
+          "lang": "te",
+          "say": "Pilli",
+          "en": "cat",
+          "emoji": "🐈"
+        },
+        {
+          "text": "మేక",
+          "lang": "te",
+          "say": "Mēka",
+          "en": "goat",
+          "emoji": "🐐"
+        },
+        {
+          "text": "కోతి",
+          "lang": "te",
+          "say": "Kōti",
+          "en": "monkey",
+          "emoji": "🐒"
+        },
+        {
+          "text": "ఏనుగు",
+          "lang": "te",
+          "say": "Ēnugu",
+          "en": "elephant",
+          "emoji": "🐘"
+        },
+        {
+          "text": "సింహం",
+          "lang": "te",
+          "say": "Sinham",
+          "en": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "text": "పులి",
+          "lang": "te",
+          "say": "Puli",
+          "en": "tiger",
+          "emoji": "🐅"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "What it says",
+      "lang": "te",
+      "rule": "Animals make sounds: కుక్క భౌ భౌ అంటుంది (the dog says bow-wow), పిల్లి మియావ్ అంటుంది (the cat says meow).",
+      "examples": [
+        {
+          "text": "కుక్క భౌ భౌ అంటుంది.",
+          "say": "Kukka bhau bhau antundi.",
+          "en": "The dog says bow-wow."
+        },
+        {
+          "text": "ఆవు పాలు ఇస్తుంది.",
+          "say": "Aavu paalu istundi.",
+          "en": "The cow gives milk."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🐄",
+          "en": "cow",
+          "te": "ఆవు",
+          "teSay": "Aavu"
+        },
+        {
+          "emoji": "🐕",
+          "en": "dog",
+          "te": "కుక్క",
+          "teSay": "Kukka"
+        },
+        {
+          "emoji": "🐈",
+          "en": "cat",
+          "te": "పిల్లి",
+          "teSay": "Pilli"
+        },
+        {
+          "emoji": "🐐",
+          "en": "goat",
+          "te": "మేక",
+          "teSay": "Mēka"
+        },
+        {
+          "emoji": "🐒",
+          "en": "monkey",
+          "te": "కోతి",
+          "teSay": "Kōti"
+        },
+        {
+          "emoji": "🐘",
+          "en": "elephant",
+          "te": "ఏనుగు",
+          "teSay": "Ēnugu"
+        },
+        {
+          "emoji": "🦁",
+          "en": "lion",
+          "te": "సింహం",
+          "teSay": "Sinham"
+        },
+        {
+          "emoji": "🐅",
+          "en": "tiger",
+          "te": "పులి",
+          "teSay": "Puli"
+        },
+        {
+          "emoji": "🦜",
+          "en": "parrot",
+          "te": "చిలుక",
+          "teSay": "Chiluka"
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "en": "crow",
+          "te": "కాకి",
+          "teSay": "Kaaki"
+        },
+        {
+          "emoji": "🦚",
+          "en": "peacock",
+          "te": "నెమలి",
+          "teSay": "Nemali"
+        },
+        {
+          "emoji": "🐔",
+          "en": "hen",
+          "te": "కోడి",
+          "teSay": "Kōdi"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🐄 cow = ___",
+          "options": [
+            "కోతి",
+            "కాకి",
+            "ఆవు"
+          ],
+          "answer": "ఆవు"
+        },
+        {
+          "text": "🐕 dog = ___",
+          "options": [
+            "ఆవు",
+            "కుక్క",
+            "పులి"
+          ],
+          "answer": "కుక్క"
+        },
+        {
+          "text": "🐈 cat = ___",
+          "options": [
+            "పిల్లి",
+            "నెమలి",
+            "కోతి"
+          ],
+          "answer": "పిల్లి"
+        },
+        {
+          "text": "🐐 goat = ___",
+          "options": [
+            "కుక్క",
+            "పులి",
+            "మేక"
+          ],
+          "answer": "మేక"
+        },
+        {
+          "text": "🐒 monkey = ___",
+          "options": [
+            "నెమలి",
+            "కోతి",
+            "ఏనుగు"
+          ],
+          "answer": "కోతి"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "ఆవు",
+          "en": "cow"
+        },
+        {
+          "text": "కుక్క",
+          "en": "dog"
+        },
+        {
+          "text": "పిల్లి",
+          "en": "cat"
+        },
+        {
+          "text": "మేక",
+          "en": "goat"
+        },
+        {
+          "text": "కోతి",
+          "en": "monkey"
+        },
+        {
+          "text": "ఏనుగు",
+          "en": "elephant"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Draw your favourite animal and say its name in Telugu."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐄 Which word means \"cow\"?",
+        "options": [
+          {
+            "label": "కోతి"
+          },
+          {
+            "label": "కాకి"
+          },
+          {
+            "label": "ఆవు"
+          }
+        ],
+        "answer": "ఆవు",
+        "hintLadder": [
+          "Think of: cow.",
+          "It begins with ఆ.",
+          "Say it: Aavu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐕 Which word means \"dog\"?",
+        "options": [
+          {
+            "label": "ఆవు"
+          },
+          {
+            "label": "కుక్క"
+          },
+          {
+            "label": "పులి"
+          }
+        ],
+        "answer": "కుక్క",
+        "hintLadder": [
+          "Think of: dog.",
+          "It begins with క.",
+          "Say it: Kukka."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐈 Which word means \"cat\"?",
+        "options": [
+          {
+            "label": "పిల్లి"
+          },
+          {
+            "label": "నెమలి"
+          },
+          {
+            "label": "కోతి"
+          }
+        ],
+        "answer": "పిల్లి",
+        "hintLadder": [
+          "Think of: cat.",
+          "It begins with ప.",
+          "Say it: Pilli."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does మేక (Mēka) mean?",
+        "options": [
+          {
+            "label": "dog"
+          },
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "goat"
+          }
+        ],
+        "answer": "goat",
+        "hintLadder": [
+          "Say it aloud: Mēka.",
+          "Think of the picture 🐐.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does కోతి (Kōti) mean?",
+        "options": [
+          {
+            "label": "peacock"
+          },
+          {
+            "label": "monkey"
+          },
+          {
+            "label": "elephant"
+          }
+        ],
+        "answer": "monkey",
+        "hintLadder": [
+          "Say it aloud: Kōti.",
+          "Think of the picture 🐒.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఏనుగు (Ēnugu) mean?",
+        "options": [
+          {
+            "label": "elephant"
+          },
+          {
+            "label": "parrot"
+          },
+          {
+            "label": "dog"
+          }
+        ],
+        "answer": "elephant",
+        "hintLadder": [
+          "Say it aloud: Ēnugu.",
+          "Think of the picture 🐘.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🐘 Which word means \"elephant\"?",
+        "options": [
+          {
+            "label": "కోడి"
+          },
+          {
+            "label": "కోతి"
+          },
+          {
+            "label": "ఏనుగు"
+          }
+        ],
+        "answer": "ఏనుగు",
+        "hintLadder": [
+          "Think of: elephant.",
+          "It begins with ఏ.",
+          "Say it: Ēnugu."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🦁 Which word means \"lion\"?",
+        "options": [
+          {
+            "label": "చిలుక"
+          },
+          {
+            "label": "సింహం"
+          },
+          {
+            "label": "పిల్లి"
+          }
+        ],
+        "answer": "సింహం",
+        "hintLadder": [
+          "Think of: lion.",
+          "It begins with స.",
+          "Say it: Sinham."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🐅 Which word means \"tiger\"?",
+        "options": [
+          {
+            "label": "పులి"
+          },
+          {
+            "label": "ఏనుగు"
+          },
+          {
+            "label": "కోడి"
+          }
+        ],
+        "answer": "పులి",
+        "hintLadder": [
+          "Think of: tiger.",
+          "It begins with ప.",
+          "Say it: Puli."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does సింహం (Sinham) mean?",
+        "options": [
+          {
+            "label": "crow"
+          },
+          {
+            "label": "cat"
+          },
+          {
+            "label": "lion"
+          }
+        ],
+        "answer": "lion",
+        "hintLadder": [
+          "Say it aloud: Sinham.",
+          "Think of the picture 🦁.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does పులి (Puli) mean?",
+        "options": [
+          {
+            "label": "elephant"
+          },
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "cow"
+          }
+        ],
+        "answer": "tiger",
+        "hintLadder": [
+          "Say it aloud: Puli.",
+          "Think of the picture 🐅.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "🦜 Which word means \"parrot\"?",
+        "options": [
+          {
+            "label": "చిలుక"
+          },
+          {
+            "label": "మేక"
+          },
+          {
+            "label": "కాకి"
+          }
+        ],
+        "answer": "చిలుక",
+        "hintLadder": [
+          "Think of: parrot.",
+          "It begins with చ.",
+          "Say it: Chiluka."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does చిలుక (Chiluka) mean?",
+        "options": [
+          {
+            "label": "lion"
+          },
+          {
+            "label": "cow"
+          },
+          {
+            "label": "parrot"
+          }
+        ],
+        "answer": "parrot",
+        "hintLadder": [
+          "Say it aloud: Chiluka.",
+          "Think of the picture 🦜.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🐦‍⬛ Which word means \"crow\"?",
+        "options": [
+          {
+            "label": "మేక"
+          },
+          {
+            "label": "కాకి"
+          },
+          {
+            "label": "నెమలి"
+          }
+        ],
+        "answer": "కాకి",
+        "hintLadder": [
+          "Think of: crow.",
+          "It begins with క.",
+          "Say it: Kaaki."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Name six animals or birds in Telugu and say which one gives us milk.",
+  "revisionCard": {
+    "summary": "ఆవు cow, కుక్క dog, పిల్లి cat, కోతి monkey, ఏనుగు elephant, చిలుక parrot.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Telugu · Words: animals and birds",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 60
+}

@@ -283,7 +283,7 @@ export default function App() {
         </div>
       </nav>
       <main className="fm-main">
-      {screen === "map" && concepts && <WorldMap concepts={concepts} profile={profile} onOpen={openConcept} onDeepDive={deepDive} onFacts={() => setScreen("facts")} lang={lang} onChangeLanguage={changeLanguage} enabledLangs={enabledLangs} />}
+      {screen === "map" && concepts && <WorldMap concepts={concepts} profile={profile} onOpen={openConcept} onLessonMade={async (id) => { await refresh(); await openConcept(id); }} onDeepDive={deepDive} onFacts={() => setScreen("facts")} lang={lang} onChangeLanguage={changeLanguage} enabledLangs={enabledLangs} />}
       {screen === "map" && !concepts && <div className="fm-loading">Loading…</div>}
       {screen === "clinic" && <MistakeClinic />}
       {screen === "study" && <Homework profile={profile} />}

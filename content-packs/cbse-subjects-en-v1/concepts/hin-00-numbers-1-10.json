@@ -1,0 +1,566 @@
+{
+  "id": "hin-00-numbers-1-10",
+  "subject": "hindi",
+  "cls": "PP1",
+  "name": "गिनती 1–10 · Numbers",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Counting from एक (one) to दस (ten), and the Hindi digits १ to १०.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "एक",
+          "lang": "hi",
+          "say": "Ek",
+          "en": "one (1)"
+        },
+        {
+          "text": "दो",
+          "lang": "hi",
+          "say": "Do",
+          "en": "two (2)"
+        },
+        {
+          "text": "तीन",
+          "lang": "hi",
+          "say": "Teen",
+          "en": "three (3)"
+        },
+        {
+          "text": "चार",
+          "lang": "hi",
+          "say": "Chaar",
+          "en": "four (4)"
+        },
+        {
+          "text": "पाँच",
+          "lang": "hi",
+          "say": "Paanch",
+          "en": "five (5)",
+          "emoji": "🖐️"
+        },
+        {
+          "text": "छह",
+          "lang": "hi",
+          "say": "Chhah",
+          "en": "six (6)"
+        },
+        {
+          "text": "सात",
+          "lang": "hi",
+          "say": "Saat",
+          "en": "seven (7)"
+        },
+        {
+          "text": "आठ",
+          "lang": "hi",
+          "say": "Aath",
+          "en": "eight (8)"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Hindi digits",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "१",
+          "२",
+          "३",
+          "४",
+          "५"
+        ],
+        [
+          "६",
+          "७",
+          "८",
+          "९",
+          "१०"
+        ]
+      ],
+      "note": "१ = 1, २ = 2 … १० = 10. We also use 1, 2, 3 every day."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "one (1)",
+          "hi": "एक",
+          "hiSay": "Ek"
+        },
+        {
+          "en": "two (2)",
+          "hi": "दो",
+          "hiSay": "Do"
+        },
+        {
+          "en": "three (3)",
+          "hi": "तीन",
+          "hiSay": "Teen"
+        },
+        {
+          "en": "four (4)",
+          "hi": "चार",
+          "hiSay": "Chaar"
+        },
+        {
+          "emoji": "🖐️",
+          "en": "five (5)",
+          "hi": "पाँच",
+          "hiSay": "Paanch"
+        },
+        {
+          "en": "six (6)",
+          "hi": "छह",
+          "hiSay": "Chhah"
+        },
+        {
+          "en": "seven (7)",
+          "hi": "सात",
+          "hiSay": "Saat"
+        },
+        {
+          "en": "eight (8)",
+          "hi": "आठ",
+          "hiSay": "Aath"
+        },
+        {
+          "en": "nine (9)",
+          "hi": "नौ",
+          "hiSay": "Nau"
+        },
+        {
+          "en": "ten (10)",
+          "hi": "दस",
+          "hiSay": "Das"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "one (1) = ___",
+          "options": [
+            "पाँच",
+            "दस",
+            "एक"
+          ],
+          "answer": "एक"
+        },
+        {
+          "text": "two (2) = ___",
+          "options": [
+            "चार",
+            "दो",
+            "आठ"
+          ],
+          "answer": "दो"
+        },
+        {
+          "text": "three (3) = ___",
+          "options": [
+            "तीन",
+            "एक",
+            "सात"
+          ],
+          "answer": "तीन"
+        },
+        {
+          "text": "four (4) = ___",
+          "options": [
+            "पाँच",
+            "दस",
+            "चार"
+          ],
+          "answer": "चार"
+        },
+        {
+          "text": "🖐️ five (5) = ___",
+          "options": [
+            "तीन",
+            "पाँच",
+            "आठ"
+          ],
+          "answer": "पाँच"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "मेरे दो हाथ हैं।",
+          "en": "I have two hands."
+        },
+        {
+          "text": "एक हाथ में पाँच उँगलियाँ हैं।",
+          "en": "One hand has five fingers."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Count your fingers in Hindi: एक, दो … दस."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"one (1)\"?",
+        "options": [
+          {
+            "label": "पाँच"
+          },
+          {
+            "label": "दस"
+          },
+          {
+            "label": "एक"
+          }
+        ],
+        "answer": "एक",
+        "hintLadder": [
+          "Think of: one (1).",
+          "It begins with ए.",
+          "Say it: Ek."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"two (2)\"?",
+        "options": [
+          {
+            "label": "चार"
+          },
+          {
+            "label": "दो"
+          },
+          {
+            "label": "आठ"
+          }
+        ],
+        "answer": "दो",
+        "hintLadder": [
+          "Think of: two (2).",
+          "It begins with द.",
+          "Say it: Do."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"three (3)\"?",
+        "options": [
+          {
+            "label": "तीन"
+          },
+          {
+            "label": "एक"
+          },
+          {
+            "label": "सात"
+          }
+        ],
+        "answer": "तीन",
+        "hintLadder": [
+          "Think of: three (3).",
+          "It begins with त.",
+          "Say it: Teen."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does चार (Chaar) mean?",
+        "options": [
+          {
+            "label": "five (5)"
+          },
+          {
+            "label": "ten (10)"
+          },
+          {
+            "label": "four (4)"
+          }
+        ],
+        "answer": "four (4)",
+        "hintLadder": [
+          "Say it aloud: Chaar.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पाँच (Paanch) mean?",
+        "options": [
+          {
+            "label": "three (3)"
+          },
+          {
+            "label": "five (5)"
+          },
+          {
+            "label": "eight (8)"
+          }
+        ],
+        "answer": "five (5)",
+        "hintLadder": [
+          "Say it aloud: Paanch.",
+          "Think of the picture 🖐️.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does छह (Chhah) mean?",
+        "options": [
+          {
+            "label": "six (6)"
+          },
+          {
+            "label": "one (1)"
+          },
+          {
+            "label": "seven (7)"
+          }
+        ],
+        "answer": "six (6)",
+        "hintLadder": [
+          "Say it aloud: Chhah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"six (6)\"?",
+        "options": [
+          {
+            "label": "चार"
+          },
+          {
+            "label": "दस"
+          },
+          {
+            "label": "छह"
+          }
+        ],
+        "answer": "छह",
+        "hintLadder": [
+          "Think of: six (6).",
+          "It begins with छ.",
+          "Say it: Chhah."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"seven (7)\"?",
+        "options": [
+          {
+            "label": "तीन"
+          },
+          {
+            "label": "सात"
+          },
+          {
+            "label": "आठ"
+          }
+        ],
+        "answer": "सात",
+        "hintLadder": [
+          "Think of: seven (7).",
+          "It begins with स.",
+          "Say it: Saat."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"eight (8)\"?",
+        "options": [
+          {
+            "label": "आठ"
+          },
+          {
+            "label": "एक"
+          },
+          {
+            "label": "छह"
+          }
+        ],
+        "answer": "आठ",
+        "hintLadder": [
+          "Think of: eight (8).",
+          "It begins with आ.",
+          "Say it: Aath."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does सात (Saat) mean?",
+        "options": [
+          {
+            "label": "four (4)"
+          },
+          {
+            "label": "ten (10)"
+          },
+          {
+            "label": "seven (7)"
+          }
+        ],
+        "answer": "seven (7)",
+        "hintLadder": [
+          "Say it aloud: Saat.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does आठ (Aath) mean?",
+        "options": [
+          {
+            "label": "three (3)"
+          },
+          {
+            "label": "eight (8)"
+          },
+          {
+            "label": "seven (7)"
+          }
+        ],
+        "answer": "eight (8)",
+        "hintLadder": [
+          "Say it aloud: Aath.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"nine (9)\"?",
+        "options": [
+          {
+            "label": "नौ"
+          },
+          {
+            "label": "एक"
+          },
+          {
+            "label": "छह"
+          }
+        ],
+        "answer": "नौ",
+        "hintLadder": [
+          "Think of: nine (9).",
+          "It begins with न.",
+          "Say it: Nau."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does नौ (Nau) mean?",
+        "options": [
+          {
+            "label": "four (4)"
+          },
+          {
+            "label": "ten (10)"
+          },
+          {
+            "label": "nine (9)"
+          }
+        ],
+        "answer": "nine (9)",
+        "hintLadder": [
+          "Say it aloud: Nau.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"ten (10)\"?",
+        "options": [
+          {
+            "label": "तीन"
+          },
+          {
+            "label": "दस"
+          },
+          {
+            "label": "सात"
+          }
+        ],
+        "answer": "दस",
+        "hintLadder": [
+          "Think of: ten (10).",
+          "It begins with द.",
+          "Say it: Das."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Count from एक to दस in Hindi for someone at home.",
+  "revisionCard": {
+    "summary": "एक, दो, तीन, चार, पाँच, छह, सात, आठ, नौ, दस.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Hindi · Numbers 1–10",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 20
+}

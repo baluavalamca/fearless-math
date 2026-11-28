@@ -1,0 +1,648 @@
+{
+  "id": "hin-05-vakya-prakar",
+  "subject": "hindi",
+  "name": "वाक्य के प्रकार · Kinds of Sentences",
+  "grade": 5,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "Sentences can tell (विधानवाचक), ask (प्रश्नवाचक), order (आज्ञावाचक), show surprise (विस्मयादिबोधक) or say no (निषेधवाचक).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "राम स्कूल जाता है।",
+          "lang": "hi",
+          "say": "Raam skool jaataa hai.",
+          "en": "Ram goes to school."
+        },
+        {
+          "text": "आसमान नीला है।",
+          "lang": "hi",
+          "say": "Aasmaan neelaa hai.",
+          "en": "The sky is blue."
+        },
+        {
+          "text": "तुम्हारा नाम क्या है?",
+          "lang": "hi",
+          "say": "Tumhaaraa naam kyaa hai?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "तुम कहाँ जा रहे हो?",
+          "lang": "hi",
+          "say": "Tum kahaan jaa rahe ho?",
+          "en": "Where are you going?"
+        },
+        {
+          "text": "दरवाज़ा बंद करो।",
+          "lang": "hi",
+          "say": "Darvaazaa band karo.",
+          "en": "Close the door."
+        },
+        {
+          "text": "चुपचाप बैठो।",
+          "lang": "hi",
+          "say": "Chupchaap baitho.",
+          "en": "Sit quietly."
+        },
+        {
+          "text": "अरे! कितना सुंदर फूल है!",
+          "lang": "hi",
+          "say": "Are! kitnaa sundar phool hai!",
+          "en": "Oh! What a beautiful flower!"
+        },
+        {
+          "text": "वाह! क्या बात है!",
+          "lang": "hi",
+          "say": "Vaah! kyaa baat hai!",
+          "en": "Wow! How wonderful!"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "What does the sentence do?",
+      "lang": "hi",
+      "rule": "Tells → विधानवाचक (।). Asks → प्रश्नवाचक (?). Orders → आज्ञावाचक. Surprise → विस्मयादिबोधक (!). Says 'no / not' → निषेधवाचक.",
+      "examples": [
+        {
+          "text": "आसमान नीला है।",
+          "say": "Aasmaan neelaa hai.",
+          "en": "The sky is blue."
+        },
+        {
+          "text": "वह झूठ नहीं बोलता।",
+          "say": "Vah jhooth naheen boltaa.",
+          "en": "He does not lie."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "Ram goes to school.",
+          "hi": "राम स्कूल जाता है।",
+          "hiSay": "Raam skool jaataa hai."
+        },
+        {
+          "en": "The sky is blue.",
+          "hi": "आसमान नीला है।",
+          "hiSay": "Aasmaan neelaa hai."
+        },
+        {
+          "en": "What is your name?",
+          "hi": "तुम्हारा नाम क्या है?",
+          "hiSay": "Tumhaaraa naam kyaa hai?"
+        },
+        {
+          "en": "Where are you going?",
+          "hi": "तुम कहाँ जा रहे हो?",
+          "hiSay": "Tum kahaan jaa rahe ho?"
+        },
+        {
+          "en": "Close the door.",
+          "hi": "दरवाज़ा बंद करो।",
+          "hiSay": "Darvaazaa band karo."
+        },
+        {
+          "en": "Sit quietly.",
+          "hi": "चुपचाप बैठो।",
+          "hiSay": "Chupchaap baitho."
+        },
+        {
+          "en": "Oh! What a beautiful flower!",
+          "hi": "अरे! कितना सुंदर फूल है!",
+          "hiSay": "Are! kitnaa sundar phool hai!"
+        },
+        {
+          "en": "Wow! How wonderful!",
+          "hi": "वाह! क्या बात है!",
+          "hiSay": "Vaah! kyaa baat hai!"
+        },
+        {
+          "en": "I will not play today.",
+          "hi": "मैं आज नहीं खेलूँगा।",
+          "hiSay": "Main aaj naheen kheloongaa."
+        },
+        {
+          "en": "He does not lie.",
+          "hi": "वह झूठ नहीं बोलता।",
+          "hiSay": "Vah jhooth naheen boltaa."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Which kind?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "v",
+          "label": "विधानवाचक (telling)",
+          "emoji": "💬"
+        },
+        {
+          "id": "p",
+          "label": "प्रश्नवाचक (asking)",
+          "emoji": "❓"
+        },
+        {
+          "id": "a",
+          "label": "आज्ञावाचक (order)",
+          "emoji": "👉"
+        },
+        {
+          "id": "vi",
+          "label": "विस्मयादिबोधक (surprise)",
+          "emoji": "😮"
+        },
+        {
+          "id": "n",
+          "label": "निषेधवाचक (saying no)",
+          "emoji": "🙅"
+        }
+      ],
+      "items": [
+        {
+          "label": "राम स्कूल जाता है।",
+          "group": "v"
+        },
+        {
+          "label": "आसमान नीला है।",
+          "group": "v"
+        },
+        {
+          "label": "तुम्हारा नाम क्या है?",
+          "group": "p"
+        },
+        {
+          "label": "तुम कहाँ जा रहे हो?",
+          "group": "p"
+        },
+        {
+          "label": "दरवाज़ा बंद करो।",
+          "group": "a"
+        },
+        {
+          "label": "चुपचाप बैठो।",
+          "group": "a"
+        },
+        {
+          "label": "अरे! कितना सुंदर फूल है!",
+          "group": "vi"
+        },
+        {
+          "label": "वाह! क्या बात है!",
+          "group": "vi"
+        },
+        {
+          "label": "मैं आज नहीं खेलूँगा।",
+          "group": "n"
+        },
+        {
+          "label": "वह झूठ नहीं बोलता।",
+          "group": "n"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Ram goes to school. = ___",
+          "options": [
+            "दरवाज़ा बंद करो।",
+            "वह झूठ नहीं बोलता।",
+            "राम स्कूल जाता है।"
+          ],
+          "answer": "राम स्कूल जाता है।"
+        },
+        {
+          "text": "The sky is blue. = ___",
+          "options": [
+            "तुम कहाँ जा रहे हो?",
+            "आसमान नीला है।",
+            "वाह! क्या बात है!"
+          ],
+          "answer": "आसमान नीला है।"
+        },
+        {
+          "text": "What is your name? = ___",
+          "options": [
+            "तुम्हारा नाम क्या है?",
+            "राम स्कूल जाता है।",
+            "अरे! कितना सुंदर फूल है!"
+          ],
+          "answer": "तुम्हारा नाम क्या है?"
+        },
+        {
+          "text": "Where are you going? = ___",
+          "options": [
+            "दरवाज़ा बंद करो।",
+            "वह झूठ नहीं बोलता।",
+            "तुम कहाँ जा रहे हो?"
+          ],
+          "answer": "तुम कहाँ जा रहे हो?"
+        },
+        {
+          "text": "Close the door. = ___",
+          "options": [
+            "तुम्हारा नाम क्या है?",
+            "दरवाज़ा बंद करो।",
+            "वाह! क्या बात है!"
+          ],
+          "answer": "दरवाज़ा बंद करो।"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "राम स्कूल जाता है।",
+          "en": "Ram goes to school."
+        },
+        {
+          "text": "आसमान नीला है।",
+          "en": "The sky is blue."
+        },
+        {
+          "text": "तुम्हारा नाम क्या है?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "तुम कहाँ जा रहे हो?",
+          "en": "Where are you going?"
+        },
+        {
+          "text": "दरवाज़ा बंद करो।",
+          "en": "Close the door."
+        },
+        {
+          "text": "चुपचाप बैठो।",
+          "en": "Sit quietly."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one sentence of each of the five kinds about your school."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which sentence means \"Ram goes to school.\"?",
+        "options": [
+          {
+            "label": "दरवाज़ा बंद करो।"
+          },
+          {
+            "label": "वह झूठ नहीं बोलता।"
+          },
+          {
+            "label": "राम स्कूल जाता है।"
+          }
+        ],
+        "answer": "राम स्कूल जाता है।",
+        "hintLadder": [
+          "Think of: Ram goes to school..",
+          "It begins with र.",
+          "Say it: Raam skool jaataa hai.."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which sentence means \"The sky is blue.\"?",
+        "options": [
+          {
+            "label": "तुम कहाँ जा रहे हो?"
+          },
+          {
+            "label": "आसमान नीला है।"
+          },
+          {
+            "label": "वाह! क्या बात है!"
+          }
+        ],
+        "answer": "आसमान नीला है।",
+        "hintLadder": [
+          "Think of: The sky is blue..",
+          "It begins with आ.",
+          "Say it: Aasmaan neelaa hai.."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which sentence means \"What is your name?\"?",
+        "options": [
+          {
+            "label": "तुम्हारा नाम क्या है?"
+          },
+          {
+            "label": "राम स्कूल जाता है।"
+          },
+          {
+            "label": "अरे! कितना सुंदर फूल है!"
+          }
+        ],
+        "answer": "तुम्हारा नाम क्या है?",
+        "hintLadder": [
+          "Think of: What is your name?.",
+          "It begins with त.",
+          "Say it: Tumhaaraa naam kyaa hai?."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does तुम कहाँ जा रहे हो? (Tum kahaan jaa rahe ho?) mean?",
+        "options": [
+          {
+            "label": "Close the door."
+          },
+          {
+            "label": "He does not lie."
+          },
+          {
+            "label": "Where are you going?"
+          }
+        ],
+        "answer": "Where are you going?",
+        "hintLadder": [
+          "Say it aloud: Tum kahaan jaa rahe ho?.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does दरवाज़ा बंद करो। (Darvaazaa band karo.) mean?",
+        "options": [
+          {
+            "label": "What is your name?"
+          },
+          {
+            "label": "Close the door."
+          },
+          {
+            "label": "Wow! How wonderful!"
+          }
+        ],
+        "answer": "Close the door.",
+        "hintLadder": [
+          "Say it aloud: Darvaazaa band karo..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does चुपचाप बैठो। (Chupchaap baitho.) mean?",
+        "options": [
+          {
+            "label": "Sit quietly."
+          },
+          {
+            "label": "Ram goes to school."
+          },
+          {
+            "label": "Oh! What a beautiful flower!"
+          }
+        ],
+        "answer": "Sit quietly.",
+        "hintLadder": [
+          "Say it aloud: Chupchaap baitho..",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is राम स्कूल जाता है। (Ram goes to school.) a telling sentence (विधानवाचक) or an asking sentence (प्रश्नवाचक) or an order (आज्ञावाचक) or a surprise sentence (विस्मयादिबोधक) or a 'no' sentence (निषेधवाचक)?",
+        "options": [
+          {
+            "label": "आज्ञावाचक (order)"
+          },
+          {
+            "label": "विस्मयादिबोधक (surprise)"
+          },
+          {
+            "label": "विधानवाचक (telling)"
+          }
+        ],
+        "answer": "विधानवाचक (telling)",
+        "hintLadder": [
+          "It just tells something.",
+          "राम स्कूल जाता है। means \"Ram goes to school.\".",
+          "It is a telling sentence (विधानवाचक)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which sentence means \"Sit quietly.\"?",
+        "options": [
+          {
+            "label": "तुम्हारा नाम क्या है?"
+          },
+          {
+            "label": "चुपचाप बैठो।"
+          },
+          {
+            "label": "वाह! क्या बात है!"
+          }
+        ],
+        "answer": "चुपचाप बैठो।",
+        "hintLadder": [
+          "Think of: Sit quietly..",
+          "It begins with च.",
+          "Say it: Chupchaap baitho.."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is आसमान नीला है। (The sky is blue.) a telling sentence (विधानवाचक) or an asking sentence (प्रश्नवाचक) or an order (आज्ञावाचक) or a surprise sentence (विस्मयादिबोधक) or a 'no' sentence (निषेधवाचक)?",
+        "options": [
+          {
+            "label": "विधानवाचक (telling)"
+          },
+          {
+            "label": "निषेधवाचक (saying no)"
+          },
+          {
+            "label": "प्रश्नवाचक (asking)"
+          }
+        ],
+        "answer": "विधानवाचक (telling)",
+        "hintLadder": [
+          "It just tells something.",
+          "आसमान नीला है। means \"The sky is blue.\".",
+          "It is a telling sentence (विधानवाचक)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is तुम कहाँ जा रहे हो? (Where are you going?) a telling sentence (विधानवाचक) or an asking sentence (प्रश्नवाचक) or an order (आज्ञावाचक) or a surprise sentence (विस्मयादिबोधक) or a 'no' sentence (निषेधवाचक)?",
+        "options": [
+          {
+            "label": "विस्मयादिबोधक (surprise)"
+          },
+          {
+            "label": "निषेधवाचक (saying no)"
+          },
+          {
+            "label": "प्रश्नवाचक (asking)"
+          }
+        ],
+        "answer": "प्रश्नवाचक (asking)",
+        "hintLadder": [
+          "It asks and ends with ?",
+          "तुम कहाँ जा रहे हो? means \"Where are you going?\".",
+          "It is an asking sentence (प्रश्नवाचक)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which sentence means \"Oh! What a beautiful flower!\"?",
+        "options": [
+          {
+            "label": "तुम्हारा नाम क्या है?"
+          },
+          {
+            "label": "अरे! कितना सुंदर फूल है!"
+          },
+          {
+            "label": "वाह! क्या बात है!"
+          }
+        ],
+        "answer": "अरे! कितना सुंदर फूल है!",
+        "hintLadder": [
+          "Think of: Oh! What a beautiful flower!.",
+          "It begins with अ.",
+          "Say it: Are! kitnaa sundar phool hai!."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does अरे! कितना सुंदर फूल है! (Are! kitnaa sundar phool hai!) mean?",
+        "options": [
+          {
+            "label": "Oh! What a beautiful flower!"
+          },
+          {
+            "label": "Ram goes to school."
+          },
+          {
+            "label": "Sit quietly."
+          }
+        ],
+        "answer": "Oh! What a beautiful flower!",
+        "hintLadder": [
+          "Say it aloud: Are! kitnaa sundar phool hai!.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is दरवाज़ा बंद करो। (Close the door.) a telling sentence (विधानवाचक) or an asking sentence (प्रश्नवाचक) or an order (आज्ञावाचक) or a surprise sentence (विस्मयादिबोधक) or a 'no' sentence (निषेधवाचक)?",
+        "options": [
+          {
+            "label": "निषेधवाचक (saying no)"
+          },
+          {
+            "label": "विधानवाचक (telling)"
+          },
+          {
+            "label": "आज्ञावाचक (order)"
+          }
+        ],
+        "answer": "आज्ञावाचक (order)",
+        "hintLadder": [
+          "It tells someone to do something.",
+          "दरवाज़ा बंद करो। means \"Close the door.\".",
+          "It is an order (आज्ञावाचक)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which sentence means \"Wow! How wonderful!\"?",
+        "options": [
+          {
+            "label": "तुम्हारा नाम क्या है?"
+          },
+          {
+            "label": "वाह! क्या बात है!"
+          },
+          {
+            "label": "अरे! कितना सुंदर फूल है!"
+          }
+        ],
+        "answer": "वाह! क्या बात है!",
+        "hintLadder": [
+          "Think of: Wow! How wonderful!.",
+          "It begins with व.",
+          "Say it: Vaah! kyaa baat hai!."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say one sentence of each kind to someone and let them guess the kind.",
+  "revisionCard": {
+    "summary": "विधानवाचक (।), प्रश्नवाचक (?), आज्ञावाचक (order), विस्मयादिबोधक (!), निषेधवाचक (नहीं).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 5 · Hindi · व्याकरण: वाक्य के प्रकार (अर्थ के आधार पर)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 500
+}

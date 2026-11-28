@@ -1,0 +1,634 @@
+{
+  "id": "tel-00-fruits-vegetables",
+  "subject": "telugu",
+  "cls": "PP1",
+  "name": "పండ్లు, కూరగాయలు · Fruits and Vegetables",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Fruits (పండ్లు) and vegetables (కూరగాయలు) in Telugu.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "మామిడిపండు",
+          "lang": "te",
+          "say": "Maamidipandu",
+          "en": "mango",
+          "emoji": "🥭"
+        },
+        {
+          "text": "అరటిపండు",
+          "lang": "te",
+          "say": "Aratipandu",
+          "en": "banana",
+          "emoji": "🍌"
+        },
+        {
+          "text": "ద్రాక్ష",
+          "lang": "te",
+          "say": "Draaksha",
+          "en": "grapes",
+          "emoji": "🍇"
+        },
+        {
+          "text": "పుచ్చకాయ",
+          "lang": "te",
+          "say": "Puchchakaaya",
+          "en": "watermelon",
+          "emoji": "🍉"
+        },
+        {
+          "text": "వంకాయ",
+          "lang": "te",
+          "say": "Vankaaya",
+          "en": "brinjal",
+          "emoji": "🍆"
+        },
+        {
+          "text": "ఉల్లిపాయ",
+          "lang": "te",
+          "say": "Ullipaaya",
+          "en": "onion",
+          "emoji": "🧅"
+        },
+        {
+          "text": "బంగాళాదుంప",
+          "lang": "te",
+          "say": "Bangaalaadumpa",
+          "en": "potato",
+          "emoji": "🥔"
+        },
+        {
+          "text": "మిరపకాయ",
+          "lang": "te",
+          "say": "Mirapakaaya",
+          "en": "chilli",
+          "emoji": "🌶️"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Fruit or vegetable",
+      "lang": "te",
+      "rule": "Sweet things we eat raw are usually పండ్లు (fruits). Things we cook in కూర (curry) are usually కూరగాయలు (vegetables).",
+      "examples": [
+        {
+          "text": "మామిడిపండు తియ్యగా ఉంటుంది.",
+          "say": "Maamidipandu tiyyagaa untundi.",
+          "en": "A mango is sweet."
+        },
+        {
+          "text": "అమ్మ వంకాయ కూర చేసింది.",
+          "say": "Amma vankaaya koora chēsindi.",
+          "en": "Mother made brinjal curry."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🥭",
+          "en": "mango",
+          "te": "మామిడిపండు",
+          "teSay": "Maamidipandu"
+        },
+        {
+          "emoji": "🍌",
+          "en": "banana",
+          "te": "అరటిపండు",
+          "teSay": "Aratipandu"
+        },
+        {
+          "emoji": "🍇",
+          "en": "grapes",
+          "te": "ద్రాక్ష",
+          "teSay": "Draaksha"
+        },
+        {
+          "emoji": "🍉",
+          "en": "watermelon",
+          "te": "పుచ్చకాయ",
+          "teSay": "Puchchakaaya"
+        },
+        {
+          "emoji": "🍆",
+          "en": "brinjal",
+          "te": "వంకాయ",
+          "teSay": "Vankaaya"
+        },
+        {
+          "emoji": "🧅",
+          "en": "onion",
+          "te": "ఉల్లిపాయ",
+          "teSay": "Ullipaaya"
+        },
+        {
+          "emoji": "🥔",
+          "en": "potato",
+          "te": "బంగాళాదుంప",
+          "teSay": "Bangaalaadumpa"
+        },
+        {
+          "emoji": "🌶️",
+          "en": "chilli",
+          "te": "మిరపకాయ",
+          "teSay": "Mirapakaaya"
+        },
+        {
+          "emoji": "🍅",
+          "en": "tomato",
+          "te": "టమాటా",
+          "teSay": "Tamaataa"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Fruit or vegetable?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "fruit",
+          "label": "పండు (fruit)",
+          "emoji": "🍎"
+        },
+        {
+          "id": "veg",
+          "label": "కూరగాయ (vegetable)",
+          "emoji": "🥕"
+        }
+      ],
+      "items": [
+        {
+          "label": "మామిడిపండు",
+          "emoji": "🥭",
+          "group": "fruit"
+        },
+        {
+          "label": "అరటిపండు",
+          "emoji": "🍌",
+          "group": "fruit"
+        },
+        {
+          "label": "ద్రాక్ష",
+          "emoji": "🍇",
+          "group": "fruit"
+        },
+        {
+          "label": "పుచ్చకాయ",
+          "emoji": "🍉",
+          "group": "fruit"
+        },
+        {
+          "label": "వంకాయ",
+          "emoji": "🍆",
+          "group": "veg"
+        },
+        {
+          "label": "ఉల్లిపాయ",
+          "emoji": "🧅",
+          "group": "veg"
+        },
+        {
+          "label": "బంగాళాదుంప",
+          "emoji": "🥔",
+          "group": "veg"
+        },
+        {
+          "label": "మిరపకాయ",
+          "emoji": "🌶️",
+          "group": "veg"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🥭 mango = ___",
+          "options": [
+            "వంకాయ",
+            "అరటిపండు",
+            "మామిడిపండు"
+          ],
+          "answer": "మామిడిపండు"
+        },
+        {
+          "text": "🍌 banana = ___",
+          "options": [
+            "వంకాయ",
+            "అరటిపండు",
+            "మిరపకాయ"
+          ],
+          "answer": "అరటిపండు"
+        },
+        {
+          "text": "🍇 grapes = ___",
+          "options": [
+            "ద్రాక్ష",
+            "అరటిపండు",
+            "మిరపకాయ"
+          ],
+          "answer": "ద్రాక్ష"
+        },
+        {
+          "text": "🍉 watermelon = ___",
+          "options": [
+            "ఉల్లిపాయ",
+            "అరటిపండు",
+            "పుచ్చకాయ"
+          ],
+          "answer": "పుచ్చకాయ"
+        },
+        {
+          "text": "🍆 brinjal = ___",
+          "options": [
+            "ఉల్లిపాయ",
+            "వంకాయ",
+            "టమాటా"
+          ],
+          "answer": "వంకాయ"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "మామిడిపండు",
+          "en": "mango"
+        },
+        {
+          "text": "అరటిపండు",
+          "en": "banana"
+        },
+        {
+          "text": "ద్రాక్ష",
+          "en": "grapes"
+        },
+        {
+          "text": "పుచ్చకాయ",
+          "en": "watermelon"
+        },
+        {
+          "text": "వంకాయ",
+          "en": "brinjal"
+        },
+        {
+          "text": "ఉల్లిపాయ",
+          "en": "onion"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Name the fruits and vegetables in your kitchen today in Telugu."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🥭 Which word means \"mango\"?",
+        "options": [
+          {
+            "label": "వంకాయ"
+          },
+          {
+            "label": "అరటిపండు"
+          },
+          {
+            "label": "మామిడిపండు"
+          }
+        ],
+        "answer": "మామిడిపండు",
+        "hintLadder": [
+          "Think of: mango.",
+          "It begins with మ.",
+          "Say it: Maamidipandu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍌 Which word means \"banana\"?",
+        "options": [
+          {
+            "label": "వంకాయ"
+          },
+          {
+            "label": "అరటిపండు"
+          },
+          {
+            "label": "మిరపకాయ"
+          }
+        ],
+        "answer": "అరటిపండు",
+        "hintLadder": [
+          "Think of: banana.",
+          "It begins with అ.",
+          "Say it: Aratipandu."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🍇 Which word means \"grapes\"?",
+        "options": [
+          {
+            "label": "ద్రాక్ష"
+          },
+          {
+            "label": "అరటిపండు"
+          },
+          {
+            "label": "మిరపకాయ"
+          }
+        ],
+        "answer": "ద్రాక్ష",
+        "hintLadder": [
+          "Think of: grapes.",
+          "It begins with ద.",
+          "Say it: Draaksha."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does పుచ్చకాయ (Puchchakaaya) mean?",
+        "options": [
+          {
+            "label": "onion"
+          },
+          {
+            "label": "banana"
+          },
+          {
+            "label": "watermelon"
+          }
+        ],
+        "answer": "watermelon",
+        "hintLadder": [
+          "Say it aloud: Puchchakaaya.",
+          "Think of the picture 🍉.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does వంకాయ (Vankaaya) mean?",
+        "options": [
+          {
+            "label": "onion"
+          },
+          {
+            "label": "brinjal"
+          },
+          {
+            "label": "tomato"
+          }
+        ],
+        "answer": "brinjal",
+        "hintLadder": [
+          "Say it aloud: Vankaaya.",
+          "Think of the picture 🍆.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఉల్లిపాయ (Ullipaaya) mean?",
+        "options": [
+          {
+            "label": "onion"
+          },
+          {
+            "label": "grapes"
+          },
+          {
+            "label": "tomato"
+          }
+        ],
+        "answer": "onion",
+        "hintLadder": [
+          "Say it aloud: Ullipaaya.",
+          "Think of the picture 🧅.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is మామిడిపండు (mango) a fruit (పండు) or a vegetable (కూరగాయ)?",
+        "options": [
+          {
+            "label": "కూరగాయ (vegetable)"
+          },
+          {
+            "label": "పండు (fruit)"
+          }
+        ],
+        "answer": "పండు (fruit)",
+        "hintLadder": [
+          "We eat fruits raw and sweet.",
+          "మామిడిపండు means \"mango\".",
+          "It is a fruit (పండు)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🧅 Which word means \"onion\"?",
+        "options": [
+          {
+            "label": "బంగాళాదుంప"
+          },
+          {
+            "label": "ఉల్లిపాయ"
+          },
+          {
+            "label": "మామిడిపండు"
+          }
+        ],
+        "answer": "ఉల్లిపాయ",
+        "hintLadder": [
+          "Think of: onion.",
+          "It begins with ఉ.",
+          "Say it: Ullipaaya."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is అరటిపండు (banana) a fruit (పండు) or a vegetable (కూరగాయ)?",
+        "options": [
+          {
+            "label": "కూరగాయ (vegetable)"
+          },
+          {
+            "label": "పండు (fruit)"
+          }
+        ],
+        "answer": "పండు (fruit)",
+        "hintLadder": [
+          "We eat fruits raw and sweet.",
+          "అరటిపండు means \"banana\".",
+          "It is a fruit (పండు)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is పుచ్చకాయ (watermelon) a fruit (పండు) or a vegetable (కూరగాయ)?",
+        "options": [
+          {
+            "label": "పండు (fruit)"
+          },
+          {
+            "label": "కూరగాయ (vegetable)"
+          }
+        ],
+        "answer": "పండు (fruit)",
+        "hintLadder": [
+          "We eat fruits raw and sweet.",
+          "పుచ్చకాయ means \"watermelon\".",
+          "It is a fruit (పండు)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "🥔 Which word means \"potato\"?",
+        "options": [
+          {
+            "label": "మిరపకాయ"
+          },
+          {
+            "label": "బంగాళాదుంప"
+          },
+          {
+            "label": "అరటిపండు"
+          }
+        ],
+        "answer": "బంగాళాదుంప",
+        "hintLadder": [
+          "Think of: potato.",
+          "It begins with బ.",
+          "Say it: Bangaalaadumpa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does బంగాళాదుంప (Bangaalaadumpa) mean?",
+        "options": [
+          {
+            "label": "potato"
+          },
+          {
+            "label": "brinjal"
+          },
+          {
+            "label": "banana"
+          }
+        ],
+        "answer": "potato",
+        "hintLadder": [
+          "Say it aloud: Bangaalaadumpa.",
+          "Think of the picture 🥔.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is వంకాయ (brinjal) a fruit (పండు) or a vegetable (కూరగాయ)?",
+        "options": [
+          {
+            "label": "పండు (fruit)"
+          },
+          {
+            "label": "కూరగాయ (vegetable)"
+          }
+        ],
+        "answer": "కూరగాయ (vegetable)",
+        "hintLadder": [
+          "We cook vegetables in curry.",
+          "వంకాయ means \"brinjal\".",
+          "It is a vegetable (కూరగాయ)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🌶️ Which word means \"chilli\"?",
+        "options": [
+          {
+            "label": "టమాటా"
+          },
+          {
+            "label": "మిరపకాయ"
+          },
+          {
+            "label": "ద్రాక్ష"
+          }
+        ],
+        "answer": "మిరపకాయ",
+        "hintLadder": [
+          "Think of: chilli.",
+          "It begins with మ.",
+          "Say it: Mirapakaaya."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone two fruits and two vegetables in Telugu.",
+  "revisionCard": {
+    "summary": "మామిడిపండు mango, అరటిపండు banana, ద్రాక్ష grapes; వంకాయ brinjal, ఉల్లిపాయ onion.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Telugu · Words: food",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 70
+}

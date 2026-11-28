@@ -1,0 +1,627 @@
+{
+  "id": "hin-02-sangya-kriya",
+  "subject": "hindi",
+  "name": "संज्ञा, क्रिया · Naming and Doing Words",
+  "grade": 2,
+  "strand": "grammar",
+  "prerequisites": [],
+  "whatIsIt": "A संज्ञा names a person, place or thing (माँ, स्कूल, किताब). A क्रिया tells what we do (पढ़ना, खेलना).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "माँ",
+          "lang": "hi",
+          "say": "Maan",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "किताब",
+          "lang": "hi",
+          "say": "Kitaab",
+          "en": "book",
+          "emoji": "📖"
+        },
+        {
+          "text": "स्कूल",
+          "lang": "hi",
+          "say": "Skool",
+          "en": "school",
+          "emoji": "🏫"
+        },
+        {
+          "text": "पेड़",
+          "lang": "hi",
+          "say": "Per",
+          "en": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "पढ़ना",
+          "lang": "hi",
+          "say": "Parhnaa",
+          "en": "to read",
+          "emoji": "📚"
+        },
+        {
+          "text": "लिखना",
+          "lang": "hi",
+          "say": "Likhnaa",
+          "en": "to write",
+          "emoji": "✍️"
+        },
+        {
+          "text": "खेलना",
+          "lang": "hi",
+          "say": "Khelnaa",
+          "en": "to play",
+          "emoji": "⚽"
+        },
+        {
+          "text": "गाना",
+          "lang": "hi",
+          "say": "Gaanaa",
+          "en": "to sing",
+          "emoji": "🎤"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Who and what they do",
+      "lang": "hi",
+      "rule": "In a sentence the संज्ञा says who or what, and the क्रिया says what they do: रिया (who) पढ़ती है (does).",
+      "examples": [
+        {
+          "text": "रिया पढ़ती है।",
+          "say": "Riyaa parhtee hai.",
+          "en": "Riya reads."
+        },
+        {
+          "text": "बच्चे खेलते हैं।",
+          "say": "Bachche khelte hain.",
+          "en": "The children play."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "hi": "माँ",
+          "hiSay": "Maan"
+        },
+        {
+          "emoji": "📖",
+          "en": "book",
+          "hi": "किताब",
+          "hiSay": "Kitaab"
+        },
+        {
+          "emoji": "🏫",
+          "en": "school",
+          "hi": "स्कूल",
+          "hiSay": "Skool"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "hi": "पेड़",
+          "hiSay": "Per"
+        },
+        {
+          "emoji": "📚",
+          "en": "to read",
+          "hi": "पढ़ना",
+          "hiSay": "Parhnaa"
+        },
+        {
+          "emoji": "✍️",
+          "en": "to write",
+          "hi": "लिखना",
+          "hiSay": "Likhnaa"
+        },
+        {
+          "emoji": "⚽",
+          "en": "to play",
+          "hi": "खेलना",
+          "hiSay": "Khelnaa"
+        },
+        {
+          "emoji": "🎤",
+          "en": "to sing",
+          "hi": "गाना",
+          "hiSay": "Gaanaa"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Naming or doing?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "noun",
+          "label": "संज्ञा (naming word)",
+          "emoji": "🏷️"
+        },
+        {
+          "id": "verb",
+          "label": "क्रिया (doing word)",
+          "emoji": "🏃"
+        }
+      ],
+      "items": [
+        {
+          "label": "माँ",
+          "emoji": "👩",
+          "group": "noun"
+        },
+        {
+          "label": "किताब",
+          "emoji": "📖",
+          "group": "noun"
+        },
+        {
+          "label": "स्कूल",
+          "emoji": "🏫",
+          "group": "noun"
+        },
+        {
+          "label": "पेड़",
+          "emoji": "🌳",
+          "group": "noun"
+        },
+        {
+          "label": "पढ़ना",
+          "emoji": "📚",
+          "group": "verb"
+        },
+        {
+          "label": "लिखना",
+          "emoji": "✍️",
+          "group": "verb"
+        },
+        {
+          "label": "खेलना",
+          "emoji": "⚽",
+          "group": "verb"
+        },
+        {
+          "label": "गाना",
+          "emoji": "🎤",
+          "group": "verb"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👩 mother = ___",
+          "options": [
+            "पढ़ना",
+            "स्कूल",
+            "माँ"
+          ],
+          "answer": "माँ"
+        },
+        {
+          "text": "📖 book = ___",
+          "options": [
+            "लिखना",
+            "किताब",
+            "गाना"
+          ],
+          "answer": "किताब"
+        },
+        {
+          "text": "🏫 school = ___",
+          "options": [
+            "स्कूल",
+            "पेड़",
+            "माँ"
+          ],
+          "answer": "स्कूल"
+        },
+        {
+          "text": "🌳 tree = ___",
+          "options": [
+            "खेलना",
+            "पढ़ना",
+            "पेड़"
+          ],
+          "answer": "पेड़"
+        },
+        {
+          "text": "📚 to read = ___",
+          "options": [
+            "गाना",
+            "पढ़ना",
+            "किताब"
+          ],
+          "answer": "पढ़ना"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "माँ",
+          "en": "mother"
+        },
+        {
+          "text": "किताब",
+          "en": "book"
+        },
+        {
+          "text": "स्कूल",
+          "en": "school"
+        },
+        {
+          "text": "पेड़",
+          "en": "tree"
+        },
+        {
+          "text": "पढ़ना",
+          "en": "to read"
+        },
+        {
+          "text": "लिखना",
+          "en": "to write"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write one sentence with a naming word and a doing word, like रिया पढ़ती है।"
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👩 Which word means \"mother\"?",
+        "options": [
+          {
+            "label": "पढ़ना"
+          },
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "माँ"
+          }
+        ],
+        "answer": "माँ",
+        "hintLadder": [
+          "Think of: mother.",
+          "It begins with म.",
+          "Say it: Maan."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "📖 Which word means \"book\"?",
+        "options": [
+          {
+            "label": "लिखना"
+          },
+          {
+            "label": "किताब"
+          },
+          {
+            "label": "गाना"
+          }
+        ],
+        "answer": "किताब",
+        "hintLadder": [
+          "Think of: book.",
+          "It begins with क.",
+          "Say it: Kitaab."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🏫 Which word means \"school\"?",
+        "options": [
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "माँ"
+          }
+        ],
+        "answer": "स्कूल",
+        "hintLadder": [
+          "Think of: school.",
+          "It begins with स.",
+          "Say it: Skool."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does पेड़ (Per) mean?",
+        "options": [
+          {
+            "label": "to play"
+          },
+          {
+            "label": "to read"
+          },
+          {
+            "label": "tree"
+          }
+        ],
+        "answer": "tree",
+        "hintLadder": [
+          "Say it aloud: Per.",
+          "Think of the picture 🌳.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पढ़ना (Parhnaa) mean?",
+        "options": [
+          {
+            "label": "to sing"
+          },
+          {
+            "label": "to read"
+          },
+          {
+            "label": "book"
+          }
+        ],
+        "answer": "to read",
+        "hintLadder": [
+          "Say it aloud: Parhnaa.",
+          "Think of the picture 📚.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does लिखना (Likhnaa) mean?",
+        "options": [
+          {
+            "label": "to write"
+          },
+          {
+            "label": "to read"
+          },
+          {
+            "label": "school"
+          }
+        ],
+        "answer": "to write",
+        "hintLadder": [
+          "Say it aloud: Likhnaa.",
+          "Think of the picture ✍️.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is माँ (mother) a naming word (संज्ञा) or a doing word (क्रिया)?",
+        "options": [
+          {
+            "label": "क्रिया (doing word)"
+          },
+          {
+            "label": "संज्ञा (naming word)"
+          }
+        ],
+        "answer": "संज्ञा (naming word)",
+        "hintLadder": [
+          "A naming word is a person, place or thing.",
+          "माँ means \"mother\".",
+          "It is a naming word (संज्ञा)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "✍️ Which word means \"to write\"?",
+        "options": [
+          {
+            "label": "किताब"
+          },
+          {
+            "label": "लिखना"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "लिखना",
+        "hintLadder": [
+          "Think of: to write.",
+          "It begins with ल.",
+          "Say it: Likhnaa."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is किताब (book) a naming word (संज्ञा) or a doing word (क्रिया)?",
+        "options": [
+          {
+            "label": "क्रिया (doing word)"
+          },
+          {
+            "label": "संज्ञा (naming word)"
+          }
+        ],
+        "answer": "संज्ञा (naming word)",
+        "hintLadder": [
+          "A naming word is a person, place or thing.",
+          "किताब means \"book\".",
+          "It is a naming word (संज्ञा)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is पेड़ (tree) a naming word (संज्ञा) or a doing word (क्रिया)?",
+        "options": [
+          {
+            "label": "संज्ञा (naming word)"
+          },
+          {
+            "label": "क्रिया (doing word)"
+          }
+        ],
+        "answer": "संज्ञा (naming word)",
+        "hintLadder": [
+          "A naming word is a person, place or thing.",
+          "पेड़ means \"tree\".",
+          "It is a naming word (संज्ञा)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "⚽ Which word means \"to play\"?",
+        "options": [
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "खेलना"
+          },
+          {
+            "label": "लिखना"
+          }
+        ],
+        "answer": "खेलना",
+        "hintLadder": [
+          "Think of: to play.",
+          "It begins with ख.",
+          "Say it: Khelnaa."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does खेलना (Khelnaa) mean?",
+        "options": [
+          {
+            "label": "to play"
+          },
+          {
+            "label": "book"
+          },
+          {
+            "label": "to sing"
+          }
+        ],
+        "answer": "to play",
+        "hintLadder": [
+          "Say it aloud: Khelnaa.",
+          "Think of the picture ⚽.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is पढ़ना (to read) a naming word (संज्ञा) or a doing word (क्रिया)?",
+        "options": [
+          {
+            "label": "संज्ञा (naming word)"
+          },
+          {
+            "label": "क्रिया (doing word)"
+          }
+        ],
+        "answer": "क्रिया (doing word)",
+        "hintLadder": [
+          "A doing word is something you do.",
+          "पढ़ना means \"to read\".",
+          "It is a doing word (क्रिया)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "🎤 Which word means \"to sing\"?",
+        "options": [
+          {
+            "label": "लिखना"
+          },
+          {
+            "label": "गाना"
+          },
+          {
+            "label": "माँ"
+          }
+        ],
+        "answer": "गाना",
+        "hintLadder": [
+          "Think of: to sing.",
+          "It begins with ग.",
+          "Say it: Gaanaa."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone three naming words and three doing words in Hindi.",
+  "revisionCard": {
+    "summary": "संज्ञा = naming word (माँ, किताब, स्कूल). क्रिया = doing word (पढ़ना, लिखना, खेलना).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 2 · Hindi · Grammar: संज्ञा, क्रिया",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 280
+}

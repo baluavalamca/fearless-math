@@ -1,0 +1,621 @@
+{
+  "id": "hin-03-swar-vyanjan",
+  "subject": "hindi",
+  "name": "वर्णमाला: स्वर या व्यंजन? · Vowel or Consonant?",
+  "grade": 3,
+  "strand": "akshara",
+  "prerequisites": [],
+  "whatIsIt": "Hindi letters are स्वर (vowels: अ, इ, उ …) or व्यंजन (consonants: क, म, र …).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "अ",
+          "lang": "hi",
+          "say": "A",
+          "en": "the vowel a"
+        },
+        {
+          "text": "इ",
+          "lang": "hi",
+          "say": "I",
+          "en": "the vowel i"
+        },
+        {
+          "text": "उ",
+          "lang": "hi",
+          "say": "U",
+          "en": "the vowel u"
+        },
+        {
+          "text": "ए",
+          "lang": "hi",
+          "say": "E",
+          "en": "the vowel e"
+        },
+        {
+          "text": "ओ",
+          "lang": "hi",
+          "say": "O",
+          "en": "the vowel o"
+        },
+        {
+          "text": "क",
+          "lang": "hi",
+          "say": "Ka",
+          "en": "the consonant ka"
+        },
+        {
+          "text": "म",
+          "lang": "hi",
+          "say": "Ma",
+          "en": "the consonant ma"
+        },
+        {
+          "text": "र",
+          "lang": "hi",
+          "say": "Ra",
+          "en": "the consonant ra"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Two kinds of letters",
+      "lang": "hi",
+      "rule": "स्वर are said on their own (अ to औ). व्यंजन need a vowel sound to be said: क = क् + अ.",
+      "examples": [
+        {
+          "text": "अ",
+          "say": "A",
+          "en": "a vowel"
+        },
+        {
+          "text": "क",
+          "say": "Ka",
+          "en": "a consonant"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "the vowel a",
+          "hi": "अ",
+          "hiSay": "A"
+        },
+        {
+          "en": "the vowel i",
+          "hi": "इ",
+          "hiSay": "I"
+        },
+        {
+          "en": "the vowel u",
+          "hi": "उ",
+          "hiSay": "U"
+        },
+        {
+          "en": "the vowel e",
+          "hi": "ए",
+          "hiSay": "E"
+        },
+        {
+          "en": "the vowel o",
+          "hi": "ओ",
+          "hiSay": "O"
+        },
+        {
+          "en": "the consonant ka",
+          "hi": "क",
+          "hiSay": "Ka"
+        },
+        {
+          "en": "the consonant ma",
+          "hi": "म",
+          "hiSay": "Ma"
+        },
+        {
+          "en": "the consonant ra",
+          "hi": "र",
+          "hiSay": "Ra"
+        },
+        {
+          "en": "the consonant sa",
+          "hi": "स",
+          "hiSay": "Sa"
+        },
+        {
+          "en": "the consonant ha",
+          "hi": "ह",
+          "hiSay": "Ha"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "स्वर or व्यंजन?",
+      "prompt": "Tap a word, then tap its group.",
+      "groups": [
+        {
+          "id": "s",
+          "label": "स्वर (vowel)",
+          "emoji": "🗣️"
+        },
+        {
+          "id": "v",
+          "label": "व्यंजन (consonant)",
+          "emoji": "🧩"
+        }
+      ],
+      "items": [
+        {
+          "label": "अ",
+          "group": "s"
+        },
+        {
+          "label": "इ",
+          "group": "s"
+        },
+        {
+          "label": "उ",
+          "group": "s"
+        },
+        {
+          "label": "ए",
+          "group": "s"
+        },
+        {
+          "label": "ओ",
+          "group": "s"
+        },
+        {
+          "label": "क",
+          "group": "v"
+        },
+        {
+          "label": "म",
+          "group": "v"
+        },
+        {
+          "label": "र",
+          "group": "v"
+        },
+        {
+          "label": "स",
+          "group": "v"
+        },
+        {
+          "label": "ह",
+          "group": "v"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "the vowel a = ___",
+          "options": [
+            "ओ",
+            "ह",
+            "अ"
+          ],
+          "answer": "अ"
+        },
+        {
+          "text": "the vowel i = ___",
+          "options": [
+            "ए",
+            "इ",
+            "र"
+          ],
+          "answer": "इ"
+        },
+        {
+          "text": "the vowel u = ___",
+          "options": [
+            "उ",
+            "अ",
+            "म"
+          ],
+          "answer": "उ"
+        },
+        {
+          "text": "the vowel e = ___",
+          "options": [
+            "ओ",
+            "ह",
+            "ए"
+          ],
+          "answer": "ए"
+        },
+        {
+          "text": "the vowel o = ___",
+          "options": [
+            "उ",
+            "ओ",
+            "र"
+          ],
+          "answer": "ओ"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "अ",
+          "en": "the vowel a"
+        },
+        {
+          "text": "इ",
+          "en": "the vowel i"
+        },
+        {
+          "text": "उ",
+          "en": "the vowel u"
+        },
+        {
+          "text": "ए",
+          "en": "the vowel e"
+        },
+        {
+          "text": "ओ",
+          "en": "the vowel o"
+        },
+        {
+          "text": "क",
+          "en": "the consonant ka"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write five स्वर in one row and five व्यंजन in another."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which letter means \"the vowel a\"?",
+        "options": [
+          {
+            "label": "ओ"
+          },
+          {
+            "label": "ह"
+          },
+          {
+            "label": "अ"
+          }
+        ],
+        "answer": "अ",
+        "hintLadder": [
+          "Think of: the vowel a.",
+          "It begins with अ.",
+          "Say it: A."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which letter means \"the vowel i\"?",
+        "options": [
+          {
+            "label": "ए"
+          },
+          {
+            "label": "इ"
+          },
+          {
+            "label": "र"
+          }
+        ],
+        "answer": "इ",
+        "hintLadder": [
+          "Think of: the vowel i.",
+          "It begins with इ.",
+          "Say it: I."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which letter means \"the vowel u\"?",
+        "options": [
+          {
+            "label": "उ"
+          },
+          {
+            "label": "अ"
+          },
+          {
+            "label": "म"
+          }
+        ],
+        "answer": "उ",
+        "hintLadder": [
+          "Think of: the vowel u.",
+          "It begins with उ.",
+          "Say it: U."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ए (E) mean?",
+        "options": [
+          {
+            "label": "the vowel o"
+          },
+          {
+            "label": "the consonant ha"
+          },
+          {
+            "label": "the vowel e"
+          }
+        ],
+        "answer": "the vowel e",
+        "hintLadder": [
+          "Say it aloud: E.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ओ (O) mean?",
+        "options": [
+          {
+            "label": "the vowel u"
+          },
+          {
+            "label": "the vowel o"
+          },
+          {
+            "label": "the consonant ra"
+          }
+        ],
+        "answer": "the vowel o",
+        "hintLadder": [
+          "Say it aloud: O.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does क (Ka) mean?",
+        "options": [
+          {
+            "label": "the consonant ka"
+          },
+          {
+            "label": "the vowel a"
+          },
+          {
+            "label": "the consonant ma"
+          }
+        ],
+        "answer": "the consonant ka",
+        "hintLadder": [
+          "Say it aloud: Ka.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Is अ (the vowel a) a vowel (स्वर) or a consonant (व्यंजन)?",
+        "options": [
+          {
+            "label": "व्यंजन (consonant)"
+          },
+          {
+            "label": "स्वर (vowel)"
+          }
+        ],
+        "answer": "स्वर (vowel)",
+        "hintLadder": [
+          "A vowel is said on its own.",
+          "अ means \"the vowel a\".",
+          "It is a vowel (स्वर)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which letter means \"the consonant ka\"?",
+        "options": [
+          {
+            "label": "उ"
+          },
+          {
+            "label": "क"
+          },
+          {
+            "label": "र"
+          }
+        ],
+        "answer": "क",
+        "hintLadder": [
+          "Think of: the consonant ka.",
+          "It begins with क.",
+          "Say it: Ka."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Is इ (the vowel i) a vowel (स्वर) or a consonant (व्यंजन)?",
+        "options": [
+          {
+            "label": "व्यंजन (consonant)"
+          },
+          {
+            "label": "स्वर (vowel)"
+          }
+        ],
+        "answer": "स्वर (vowel)",
+        "hintLadder": [
+          "A vowel is said on its own.",
+          "इ means \"the vowel i\".",
+          "It is a vowel (स्वर)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Is ए (the vowel e) a vowel (स्वर) or a consonant (व्यंजन)?",
+        "options": [
+          {
+            "label": "स्वर (vowel)"
+          },
+          {
+            "label": "व्यंजन (consonant)"
+          }
+        ],
+        "answer": "स्वर (vowel)",
+        "hintLadder": [
+          "A vowel is said on its own.",
+          "ए means \"the vowel e\".",
+          "It is a vowel (स्वर)."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which letter means \"the consonant ma\"?",
+        "options": [
+          {
+            "label": "उ"
+          },
+          {
+            "label": "म"
+          },
+          {
+            "label": "र"
+          }
+        ],
+        "answer": "म",
+        "hintLadder": [
+          "Think of: the consonant ma.",
+          "It begins with म.",
+          "Say it: Ma."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What does म (Ma) mean?",
+        "options": [
+          {
+            "label": "the consonant ma"
+          },
+          {
+            "label": "the vowel a"
+          },
+          {
+            "label": "the consonant ka"
+          }
+        ],
+        "answer": "the consonant ma",
+        "hintLadder": [
+          "Say it aloud: Ma.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Is ओ (the vowel o) a vowel (स्वर) or a consonant (व्यंजन)?",
+        "options": [
+          {
+            "label": "व्यंजन (consonant)"
+          },
+          {
+            "label": "स्वर (vowel)"
+          }
+        ],
+        "answer": "स्वर (vowel)",
+        "hintLadder": [
+          "A vowel is said on its own.",
+          "ओ means \"the vowel o\".",
+          "It is a vowel (स्वर)."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which letter means \"the consonant ra\"?",
+        "options": [
+          {
+            "label": "उ"
+          },
+          {
+            "label": "र"
+          },
+          {
+            "label": "म"
+          }
+        ],
+        "answer": "र",
+        "hintLadder": [
+          "Think of: the consonant ra.",
+          "It begins with र.",
+          "Say it: Ra."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone the difference between स्वर and व्यंजन with two examples of each.",
+  "revisionCard": {
+    "summary": "स्वर: अ आ इ ई उ … (said alone). व्यंजन: क ख ग … (need a vowel).",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Hindi · वर्ण: स्वर और व्यंजन",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF-SE 2023, Preparatory stage (Classes 3–5): language and literacy",
+      "CBSE primary Hindi grammar (Classes 3–5): संज्ञा, सर्वनाम, विशेषण, लिंग, वचन, काल, पर्यायवाची, विलोम, उपसर्ग, प्रत्यय, समास, कारक, मुहावरे, लोकोक्तियाँ",
+      "LinguKid src/data/foundationFrameworkData.ts (parts of speech, gender, number, persons, tense, cases)"
+    ]
+  },
+  "order": 300
+}

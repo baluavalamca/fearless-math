@@ -1,0 +1,579 @@
+{
+  "id": "hin-01-numbers-11-20",
+  "subject": "hindi",
+  "name": "गिनती 11–20 · Numbers",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Counting on in Hindi from ग्यारह (11) to बीस (20).",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "ग्यारह",
+          "lang": "hi",
+          "say": "Gyaarah",
+          "en": "eleven (11)"
+        },
+        {
+          "text": "बारह",
+          "lang": "hi",
+          "say": "Baarah",
+          "en": "twelve (12)"
+        },
+        {
+          "text": "तेरह",
+          "lang": "hi",
+          "say": "Terah",
+          "en": "thirteen (13)"
+        },
+        {
+          "text": "चौदह",
+          "lang": "hi",
+          "say": "Chaudah",
+          "en": "fourteen (14)"
+        },
+        {
+          "text": "पंद्रह",
+          "lang": "hi",
+          "say": "Pandrah",
+          "en": "fifteen (15)"
+        },
+        {
+          "text": "सोलह",
+          "lang": "hi",
+          "say": "Solah",
+          "en": "sixteen (16)"
+        },
+        {
+          "text": "सत्रह",
+          "lang": "hi",
+          "say": "Satrah",
+          "en": "seventeen (17)"
+        },
+        {
+          "text": "अठारह",
+          "lang": "hi",
+          "say": "Athaarah",
+          "en": "eighteen (18)"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "Hindi digits 11–20",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "११",
+          "१२",
+          "१३",
+          "१४",
+          "१५"
+        ],
+        [
+          "१६",
+          "१७",
+          "१८",
+          "१९",
+          "२०"
+        ]
+      ],
+      "note": "११ = 11 … २० = 20."
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "en": "eleven (11)",
+          "hi": "ग्यारह",
+          "hiSay": "Gyaarah"
+        },
+        {
+          "en": "twelve (12)",
+          "hi": "बारह",
+          "hiSay": "Baarah"
+        },
+        {
+          "en": "thirteen (13)",
+          "hi": "तेरह",
+          "hiSay": "Terah"
+        },
+        {
+          "en": "fourteen (14)",
+          "hi": "चौदह",
+          "hiSay": "Chaudah"
+        },
+        {
+          "en": "fifteen (15)",
+          "hi": "पंद्रह",
+          "hiSay": "Pandrah"
+        },
+        {
+          "en": "sixteen (16)",
+          "hi": "सोलह",
+          "hiSay": "Solah"
+        },
+        {
+          "en": "seventeen (17)",
+          "hi": "सत्रह",
+          "hiSay": "Satrah"
+        },
+        {
+          "en": "eighteen (18)",
+          "hi": "अठारह",
+          "hiSay": "Athaarah"
+        },
+        {
+          "en": "nineteen (19)",
+          "hi": "उन्नीस",
+          "hiSay": "Unnees"
+        },
+        {
+          "en": "twenty (20)",
+          "hi": "बीस",
+          "hiSay": "Bees"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "eleven (11) = ___",
+          "options": [
+            "पंद्रह",
+            "बीस",
+            "ग्यारह"
+          ],
+          "answer": "ग्यारह"
+        },
+        {
+          "text": "twelve (12) = ___",
+          "options": [
+            "चौदह",
+            "बारह",
+            "अठारह"
+          ],
+          "answer": "बारह"
+        },
+        {
+          "text": "thirteen (13) = ___",
+          "options": [
+            "तेरह",
+            "ग्यारह",
+            "सत्रह"
+          ],
+          "answer": "तेरह"
+        },
+        {
+          "text": "fourteen (14) = ___",
+          "options": [
+            "पंद्रह",
+            "बीस",
+            "चौदह"
+          ],
+          "answer": "चौदह"
+        },
+        {
+          "text": "fifteen (15) = ___",
+          "options": [
+            "तेरह",
+            "पंद्रह",
+            "अठारह"
+          ],
+          "answer": "पंद्रह"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "ग्यारह",
+          "en": "eleven (11)"
+        },
+        {
+          "text": "बारह",
+          "en": "twelve (12)"
+        },
+        {
+          "text": "तेरह",
+          "en": "thirteen (13)"
+        },
+        {
+          "text": "चौदह",
+          "en": "fourteen (14)"
+        },
+        {
+          "text": "पंद्रह",
+          "en": "fifteen (15)"
+        },
+        {
+          "text": "सोलह",
+          "en": "sixteen (16)"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Count 11 to 20 things at home (spoons, stones, leaves) in Hindi."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which word means \"eleven (11)\"?",
+        "options": [
+          {
+            "label": "पंद्रह"
+          },
+          {
+            "label": "बीस"
+          },
+          {
+            "label": "ग्यारह"
+          }
+        ],
+        "answer": "ग्यारह",
+        "hintLadder": [
+          "Think of: eleven (11).",
+          "It begins with ग.",
+          "Say it: Gyaarah."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which word means \"twelve (12)\"?",
+        "options": [
+          {
+            "label": "चौदह"
+          },
+          {
+            "label": "बारह"
+          },
+          {
+            "label": "अठारह"
+          }
+        ],
+        "answer": "बारह",
+        "hintLadder": [
+          "Think of: twelve (12).",
+          "It begins with ब.",
+          "Say it: Baarah."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which word means \"thirteen (13)\"?",
+        "options": [
+          {
+            "label": "तेरह"
+          },
+          {
+            "label": "ग्यारह"
+          },
+          {
+            "label": "सत्रह"
+          }
+        ],
+        "answer": "तेरह",
+        "hintLadder": [
+          "Think of: thirteen (13).",
+          "It begins with त.",
+          "Say it: Terah."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does चौदह (Chaudah) mean?",
+        "options": [
+          {
+            "label": "fifteen (15)"
+          },
+          {
+            "label": "twenty (20)"
+          },
+          {
+            "label": "fourteen (14)"
+          }
+        ],
+        "answer": "fourteen (14)",
+        "hintLadder": [
+          "Say it aloud: Chaudah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पंद्रह (Pandrah) mean?",
+        "options": [
+          {
+            "label": "thirteen (13)"
+          },
+          {
+            "label": "fifteen (15)"
+          },
+          {
+            "label": "eighteen (18)"
+          }
+        ],
+        "answer": "fifteen (15)",
+        "hintLadder": [
+          "Say it aloud: Pandrah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does सोलह (Solah) mean?",
+        "options": [
+          {
+            "label": "sixteen (16)"
+          },
+          {
+            "label": "eleven (11)"
+          },
+          {
+            "label": "seventeen (17)"
+          }
+        ],
+        "answer": "sixteen (16)",
+        "hintLadder": [
+          "Say it aloud: Solah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word means \"sixteen (16)\"?",
+        "options": [
+          {
+            "label": "चौदह"
+          },
+          {
+            "label": "बीस"
+          },
+          {
+            "label": "सोलह"
+          }
+        ],
+        "answer": "सोलह",
+        "hintLadder": [
+          "Think of: sixteen (16).",
+          "It begins with स.",
+          "Say it: Solah."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"seventeen (17)\"?",
+        "options": [
+          {
+            "label": "तेरह"
+          },
+          {
+            "label": "सत्रह"
+          },
+          {
+            "label": "अठारह"
+          }
+        ],
+        "answer": "सत्रह",
+        "hintLadder": [
+          "Think of: seventeen (17).",
+          "It begins with स.",
+          "Say it: Satrah."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"eighteen (18)\"?",
+        "options": [
+          {
+            "label": "अठारह"
+          },
+          {
+            "label": "ग्यारह"
+          },
+          {
+            "label": "सोलह"
+          }
+        ],
+        "answer": "अठारह",
+        "hintLadder": [
+          "Think of: eighteen (18).",
+          "It begins with अ.",
+          "Say it: Athaarah."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does सत्रह (Satrah) mean?",
+        "options": [
+          {
+            "label": "fourteen (14)"
+          },
+          {
+            "label": "twenty (20)"
+          },
+          {
+            "label": "seventeen (17)"
+          }
+        ],
+        "answer": "seventeen (17)",
+        "hintLadder": [
+          "Say it aloud: Satrah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does अठारह (Athaarah) mean?",
+        "options": [
+          {
+            "label": "thirteen (13)"
+          },
+          {
+            "label": "eighteen (18)"
+          },
+          {
+            "label": "seventeen (17)"
+          }
+        ],
+        "answer": "eighteen (18)",
+        "hintLadder": [
+          "Say it aloud: Athaarah.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"nineteen (19)\"?",
+        "options": [
+          {
+            "label": "उन्नीस"
+          },
+          {
+            "label": "ग्यारह"
+          },
+          {
+            "label": "सोलह"
+          }
+        ],
+        "answer": "उन्नीस",
+        "hintLadder": [
+          "Think of: nineteen (19).",
+          "It begins with उ.",
+          "Say it: Unnees."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does उन्नीस (Unnees) mean?",
+        "options": [
+          {
+            "label": "fourteen (14)"
+          },
+          {
+            "label": "twenty (20)"
+          },
+          {
+            "label": "nineteen (19)"
+          }
+        ],
+        "answer": "nineteen (19)",
+        "hintLadder": [
+          "Say it aloud: Unnees.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Which word means \"twenty (20)\"?",
+        "options": [
+          {
+            "label": "तेरह"
+          },
+          {
+            "label": "बीस"
+          },
+          {
+            "label": "सत्रह"
+          }
+        ],
+        "answer": "बीस",
+        "hintLadder": [
+          "Think of: twenty (20).",
+          "It begins with ब.",
+          "Say it: Bees."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Count from दस to बीस in Hindi for someone at home.",
+  "revisionCard": {
+    "summary": "ग्यारह, बारह, तेरह, चौदह, पंद्रह, सोलह, सत्रह, अठारह, उन्नीस, बीस.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Hindi · Numbers 11–20",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 180
+}

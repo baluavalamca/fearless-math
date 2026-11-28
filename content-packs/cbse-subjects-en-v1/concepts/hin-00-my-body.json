@@ -1,0 +1,586 @@
+{
+  "id": "hin-00-my-body",
+  "subject": "hindi",
+  "cls": "PP1",
+  "name": "मेरा शरीर · My Body",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Parts of the body in Hindi: आँखें (eyes), कान (ears), नाक (nose) and more.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "आँखें",
+          "lang": "hi",
+          "say": "Aankhen",
+          "en": "eyes",
+          "emoji": "👀"
+        },
+        {
+          "text": "कान",
+          "lang": "hi",
+          "say": "Kaan",
+          "en": "ears",
+          "emoji": "👂"
+        },
+        {
+          "text": "नाक",
+          "lang": "hi",
+          "say": "Naak",
+          "en": "nose",
+          "emoji": "👃"
+        },
+        {
+          "text": "मुँह",
+          "lang": "hi",
+          "say": "Munh",
+          "en": "mouth",
+          "emoji": "👄"
+        },
+        {
+          "text": "दाँत",
+          "lang": "hi",
+          "say": "Daant",
+          "en": "teeth",
+          "emoji": "🦷"
+        },
+        {
+          "text": "जीभ",
+          "lang": "hi",
+          "say": "Jeebh",
+          "en": "tongue",
+          "emoji": "👅"
+        },
+        {
+          "text": "हाथ",
+          "lang": "hi",
+          "say": "Haath",
+          "en": "hands",
+          "emoji": "🤲"
+        },
+        {
+          "text": "पैर",
+          "lang": "hi",
+          "say": "Pair",
+          "en": "legs / feet",
+          "emoji": "🦵"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "What it does",
+      "lang": "hi",
+      "rule": "We say what each part does: हम आँखों से देखते हैं (we see with our eyes), कानों से सुनते हैं (we hear with our ears).",
+      "examples": [
+        {
+          "text": "हम आँखों से देखते हैं।",
+          "say": "Ham aankhon se dekhte hain.",
+          "en": "We see with our eyes."
+        },
+        {
+          "text": "हम कानों से सुनते हैं।",
+          "say": "Ham kaanon se sunte hain.",
+          "en": "We hear with our ears."
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "👀",
+          "en": "eyes",
+          "hi": "आँखें",
+          "hiSay": "Aankhen"
+        },
+        {
+          "emoji": "👂",
+          "en": "ears",
+          "hi": "कान",
+          "hiSay": "Kaan"
+        },
+        {
+          "emoji": "👃",
+          "en": "nose",
+          "hi": "नाक",
+          "hiSay": "Naak"
+        },
+        {
+          "emoji": "👄",
+          "en": "mouth",
+          "hi": "मुँह",
+          "hiSay": "Munh"
+        },
+        {
+          "emoji": "🦷",
+          "en": "teeth",
+          "hi": "दाँत",
+          "hiSay": "Daant"
+        },
+        {
+          "emoji": "👅",
+          "en": "tongue",
+          "hi": "जीभ",
+          "hiSay": "Jeebh"
+        },
+        {
+          "emoji": "🤲",
+          "en": "hands",
+          "hi": "हाथ",
+          "hiSay": "Haath"
+        },
+        {
+          "emoji": "🦵",
+          "en": "legs / feet",
+          "hi": "पैर",
+          "hiSay": "Pair"
+        },
+        {
+          "en": "head",
+          "hi": "सिर",
+          "hiSay": "Sir"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👀 eyes = ___",
+          "options": [
+            "दाँत",
+            "कान",
+            "आँखें"
+          ],
+          "answer": "आँखें"
+        },
+        {
+          "text": "👂 ears = ___",
+          "options": [
+            "दाँत",
+            "कान",
+            "पैर"
+          ],
+          "answer": "कान"
+        },
+        {
+          "text": "👃 nose = ___",
+          "options": [
+            "नाक",
+            "कान",
+            "पैर"
+          ],
+          "answer": "नाक"
+        },
+        {
+          "text": "👄 mouth = ___",
+          "options": [
+            "जीभ",
+            "कान",
+            "मुँह"
+          ],
+          "answer": "मुँह"
+        },
+        {
+          "text": "🦷 teeth = ___",
+          "options": [
+            "जीभ",
+            "दाँत",
+            "सिर"
+          ],
+          "answer": "दाँत"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "hi",
+      "lines": [
+        {
+          "text": "आँखें",
+          "en": "eyes"
+        },
+        {
+          "text": "कान",
+          "en": "ears"
+        },
+        {
+          "text": "नाक",
+          "en": "nose"
+        },
+        {
+          "text": "मुँह",
+          "en": "mouth"
+        },
+        {
+          "text": "दाँत",
+          "en": "teeth"
+        },
+        {
+          "text": "जीभ",
+          "en": "tongue"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Play 'touch your …' at home: someone says a body word in Hindi and you touch it."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👀 Which word means \"eyes\"?",
+        "options": [
+          {
+            "label": "दाँत"
+          },
+          {
+            "label": "कान"
+          },
+          {
+            "label": "आँखें"
+          }
+        ],
+        "answer": "आँखें",
+        "hintLadder": [
+          "Think of: eyes.",
+          "It begins with आ.",
+          "Say it: Aankhen."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👂 Which word means \"ears\"?",
+        "options": [
+          {
+            "label": "दाँत"
+          },
+          {
+            "label": "कान"
+          },
+          {
+            "label": "पैर"
+          }
+        ],
+        "answer": "कान",
+        "hintLadder": [
+          "Think of: ears.",
+          "It begins with क.",
+          "Say it: Kaan."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👃 Which word means \"nose\"?",
+        "options": [
+          {
+            "label": "नाक"
+          },
+          {
+            "label": "कान"
+          },
+          {
+            "label": "पैर"
+          }
+        ],
+        "answer": "नाक",
+        "hintLadder": [
+          "Think of: nose.",
+          "It begins with न.",
+          "Say it: Naak."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does मुँह (Munh) mean?",
+        "options": [
+          {
+            "label": "tongue"
+          },
+          {
+            "label": "ears"
+          },
+          {
+            "label": "mouth"
+          }
+        ],
+        "answer": "mouth",
+        "hintLadder": [
+          "Say it aloud: Munh.",
+          "Think of the picture 👄.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does दाँत (Daant) mean?",
+        "options": [
+          {
+            "label": "tongue"
+          },
+          {
+            "label": "teeth"
+          },
+          {
+            "label": "head"
+          }
+        ],
+        "answer": "teeth",
+        "hintLadder": [
+          "Say it aloud: Daant.",
+          "Think of the picture 🦷.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does जीभ (Jeebh) mean?",
+        "options": [
+          {
+            "label": "tongue"
+          },
+          {
+            "label": "nose"
+          },
+          {
+            "label": "head"
+          }
+        ],
+        "answer": "tongue",
+        "hintLadder": [
+          "Say it aloud: Jeebh.",
+          "Think of the picture 👅.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "👅 Which word means \"tongue\"?",
+        "options": [
+          {
+            "label": "हाथ"
+          },
+          {
+            "label": "नाक"
+          },
+          {
+            "label": "जीभ"
+          }
+        ],
+        "answer": "जीभ",
+        "hintLadder": [
+          "Think of: tongue.",
+          "It begins with ज.",
+          "Say it: Jeebh."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "🤲 Which word means \"hands\"?",
+        "options": [
+          {
+            "label": "जीभ"
+          },
+          {
+            "label": "हाथ"
+          },
+          {
+            "label": "आँखें"
+          }
+        ],
+        "answer": "हाथ",
+        "hintLadder": [
+          "Think of: hands.",
+          "It begins with ह.",
+          "Say it: Haath."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "🦵 Which word means \"legs / feet\"?",
+        "options": [
+          {
+            "label": "पैर"
+          },
+          {
+            "label": "मुँह"
+          },
+          {
+            "label": "आँखें"
+          }
+        ],
+        "answer": "पैर",
+        "hintLadder": [
+          "Think of: legs / feet.",
+          "It begins with प.",
+          "Say it: Pair."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does हाथ (Haath) mean?",
+        "options": [
+          {
+            "label": "legs / feet"
+          },
+          {
+            "label": "mouth"
+          },
+          {
+            "label": "hands"
+          }
+        ],
+        "answer": "hands",
+        "hintLadder": [
+          "Say it aloud: Haath.",
+          "Think of the picture 🤲.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does पैर (Pair) mean?",
+        "options": [
+          {
+            "label": "hands"
+          },
+          {
+            "label": "legs / feet"
+          },
+          {
+            "label": "ears"
+          }
+        ],
+        "answer": "legs / feet",
+        "hintLadder": [
+          "Say it aloud: Pair.",
+          "Think of the picture 🦵.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"head\"?",
+        "options": [
+          {
+            "label": "सिर"
+          },
+          {
+            "label": "दाँत"
+          },
+          {
+            "label": "कान"
+          }
+        ],
+        "answer": "सिर",
+        "hintLadder": [
+          "Think of: head.",
+          "It begins with स.",
+          "Say it: Sir."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does सिर (Sir) mean?",
+        "options": [
+          {
+            "label": "legs / feet"
+          },
+          {
+            "label": "teeth"
+          },
+          {
+            "label": "head"
+          }
+        ],
+        "answer": "head",
+        "hintLadder": [
+          "Say it aloud: Sir.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does आँखें (Aankhen) mean?",
+        "options": [
+          {
+            "label": "head"
+          },
+          {
+            "label": "eyes"
+          },
+          {
+            "label": "mouth"
+          }
+        ],
+        "answer": "eyes",
+        "hintLadder": [
+          "Say it aloud: Aankhen.",
+          "Think of the picture 👀.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Touch and name six parts of your body in Hindi.",
+  "revisionCard": {
+    "summary": "आँखें eyes, कान ears, नाक nose, मुँह mouth, हाथ hands, पैर legs.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Hindi · Words: parts of the body",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "NCERT Sarangi (Hindi, Classes 1–2): themes and word lists",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 40
+}

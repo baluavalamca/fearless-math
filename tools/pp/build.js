@@ -14,6 +14,8 @@ const path = require("path");
 const { romanize } = require("../../electron/translit");
 const EVS = require("./evs");
 const LANG = require("./languages");
+const FOUNDATION = [...require("./foundation"), ...require("./primary")];
+const localLesson = require("./local-lesson");
 
 const ROOT = path.join(__dirname, "..", "..");
 const OUT = path.join(ROOT, "content-packs", "cbse-subjects-en-v1", "concepts");
@@ -47,7 +49,7 @@ function mcq(id, q, answer, pool, seed, hints) {
 
 function common(spec, subject) {
   return {
-    id: spec.id, subject, cls: spec.cls, name: spec.name, grade: 0, strand: spec.strand,
+    id: spec.id, subject, ...(spec.cls ? { cls: spec.cls } : {}), name: spec.name, grade: spec.grade ?? 0, strand: spec.strand,
     prerequisites: spec.prerequisites || [], whatIsIt: spec.whatIsIt,
   };
 }
@@ -62,7 +64,7 @@ function finish(c, spec, practice, mastery) {
     revisionCard: { summary: spec.remember, reviewAfterDays: [1, 3, 7] },
     meta: {
       version: "1.0.0",
-      curriculum: `NCF Foundational Stage 2022 · Balvatika ${spec.cls} · ${spec.curriculum}`,
+      curriculum: `NCF Foundational Stage 2022 · ${spec.cls ? "Balvatika " + spec.cls : "Class " + spec.grade} · ${spec.curriculum}`,
       language: "en", authoredBy: "FearlessMath team", reviewStatus: "in_review",
       sources: spec.sources,
     },
@@ -187,6 +189,8 @@ const built = [
   ...EVS.map(evsLesson),
   ...LANG.letters.map(letterLesson),
   ...LANG.words.map(wordLesson),
+  // Teaching order: the position in tools/pp/foundation.js (per subject), in steps of 10.
+  ...FOUNDATION.map((s, i, all) => ({ ...localLesson(s, { pic, say, choices, mcq, finish, common }), order: all.filter((x, j) => j < i && x.subject === s.subject).length * 10 + 10 })),
 ];
 const ids = new Set();
 for (const c of built) {
@@ -194,4 +198,4 @@ for (const c of built) {
   ids.add(c.id);
   fs.writeFileSync(path.join(OUT, c.id + ".json"), JSON.stringify(c, null, 2) + "\n");
 }
-console.log(`built ${built.length} PP lessons: ` + built.map((c) => `${c.cls} ${c.id}`).join(", "));
+console.log(`built ${built.length} PP lessons: ` + built.map((c) => `${c.cls || "Class " + c.grade} ${c.id}`).join(", "));

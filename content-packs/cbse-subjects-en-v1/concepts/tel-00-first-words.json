@@ -1,0 +1,579 @@
+{
+  "id": "tel-00-first-words",
+  "subject": "telugu",
+  "cls": "PP2",
+  "name": "గుణింతం లేని పదాలు · First Words",
+  "grade": 0,
+  "strand": "reading",
+  "prerequisites": [
+    "tel-00-hallulu-1"
+  ],
+  "whatIsIt": "Our first words to read: letters with no signs, like అల, కల, వల, పడవ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each word aloud.",
+      "items": [
+        {
+          "text": "అల",
+          "lang": "te",
+          "say": "Ala",
+          "en": "wave",
+          "emoji": "🌊"
+        },
+        {
+          "text": "కల",
+          "lang": "te",
+          "say": "Kala",
+          "en": "dream",
+          "emoji": "💭"
+        },
+        {
+          "text": "వల",
+          "lang": "te",
+          "say": "Vala",
+          "en": "net",
+          "emoji": "🥅"
+        },
+        {
+          "text": "పడవ",
+          "lang": "te",
+          "say": "Padava",
+          "en": "boat",
+          "emoji": "⛵"
+        },
+        {
+          "text": "తల",
+          "lang": "te",
+          "say": "Tala",
+          "en": "head"
+        },
+        {
+          "text": "కలప",
+          "lang": "te",
+          "say": "Kalapa",
+          "en": "wood",
+          "emoji": "🪵"
+        },
+        {
+          "text": "పలక",
+          "lang": "te",
+          "say": "Palaka",
+          "en": "slate"
+        },
+        {
+          "text": "జడ",
+          "lang": "te",
+          "say": "Jada",
+          "en": "plait (braid)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Read letter by letter",
+      "lang": "te",
+      "rule": "Each letter here says its own sound with 'a': ప + డ + వ = పడవ (pa-da-va). Read slowly, then fast.",
+      "examples": [
+        {
+          "text": "పడవ",
+          "say": "Padava",
+          "en": "boat"
+        },
+        {
+          "text": "కలప",
+          "say": "Kalapa",
+          "en": "wood"
+        },
+        {
+          "text": "పలక",
+          "say": "Palaka",
+          "en": "slate"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words",
+      "text": "Tap 🔊 to hear each word.",
+      "items": [
+        {
+          "emoji": "🌊",
+          "en": "wave",
+          "te": "అల",
+          "teSay": "Ala"
+        },
+        {
+          "emoji": "💭",
+          "en": "dream",
+          "te": "కల",
+          "teSay": "Kala"
+        },
+        {
+          "emoji": "🥅",
+          "en": "net",
+          "te": "వల",
+          "teSay": "Vala"
+        },
+        {
+          "emoji": "⛵",
+          "en": "boat",
+          "te": "పడవ",
+          "teSay": "Padava"
+        },
+        {
+          "en": "head",
+          "te": "తల",
+          "teSay": "Tala"
+        },
+        {
+          "emoji": "🪵",
+          "en": "wood",
+          "te": "కలప",
+          "teSay": "Kalapa"
+        },
+        {
+          "en": "slate",
+          "te": "పలక",
+          "teSay": "Palaka"
+        },
+        {
+          "en": "plait (braid)",
+          "te": "జడ",
+          "teSay": "Jada"
+        },
+        {
+          "en": "fold",
+          "te": "మడత",
+          "teSay": "Madata"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🌊 wave = ___",
+          "options": [
+            "తల",
+            "కల",
+            "అల"
+          ],
+          "answer": "అల"
+        },
+        {
+          "text": "💭 dream = ___",
+          "options": [
+            "తల",
+            "కల",
+            "జడ"
+          ],
+          "answer": "కల"
+        },
+        {
+          "text": "🥅 net = ___",
+          "options": [
+            "వల",
+            "కల",
+            "జడ"
+          ],
+          "answer": "వల"
+        },
+        {
+          "text": "⛵ boat = ___",
+          "options": [
+            "కలప",
+            "కల",
+            "పడవ"
+          ],
+          "answer": "పడవ"
+        },
+        {
+          "text": "head = ___",
+          "options": [
+            "కలప",
+            "తల",
+            "మడత"
+          ],
+          "answer": "తల"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read",
+      "lang": "te",
+      "lines": [
+        {
+          "text": "అల",
+          "en": "wave"
+        },
+        {
+          "text": "పడవ",
+          "en": "boat"
+        },
+        {
+          "text": "కలప",
+          "en": "wood"
+        },
+        {
+          "text": "పలక",
+          "en": "slate"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write పడవ and కలప on your slate, saying each letter."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🌊 Which word means \"wave\"?",
+        "options": [
+          {
+            "label": "తల"
+          },
+          {
+            "label": "కల"
+          },
+          {
+            "label": "అల"
+          }
+        ],
+        "answer": "అల",
+        "hintLadder": [
+          "Think of: wave.",
+          "It begins with అ.",
+          "Say it: Ala."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "💭 Which word means \"dream\"?",
+        "options": [
+          {
+            "label": "తల"
+          },
+          {
+            "label": "కల"
+          },
+          {
+            "label": "జడ"
+          }
+        ],
+        "answer": "కల",
+        "hintLadder": [
+          "Think of: dream.",
+          "It begins with క.",
+          "Say it: Kala."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🥅 Which word means \"net\"?",
+        "options": [
+          {
+            "label": "వల"
+          },
+          {
+            "label": "కల"
+          },
+          {
+            "label": "జడ"
+          }
+        ],
+        "answer": "వల",
+        "hintLadder": [
+          "Think of: net.",
+          "It begins with వ.",
+          "Say it: Vala."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does పడవ (Padava) mean?",
+        "options": [
+          {
+            "label": "wood"
+          },
+          {
+            "label": "dream"
+          },
+          {
+            "label": "boat"
+          }
+        ],
+        "answer": "boat",
+        "hintLadder": [
+          "Say it aloud: Padava.",
+          "Think of the picture ⛵.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does తల (Tala) mean?",
+        "options": [
+          {
+            "label": "wood"
+          },
+          {
+            "label": "head"
+          },
+          {
+            "label": "fold"
+          }
+        ],
+        "answer": "head",
+        "hintLadder": [
+          "Say it aloud: Tala.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కలప (Kalapa) mean?",
+        "options": [
+          {
+            "label": "wood"
+          },
+          {
+            "label": "net"
+          },
+          {
+            "label": "fold"
+          }
+        ],
+        "answer": "wood",
+        "hintLadder": [
+          "Say it aloud: Kalapa.",
+          "Think of the picture 🪵.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "🪵 Which word means \"wood\"?",
+        "options": [
+          {
+            "label": "పలక"
+          },
+          {
+            "label": "వల"
+          },
+          {
+            "label": "కలప"
+          }
+        ],
+        "answer": "కలప",
+        "hintLadder": [
+          "Think of: wood.",
+          "It begins with క.",
+          "Say it: Kalapa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word means \"slate\"?",
+        "options": [
+          {
+            "label": "కలప"
+          },
+          {
+            "label": "పలక"
+          },
+          {
+            "label": "అల"
+          }
+        ],
+        "answer": "పలక",
+        "hintLadder": [
+          "Think of: slate.",
+          "It begins with ప.",
+          "Say it: Palaka."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Which word means \"plait (braid)\"?",
+        "options": [
+          {
+            "label": "జడ"
+          },
+          {
+            "label": "పడవ"
+          },
+          {
+            "label": "అల"
+          }
+        ],
+        "answer": "జడ",
+        "hintLadder": [
+          "Think of: plait (braid).",
+          "It begins with జ.",
+          "Say it: Jada."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What does పలక (Palaka) mean?",
+        "options": [
+          {
+            "label": "plait (braid)"
+          },
+          {
+            "label": "boat"
+          },
+          {
+            "label": "slate"
+          }
+        ],
+        "answer": "slate",
+        "hintLadder": [
+          "Say it aloud: Palaka.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does జడ (Jada) mean?",
+        "options": [
+          {
+            "label": "slate"
+          },
+          {
+            "label": "plait (braid)"
+          },
+          {
+            "label": "dream"
+          }
+        ],
+        "answer": "plait (braid)",
+        "hintLadder": [
+          "Say it aloud: Jada.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word means \"fold\"?",
+        "options": [
+          {
+            "label": "మడత"
+          },
+          {
+            "label": "తల"
+          },
+          {
+            "label": "కల"
+          }
+        ],
+        "answer": "మడత",
+        "hintLadder": [
+          "Think of: fold.",
+          "It begins with మ.",
+          "Say it: Madata."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What does మడత (Madata) mean?",
+        "options": [
+          {
+            "label": "plait (braid)"
+          },
+          {
+            "label": "head"
+          },
+          {
+            "label": "fold"
+          }
+        ],
+        "answer": "fold",
+        "hintLadder": [
+          "Say it aloud: Madata.",
+          "Look back at the picture words.",
+          "It is one of this lesson's words."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What does అల (Ala) mean?",
+        "options": [
+          {
+            "label": "fold"
+          },
+          {
+            "label": "wave"
+          },
+          {
+            "label": "boat"
+          }
+        ],
+        "answer": "wave",
+        "hintLadder": [
+          "Say it aloud: Ala.",
+          "Think of the picture 🌊.",
+          "It is one of this lesson's words."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read five of these words to someone at home, pointing to each letter.",
+  "revisionCard": {
+    "summary": "అల, కల, వల, పడవ, తల, కలప, పలక: letters with no signs.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · Telugu · Reading: words without vowel signs",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9 (talk), CG-10 (read), CG-11 (write)",
+      "CIIL Telugu Primer (Central Institute of Indian Languages): letter and sign order",
+      "LinguKid src/data/foundationFrameworkData.ts (sound → script → signs → clusters → words → sentences)"
+    ]
+  },
+  "order": 80
+}
