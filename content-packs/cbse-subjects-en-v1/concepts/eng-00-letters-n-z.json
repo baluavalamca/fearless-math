@@ -1,0 +1,622 @@
+{
+  "id": "eng-00-letters-n-z",
+  "subject": "english",
+  "cls": "PP1",
+  "name": "Letter Sounds N to Z",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [
+    "eng-00-letters-a-m"
+  ],
+  "whatIsIt": "Thirteen more letters: N says /n/ as in nest, Z says /z/ as in zebra. Now you know all 26!",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊 and say each letter's sound, then the word.",
+      "items": [
+        {
+          "text": "N n",
+          "lang": "en",
+          "say": "nnn, as in nest",
+          "en": "nest",
+          "emoji": "🪺"
+        },
+        {
+          "text": "O o",
+          "lang": "en",
+          "say": "o, as in octopus",
+          "en": "octopus",
+          "emoji": "🐙"
+        },
+        {
+          "text": "P p",
+          "lang": "en",
+          "say": "puh, as in parrot",
+          "en": "parrot",
+          "emoji": "🦜"
+        },
+        {
+          "text": "Q q",
+          "lang": "en",
+          "say": "kwuh, as in queen",
+          "en": "queen",
+          "emoji": "👸"
+        },
+        {
+          "text": "R r",
+          "lang": "en",
+          "say": "rrr, as in rabbit",
+          "en": "rabbit",
+          "emoji": "🐇"
+        },
+        {
+          "text": "S s",
+          "lang": "en",
+          "say": "sss, as in sun",
+          "en": "sun",
+          "emoji": "☀️"
+        },
+        {
+          "text": "T t",
+          "lang": "en",
+          "say": "tuh, as in tiger",
+          "en": "tiger",
+          "emoji": "🐅"
+        },
+        {
+          "text": "U u",
+          "lang": "en",
+          "say": "u, as in umbrella",
+          "en": "umbrella",
+          "emoji": "☂️"
+        },
+        {
+          "text": "V v",
+          "lang": "en",
+          "say": "vvv, as in van",
+          "en": "van",
+          "emoji": "🚐"
+        },
+        {
+          "text": "W w",
+          "lang": "en",
+          "say": "wuh, as in watch",
+          "en": "watch",
+          "emoji": "⌚"
+        },
+        {
+          "text": "Y y",
+          "lang": "en",
+          "say": "yuh, as in yo-yo",
+          "en": "yo-yo",
+          "emoji": "🪀"
+        },
+        {
+          "text": "Z z",
+          "lang": "en",
+          "say": "zzz, as in zebra",
+          "en": "zebra",
+          "emoji": "🦓"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "N to Z",
+      "lang": "en",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "N n",
+          "O o",
+          "P p",
+          "Q q"
+        ],
+        [
+          "R r",
+          "S s",
+          "T t",
+          "U u"
+        ],
+        [
+          "V v",
+          "W w",
+          "X x",
+          "Y y",
+          "Z z"
+        ]
+      ],
+      "note": "X often comes at the end of a word: fox, box, six."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "🪺",
+          "en": "Nest",
+          "te": "గూడు",
+          "teSay": "Goodu",
+          "hi": "घोंसला",
+          "hiSay": "Ghonsalaa",
+          "note": "N for nest"
+        },
+        {
+          "emoji": "🐙",
+          "en": "Octopus",
+          "te": "ఆక్టోపస్",
+          "teSay": "Aaktōpas",
+          "hi": "ऑक्टोपस",
+          "hiSay": "Ktopas",
+          "note": "O for octopus"
+        },
+        {
+          "emoji": "🦜",
+          "en": "Parrot",
+          "te": "చిలుక",
+          "teSay": "Chiluka",
+          "hi": "तोता",
+          "hiSay": "Totaa",
+          "note": "P for parrot"
+        },
+        {
+          "emoji": "👸",
+          "en": "Queen",
+          "te": "రాణి",
+          "teSay": "Raani",
+          "hi": "रानी",
+          "hiSay": "Raanee",
+          "note": "Q for queen"
+        },
+        {
+          "emoji": "🐇",
+          "en": "Rabbit",
+          "te": "కుందేలు",
+          "teSay": "Kundēlu",
+          "hi": "खरगोश",
+          "hiSay": "Khargosh",
+          "note": "R for rabbit"
+        },
+        {
+          "emoji": "☀️",
+          "en": "Sun",
+          "te": "సూర్యుడు",
+          "teSay": "Sooryudu",
+          "hi": "सूरज",
+          "hiSay": "Sooraj",
+          "note": "S for sun"
+        },
+        {
+          "emoji": "🐅",
+          "en": "Tiger",
+          "te": "పులి",
+          "teSay": "Puli",
+          "hi": "बाघ",
+          "hiSay": "Baagh",
+          "note": "T for tiger"
+        },
+        {
+          "emoji": "☂️",
+          "en": "Umbrella",
+          "te": "గొడుగు",
+          "teSay": "Godugu",
+          "hi": "छाता",
+          "hiSay": "Chhaataa",
+          "note": "U for umbrella"
+        },
+        {
+          "emoji": "🚐",
+          "en": "Van",
+          "te": "వ్యాన్",
+          "teSay": "Vyaan",
+          "hi": "वैन",
+          "hiSay": "Vain",
+          "note": "V for van"
+        },
+        {
+          "emoji": "⌚",
+          "en": "Watch",
+          "te": "గడియారం",
+          "teSay": "Gadiyaaram",
+          "hi": "घड़ी",
+          "hiSay": "Gharee",
+          "note": "W for watch"
+        },
+        {
+          "emoji": "🪀",
+          "en": "Yo-yo",
+          "te": "యో-యో",
+          "teSay": "Yō-yō",
+          "hi": "यो-यो",
+          "hiSay": "Yo-yo",
+          "note": "Y for yo-yo"
+        },
+        {
+          "emoji": "🦓",
+          "en": "Zebra",
+          "te": "జీబ్రా",
+          "teSay": "Jeebraa",
+          "hi": "ज़ेबरा",
+          "hiSay": "Zebraa",
+          "note": "Z for zebra"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "🪺 ___ for nest",
+          "options": [
+            "R",
+            "W",
+            "N"
+          ],
+          "answer": "N"
+        },
+        {
+          "text": "🐙 ___ for octopus",
+          "options": [
+            "Z",
+            "O",
+            "U"
+          ],
+          "answer": "O"
+        },
+        {
+          "text": "🦜 ___ for parrot",
+          "options": [
+            "P",
+            "X",
+            "Q"
+          ],
+          "answer": "P"
+        },
+        {
+          "text": "👸 ___ for queen",
+          "options": [
+            "N",
+            "T",
+            "Q"
+          ],
+          "answer": "Q"
+        },
+        {
+          "text": "🐇 ___ for rabbit",
+          "options": [
+            "W",
+            "R",
+            "Q"
+          ],
+          "answer": "R"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write the letters N to Z on paper. Draw a sun next to S."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "\"nest\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "R"
+          },
+          {
+            "label": "W"
+          },
+          {
+            "label": "N"
+          }
+        ],
+        "answer": "N",
+        "hintLadder": [
+          "Say it slowly: nest.",
+          "Listen to the very first sound: \"nnn\".",
+          "🪺 N for nest."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "\"octopus\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "Z"
+          },
+          {
+            "label": "O"
+          },
+          {
+            "label": "U"
+          }
+        ],
+        "answer": "O",
+        "hintLadder": [
+          "Say it slowly: octopus.",
+          "Listen to the very first sound: \"o\".",
+          "🐙 O for octopus."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "\"parrot\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "P"
+          },
+          {
+            "label": "X"
+          },
+          {
+            "label": "Q"
+          }
+        ],
+        "answer": "P",
+        "hintLadder": [
+          "Say it slowly: parrot.",
+          "Listen to the very first sound: \"puh\".",
+          "🦜 P for parrot."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is \"queen\"?",
+        "options": [
+          {
+            "label": "octopus",
+            "emoji": "🐙"
+          },
+          {
+            "label": "umbrella",
+            "emoji": "☂️"
+          },
+          {
+            "label": "queen",
+            "emoji": "👸"
+          }
+        ],
+        "answer": "queen",
+        "hintLadder": [
+          "Say the word: queen.",
+          "It begins with Q.",
+          "It means queen."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is \"rabbit\"?",
+        "options": [
+          {
+            "label": "yo-yo",
+            "emoji": "🪀"
+          },
+          {
+            "label": "rabbit",
+            "emoji": "🐇"
+          },
+          {
+            "label": "sun",
+            "emoji": "☀️"
+          }
+        ],
+        "answer": "rabbit",
+        "hintLadder": [
+          "Say the word: rabbit.",
+          "It begins with R.",
+          "It means rabbit."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "\"sun\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "S"
+          },
+          {
+            "label": "U"
+          },
+          {
+            "label": "Z"
+          }
+        ],
+        "answer": "S",
+        "hintLadder": [
+          "Say it slowly: sun.",
+          "Listen to the very first sound: \"sss\".",
+          "☀️ S for sun."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with T?",
+        "options": [
+          {
+            "label": "zebra",
+            "emoji": "🦓"
+          },
+          {
+            "label": "rabbit",
+            "emoji": "🐇"
+          },
+          {
+            "label": "tiger",
+            "emoji": "🐅"
+          }
+        ],
+        "answer": "tiger",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"tuh\".",
+          "It is the word for tiger."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with U?",
+        "options": [
+          {
+            "label": "van",
+            "emoji": "🚐"
+          },
+          {
+            "label": "umbrella",
+            "emoji": "☂️"
+          },
+          {
+            "label": "parrot",
+            "emoji": "🦜"
+          }
+        ],
+        "answer": "umbrella",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"u\".",
+          "It is the word for umbrella."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "\"van\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "V"
+          },
+          {
+            "label": "Q"
+          },
+          {
+            "label": "W"
+          }
+        ],
+        "answer": "V",
+        "hintLadder": [
+          "Say it slowly: van.",
+          "Listen to the very first sound: \"vvv\".",
+          "🚐 V for van."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is \"watch\"?",
+        "options": [
+          {
+            "label": "van",
+            "emoji": "🚐"
+          },
+          {
+            "label": "parrot",
+            "emoji": "🦜"
+          },
+          {
+            "label": "watch",
+            "emoji": "⌚"
+          }
+        ],
+        "answer": "watch",
+        "hintLadder": [
+          "Say the word: watch.",
+          "It begins with W.",
+          "It means watch."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with Y?",
+        "options": [
+          {
+            "label": "sun",
+            "emoji": "☀️"
+          },
+          {
+            "label": "yo-yo",
+            "emoji": "🪀"
+          },
+          {
+            "label": "nest",
+            "emoji": "🪺"
+          }
+        ],
+        "answer": "yo-yo",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"yuh\".",
+          "It is the word for yo-yo."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "\"zebra\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "Z"
+          },
+          {
+            "label": "N"
+          },
+          {
+            "label": "S"
+          }
+        ],
+        "answer": "Z",
+        "hintLadder": [
+          "Say it slowly: zebra.",
+          "Listen to the very first sound: \"zzz\".",
+          "🦓 Z for zebra."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the alphabet song from A to Z to someone at home, then one word for N, S and Z.",
+  "revisionCard": {
+    "summary": "N nest, O octopus, P parrot, Q queen, R rabbit, S sun, T tiger, U umbrella, V van, W watch, X fox, Y yo-yo, Z zebra.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · English · letters and sounds",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "Synthetic phonics practice: letter name + sound + picture word"
+    ]
+  }
+}

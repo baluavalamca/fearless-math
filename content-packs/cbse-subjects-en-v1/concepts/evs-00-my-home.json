@@ -1,0 +1,531 @@
+{
+  "id": "evs-00-my-home",
+  "subject": "evs",
+  "cls": "PP2",
+  "name": "My Home",
+  "grade": 0,
+  "strand": "family",
+  "prerequisites": [],
+  "whatIsIt": "A home keeps us safe from sun, rain and cold. It has rooms and things we use every day.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🏠",
+        "🛖"
+      ],
+      "text": "Some people live in houses, some in flats, some in huts. Every home keeps a family safe.",
+      "question": "Which room in your home do you like best?"
+    },
+    {
+      "kind": "cards",
+      "title": "Things in my home",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🚪",
+          "en": "Door",
+          "te": "తలుపు",
+          "teSay": "Talupu",
+          "hi": "दरवाज़ा",
+          "hiSay": "Darvaazaa",
+          "note": "We open it to go in and out."
+        },
+        {
+          "emoji": "🪟",
+          "en": "Window",
+          "te": "కిటికీ",
+          "teSay": "Kitikee",
+          "hi": "खिड़की",
+          "hiSay": "Khirkee",
+          "note": "Lets in light and air."
+        },
+        {
+          "emoji": "🛏️",
+          "en": "Bed",
+          "te": "మంచం",
+          "teSay": "Mancham",
+          "hi": "पलंग",
+          "hiSay": "Palang",
+          "note": "We sleep on it."
+        },
+        {
+          "emoji": "🪑",
+          "en": "Chair",
+          "te": "కుర్చీ",
+          "teSay": "Kurchee",
+          "hi": "कुर्सी",
+          "hiSay": "Kursee",
+          "note": "We sit on it."
+        },
+        {
+          "emoji": "🍽️",
+          "en": "Plate",
+          "te": "కంచం",
+          "teSay": "Kancham",
+          "hi": "थाली",
+          "hiSay": "Thaalee",
+          "note": "We eat food from it."
+        },
+        {
+          "emoji": "🧹",
+          "en": "Broom",
+          "te": "చీపురు",
+          "teSay": "Cheepuru",
+          "hi": "झाड़ू",
+          "hiSay": "Jhaaroo",
+          "note": "We sweep the floor with it."
+        },
+        {
+          "emoji": "🕰️",
+          "en": "Clock",
+          "te": "గడియారం",
+          "teSay": "Gadiyaaram",
+          "hi": "घड़ी",
+          "hiSay": "Gharee",
+          "note": "Tells us the time."
+        },
+        {
+          "emoji": "📺",
+          "en": "Television",
+          "te": "టీవీ",
+          "teSay": "Teevee",
+          "hi": "टीवी",
+          "hiSay": "Teevee",
+          "note": "We watch it with the family."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Which room?",
+      "prompt": "Tap a picture, then tap where it belongs.",
+      "groups": [
+        {
+          "id": "kitchen",
+          "label": "Kitchen",
+          "emoji": "🍳"
+        },
+        {
+          "id": "bedroom",
+          "label": "Bedroom",
+          "emoji": "🛏️"
+        },
+        {
+          "id": "bathroom",
+          "label": "Bathroom",
+          "emoji": "🛁"
+        },
+        {
+          "id": "living",
+          "label": "Living room",
+          "emoji": "🛋️"
+        }
+      ],
+      "items": [
+        {
+          "label": "Pan",
+          "emoji": "🍳",
+          "group": "kitchen"
+        },
+        {
+          "label": "Plate",
+          "emoji": "🍽️",
+          "group": "kitchen"
+        },
+        {
+          "label": "Bed",
+          "emoji": "🛏️",
+          "group": "bedroom"
+        },
+        {
+          "label": "Soap",
+          "emoji": "🧼",
+          "group": "bathroom"
+        },
+        {
+          "label": "Toothbrush",
+          "emoji": "🪥",
+          "group": "bathroom"
+        },
+        {
+          "label": "Sofa",
+          "emoji": "🛋️",
+          "group": "living"
+        },
+        {
+          "label": "Television",
+          "emoji": "📺",
+          "group": "living"
+        }
+      ]
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "🏘️"
+      ],
+      "text": "Homes are of many kinds: a hut made of mud and grass, a house of bricks, a flat in a tall building, even a houseboat on water. Each room has its own work: we cook in the kitchen, sleep in the bedroom and bathe in the bathroom.",
+      "points": [
+        "Keep your home clean: put things back in their place.",
+        "Windows bring in fresh air and sunlight.",
+        "Every member of the family helps at home."
+      ],
+      "remember": "A home keeps us safe. We cook in the kitchen, sleep in the bedroom and bathe in the bathroom."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "🧸"
+      ],
+      "text": "Be a home helper today.",
+      "steps": [
+        "Put your toys back in their place.",
+        "Help fold one cloth.",
+        "Open a window in the morning for fresh air."
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "What would happen if a house had no windows?",
+      "hint": "Think of light and air.",
+      "idea": "The rooms would be dark and stuffy. Windows let in sunlight and fresh air."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the door.",
+        "options": [
+          {
+            "label": "Plate",
+            "emoji": "🍽️"
+          },
+          {
+            "label": "Bed",
+            "emoji": "🛏️"
+          },
+          {
+            "label": "Door",
+            "emoji": "🚪"
+          }
+        ],
+        "answer": "Door",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "We open it to go in and out.",
+          "In Telugu it is తలుపు (Talupu); in Hindi दरवाज़ा (Darvaazaa)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the window.",
+        "options": [
+          {
+            "label": "Broom",
+            "emoji": "🧹"
+          },
+          {
+            "label": "Window",
+            "emoji": "🪟"
+          },
+          {
+            "label": "Television",
+            "emoji": "📺"
+          }
+        ],
+        "answer": "Window",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Lets in light and air.",
+          "In Telugu it is కిటికీ (Kitikee); in Hindi खिड़की (Khirkee)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the bed.",
+        "options": [
+          {
+            "label": "Bed",
+            "emoji": "🛏️"
+          },
+          {
+            "label": "Chair",
+            "emoji": "🪑"
+          },
+          {
+            "label": "Door",
+            "emoji": "🚪"
+          }
+        ],
+        "answer": "Bed",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "We sleep on it.",
+          "In Telugu it is మంచం (Mancham); in Hindi पलंग (Palang)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What do we open to go into the house?",
+        "options": [
+          {
+            "label": "Broom",
+            "emoji": "🧹"
+          },
+          {
+            "label": "Door",
+            "emoji": "🚪"
+          },
+          {
+            "label": "Television",
+            "emoji": "📺"
+          }
+        ],
+        "answer": "Door",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We open it to go in and out.",
+          "It begins with the sound \"D\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What lets light and air into a room?",
+        "options": [
+          {
+            "label": "Window",
+            "emoji": "🪟"
+          },
+          {
+            "label": "Chair",
+            "emoji": "🪑"
+          },
+          {
+            "label": "Door",
+            "emoji": "🚪"
+          }
+        ],
+        "answer": "Window",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Lets in light and air.",
+          "It begins with the sound \"W\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What do we sleep on?",
+        "options": [
+          {
+            "label": "Clock",
+            "emoji": "🕰️"
+          },
+          {
+            "label": "Plate",
+            "emoji": "🍽️"
+          },
+          {
+            "label": "Bed",
+            "emoji": "🛏️"
+          }
+        ],
+        "answer": "Bed",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We sleep on it.",
+          "It begins with the sound \"B\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say కుర్చీ (Kurchee). Which one is it?",
+        "options": [
+          {
+            "label": "Clock",
+            "emoji": "🕰️"
+          },
+          {
+            "label": "Plate",
+            "emoji": "🍽️"
+          },
+          {
+            "label": "Chair",
+            "emoji": "🪑"
+          }
+        ],
+        "answer": "Chair",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "We sit on it.",
+          "In Hindi it is कुर्सी (Kursee)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say थाली (Thaalee). Which one is it?",
+        "options": [
+          {
+            "label": "Television",
+            "emoji": "📺"
+          },
+          {
+            "label": "Plate",
+            "emoji": "🍽️"
+          },
+          {
+            "label": "Window",
+            "emoji": "🪟"
+          }
+        ],
+        "answer": "Plate",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "We eat food from it.",
+          "In Telugu it is కంచం (Kancham)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What do we sit on at the table?",
+        "options": [
+          {
+            "label": "Chair",
+            "emoji": "🪑"
+          },
+          {
+            "label": "Broom",
+            "emoji": "🧹"
+          },
+          {
+            "label": "Bed",
+            "emoji": "🛏️"
+          }
+        ],
+        "answer": "Chair",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We sit on it.",
+          "It begins with the sound \"C\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What do we eat food from?",
+        "options": [
+          {
+            "label": "Door",
+            "emoji": "🚪"
+          },
+          {
+            "label": "Clock",
+            "emoji": "🕰️"
+          },
+          {
+            "label": "Plate",
+            "emoji": "🍽️"
+          }
+        ],
+        "answer": "Plate",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We eat food from it.",
+          "It begins with the sound \"P\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"broom\"?",
+        "options": [
+          {
+            "label": "Door",
+            "emoji": "🚪"
+          },
+          {
+            "label": "Clock",
+            "emoji": "🕰️"
+          },
+          {
+            "label": "Broom",
+            "emoji": "🧹"
+          }
+        ],
+        "answer": "Broom",
+        "hintLadder": [
+          "Look at each picture.",
+          "We sweep the floor with it.",
+          "Telugu: చీపురు · Hindi: झाड़ू."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"clock\"?",
+        "options": [
+          {
+            "label": "Window",
+            "emoji": "🪟"
+          },
+          {
+            "label": "Clock",
+            "emoji": "🕰️"
+          },
+          {
+            "label": "Chair",
+            "emoji": "🪑"
+          }
+        ],
+        "answer": "Clock",
+        "hintLadder": [
+          "Look at each picture.",
+          "Tells us the time.",
+          "Telugu: గడియారం · Hindi: घड़ी."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone the rooms in your home and one thing we do in each room.",
+  "revisionCard": {
+    "summary": "A home keeps us safe. We cook in the kitchen, sleep in the bedroom and bathe in the bathroom.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · EVS · Home and shelter",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8",
+      "LinguKid src/data/homeKitchenData.ts (words, Telugu and Hindi names checked)"
+    ]
+  }
+}

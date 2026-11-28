@@ -1,0 +1,504 @@
+{
+  "id": "evs-00-my-body",
+  "subject": "evs",
+  "cls": "PP1",
+  "name": "My Body",
+  "grade": 0,
+  "strand": "me",
+  "prerequisites": [],
+  "whatIsIt": "My body has many parts. Each part helps me do something: see, hear, smell, taste, touch, walk.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🧒",
+        "🪞"
+      ],
+      "text": "Stand in front of a mirror. Wave your hands. Blink your eyes. Wiggle your toes!",
+      "question": "Which parts of your body can you move right now?"
+    },
+    {
+      "kind": "cards",
+      "title": "Parts of my body",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "👀",
+          "en": "Eyes",
+          "te": "కళ్ళు",
+          "teSay": "Kallu",
+          "hi": "आँखें",
+          "hiSay": "Aankhen",
+          "note": "We see with our eyes."
+        },
+        {
+          "emoji": "👂",
+          "en": "Ears",
+          "te": "చెవులు",
+          "teSay": "Chevulu",
+          "hi": "कान",
+          "hiSay": "Kaan",
+          "note": "We hear with our ears."
+        },
+        {
+          "emoji": "👃",
+          "en": "Nose",
+          "te": "ముక్కు",
+          "teSay": "Mukku",
+          "hi": "नाक",
+          "hiSay": "Naak",
+          "note": "We smell flowers with our nose."
+        },
+        {
+          "emoji": "👅",
+          "en": "Tongue",
+          "te": "నాలుక",
+          "teSay": "Naaluka",
+          "hi": "जीभ",
+          "hiSay": "Jeebh",
+          "note": "We taste food with our tongue."
+        },
+        {
+          "emoji": "🤲",
+          "en": "Hands",
+          "te": "చేతులు",
+          "teSay": "Chētulu",
+          "hi": "हाथ",
+          "hiSay": "Haath",
+          "note": "We hold, touch and clap with our hands."
+        },
+        {
+          "emoji": "🦵",
+          "en": "Legs",
+          "te": "కాళ్ళు",
+          "teSay": "Kaallu",
+          "hi": "पैर",
+          "hiSay": "Pair",
+          "note": "We walk, run and jump with our legs."
+        },
+        {
+          "emoji": "🦷",
+          "en": "Teeth",
+          "te": "పళ్ళు",
+          "teSay": "Pallu",
+          "hi": "दाँत",
+          "hiSay": "Daant",
+          "note": "We bite and chew food with our teeth."
+        },
+        {
+          "emoji": "👄",
+          "en": "Mouth",
+          "te": "నోరు",
+          "teSay": "Nōru",
+          "hi": "मुँह",
+          "hiSay": "Munh",
+          "note": "We eat and talk with our mouth."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "What does it do?",
+      "prompt": "Tap a body part, then tap what it helps us do.",
+      "pairs": [
+        {
+          "emoji": "👀",
+          "left": "Eyes",
+          "right": "See"
+        },
+        {
+          "emoji": "👂",
+          "left": "Ears",
+          "right": "Hear"
+        },
+        {
+          "emoji": "👃",
+          "left": "Nose",
+          "right": "Smell"
+        },
+        {
+          "emoji": "👅",
+          "left": "Tongue",
+          "right": "Taste"
+        },
+        {
+          "emoji": "🤲",
+          "left": "Hands",
+          "right": "Touch"
+        },
+        {
+          "emoji": "🦵",
+          "left": "Legs",
+          "right": "Walk"
+        }
+      ]
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "🧒"
+      ],
+      "text": "Our body is a wonderful gift. Eyes, ears, nose, tongue and skin are our five senses: they tell us about the world.",
+      "points": [
+        "Eyes see, ears hear, nose smells, tongue tastes, skin feels.",
+        "Hands and legs help us work and play.",
+        "We keep our body clean and safe."
+      ],
+      "remember": "Eyes see, ears hear, nose smells, tongue tastes, hands touch, legs walk."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "🙈"
+      ],
+      "text": "Play 'touch and tell' with someone at home.",
+      "steps": [
+        "Close your eyes.",
+        "Touch something soft, then something hard.",
+        "Say: soft or hard?",
+        "Open your eyes and check!"
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "How would you find your way if you closed your eyes?",
+      "hint": "Think of your hands and ears.",
+      "idea": "We can feel with our hands and listen with our ears. Our senses help each other."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the eyes.",
+        "options": [
+          {
+            "label": "Hands",
+            "emoji": "🤲"
+          },
+          {
+            "label": "Nose",
+            "emoji": "👃"
+          },
+          {
+            "label": "Eyes",
+            "emoji": "👀"
+          }
+        ],
+        "answer": "Eyes",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "We see with our eyes.",
+          "In Telugu it is కళ్ళు (Kallu); in Hindi आँखें (Aankhen)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the ears.",
+        "options": [
+          {
+            "label": "Legs",
+            "emoji": "🦵"
+          },
+          {
+            "label": "Ears",
+            "emoji": "👂"
+          },
+          {
+            "label": "Mouth",
+            "emoji": "👄"
+          }
+        ],
+        "answer": "Ears",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "We hear with our ears.",
+          "In Telugu it is చెవులు (Chevulu); in Hindi कान (Kaan)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the nose.",
+        "options": [
+          {
+            "label": "Nose",
+            "emoji": "👃"
+          },
+          {
+            "label": "Tongue",
+            "emoji": "👅"
+          },
+          {
+            "label": "Eyes",
+            "emoji": "👀"
+          }
+        ],
+        "answer": "Nose",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "We smell flowers with our nose.",
+          "In Telugu it is ముక్కు (Mukku); in Hindi नाक (Naak)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What do we see with?",
+        "options": [
+          {
+            "label": "Legs",
+            "emoji": "🦵"
+          },
+          {
+            "label": "Eyes",
+            "emoji": "👀"
+          },
+          {
+            "label": "Mouth",
+            "emoji": "👄"
+          }
+        ],
+        "answer": "Eyes",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We see with our eyes.",
+          "It begins with the sound \"E\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What do we hear music with?",
+        "options": [
+          {
+            "label": "Ears",
+            "emoji": "👂"
+          },
+          {
+            "label": "Tongue",
+            "emoji": "👅"
+          },
+          {
+            "label": "Eyes",
+            "emoji": "👀"
+          }
+        ],
+        "answer": "Ears",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We hear with our ears.",
+          "It begins with the sound \"E\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What do we smell a flower with?",
+        "options": [
+          {
+            "label": "Teeth",
+            "emoji": "🦷"
+          },
+          {
+            "label": "Hands",
+            "emoji": "🤲"
+          },
+          {
+            "label": "Nose",
+            "emoji": "👃"
+          }
+        ],
+        "answer": "Nose",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We smell flowers with our nose.",
+          "It begins with the sound \"N\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say నాలుక (Naaluka). Which one is it?",
+        "options": [
+          {
+            "label": "Teeth",
+            "emoji": "🦷"
+          },
+          {
+            "label": "Hands",
+            "emoji": "🤲"
+          },
+          {
+            "label": "Tongue",
+            "emoji": "👅"
+          }
+        ],
+        "answer": "Tongue",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "We taste food with our tongue.",
+          "In Hindi it is जीभ (Jeebh)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say हाथ (Haath). Which one is it?",
+        "options": [
+          {
+            "label": "Mouth",
+            "emoji": "👄"
+          },
+          {
+            "label": "Hands",
+            "emoji": "🤲"
+          },
+          {
+            "label": "Ears",
+            "emoji": "👂"
+          }
+        ],
+        "answer": "Hands",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "We hold, touch and clap with our hands.",
+          "In Telugu it is చేతులు (Chētulu)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What tells us a mango is sweet?",
+        "options": [
+          {
+            "label": "Tongue",
+            "emoji": "👅"
+          },
+          {
+            "label": "Legs",
+            "emoji": "🦵"
+          },
+          {
+            "label": "Nose",
+            "emoji": "👃"
+          }
+        ],
+        "answer": "Tongue",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We taste food with our tongue.",
+          "It begins with the sound \"T\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What do we clap with?",
+        "options": [
+          {
+            "label": "Eyes",
+            "emoji": "👀"
+          },
+          {
+            "label": "Teeth",
+            "emoji": "🦷"
+          },
+          {
+            "label": "Hands",
+            "emoji": "🤲"
+          }
+        ],
+        "answer": "Hands",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We hold, touch and clap with our hands.",
+          "It begins with the sound \"H\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"legs\"?",
+        "options": [
+          {
+            "label": "Eyes",
+            "emoji": "👀"
+          },
+          {
+            "label": "Teeth",
+            "emoji": "🦷"
+          },
+          {
+            "label": "Legs",
+            "emoji": "🦵"
+          }
+        ],
+        "answer": "Legs",
+        "hintLadder": [
+          "Look at each picture.",
+          "We walk, run and jump with our legs.",
+          "Telugu: కాళ్ళు · Hindi: पैर."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"teeth\"?",
+        "options": [
+          {
+            "label": "Ears",
+            "emoji": "👂"
+          },
+          {
+            "label": "Teeth",
+            "emoji": "🦷"
+          },
+          {
+            "label": "Tongue",
+            "emoji": "👅"
+          }
+        ],
+        "answer": "Teeth",
+        "hintLadder": [
+          "Look at each picture.",
+          "We bite and chew food with our teeth.",
+          "Telugu: పళ్ళు · Hindi: दाँत."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Point to your eyes, ears, nose, tongue and hands, and tell someone at home what each one does.",
+  "revisionCard": {
+    "summary": "Eyes see, ears hear, nose smells, tongue tastes, hands touch, legs walk.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · EVS · Me and my body",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8"
+    ]
+  }
+}

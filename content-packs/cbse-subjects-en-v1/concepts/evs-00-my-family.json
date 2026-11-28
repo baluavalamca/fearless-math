@@ -1,0 +1,497 @@
+{
+  "id": "evs-00-my-family",
+  "subject": "evs",
+  "cls": "PP1",
+  "name": "My Family",
+  "grade": 0,
+  "strand": "family",
+  "prerequisites": [],
+  "whatIsIt": "A family is the people we live with and who love and care for us.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "👨‍👩‍👧‍👦",
+        "🏠"
+      ],
+      "text": "Look at this family. A mother, a father and two children live in one home. Grandparents often live with us too.",
+      "question": "Who lives in your home with you?"
+    },
+    {
+      "kind": "cards",
+      "title": "People in my family",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "Mother",
+          "te": "అమ్మ",
+          "teSay": "Amma",
+          "hi": "माँ",
+          "hiSay": "Maan",
+          "note": "Mother loves and cares for us."
+        },
+        {
+          "emoji": "👨",
+          "en": "Father",
+          "te": "నాన్న",
+          "teSay": "Naanna",
+          "hi": "पिता",
+          "hiSay": "Pitaa",
+          "note": "Father loves and cares for us."
+        },
+        {
+          "emoji": "👵",
+          "en": "Grandmother",
+          "te": "నానమ్మ",
+          "teSay": "Naanamma",
+          "hi": "दादी",
+          "hiSay": "Daadee",
+          "note": "Father's mother. Mother's mother is అమ్మమ్మ / नानी."
+        },
+        {
+          "emoji": "👴",
+          "en": "Grandfather",
+          "te": "తాతయ్య",
+          "teSay": "Taatayya",
+          "hi": "दादा",
+          "hiSay": "Daadaa",
+          "note": "Father's father. Mother's father is also తాతయ్య / नाना."
+        },
+        {
+          "emoji": "👦",
+          "en": "Brother",
+          "te": "అన్నయ్య",
+          "teSay": "Annayya",
+          "hi": "भाई",
+          "hiSay": "Bhaaee",
+          "note": "An elder brother is అన్నయ్య; a younger one is తమ్ముడు."
+        },
+        {
+          "emoji": "👧",
+          "en": "Sister",
+          "te": "అక్క",
+          "teSay": "Akka",
+          "hi": "बहन",
+          "hiSay": "Bahan",
+          "note": "An elder sister is అక్క; a younger one is చెల్లి."
+        },
+        {
+          "emoji": "👶",
+          "en": "Baby",
+          "te": "బిడ్డ",
+          "teSay": "Bidda",
+          "hi": "शिशु",
+          "hiSay": "Shishu",
+          "note": "The youngest one in the family."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Big family or small family?",
+      "prompt": "Tap a family, then tap its kind.",
+      "groups": [
+        {
+          "id": "small",
+          "label": "Small family",
+          "emoji": "👪"
+        },
+        {
+          "id": "big",
+          "label": "Big family",
+          "emoji": "🏡"
+        }
+      ],
+      "items": [
+        {
+          "label": "Mother, father and one child",
+          "emoji": "👪",
+          "group": "small"
+        },
+        {
+          "label": "Mother and her daughter",
+          "emoji": "👩‍👧",
+          "group": "small"
+        },
+        {
+          "label": "Grandparents, parents, uncle, aunt and cousins",
+          "emoji": "🏡",
+          "group": "big"
+        },
+        {
+          "label": "Grandmother, grandfather, parents and three children",
+          "emoji": "👵",
+          "group": "big"
+        }
+      ],
+      "after": "Some families are small and some are big. Every family loves and cares."
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "❤️"
+      ],
+      "text": "Every family is different. Some are small, some are big. Some children live with grandparents. What makes a family is love and care.",
+      "points": [
+        "We help at home: we put away toys and set plates.",
+        "We listen to elders and share with little ones.",
+        "We celebrate festivals together."
+      ],
+      "remember": "A family is people who love and care for each other. Small or big, every family is special."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "📷"
+      ],
+      "text": "Make a family picture.",
+      "steps": [
+        "Draw everyone who lives in your home.",
+        "Say each person's name and how they are related to you.",
+        "Ask a grandparent one story from when they were small."
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "How can you help your family every day?",
+      "hint": "Think about toys, plates and plants.",
+      "idea": "I can put my toys away, help set the plates and water the plants."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the mother.",
+        "options": [
+          {
+            "label": "Brother",
+            "emoji": "👦"
+          },
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          },
+          {
+            "label": "Mother",
+            "emoji": "👩"
+          }
+        ],
+        "answer": "Mother",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Mother loves and cares for us.",
+          "In Telugu it is అమ్మ (Amma); in Hindi माँ (Maan)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the father.",
+        "options": [
+          {
+            "label": "Baby",
+            "emoji": "👶"
+          },
+          {
+            "label": "Father",
+            "emoji": "👨"
+          },
+          {
+            "label": "Mother",
+            "emoji": "👩"
+          }
+        ],
+        "answer": "Father",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Father loves and cares for us.",
+          "In Telugu it is నాన్న (Naanna); in Hindi पिता (Pitaa)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the grandmother.",
+        "options": [
+          {
+            "label": "Grandmother",
+            "emoji": "👵"
+          },
+          {
+            "label": "Brother",
+            "emoji": "👦"
+          },
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          }
+        ],
+        "answer": "Grandmother",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Father's mother. Mother's mother is అమ్మమ్మ / नानी.",
+          "In Telugu it is నానమ్మ (Naanamma); in Hindi दादी (Daadee)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Who is called అమ్మ (amma) in Telugu?",
+        "options": [
+          {
+            "label": "Baby",
+            "emoji": "👶"
+          },
+          {
+            "label": "Mother",
+            "emoji": "👩"
+          },
+          {
+            "label": "Father",
+            "emoji": "👨"
+          }
+        ],
+        "answer": "Mother",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Mother loves and cares for us.",
+          "It begins with the sound \"M\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Who is called నాన్న (naanna) in Telugu?",
+        "options": [
+          {
+            "label": "Father",
+            "emoji": "👨"
+          },
+          {
+            "label": "Brother",
+            "emoji": "👦"
+          },
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          }
+        ],
+        "answer": "Father",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Father loves and cares for us.",
+          "It begins with the sound \"F\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "Who is your father's mother?",
+        "options": [
+          {
+            "label": "Mother",
+            "emoji": "👩"
+          },
+          {
+            "label": "Baby",
+            "emoji": "👶"
+          },
+          {
+            "label": "Grandmother",
+            "emoji": "👵"
+          }
+        ],
+        "answer": "Grandmother",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Father's mother. Mother's mother is అమ్మమ్మ / नानी.",
+          "It begins with the sound \"G\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say తాతయ్య (Taatayya). Which one is it?",
+        "options": [
+          {
+            "label": "Mother",
+            "emoji": "👩"
+          },
+          {
+            "label": "Baby",
+            "emoji": "👶"
+          },
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          }
+        ],
+        "answer": "Grandfather",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "Father's father. Mother's father is also తాతయ్య / नाना.",
+          "In Hindi it is दादा (Daadaa)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say भाई (Bhaaee). Which one is it?",
+        "options": [
+          {
+            "label": "Grandmother",
+            "emoji": "👵"
+          },
+          {
+            "label": "Brother",
+            "emoji": "👦"
+          },
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          }
+        ],
+        "answer": "Brother",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "An elder brother is అన్నయ్య; a younger one is తమ్ముడు.",
+          "In Telugu it is అన్నయ్య (Annayya)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Who is your father's father?",
+        "options": [
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          },
+          {
+            "label": "Mother",
+            "emoji": "👩"
+          },
+          {
+            "label": "Baby",
+            "emoji": "👶"
+          }
+        ],
+        "answer": "Grandfather",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Father's father. Mother's father is also తాతయ్య / नाना.",
+          "It begins with the sound \"G\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "A boy who has the same mother and father as you is your…",
+        "options": [
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          },
+          {
+            "label": "Grandmother",
+            "emoji": "👵"
+          },
+          {
+            "label": "Brother",
+            "emoji": "👦"
+          }
+        ],
+        "answer": "Brother",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "An elder brother is అన్నయ్య; a younger one is తమ్ముడు.",
+          "It begins with the sound \"B\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"sister\"?",
+        "options": [
+          {
+            "label": "Grandfather",
+            "emoji": "👴"
+          },
+          {
+            "label": "Grandmother",
+            "emoji": "👵"
+          },
+          {
+            "label": "Sister",
+            "emoji": "👧"
+          }
+        ],
+        "answer": "Sister",
+        "hintLadder": [
+          "Look at each picture.",
+          "An elder sister is అక్క; a younger one is చెల్లి.",
+          "Telugu: అక్క · Hindi: बहन."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"baby\"?",
+        "options": [
+          {
+            "label": "Sister",
+            "emoji": "👧"
+          },
+          {
+            "label": "Baby",
+            "emoji": "👶"
+          },
+          {
+            "label": "Mother",
+            "emoji": "👩"
+          }
+        ],
+        "answer": "Baby",
+        "hintLadder": [
+          "Look at each picture.",
+          "The youngest one in the family.",
+          "Telugu: బిడ్డ · Hindi: शिशु."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone the names of the people in your family and how each one is related to you.",
+  "revisionCard": {
+    "summary": "A family is people who love and care for each other. Small or big, every family is special.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · EVS · My family",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8"
+    ]
+  }
+}

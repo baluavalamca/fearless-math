@@ -1,0 +1,636 @@
+{
+  "id": "eng-00-letters-a-m",
+  "subject": "english",
+  "cls": "PP1",
+  "name": "Letter Sounds A to M",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [],
+  "whatIsIt": "Every letter has a name and a sound. A says /a/ as in apple, B says /b/ as in ball.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊 and say each letter's sound, then the word.",
+      "items": [
+        {
+          "text": "A a",
+          "lang": "en",
+          "say": "a, as in apple",
+          "en": "apple",
+          "emoji": "🍎"
+        },
+        {
+          "text": "B b",
+          "lang": "en",
+          "say": "buh, as in ball",
+          "en": "ball",
+          "emoji": "⚽"
+        },
+        {
+          "text": "C c",
+          "lang": "en",
+          "say": "kuh, as in cat",
+          "en": "cat",
+          "emoji": "🐈"
+        },
+        {
+          "text": "D d",
+          "lang": "en",
+          "say": "duh, as in dog",
+          "en": "dog",
+          "emoji": "🐕"
+        },
+        {
+          "text": "E e",
+          "lang": "en",
+          "say": "e, as in egg",
+          "en": "egg",
+          "emoji": "🥚"
+        },
+        {
+          "text": "F f",
+          "lang": "en",
+          "say": "fff, as in fish",
+          "en": "fish",
+          "emoji": "🐟"
+        },
+        {
+          "text": "G g",
+          "lang": "en",
+          "say": "guh, as in goat",
+          "en": "goat",
+          "emoji": "🐐"
+        },
+        {
+          "text": "H h",
+          "lang": "en",
+          "say": "huh, as in hat",
+          "en": "hat",
+          "emoji": "🎩"
+        },
+        {
+          "text": "I i",
+          "lang": "en",
+          "say": "i, as in insect",
+          "en": "insect",
+          "emoji": "🐛"
+        },
+        {
+          "text": "J j",
+          "lang": "en",
+          "say": "juh, as in juice",
+          "en": "juice",
+          "emoji": "🧃"
+        },
+        {
+          "text": "K k",
+          "lang": "en",
+          "say": "kuh, as in kite",
+          "en": "kite",
+          "emoji": "🪁"
+        },
+        {
+          "text": "L l",
+          "lang": "en",
+          "say": "lll, as in lion",
+          "en": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "text": "M m",
+          "lang": "en",
+          "say": "mmm, as in mango",
+          "en": "mango",
+          "emoji": "🥭"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "A to M",
+      "lang": "en",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "A a",
+          "B b",
+          "C c",
+          "D d",
+          "E e"
+        ],
+        [
+          "F f",
+          "G g",
+          "H h",
+          "I i"
+        ],
+        [
+          "J j",
+          "K k",
+          "L l",
+          "M m"
+        ]
+      ],
+      "note": "Big letters (capitals) and small letters make the same sound."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "🍎",
+          "en": "Apple",
+          "te": "ఆపిల్",
+          "teSay": "Aapil",
+          "hi": "सेब",
+          "hiSay": "Seb",
+          "note": "A for apple"
+        },
+        {
+          "emoji": "⚽",
+          "en": "Ball",
+          "te": "బంతి",
+          "teSay": "Banti",
+          "hi": "गेंद",
+          "hiSay": "Gend",
+          "note": "B for ball"
+        },
+        {
+          "emoji": "🐈",
+          "en": "Cat",
+          "te": "పిల్లి",
+          "teSay": "Pilli",
+          "hi": "बिल्ली",
+          "hiSay": "Billee",
+          "note": "C for cat"
+        },
+        {
+          "emoji": "🐕",
+          "en": "Dog",
+          "te": "కుక్క",
+          "teSay": "Kukka",
+          "hi": "कुत्ता",
+          "hiSay": "Kuttaa",
+          "note": "D for dog"
+        },
+        {
+          "emoji": "🥚",
+          "en": "Egg",
+          "te": "గుడ్డు",
+          "teSay": "Guddu",
+          "hi": "अंडा",
+          "hiSay": "Andaa",
+          "note": "E for egg"
+        },
+        {
+          "emoji": "🐟",
+          "en": "Fish",
+          "te": "చేప",
+          "teSay": "Chēpa",
+          "hi": "मछली",
+          "hiSay": "Machhlee",
+          "note": "F for fish"
+        },
+        {
+          "emoji": "🐐",
+          "en": "Goat",
+          "te": "మేక",
+          "teSay": "Mēka",
+          "hi": "बकरी",
+          "hiSay": "Bakree",
+          "note": "G for goat"
+        },
+        {
+          "emoji": "🎩",
+          "en": "Hat",
+          "te": "టోపీ",
+          "teSay": "Tōpee",
+          "hi": "टोपी",
+          "hiSay": "Topee",
+          "note": "H for hat"
+        },
+        {
+          "emoji": "🐛",
+          "en": "Insect",
+          "te": "పురుగు",
+          "teSay": "Purugu",
+          "hi": "कीड़ा",
+          "hiSay": "Keeraa",
+          "note": "I for insect"
+        },
+        {
+          "emoji": "🧃",
+          "en": "Juice",
+          "te": "రసం",
+          "teSay": "Rasam",
+          "hi": "रस",
+          "hiSay": "Ras",
+          "note": "J for juice"
+        },
+        {
+          "emoji": "🪁",
+          "en": "Kite",
+          "te": "గాలిపటం",
+          "teSay": "Gaalipatam",
+          "hi": "पतंग",
+          "hiSay": "Patang",
+          "note": "K for kite"
+        },
+        {
+          "emoji": "🦁",
+          "en": "Lion",
+          "te": "సింహం",
+          "teSay": "Sinham",
+          "hi": "शेर",
+          "hiSay": "Sher",
+          "note": "L for lion"
+        },
+        {
+          "emoji": "🥭",
+          "en": "Mango",
+          "te": "మామిడిపండు",
+          "teSay": "Maamidipandu",
+          "hi": "आम",
+          "hiSay": "Aam",
+          "note": "M for mango"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "🍎 ___ for apple",
+          "options": [
+            "E",
+            "J",
+            "A"
+          ],
+          "answer": "A"
+        },
+        {
+          "text": "⚽ ___ for ball",
+          "options": [
+            "M",
+            "B",
+            "H"
+          ],
+          "answer": "B"
+        },
+        {
+          "text": "🐈 ___ for cat",
+          "options": [
+            "C",
+            "K",
+            "D"
+          ],
+          "answer": "C"
+        },
+        {
+          "text": "🐕 ___ for dog",
+          "options": [
+            "A",
+            "G",
+            "D"
+          ],
+          "answer": "D"
+        },
+        {
+          "text": "🥚 ___ for egg",
+          "options": [
+            "J",
+            "E",
+            "D"
+          ],
+          "answer": "E"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write big A and small a five times on paper, then draw an apple."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "\"apple\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "E"
+          },
+          {
+            "label": "J"
+          },
+          {
+            "label": "A"
+          }
+        ],
+        "answer": "A",
+        "hintLadder": [
+          "Say it slowly: apple.",
+          "Listen to the very first sound: \"a\".",
+          "🍎 A for apple."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "\"ball\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "M"
+          },
+          {
+            "label": "B"
+          },
+          {
+            "label": "H"
+          }
+        ],
+        "answer": "B",
+        "hintLadder": [
+          "Say it slowly: ball.",
+          "Listen to the very first sound: \"buh\".",
+          "⚽ B for ball."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "\"cat\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "C"
+          },
+          {
+            "label": "K"
+          },
+          {
+            "label": "D"
+          }
+        ],
+        "answer": "C",
+        "hintLadder": [
+          "Say it slowly: cat.",
+          "Listen to the very first sound: \"kuh\".",
+          "🐈 C for cat."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is \"dog\"?",
+        "options": [
+          {
+            "label": "apple",
+            "emoji": "🍎"
+          },
+          {
+            "label": "goat",
+            "emoji": "🐐"
+          },
+          {
+            "label": "dog",
+            "emoji": "🐕"
+          }
+        ],
+        "answer": "dog",
+        "hintLadder": [
+          "Say the word: dog.",
+          "It begins with D.",
+          "It means dog."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is \"egg\"?",
+        "options": [
+          {
+            "label": "juice",
+            "emoji": "🧃"
+          },
+          {
+            "label": "egg",
+            "emoji": "🥚"
+          },
+          {
+            "label": "dog",
+            "emoji": "🐕"
+          }
+        ],
+        "answer": "egg",
+        "hintLadder": [
+          "Say the word: egg.",
+          "It begins with E.",
+          "It means egg."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "\"fish\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "F"
+          },
+          {
+            "label": "H"
+          },
+          {
+            "label": "M"
+          }
+        ],
+        "answer": "F",
+        "hintLadder": [
+          "Say it slowly: fish.",
+          "Listen to the very first sound: \"fff\".",
+          "🐟 F for fish."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with G?",
+        "options": [
+          {
+            "label": "kite",
+            "emoji": "🪁"
+          },
+          {
+            "label": "cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "goat",
+            "emoji": "🐐"
+          }
+        ],
+        "answer": "goat",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"guh\".",
+          "It is the word for goat."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with H?",
+        "options": [
+          {
+            "label": "fish",
+            "emoji": "🐟"
+          },
+          {
+            "label": "hat",
+            "emoji": "🎩"
+          },
+          {
+            "label": "apple",
+            "emoji": "🍎"
+          }
+        ],
+        "answer": "hat",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"huh\".",
+          "It is the word for hat."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "\"insect\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "I"
+          },
+          {
+            "label": "D"
+          },
+          {
+            "label": "J"
+          }
+        ],
+        "answer": "I",
+        "hintLadder": [
+          "Say it slowly: insect.",
+          "Listen to the very first sound: \"i\".",
+          "🐛 I for insect."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is \"juice\"?",
+        "options": [
+          {
+            "label": "goat",
+            "emoji": "🐐"
+          },
+          {
+            "label": "mango",
+            "emoji": "🥭"
+          },
+          {
+            "label": "juice",
+            "emoji": "🧃"
+          }
+        ],
+        "answer": "juice",
+        "hintLadder": [
+          "Say the word: juice.",
+          "It begins with J.",
+          "It means juice."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with K?",
+        "options": [
+          {
+            "label": "cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "kite",
+            "emoji": "🪁"
+          },
+          {
+            "label": "juice",
+            "emoji": "🧃"
+          }
+        ],
+        "answer": "kite",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"kuh\".",
+          "It is the word for kite."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "\"lion\" Which letter does it begin with?",
+        "options": [
+          {
+            "label": "L"
+          },
+          {
+            "label": "A"
+          },
+          {
+            "label": "F"
+          }
+        ],
+        "answer": "L",
+        "hintLadder": [
+          "Say it slowly: lion.",
+          "Listen to the very first sound: \"lll\".",
+          "🦁 L for lion."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the sounds from A to M and one word for each to someone at home.",
+  "revisionCard": {
+    "summary": "A apple, B ball, C cat, D dog, E egg, F fish, G goat, H hat, I insect, J juice, K kite, L lion, M mango.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · English · letters and sounds",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "Jolly Phonics / synthetic phonics practice: letter name + sound + picture word"
+    ]
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "id": "tel-00-hallulu-2",
+  "subject": "telugu",
+  "cls": "PP2",
+  "name": "హల్లులు 2 · ప to ఱ",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-00-hallulu-1"
+  ],
+  "whatIsIt": "The rest of the consonants: the lip family ప–మ, then య ర ల వ, శ ష స హ, and ళ క్ష ఱ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each consonant. Then say the word.",
+      "items": [
+        {
+          "text": "ప",
+          "lang": "te",
+          "say": "Pa, as in Paamu",
+          "en": "snake",
+          "emoji": "🐍"
+        },
+        {
+          "text": "ఫ",
+          "lang": "te",
+          "say": "Pha, as in Phalam",
+          "en": "fruit",
+          "emoji": "🍎"
+        },
+        {
+          "text": "బ",
+          "lang": "te",
+          "say": "Ba, as in Banti",
+          "en": "ball",
+          "emoji": "⚽"
+        },
+        {
+          "text": "భ",
+          "lang": "te",
+          "say": "Bha, as in Bhavanam",
+          "en": "building",
+          "emoji": "🏢"
+        },
+        {
+          "text": "మ",
+          "lang": "te",
+          "say": "Ma, as in Maamidi",
+          "en": "mango",
+          "emoji": "🥭"
+        },
+        {
+          "text": "ర",
+          "lang": "te",
+          "say": "Ra, as in Railu",
+          "en": "train",
+          "emoji": "🚂"
+        },
+        {
+          "text": "ల",
+          "lang": "te",
+          "say": "La, as in Lēdi",
+          "en": "deer",
+          "emoji": "🦌"
+        },
+        {
+          "text": "వ",
+          "lang": "te",
+          "say": "Va, as in Vankaaya",
+          "en": "brinjal",
+          "emoji": "🍆"
+        },
+        {
+          "text": "శ",
+          "lang": "te",
+          "say": "Sha, as in Shankham",
+          "en": "conch",
+          "emoji": "🐚"
+        },
+        {
+          "text": "స",
+          "lang": "te",
+          "say": "Sa, as in Sinham",
+          "en": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "text": "హ",
+          "lang": "te",
+          "say": "Ha, as in Hansa",
+          "en": "swan",
+          "emoji": "🦢"
+        },
+        {
+          "text": "య",
+          "lang": "te",
+          "say": "Ya, as in Yantram",
+          "en": "machine",
+          "emoji": "⚙️"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "ప to ఱ",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "ప",
+          "ఫ",
+          "బ",
+          "భ",
+          "మ"
+        ],
+        [
+          "య",
+          "ర",
+          "ల",
+          "వ"
+        ],
+        [
+          "శ",
+          "ష",
+          "స",
+          "హ"
+        ],
+        [
+          "ళ",
+          "క్ష",
+          "ఱ"
+        ]
+      ],
+      "note": "క్ష is two letters joined (క + ష). ఱ is an old letter; today we mostly write ర."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "🐍",
+          "en": "snake",
+          "te": "పాము",
+          "teSay": "Paamu",
+          "note": "ప for పాము"
+        },
+        {
+          "emoji": "🍎",
+          "en": "fruit",
+          "te": "ఫలం",
+          "teSay": "Phalam",
+          "note": "ఫ for ఫలం"
+        },
+        {
+          "emoji": "⚽",
+          "en": "ball",
+          "te": "బంతి",
+          "teSay": "Banti",
+          "note": "బ for బంతి"
+        },
+        {
+          "emoji": "🏢",
+          "en": "building",
+          "te": "భవనం",
+          "teSay": "Bhavanam",
+          "note": "భ for భవనం"
+        },
+        {
+          "emoji": "🥭",
+          "en": "mango",
+          "te": "మామిడి",
+          "teSay": "Maamidi",
+          "note": "మ for మామిడి"
+        },
+        {
+          "emoji": "🚂",
+          "en": "train",
+          "te": "రైలు",
+          "teSay": "Railu",
+          "note": "ర for రైలు"
+        },
+        {
+          "emoji": "🦌",
+          "en": "deer",
+          "te": "లేడి",
+          "teSay": "Lēdi",
+          "note": "ల for లేడి"
+        },
+        {
+          "emoji": "🍆",
+          "en": "brinjal",
+          "te": "వంకాయ",
+          "teSay": "Vankaaya",
+          "note": "వ for వంకాయ"
+        },
+        {
+          "emoji": "🐚",
+          "en": "conch",
+          "te": "శంఖం",
+          "teSay": "Shankham",
+          "note": "శ for శంఖం"
+        },
+        {
+          "emoji": "🦁",
+          "en": "lion",
+          "te": "సింహం",
+          "teSay": "Sinham",
+          "note": "స for సింహం"
+        },
+        {
+          "emoji": "🦢",
+          "en": "swan",
+          "te": "హంస",
+          "teSay": "Hansa",
+          "note": "హ for హంస"
+        },
+        {
+          "emoji": "⚙️",
+          "en": "machine",
+          "te": "యంత్రం",
+          "teSay": "Yantram",
+          "note": "య for యంత్రం"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "🐍 ___ for పాము (snake)",
+          "options": [
+            "మ",
+            "శ",
+            "ప"
+          ],
+          "answer": "ప"
+        },
+        {
+          "text": "🍎 ___ for ఫలం (fruit)",
+          "options": [
+            "హ",
+            "ఫ",
+            "ల"
+          ],
+          "answer": "ఫ"
+        },
+        {
+          "text": "⚽ ___ for బంతి (ball)",
+          "options": [
+            "బ",
+            "ష",
+            "ఱ"
+          ],
+          "answer": "బ"
+        },
+        {
+          "text": "🏢 ___ for భవనం (building)",
+          "options": [
+            "ళ",
+            "బ",
+            "భ"
+          ],
+          "answer": "భ"
+        },
+        {
+          "text": "🥭 ___ for మామిడి (mango)",
+          "options": [
+            "ర",
+            "మ",
+            "ప"
+          ],
+          "answer": "మ"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write ప, బ, మ, స, హ on paper. Draw a mango next to మ."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "పాము (Paamu) means snake. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "మ"
+          },
+          {
+            "label": "శ"
+          },
+          {
+            "label": "ప"
+          }
+        ],
+        "answer": "ప",
+        "hintLadder": [
+          "Say it slowly: Paamu.",
+          "Listen to the very first sound: \"Pa\".",
+          "🐍 ప for పాము."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "ఫలం (Phalam) means fruit. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "హ"
+          },
+          {
+            "label": "ఫ"
+          },
+          {
+            "label": "ల"
+          }
+        ],
+        "answer": "ఫ",
+        "hintLadder": [
+          "Say it slowly: Phalam.",
+          "Listen to the very first sound: \"Pha\".",
+          "🍎 ఫ for ఫలం."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "బంతి (Banti) means ball. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "బ"
+          },
+          {
+            "label": "ష"
+          },
+          {
+            "label": "ఱ"
+          }
+        ],
+        "answer": "బ",
+        "hintLadder": [
+          "Say it slowly: Banti.",
+          "Listen to the very first sound: \"Ba\".",
+          "⚽ బ for బంతి."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is భవనం (Bhavanam)?",
+        "options": [
+          {
+            "label": "fruit",
+            "emoji": "🍎"
+          },
+          {
+            "label": "brinjal",
+            "emoji": "🍆"
+          },
+          {
+            "label": "building",
+            "emoji": "🏢"
+          }
+        ],
+        "answer": "building",
+        "hintLadder": [
+          "Say the word: Bhavanam.",
+          "It begins with భ.",
+          "It means building."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is మామిడి (Maamidi)?",
+        "options": [
+          {
+            "label": "swan",
+            "emoji": "🦢"
+          },
+          {
+            "label": "mango",
+            "emoji": "🥭"
+          },
+          {
+            "label": "train",
+            "emoji": "🚂"
+          }
+        ],
+        "answer": "mango",
+        "hintLadder": [
+          "Say the word: Maamidi.",
+          "It begins with మ.",
+          "It means mango."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "రైలు (Railu) means train. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ర"
+          },
+          {
+            "label": "భ"
+          },
+          {
+            "label": "శ"
+          }
+        ],
+        "answer": "ర",
+        "hintLadder": [
+          "Say it slowly: Railu.",
+          "Listen to the very first sound: \"Ra\".",
+          "🚂 ర for రైలు."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with ల (La)?",
+        "options": [
+          {
+            "label": "యంత్రం",
+            "emoji": "⚙️"
+          },
+          {
+            "label": "మామిడి",
+            "emoji": "🥭"
+          },
+          {
+            "label": "లేడి",
+            "emoji": "🦌"
+          }
+        ],
+        "answer": "లేడి",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"La\".",
+          "It is the word for deer."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with వ (Va)?",
+        "options": [
+          {
+            "label": "శంఖం",
+            "emoji": "🐚"
+          },
+          {
+            "label": "వంకాయ",
+            "emoji": "🍆"
+          },
+          {
+            "label": "బంతి",
+            "emoji": "⚽"
+          }
+        ],
+        "answer": "వంకాయ",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Va\".",
+          "It is the word for brinjal."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "శంఖం (Shankham) means conch. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "శ"
+          },
+          {
+            "label": "ళ"
+          },
+          {
+            "label": "బ"
+          }
+        ],
+        "answer": "శ",
+        "hintLadder": [
+          "Say it slowly: Shankham.",
+          "Listen to the very first sound: \"Sha\".",
+          "🐚 శ for శంఖం."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is సింహం (Sinham)?",
+        "options": [
+          {
+            "label": "conch",
+            "emoji": "🐚"
+          },
+          {
+            "label": "ball",
+            "emoji": "⚽"
+          },
+          {
+            "label": "lion",
+            "emoji": "🦁"
+          }
+        ],
+        "answer": "lion",
+        "hintLadder": [
+          "Say the word: Sinham.",
+          "It begins with స.",
+          "It means lion."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with హ (Ha)?",
+        "options": [
+          {
+            "label": "రైలు",
+            "emoji": "🚂"
+          },
+          {
+            "label": "హంస",
+            "emoji": "🦢"
+          },
+          {
+            "label": "పాము",
+            "emoji": "🐍"
+          }
+        ],
+        "answer": "హంస",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Ha\".",
+          "It is the word for swan."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "యంత్రం (Yantram) means machine. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "య"
+          },
+          {
+            "label": "ల"
+          },
+          {
+            "label": "హ"
+          }
+        ],
+        "answer": "య",
+        "hintLadder": [
+          "Say it slowly: Yantram.",
+          "Listen to the very first sound: \"Ya\".",
+          "⚙️ య for యంత్రం."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the consonants from ప to ఱ, with one word for five letters, to someone at home.",
+  "revisionCard": {
+    "summary": "ప పాము, ఫ ఫలం, బ బంతి, భ భవనం, మ మామిడి, య యంత్రం, ర రైలు, ల లేడి, వ వంకాయ, శ శంఖం, స సింహం, హ హంస.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · Telugu · హల్లులు (consonants), part 2",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "BhashaAcadamy PP1 / PP2 Telugu lessons (letter order and words)",
+      "LinguKid src/data/foundationFrameworkData.ts (PP1 vowels, PP2 consonants)"
+    ]
+  }
+}

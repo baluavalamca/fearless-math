@@ -1,0 +1,501 @@
+{
+  "id": "eng-00-opposites",
+  "subject": "english",
+  "cls": "PP2",
+  "name": "Opposites",
+  "grade": 0,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Opposites are pairs of words that mean very different things: big and small, hot and cold.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Say each pair of opposites.",
+      "items": [
+        {
+          "text": "big · small",
+          "lang": "en",
+          "say": "big, small",
+          "en": "an elephant is big, a mouse is small",
+          "emoji": "🐘"
+        },
+        {
+          "text": "hot · cold",
+          "lang": "en",
+          "say": "hot, cold",
+          "en": "fire is hot, ice is cold",
+          "emoji": "🔥"
+        },
+        {
+          "text": "up · down",
+          "lang": "en",
+          "say": "up, down",
+          "en": "a balloon goes up, a ball falls down",
+          "emoji": "🎈"
+        },
+        {
+          "text": "happy · sad",
+          "lang": "en",
+          "say": "happy, sad",
+          "en": "we smile when happy, cry when sad",
+          "emoji": "😀"
+        },
+        {
+          "text": "day · night",
+          "lang": "en",
+          "say": "day, night",
+          "en": "the sun by day, the moon at night",
+          "emoji": "☀️"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Learn the rule",
+      "lang": "en",
+      "rule": "An opposite means the very different thing. If something is not big, it may be small.",
+      "examples": [
+        {
+          "text": "The elephant is big. The mouse is small.",
+          "say": "The elephant is big. The mouse is small.",
+          "en": "🐘 🐭"
+        },
+        {
+          "text": "Tea is hot. Ice cream is cold.",
+          "say": "Tea is hot. Ice cream is cold.",
+          "en": "☕ 🍦"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Opposite words",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🐘",
+          "en": "big",
+          "te": "పెద్ద",
+          "teSay": "Pedda",
+          "hi": "बड़ा",
+          "hiSay": "Baraa"
+        },
+        {
+          "emoji": "🐭",
+          "en": "small",
+          "te": "చిన్న",
+          "teSay": "Chinna",
+          "hi": "छोटा",
+          "hiSay": "Chhotaa"
+        },
+        {
+          "emoji": "🔥",
+          "en": "hot",
+          "te": "వేడి",
+          "teSay": "Vēdi",
+          "hi": "गरम",
+          "hiSay": "Garam"
+        },
+        {
+          "emoji": "🧊",
+          "en": "cold",
+          "te": "చల్లని",
+          "teSay": "Challani",
+          "hi": "ठंडा",
+          "hiSay": "Thandaa"
+        },
+        {
+          "emoji": "😀",
+          "en": "happy",
+          "te": "సంతోషం",
+          "teSay": "Santōsham",
+          "hi": "खुश",
+          "hiSay": "Khush"
+        },
+        {
+          "emoji": "😢",
+          "en": "sad",
+          "te": "బాధ",
+          "teSay": "Baadha",
+          "hi": "दुखी",
+          "hiSay": "Dukhee"
+        },
+        {
+          "emoji": "☀️",
+          "en": "day",
+          "te": "పగలు",
+          "teSay": "Pagalu",
+          "hi": "दिन",
+          "hiSay": "Din"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "te": "రాత్రి",
+          "teSay": "Raatri",
+          "hi": "रात",
+          "hiSay": "Raat"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Find the opposite",
+      "prompt": "Tap a word, then tap its opposite.",
+      "pairs": [
+        {
+          "emoji": "🐘",
+          "left": "big",
+          "right": "small"
+        },
+        {
+          "emoji": "🔥",
+          "left": "hot",
+          "right": "cold"
+        },
+        {
+          "emoji": "🎈",
+          "left": "up",
+          "right": "down"
+        },
+        {
+          "emoji": "😀",
+          "left": "happy",
+          "right": "sad"
+        },
+        {
+          "emoji": "☀️",
+          "left": "day",
+          "right": "night"
+        },
+        {
+          "emoji": "🦒",
+          "left": "tall",
+          "right": "short"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the opposite.",
+      "items": [
+        {
+          "text": "🐘 big ↔ ___",
+          "options": [
+            "small",
+            "hot",
+            "up"
+          ],
+          "answer": "small"
+        },
+        {
+          "text": "🔥 hot ↔ ___",
+          "options": [
+            "sad",
+            "cold",
+            "day"
+          ],
+          "answer": "cold"
+        },
+        {
+          "text": "☀️ day ↔ ___",
+          "options": [
+            "night",
+            "big",
+            "down"
+          ],
+          "answer": "night"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Draw something big and something small, and write 'big' and 'small' under them."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which one is big?",
+        "options": [
+          {
+            "label": "elephant",
+            "emoji": "🐘"
+          },
+          {
+            "label": "mouse",
+            "emoji": "🐭"
+          },
+          {
+            "label": "ant",
+            "emoji": "🐜"
+          }
+        ],
+        "answer": "elephant",
+        "hintLadder": [
+          "Big means very large.",
+          "Which animal is the largest?",
+          "It has a long trunk."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which one is cold?",
+        "options": [
+          {
+            "label": "ice",
+            "emoji": "🧊"
+          },
+          {
+            "label": "fire",
+            "emoji": "🔥"
+          },
+          {
+            "label": "sun",
+            "emoji": "☀️"
+          }
+        ],
+        "answer": "ice",
+        "hintLadder": [
+          "Cold is the opposite of hot.",
+          "It is kept in the freezer.",
+          "Ice is cold."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What is the opposite of 'up'?",
+        "options": [
+          {
+            "label": "down"
+          },
+          {
+            "label": "big"
+          },
+          {
+            "label": "hot"
+          }
+        ],
+        "answer": "down",
+        "hintLadder": [
+          "Point up to the sky. Now point the other way.",
+          "The floor is…",
+          "down"
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What is the opposite of 'happy'?",
+        "options": [
+          {
+            "label": "sad"
+          },
+          {
+            "label": "tall"
+          },
+          {
+            "label": "cold"
+          }
+        ],
+        "answer": "sad",
+        "hintLadder": [
+          "Happy makes us smile.",
+          "When we cry we feel…",
+          "sad"
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What is the opposite of 'day'?",
+        "options": [
+          {
+            "label": "night"
+          },
+          {
+            "label": "sun"
+          },
+          {
+            "label": "up"
+          }
+        ],
+        "answer": "night",
+        "hintLadder": [
+          "The sun shines in the day.",
+          "When do the moon and stars come out?",
+          "night"
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "A giraffe is tall. A puppy is ___.",
+        "options": [
+          {
+            "label": "short"
+          },
+          {
+            "label": "hot"
+          },
+          {
+            "label": "happy"
+          }
+        ],
+        "answer": "short",
+        "hintLadder": [
+          "Tall and ___ are opposites.",
+          "A puppy is not tall.",
+          "short"
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Tea is hot. Ice cream is ___.",
+        "options": [
+          {
+            "label": "cold"
+          },
+          {
+            "label": "big"
+          },
+          {
+            "label": "sad"
+          }
+        ],
+        "answer": "cold",
+        "hintLadder": [
+          "Hot and ___ are opposites.",
+          "Ice cream is kept in the freezer.",
+          "cold"
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is the opposite of 'big'?",
+        "options": [
+          {
+            "label": "small"
+          },
+          {
+            "label": "tall"
+          },
+          {
+            "label": "day"
+          }
+        ],
+        "answer": "small",
+        "hintLadder": [
+          "An elephant is big; a mouse is…",
+          "Think of something tiny.",
+          "small"
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What is the opposite of 'hot'?",
+        "options": [
+          {
+            "label": "cold"
+          },
+          {
+            "label": "sad"
+          },
+          {
+            "label": "up"
+          }
+        ],
+        "answer": "cold",
+        "hintLadder": [
+          "Fire is hot; ice is…",
+          "Think of the freezer.",
+          "cold"
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "What is the opposite of 'night'?",
+        "options": [
+          {
+            "label": "day"
+          },
+          {
+            "label": "down"
+          },
+          {
+            "label": "small"
+          }
+        ],
+        "answer": "day",
+        "hintLadder": [
+          "At night we sleep.",
+          "When the sun shines it is…",
+          "day"
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which one is happy?",
+        "options": [
+          {
+            "label": "😀"
+          },
+          {
+            "label": "😢"
+          },
+          {
+            "label": "😴"
+          }
+        ],
+        "answer": "😀",
+        "hintLadder": [
+          "Happy people smile.",
+          "Look for a big smile.",
+          "😀"
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say a word to someone at home and ask them for its opposite, then swap.",
+  "revisionCard": {
+    "summary": "big–small, hot–cold, up–down, happy–sad, day–night, tall–short.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · English · opposite words",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)"
+    ]
+  }
+}

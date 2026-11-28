@@ -1,0 +1,632 @@
+{
+  "id": "tel-00-achulu",
+  "subject": "telugu",
+  "cls": "PP1",
+  "name": "అచ్చులు · Telugu Vowels",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [],
+  "whatIsIt": "Telugu has 16 vowels (అచ్చులు), from అ to అః. Each one is a sound we can say on its own.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each vowel aloud. Then say the word.",
+      "items": [
+        {
+          "text": "అ",
+          "lang": "te",
+          "say": "A, as in Amma",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "ఆ",
+          "lang": "te",
+          "say": "Aa, as in Aavu",
+          "en": "cow",
+          "emoji": "🐄"
+        },
+        {
+          "text": "ఇ",
+          "lang": "te",
+          "say": "I, as in Illu",
+          "en": "house",
+          "emoji": "🏠"
+        },
+        {
+          "text": "ఈ",
+          "lang": "te",
+          "say": "Ee, as in Eega",
+          "en": "housefly",
+          "emoji": "🪰"
+        },
+        {
+          "text": "ఉ",
+          "lang": "te",
+          "say": "U, as in Uduta",
+          "en": "squirrel",
+          "emoji": "🐿️"
+        },
+        {
+          "text": "ఊ",
+          "lang": "te",
+          "say": "Oo, as in Oosaravelli",
+          "en": "chameleon",
+          "emoji": "🦎"
+        },
+        {
+          "text": "ఋ",
+          "lang": "te",
+          "say": "Ri, as in Rishi",
+          "en": "sage",
+          "emoji": "🧘"
+        },
+        {
+          "text": "ఎ",
+          "lang": "te",
+          "say": "E, as in Eluka",
+          "en": "mouse",
+          "emoji": "🐭"
+        },
+        {
+          "text": "ఏ",
+          "lang": "te",
+          "say": "Ē, as in Ēnugu",
+          "en": "elephant",
+          "emoji": "🐘"
+        },
+        {
+          "text": "ఐ",
+          "lang": "te",
+          "say": "Ai, as in Aidu",
+          "en": "five",
+          "emoji": "🖐️"
+        },
+        {
+          "text": "ఒ",
+          "lang": "te",
+          "say": "O, as in Onte",
+          "en": "camel",
+          "emoji": "🐫"
+        },
+        {
+          "text": "ఓ",
+          "lang": "te",
+          "say": "Ō, as in Ōda",
+          "en": "ship",
+          "emoji": "🚢"
+        },
+        {
+          "text": "ఔ",
+          "lang": "te",
+          "say": "Au, as in Aushadham",
+          "en": "medicine",
+          "emoji": "💊"
+        },
+        {
+          "text": "అం",
+          "lang": "te",
+          "say": "Am, as in Angadi",
+          "en": "shop",
+          "emoji": "🏪"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "అచ్చులు (vowels)",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "అ",
+          "ఆ",
+          "ఇ",
+          "ఈ"
+        ],
+        [
+          "ఉ",
+          "ఊ",
+          "ఋ",
+          "ౠ"
+        ],
+        [
+          "ఎ",
+          "ఏ",
+          "ఐ"
+        ],
+        [
+          "ఒ",
+          "ఓ",
+          "ఔ"
+        ],
+        [
+          "అం",
+          "అః"
+        ]
+      ],
+      "note": "Short and long come in pairs: అ–ఆ, ఇ–ఈ, ఉ–ఊ, ఎ–ఏ, ఒ–ఓ. ౠ is rarely used today."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "te": "అమ్మ",
+          "teSay": "Amma",
+          "note": "అ for అమ్మ"
+        },
+        {
+          "emoji": "🐄",
+          "en": "cow",
+          "te": "ఆవు",
+          "teSay": "Aavu",
+          "note": "ఆ for ఆవు"
+        },
+        {
+          "emoji": "🏠",
+          "en": "house",
+          "te": "ఇల్లు",
+          "teSay": "Illu",
+          "note": "ఇ for ఇల్లు"
+        },
+        {
+          "emoji": "🪰",
+          "en": "housefly",
+          "te": "ఈగ",
+          "teSay": "Eega",
+          "note": "ఈ for ఈగ"
+        },
+        {
+          "emoji": "🐿️",
+          "en": "squirrel",
+          "te": "ఉడుత",
+          "teSay": "Uduta",
+          "note": "ఉ for ఉడుత"
+        },
+        {
+          "emoji": "🦎",
+          "en": "chameleon",
+          "te": "ఊసరవెల్లి",
+          "teSay": "Oosaravelli",
+          "note": "ఊ for ఊసరవెల్లి"
+        },
+        {
+          "emoji": "🧘",
+          "en": "sage",
+          "te": "ఋషి",
+          "teSay": "Rishi",
+          "note": "ఋ for ఋషి"
+        },
+        {
+          "emoji": "🐭",
+          "en": "mouse",
+          "te": "ఎలుక",
+          "teSay": "Eluka",
+          "note": "ఎ for ఎలుక"
+        },
+        {
+          "emoji": "🐘",
+          "en": "elephant",
+          "te": "ఏనుగు",
+          "teSay": "Ēnugu",
+          "note": "ఏ for ఏనుగు"
+        },
+        {
+          "emoji": "🖐️",
+          "en": "five",
+          "te": "ఐదు",
+          "teSay": "Aidu",
+          "note": "ఐ for ఐదు"
+        },
+        {
+          "emoji": "🐫",
+          "en": "camel",
+          "te": "ఒంటె",
+          "teSay": "Onte",
+          "note": "ఒ for ఒంటె"
+        },
+        {
+          "emoji": "🚢",
+          "en": "ship",
+          "te": "ఓడ",
+          "teSay": "Ōda",
+          "note": "ఓ for ఓడ"
+        },
+        {
+          "emoji": "💊",
+          "en": "medicine",
+          "te": "ఔషధం",
+          "teSay": "Aushadham",
+          "note": "ఔ for ఔషధం"
+        },
+        {
+          "emoji": "🏪",
+          "en": "shop",
+          "te": "అంగడి",
+          "teSay": "Angadi",
+          "note": "అం for అంగడి"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "👩 ___ for అమ్మ (mother)",
+          "options": [
+            "ఉ",
+            "ఏ",
+            "అ"
+          ],
+          "answer": "అ"
+        },
+        {
+          "text": "🐄 ___ for ఆవు (cow)",
+          "options": [
+            "ఓ",
+            "ఆ",
+            "ౠ"
+          ],
+          "answer": "ఆ"
+        },
+        {
+          "text": "🏠 ___ for ఇల్లు (house)",
+          "options": [
+            "ఇ",
+            "ఐ",
+            "అః"
+          ],
+          "answer": "ఇ"
+        },
+        {
+          "text": "🪰 ___ for ఈగ (housefly)",
+          "options": [
+            "ఔ",
+            "ఇ",
+            "ఈ"
+          ],
+          "answer": "ఈ"
+        },
+        {
+          "text": "🐿️ ___ for ఉడుత (squirrel)",
+          "options": [
+            "ఋ",
+            "ఉ",
+            "అ"
+          ],
+          "answer": "ఉ"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write అ, ఆ, ఇ, ఈ on paper, five times each. Say each one as you write."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "అమ్మ (Amma) means mother. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ఉ"
+          },
+          {
+            "label": "ఏ"
+          },
+          {
+            "label": "అ"
+          }
+        ],
+        "answer": "అ",
+        "hintLadder": [
+          "Say it slowly: Amma.",
+          "Listen to the very first sound: \"A\".",
+          "👩 అ for అమ్మ."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "ఆవు (Aavu) means cow. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ఓ"
+          },
+          {
+            "label": "ఆ"
+          },
+          {
+            "label": "ౠ"
+          }
+        ],
+        "answer": "ఆ",
+        "hintLadder": [
+          "Say it slowly: Aavu.",
+          "Listen to the very first sound: \"Aa\".",
+          "🐄 ఆ for ఆవు."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "ఇల్లు (Illu) means house. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ఇ"
+          },
+          {
+            "label": "ఐ"
+          },
+          {
+            "label": "అః"
+          }
+        ],
+        "answer": "ఇ",
+        "hintLadder": [
+          "Say it slowly: Illu.",
+          "Listen to the very first sound: \"I\".",
+          "🏠 ఇ for ఇల్లు."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is ఈగ (Eega)?",
+        "options": [
+          {
+            "label": "shop",
+            "emoji": "🏪"
+          },
+          {
+            "label": "chameleon",
+            "emoji": "🦎"
+          },
+          {
+            "label": "housefly",
+            "emoji": "🪰"
+          }
+        ],
+        "answer": "housefly",
+        "hintLadder": [
+          "Say the word: Eega.",
+          "It begins with ఈ.",
+          "It means housefly."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is ఉడుత (Uduta)?",
+        "options": [
+          {
+            "label": "elephant",
+            "emoji": "🐘"
+          },
+          {
+            "label": "squirrel",
+            "emoji": "🐿️"
+          },
+          {
+            "label": "house",
+            "emoji": "🏠"
+          }
+        ],
+        "answer": "squirrel",
+        "hintLadder": [
+          "Say the word: Uduta.",
+          "It begins with ఉ.",
+          "It means squirrel."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "ఊసరవెల్లి (Oosaravelli) means chameleon. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ఊ"
+          },
+          {
+            "label": "ఈ"
+          },
+          {
+            "label": "ఏ"
+          }
+        ],
+        "answer": "ఊ",
+        "hintLadder": [
+          "Say it slowly: Oosaravelli.",
+          "Listen to the very first sound: \"Oo\".",
+          "🦎 ఊ for ఊసరవెల్లి."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with ఋ (Ri)?",
+        "options": [
+          {
+            "label": "ఐదు",
+            "emoji": "🖐️"
+          },
+          {
+            "label": "అమ్మ",
+            "emoji": "👩"
+          },
+          {
+            "label": "ఋషి",
+            "emoji": "🧘"
+          }
+        ],
+        "answer": "ఋషి",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Ri\".",
+          "It is the word for sage."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with ఎ (E)?",
+        "options": [
+          {
+            "label": "ఈగ",
+            "emoji": "🪰"
+          },
+          {
+            "label": "ఎలుక",
+            "emoji": "🐭"
+          },
+          {
+            "label": "ఔషధం",
+            "emoji": "💊"
+          }
+        ],
+        "answer": "ఎలుక",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"E\".",
+          "It is the word for mouse."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "ఏనుగు (Ēnugu) means elephant. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ఏ"
+          },
+          {
+            "label": "ఔ"
+          },
+          {
+            "label": "ఇ"
+          }
+        ],
+        "answer": "ఏ",
+        "hintLadder": [
+          "Say it slowly: Ēnugu.",
+          "Listen to the very first sound: \"Ē\".",
+          "🐘 ఏ for ఏనుగు."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is ఐదు (Aidu)?",
+        "options": [
+          {
+            "label": "squirrel",
+            "emoji": "🐿️"
+          },
+          {
+            "label": "camel",
+            "emoji": "🐫"
+          },
+          {
+            "label": "five",
+            "emoji": "🖐️"
+          }
+        ],
+        "answer": "five",
+        "hintLadder": [
+          "Say the word: Aidu.",
+          "It begins with ఐ.",
+          "It means five."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with ఒ (O)?",
+        "options": [
+          {
+            "label": "అంగడి",
+            "emoji": "🏪"
+          },
+          {
+            "label": "ఒంటె",
+            "emoji": "🐫"
+          },
+          {
+            "label": "ఎలుక",
+            "emoji": "🐭"
+          }
+        ],
+        "answer": "ఒంటె",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"O\".",
+          "It is the word for camel."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "ఓడ (Ōda) means ship. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ఓ"
+          },
+          {
+            "label": "ఋ"
+          },
+          {
+            "label": "ఒ"
+          }
+        ],
+        "answer": "ఓ",
+        "hintLadder": [
+          "Say it slowly: Ōda.",
+          "Listen to the very first sound: \"Ō\".",
+          "🚢 ఓ for ఓడ."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say all the Telugu vowels from అ to అః, with one word for five of them, to someone at home.",
+  "revisionCard": {
+    "summary": "అ అమ్మ, ఆ ఆవు, ఇ ఇల్లు, ఈ ఈగ, ఉ ఉడుత, ఊ ఊసరవెల్లి, ఎ ఎలుక, ఏ ఏనుగు, ఐ ఐదు, ఒ ఒంటె, ఓ ఓడ, ఔ ఔషధం, అం అంగడి.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Telugu · అచ్చులు",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "BhashaAcadamy PP1 / PP2 Telugu lessons (letter order and words)",
+      "LinguKid src/data/foundationFrameworkData.ts (PP1 vowels, PP2 consonants)"
+    ]
+  }
+}

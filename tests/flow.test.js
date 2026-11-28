@@ -102,4 +102,24 @@ t("the subjects pack loads and cards carry their subject (maths by default)", ()
   assert.ok(cards.filter((c) => c.subject === "maths").length > 100);
 });
 
+console.log("\nflow.pp");
+t("PP1 / PP2 lessons exist for every foundation subject and only on level 0", () => {
+  const { concepts } = loadPacks(path.join(__dirname, "..", "content-packs"));
+  const cards = [...concepts.values()].map(conceptCard);
+  for (const subj of ["maths", "evs", "english", "telugu", "hindi"])
+    for (const cls of ["PP1", "PP2"]) assert.ok(cards.some((c) => c.subject === subj && c.cls === cls), subj + " " + cls);
+  assert.ok(cards.every((c) => !c.cls || c.grade === 0));
+});
+t("cls must be PP1 or PP2 on a grade 0 lesson", () => {
+  const r = validate([base(evsSteps, { cls: "PP3", grade: 0 }), base(evsSteps, { id: "evs-t2", cls: "PP1", grade: 2 })]);
+  assert.ok(!r.ok && (r.out.match(/cls must be PP1 or PP2/g) || []).length === 2, r.out);
+});
+t("the PP builder is in step with the lessons on disk", () => {
+  const dir = path.join(__dirname, "..", "content-packs", "cbse-subjects-en-v1", "concepts");
+  const read = () => fs.readdirSync(dir).filter((f) => f.includes("-00-")).map((f) => fs.readFileSync(path.join(dir, f), "utf8")).join("");
+  const before = read();
+  execFileSync(process.execPath, [path.join(__dirname, "..", "tools", "pp", "build.js")]);
+  assert.strictEqual(read(), before, "run node tools/pp/build.js and keep its output");
+});
+
 console.log(`\n${passed} flow tests passed`);

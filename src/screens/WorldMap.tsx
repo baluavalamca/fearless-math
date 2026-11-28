@@ -146,7 +146,8 @@ export function WorldMap({
   const mCount = useCountUp(mastered);
   const sCount = useCountUp(streak);
   const byId = new Map(concepts.map((c) => [c.id, c]));
-  const ordered = [...concepts].sort((a, b) => a.grade - b.grade || a.id.localeCompare(b.id));
+  const ppRank = (c: ConceptCard) => (c.cls === "PP2" ? 1 : 0);
+  const ordered = [...concepts].sort((a, b) => a.grade - b.grade || ppRank(a) - ppRank(b) || a.id.localeCompare(b.id));
   const lastId = localStorage.getItem("fm_last_" + profile.id) || "";
   let cont = byId.get(lastId);
   if (!cont || cont.status === "locked") cont = ordered.find((c) => ACTIVE.includes(c.status));
@@ -192,7 +193,7 @@ export function WorldMap({
         <button className={`fm-node ${c.status} ${isCur ? "current" : ""}`} disabled={locked} onClick={() => onOpen(c.id)}>
           <span className="fm-node-dot">{dot}</span>
           <span className="fm-node-body">
-            <span className="fm-node-name">{c.name}</span>
+            <span className="fm-node-name">{c.cls && <span className={`fl-pp-badge ${c.cls.toLowerCase()}`}>{c.cls}</span>}{c.name}</span>
             <span className="fm-node-status">{isCur ? "You're here — let's go!" : statusText(c.status)}</span>
           </span>
           {isCur && <span className="fm-node-start">Start</span>}

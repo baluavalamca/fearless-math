@@ -15,7 +15,7 @@ const ROLES = [
 
 /** Classes grouped by band so the whole PP1 → Class 12 ladder is selectable. */
 const CLASS_GROUPS: { band: string; sub: string; items: { label: string; grade: number }[] }[] = [
-  { band: "🌱 Foundation", sub: "Ages 3–7", items: [{ label: "PP1", grade: 0 }, { label: "Class 1", grade: 1 }, { label: "Class 2", grade: 2 }] },
+  { band: "🌱 Foundation", sub: "Ages 3–7", items: [{ label: "PP1 · PP2", grade: 0 }, { label: "Class 1", grade: 1 }, { label: "Class 2", grade: 2 }] },
   { band: "🚀 Primary", sub: "Ages 8–10", items: [{ label: "Class 3", grade: 3 }, { label: "Class 4", grade: 4 }, { label: "Class 5", grade: 5 }] },
   { band: "🏙️ Middle", sub: "Ages 11–13", items: [{ label: "Class 6", grade: 6 }, { label: "Class 7", grade: 7 }, { label: "Class 8", grade: 8 }] },
   { band: "🎯 Secondary", sub: "Ages 14–15", items: [{ label: "Class 9", grade: 8 }, { label: "Class 10", grade: 9 }] },

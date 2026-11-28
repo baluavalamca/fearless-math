@@ -1,0 +1,598 @@
+{
+  "id": "hin-00-swar",
+  "subject": "hindi",
+  "cls": "PP1",
+  "name": "स्वर · Hindi Vowels",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [],
+  "whatIsIt": "Hindi vowels (स्वर) are अ to अः. We can say each one on its own.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each vowel aloud. Then say the word.",
+      "items": [
+        {
+          "text": "अ",
+          "lang": "hi",
+          "say": "A, as in Ajgar",
+          "en": "python",
+          "emoji": "🐍"
+        },
+        {
+          "text": "आ",
+          "lang": "hi",
+          "say": "Aa, as in Aam",
+          "en": "mango",
+          "emoji": "🥭"
+        },
+        {
+          "text": "इ",
+          "lang": "hi",
+          "say": "I, as in Injan",
+          "en": "engine",
+          "emoji": "🚂"
+        },
+        {
+          "text": "ई",
+          "lang": "hi",
+          "say": "Ee, as in Eent",
+          "en": "brick",
+          "emoji": "🧱"
+        },
+        {
+          "text": "उ",
+          "lang": "hi",
+          "say": "U, as in Ulloo",
+          "en": "owl",
+          "emoji": "🦉"
+        },
+        {
+          "text": "ऊ",
+          "lang": "hi",
+          "say": "Oo, as in Oon",
+          "en": "wool",
+          "emoji": "🧶"
+        },
+        {
+          "text": "ऋ",
+          "lang": "hi",
+          "say": "Ri, as in Rishi",
+          "en": "sage",
+          "emoji": "🧘"
+        },
+        {
+          "text": "ए",
+          "lang": "hi",
+          "say": "E, as in Ek",
+          "en": "one",
+          "emoji": "☝️"
+        },
+        {
+          "text": "ऐ",
+          "lang": "hi",
+          "say": "Ai, as in Ainak",
+          "en": "spectacles",
+          "emoji": "👓"
+        },
+        {
+          "text": "ओ",
+          "lang": "hi",
+          "say": "O, as in Oth",
+          "en": "lips",
+          "emoji": "👄"
+        },
+        {
+          "text": "औ",
+          "lang": "hi",
+          "say": "Au, as in Aurat",
+          "en": "woman",
+          "emoji": "👩"
+        },
+        {
+          "text": "अं",
+          "lang": "hi",
+          "say": "An, as in Angoor",
+          "en": "grapes",
+          "emoji": "🍇"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "स्वर (vowels)",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "अ",
+          "आ",
+          "इ",
+          "ई"
+        ],
+        [
+          "उ",
+          "ऊ",
+          "ऋ"
+        ],
+        [
+          "ए",
+          "ऐ",
+          "ओ",
+          "औ"
+        ],
+        [
+          "अं",
+          "अः"
+        ]
+      ],
+      "note": "Short and long come in pairs: अ–आ, इ–ई, उ–ऊ. अं and अः are usually learned with the vowels."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "🐍",
+          "en": "python",
+          "hi": "अजगर",
+          "hiSay": "Ajgar",
+          "note": "अ for अजगर"
+        },
+        {
+          "emoji": "🥭",
+          "en": "mango",
+          "hi": "आम",
+          "hiSay": "Aam",
+          "note": "आ for आम"
+        },
+        {
+          "emoji": "🚂",
+          "en": "engine",
+          "hi": "इंजन",
+          "hiSay": "Injan",
+          "note": "इ for इंजन"
+        },
+        {
+          "emoji": "🧱",
+          "en": "brick",
+          "hi": "ईंट",
+          "hiSay": "Eent",
+          "note": "ई for ईंट"
+        },
+        {
+          "emoji": "🦉",
+          "en": "owl",
+          "hi": "उल्लू",
+          "hiSay": "Ulloo",
+          "note": "उ for उल्लू"
+        },
+        {
+          "emoji": "🧶",
+          "en": "wool",
+          "hi": "ऊन",
+          "hiSay": "Oon",
+          "note": "ऊ for ऊन"
+        },
+        {
+          "emoji": "🧘",
+          "en": "sage",
+          "hi": "ऋषि",
+          "hiSay": "Rishi",
+          "note": "ऋ for ऋषि"
+        },
+        {
+          "emoji": "☝️",
+          "en": "one",
+          "hi": "एक",
+          "hiSay": "Ek",
+          "note": "ए for एक"
+        },
+        {
+          "emoji": "👓",
+          "en": "spectacles",
+          "hi": "ऐनक",
+          "hiSay": "Ainak",
+          "note": "ऐ for ऐनक"
+        },
+        {
+          "emoji": "👄",
+          "en": "lips",
+          "hi": "ओठ",
+          "hiSay": "Oth",
+          "note": "ओ for ओठ"
+        },
+        {
+          "emoji": "👩",
+          "en": "woman",
+          "hi": "औरत",
+          "hiSay": "Aurat",
+          "note": "औ for औरत"
+        },
+        {
+          "emoji": "🍇",
+          "en": "grapes",
+          "hi": "अंगूर",
+          "hiSay": "Angoor",
+          "note": "अं for अंगूर"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "🐍 ___ for अजगर (python)",
+          "options": [
+            "उ",
+            "ओ",
+            "अ"
+          ],
+          "answer": "अ"
+        },
+        {
+          "text": "🥭 ___ for आम (mango)",
+          "options": [
+            "अः",
+            "आ",
+            "ए"
+          ],
+          "answer": "आ"
+        },
+        {
+          "text": "🚂 ___ for इंजन (engine)",
+          "options": [
+            "इ",
+            "औ",
+            "ई"
+          ],
+          "answer": "इ"
+        },
+        {
+          "text": "🧱 ___ for ईंट (brick)",
+          "options": [
+            "अ",
+            "ऋ",
+            "ई"
+          ],
+          "answer": "ई"
+        },
+        {
+          "text": "🦉 ___ for उल्लू (owl)",
+          "options": [
+            "ओ",
+            "उ",
+            "ई"
+          ],
+          "answer": "उ"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write अ, आ, इ, ई on paper, five times each. Say each one as you write."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "अजगर (Ajgar) means python. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "उ"
+          },
+          {
+            "label": "ओ"
+          },
+          {
+            "label": "अ"
+          }
+        ],
+        "answer": "अ",
+        "hintLadder": [
+          "Say it slowly: Ajgar.",
+          "Listen to the very first sound: \"A\".",
+          "🐍 अ for अजगर."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "आम (Aam) means mango. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "अः"
+          },
+          {
+            "label": "आ"
+          },
+          {
+            "label": "ए"
+          }
+        ],
+        "answer": "आ",
+        "hintLadder": [
+          "Say it slowly: Aam.",
+          "Listen to the very first sound: \"Aa\".",
+          "🥭 आ for आम."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "इंजन (Injan) means engine. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "इ"
+          },
+          {
+            "label": "औ"
+          },
+          {
+            "label": "ई"
+          }
+        ],
+        "answer": "इ",
+        "hintLadder": [
+          "Say it slowly: Injan.",
+          "Listen to the very first sound: \"I\".",
+          "🚂 इ for इंजन."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is ईंट (Eent)?",
+        "options": [
+          {
+            "label": "mango",
+            "emoji": "🥭"
+          },
+          {
+            "label": "one",
+            "emoji": "☝️"
+          },
+          {
+            "label": "brick",
+            "emoji": "🧱"
+          }
+        ],
+        "answer": "brick",
+        "hintLadder": [
+          "Say the word: Eent.",
+          "It begins with ई.",
+          "It means brick."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is उल्लू (Ulloo)?",
+        "options": [
+          {
+            "label": "woman",
+            "emoji": "👩"
+          },
+          {
+            "label": "owl",
+            "emoji": "🦉"
+          },
+          {
+            "label": "wool",
+            "emoji": "🧶"
+          }
+        ],
+        "answer": "owl",
+        "hintLadder": [
+          "Say the word: Ulloo.",
+          "It begins with उ.",
+          "It means owl."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "ऊन (Oon) means wool. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ऊ"
+          },
+          {
+            "label": "ए"
+          },
+          {
+            "label": "अः"
+          }
+        ],
+        "answer": "ऊ",
+        "hintLadder": [
+          "Say it slowly: Oon.",
+          "Listen to the very first sound: \"Oo\".",
+          "🧶 ऊ for ऊन."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with ऋ (Ri)?",
+        "options": [
+          {
+            "label": "अंगूर",
+            "emoji": "🍇"
+          },
+          {
+            "label": "उल्लू",
+            "emoji": "🦉"
+          },
+          {
+            "label": "ऋषि",
+            "emoji": "🧘"
+          }
+        ],
+        "answer": "ऋषि",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Ri\".",
+          "It is the word for sage."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with ए (E)?",
+        "options": [
+          {
+            "label": "ऐनक",
+            "emoji": "👓"
+          },
+          {
+            "label": "एक",
+            "emoji": "☝️"
+          },
+          {
+            "label": "इंजन",
+            "emoji": "🚂"
+          }
+        ],
+        "answer": "एक",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"E\".",
+          "It is the word for one."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "ऐनक (Ainak) means spectacles. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ऐ"
+          },
+          {
+            "label": "ई"
+          },
+          {
+            "label": "ओ"
+          }
+        ],
+        "answer": "ऐ",
+        "hintLadder": [
+          "Say it slowly: Ainak.",
+          "Listen to the very first sound: \"Ai\".",
+          "👓 ऐ for ऐनक."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is ओठ (Oth)?",
+        "options": [
+          {
+            "label": "spectacles",
+            "emoji": "👓"
+          },
+          {
+            "label": "engine",
+            "emoji": "🚂"
+          },
+          {
+            "label": "lips",
+            "emoji": "👄"
+          }
+        ],
+        "answer": "lips",
+        "hintLadder": [
+          "Say the word: Oth.",
+          "It begins with ओ.",
+          "It means lips."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with औ (Au)?",
+        "options": [
+          {
+            "label": "ऊन",
+            "emoji": "🧶"
+          },
+          {
+            "label": "औरत",
+            "emoji": "👩"
+          },
+          {
+            "label": "अजगर",
+            "emoji": "🐍"
+          }
+        ],
+        "answer": "औरत",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Au\".",
+          "It is the word for woman."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "अंगूर (Angoor) means grapes. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "अं"
+          },
+          {
+            "label": "अ"
+          },
+          {
+            "label": "ऊ"
+          }
+        ],
+        "answer": "अं",
+        "hintLadder": [
+          "Say it slowly: Angoor.",
+          "Listen to the very first sound: \"An\".",
+          "🍇 अं for अंगूर."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say all the Hindi vowels from अ to अः, with one word for five of them, to someone at home.",
+  "revisionCard": {
+    "summary": "अ अजगर, आ आम, इ इंजन, ई ईंट, उ उल्लू, ऊ ऊन, ऋ ऋषि, ए एक, ऐ ऐनक, ओ ओठ, औ औरत, अं अंगूर.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · Hindi · स्वर",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "LinguKid src/data/foundationFrameworkData.ts (PP1 vowels, PP2 consonants)"
+    ]
+  }
+}

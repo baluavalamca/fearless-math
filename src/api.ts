@@ -7,13 +7,15 @@ export interface ConceptCard {
   id: string; name: string; grade: number; strand: string;
   /** "maths" for the original lessons; otherwise a key of schema/subjects.json. */
   subject: string;
+  /** "PP1" | "PP2" for level-0 lessons, else null. */
+  cls?: "PP1" | "PP2" | null;
   prerequisites: string[]; world: string | null; character: string | null;
   status: ConceptStatus;
 }
 
 export interface Question {
   id: string; type: "mcq" | "text" | "fraction" | "number";
-  q: string; options?: { label: string; mistakeTag?: string }[];
+  q: string; options?: { label: string; mistakeTag?: string; emoji?: string }[];
   answer: string; hintLadder: string[]; explain?: string; visual?: unknown;
 }
 

@@ -2,6 +2,7 @@
   "id": "pp1-01-count-to-10",
   "name": "1 से 10 तक गिनना — एक छुअन, एक संख्या",
   "grade": 0,
+  "cls": "PP1",
   "strand": "numbers",
   "prerequisites": [
     "found-01-prenumber"

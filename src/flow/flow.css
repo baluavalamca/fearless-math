@@ -97,3 +97,7 @@
 .fl-subject-chip.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--card)); }
 .fl-subject-chip small { color: var(--muted); font-weight: 600; }
 @media (max-width: 700px) { .fl-match-cols { grid-template-columns: 1fr; } .fl-bigq { font-size: 19px; } }
+
+/* PP1 / PP2 badge on a home-map stop (both are level 0) */
+.fl-pp-badge { display: inline-block; margin-right: 6px; padding: 1px 7px; border-radius: 999px; font-size: 0.72em; font-weight: 700; vertical-align: 2px; background: #ffe7b3; color: #7a4b00; }
+.fl-pp-badge.pp2 { background: #d9f2e3; color: #13633a; }

@@ -1,0 +1,506 @@
+{
+  "id": "evs-00-good-habits",
+  "subject": "evs",
+  "cls": "PP2",
+  "name": "Good Habits",
+  "grade": 0,
+  "strand": "me",
+  "prerequisites": [],
+  "whatIsIt": "Good habits are things we do every day to stay clean, healthy and kind.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🪥",
+        "🧼"
+      ],
+      "text": "Ravi wakes up, brushes his teeth, takes a bath and washes his hands before breakfast. He feels fresh and happy!",
+      "question": "What do you do as soon as you wake up?"
+    },
+    {
+      "kind": "cards",
+      "title": "Good habits",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🪥",
+          "en": "Brush teeth",
+          "te": "పళ్ళు తోముకో",
+          "teSay": "Pallu tōmukō",
+          "hi": "दाँत साफ़ करो",
+          "hiSay": "Daant saaf karo",
+          "note": "Brush in the morning and before bed."
+        },
+        {
+          "emoji": "🧼",
+          "en": "Wash hands",
+          "te": "చేతులు కడుక్కో",
+          "teSay": "Chētulu kadukkō",
+          "hi": "हाथ धोओ",
+          "hiSay": "Haath dhoo",
+          "note": "With soap, before eating and after the toilet."
+        },
+        {
+          "emoji": "🛁",
+          "en": "Take a bath",
+          "te": "స్నానం చెయ్యి",
+          "teSay": "Snaanam cheyyi",
+          "hi": "नहाओ",
+          "hiSay": "Nahaao",
+          "note": "Every day, to keep the body clean."
+        },
+        {
+          "emoji": "🥗",
+          "en": "Eat healthy food",
+          "te": "మంచి ఆహారం తిను",
+          "teSay": "Manchi aahaaram tinu",
+          "hi": "अच्छा खाना खाओ",
+          "hiSay": "Achchhaa khaanaa khaao",
+          "note": "Fruits, vegetables, dal, rice and roti."
+        },
+        {
+          "emoji": "🛌",
+          "en": "Sleep on time",
+          "te": "సమయానికి నిద్రపో",
+          "teSay": "Samayaaniki nidrapō",
+          "hi": "समय पर सोओ",
+          "hiSay": "Samay par soo",
+          "note": "Children need a lot of sleep."
+        },
+        {
+          "emoji": "🗑️",
+          "en": "Use the dustbin",
+          "te": "చెత్తబుట్ట వాడు",
+          "teSay": "Chettabutta vaadu",
+          "hi": "कूड़ेदान का प्रयोग करो",
+          "hiSay": "Kooredaan kaa prayog karo",
+          "note": "Never throw waste on the road."
+        },
+        {
+          "emoji": "🙏",
+          "en": "Say thank you",
+          "te": "ధన్యవాదాలు చెప్పు",
+          "teSay": "Dhanyavaadaalu cheppu",
+          "hi": "धन्यवाद कहो",
+          "hiSay": "Dhanyavaad kaho",
+          "note": "Good manners are good habits too."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Good habit or not?",
+      "prompt": "Tap a picture, then tap where it belongs.",
+      "groups": [
+        {
+          "id": "good",
+          "label": "Good habit",
+          "emoji": "👍"
+        },
+        {
+          "id": "not",
+          "label": "Not a good habit",
+          "emoji": "🙅"
+        }
+      ],
+      "items": [
+        {
+          "label": "Washing hands before eating",
+          "emoji": "🧼",
+          "group": "good"
+        },
+        {
+          "label": "Brushing teeth at night",
+          "emoji": "🪥",
+          "group": "good"
+        },
+        {
+          "label": "Sharing toys",
+          "emoji": "🧸",
+          "group": "good"
+        },
+        {
+          "label": "Throwing wrappers on the road",
+          "emoji": "🍬",
+          "group": "not"
+        },
+        {
+          "label": "Watching TV till very late",
+          "emoji": "📺",
+          "group": "not"
+        },
+        {
+          "label": "Eating without washing hands",
+          "emoji": "🤚",
+          "group": "not"
+        }
+      ]
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "💪"
+      ],
+      "text": "Germs are tiny living things we cannot see. They live on dirty hands and in waste, and can make us ill. Good habits keep germs away.",
+      "points": [
+        "Wash hands with soap for as long as it takes to sing 'Happy Birthday' twice.",
+        "Cover your mouth when you cough or sneeze.",
+        "Keep your nails short and clean."
+      ],
+      "remember": "Brush, bathe, wash hands with soap, eat healthy food, sleep on time and use the dustbin."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "📋"
+      ],
+      "text": "Make a 'good habits' chart with an elder.",
+      "steps": [
+        "Draw a toothbrush, soap and a bed.",
+        "Every day, put a ✓ when you do each one.",
+        "Show the chart at the end of the week."
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "Why do we wash our hands even when they look clean?",
+      "hint": "Can we see germs?",
+      "idea": "Germs are too small to see. Hands can look clean and still have germs, so we wash them with soap."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the brush teeth.",
+        "options": [
+          {
+            "label": "Sleep on time",
+            "emoji": "🛌"
+          },
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          },
+          {
+            "label": "Brush teeth",
+            "emoji": "🪥"
+          }
+        ],
+        "answer": "Brush teeth",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Brush in the morning and before bed.",
+          "In Telugu it is పళ్ళు తోముకో (Pallu tōmukō); in Hindi दाँत साफ़ करो (Daant saaf karo)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the wash hands.",
+        "options": [
+          {
+            "label": "Say thank you",
+            "emoji": "🙏"
+          },
+          {
+            "label": "Wash hands",
+            "emoji": "🧼"
+          },
+          {
+            "label": "Brush teeth",
+            "emoji": "🪥"
+          }
+        ],
+        "answer": "Wash hands",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "With soap, before eating and after the toilet.",
+          "In Telugu it is చేతులు కడుక్కో (Chētulu kadukkō); in Hindi हाथ धोओ (Haath dhoo)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the take a bath.",
+        "options": [
+          {
+            "label": "Take a bath",
+            "emoji": "🛁"
+          },
+          {
+            "label": "Sleep on time",
+            "emoji": "🛌"
+          },
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          }
+        ],
+        "answer": "Take a bath",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Every day, to keep the body clean.",
+          "In Telugu it is స్నానం చెయ్యి (Snaanam cheyyi); in Hindi नहाओ (Nahaao)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What do we do in the morning and before bed to keep teeth clean?",
+        "options": [
+          {
+            "label": "Say thank you",
+            "emoji": "🙏"
+          },
+          {
+            "label": "Brush teeth",
+            "emoji": "🪥"
+          },
+          {
+            "label": "Wash hands",
+            "emoji": "🧼"
+          }
+        ],
+        "answer": "Brush teeth",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Brush in the morning and before bed.",
+          "It begins with the sound \"B\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What should we do with soap before eating?",
+        "options": [
+          {
+            "label": "Wash hands",
+            "emoji": "🧼"
+          },
+          {
+            "label": "Sleep on time",
+            "emoji": "🛌"
+          },
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          }
+        ],
+        "answer": "Wash hands",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "With soap, before eating and after the toilet.",
+          "It begins with the sound \"W\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What do we do every day to keep our whole body clean?",
+        "options": [
+          {
+            "label": "Brush teeth",
+            "emoji": "🪥"
+          },
+          {
+            "label": "Say thank you",
+            "emoji": "🙏"
+          },
+          {
+            "label": "Take a bath",
+            "emoji": "🛁"
+          }
+        ],
+        "answer": "Take a bath",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Every day, to keep the body clean.",
+          "It begins with the sound \"T\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say మంచి ఆహారం తిను (Manchi aahaaram tinu). Which one is it?",
+        "options": [
+          {
+            "label": "Brush teeth",
+            "emoji": "🪥"
+          },
+          {
+            "label": "Say thank you",
+            "emoji": "🙏"
+          },
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          }
+        ],
+        "answer": "Eat healthy food",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "Fruits, vegetables, dal, rice and roti.",
+          "In Hindi it is अच्छा खाना खाओ (Achchhaa khaanaa khaao)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say समय पर सोओ (Samay par soo). Which one is it?",
+        "options": [
+          {
+            "label": "Take a bath",
+            "emoji": "🛁"
+          },
+          {
+            "label": "Sleep on time",
+            "emoji": "🛌"
+          },
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          }
+        ],
+        "answer": "Sleep on time",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "Children need a lot of sleep.",
+          "In Telugu it is సమయానికి నిద్రపో (Samayaaniki nidrapō)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What helps us grow strong?",
+        "options": [
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          },
+          {
+            "label": "Brush teeth",
+            "emoji": "🪥"
+          },
+          {
+            "label": "Say thank you",
+            "emoji": "🙏"
+          }
+        ],
+        "answer": "Eat healthy food",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Fruits, vegetables, dal, rice and roti.",
+          "It begins with the sound \"E\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What should we do on time every night?",
+        "options": [
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          },
+          {
+            "label": "Take a bath",
+            "emoji": "🛁"
+          },
+          {
+            "label": "Sleep on time",
+            "emoji": "🛌"
+          }
+        ],
+        "answer": "Sleep on time",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Children need a lot of sleep.",
+          "It begins with the sound \"S\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"use the dustbin\"?",
+        "options": [
+          {
+            "label": "Eat healthy food",
+            "emoji": "🥗"
+          },
+          {
+            "label": "Take a bath",
+            "emoji": "🛁"
+          },
+          {
+            "label": "Use the dustbin",
+            "emoji": "🗑️"
+          }
+        ],
+        "answer": "Use the dustbin",
+        "hintLadder": [
+          "Look at each picture.",
+          "Never throw waste on the road.",
+          "Telugu: చెత్తబుట్ట వాడు · Hindi: कूड़ेदान का प्रयोग करो."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"say thank you\"?",
+        "options": [
+          {
+            "label": "Use the dustbin",
+            "emoji": "🗑️"
+          },
+          {
+            "label": "Say thank you",
+            "emoji": "🙏"
+          },
+          {
+            "label": "Brush teeth",
+            "emoji": "🪥"
+          }
+        ],
+        "answer": "Say thank you",
+        "hintLadder": [
+          "Look at each picture.",
+          "Good manners are good habits too.",
+          "Telugu: ధన్యవాదాలు చెప్పు · Hindi: धन्यवाद कहो."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone how you wash your hands with soap, and tell them three good habits.",
+  "revisionCard": {
+    "summary": "Brush, bathe, wash hands with soap, eat healthy food, sleep on time and use the dustbin.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · EVS · Health and hygiene (CG-1)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8"
+    ]
+  }
+}

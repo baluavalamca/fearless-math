@@ -1,0 +1,600 @@
+{
+  "id": "hin-00-vyanjan-1",
+  "subject": "hindi",
+  "cls": "PP2",
+  "name": "व्यंजन 1 · क to ण",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-00-swar"
+  ],
+  "whatIsIt": "Consonants (व्यंजन) come in families of five: क ख ग घ ङ, च छ ज झ ञ, ट ठ ड ढ ण.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each consonant. Then say the word.",
+      "items": [
+        {
+          "text": "क",
+          "lang": "hi",
+          "say": "Ka, as in Kabootar",
+          "en": "pigeon",
+          "emoji": "🕊️"
+        },
+        {
+          "text": "ख",
+          "lang": "hi",
+          "say": "Kha, as in Khargosh",
+          "en": "rabbit",
+          "emoji": "🐇"
+        },
+        {
+          "text": "ग",
+          "lang": "hi",
+          "say": "Ga, as in Gamlaa",
+          "en": "flowerpot",
+          "emoji": "🪴"
+        },
+        {
+          "text": "घ",
+          "lang": "hi",
+          "say": "Gha, as in Gharee",
+          "en": "watch",
+          "emoji": "⌚"
+        },
+        {
+          "text": "च",
+          "lang": "hi",
+          "say": "Cha, as in Chammach",
+          "en": "spoon",
+          "emoji": "🥄"
+        },
+        {
+          "text": "छ",
+          "lang": "hi",
+          "say": "Chha, as in Chhatree",
+          "en": "umbrella",
+          "emoji": "☂️"
+        },
+        {
+          "text": "ज",
+          "lang": "hi",
+          "say": "Ja, as in Jahaaz",
+          "en": "ship",
+          "emoji": "🚢"
+        },
+        {
+          "text": "झ",
+          "lang": "hi",
+          "say": "Jha, as in Jhandaa",
+          "en": "flag",
+          "emoji": "🇮🇳"
+        },
+        {
+          "text": "ट",
+          "lang": "hi",
+          "say": "Ta, as in Tamaatar",
+          "en": "tomato",
+          "emoji": "🍅"
+        },
+        {
+          "text": "ड",
+          "lang": "hi",
+          "say": "Da, as in Damroo",
+          "en": "small drum",
+          "emoji": "🥁"
+        },
+        {
+          "text": "ढ",
+          "lang": "hi",
+          "say": "Dha, as in Dhol",
+          "en": "big drum",
+          "emoji": "🪘"
+        },
+        {
+          "text": "क",
+          "lang": "hi",
+          "say": "Ka, as in Kelaa",
+          "en": "banana",
+          "emoji": "🍌"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "क to ण",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "क",
+          "ख",
+          "ग",
+          "घ",
+          "ङ"
+        ],
+        [
+          "च",
+          "छ",
+          "ज",
+          "झ",
+          "ञ"
+        ],
+        [
+          "ट",
+          "ठ",
+          "ड",
+          "ढ",
+          "ण"
+        ]
+      ],
+      "note": "The 2nd and 4th letter of each family have a puff of air: क–ख, ग–घ."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "🕊️",
+          "en": "pigeon",
+          "hi": "कबूतर",
+          "hiSay": "Kabootar",
+          "note": "क for कबूतर"
+        },
+        {
+          "emoji": "🐇",
+          "en": "rabbit",
+          "hi": "खरगोश",
+          "hiSay": "Khargosh",
+          "note": "ख for खरगोश"
+        },
+        {
+          "emoji": "🪴",
+          "en": "flowerpot",
+          "hi": "गमला",
+          "hiSay": "Gamlaa",
+          "note": "ग for गमला"
+        },
+        {
+          "emoji": "⌚",
+          "en": "watch",
+          "hi": "घड़ी",
+          "hiSay": "Gharee",
+          "note": "घ for घड़ी"
+        },
+        {
+          "emoji": "🥄",
+          "en": "spoon",
+          "hi": "चम्मच",
+          "hiSay": "Chammach",
+          "note": "च for चम्मच"
+        },
+        {
+          "emoji": "☂️",
+          "en": "umbrella",
+          "hi": "छतरी",
+          "hiSay": "Chhatree",
+          "note": "छ for छतरी"
+        },
+        {
+          "emoji": "🚢",
+          "en": "ship",
+          "hi": "जहाज़",
+          "hiSay": "Jahaaz",
+          "note": "ज for जहाज़"
+        },
+        {
+          "emoji": "🇮🇳",
+          "en": "flag",
+          "hi": "झंडा",
+          "hiSay": "Jhandaa",
+          "note": "झ for झंडा"
+        },
+        {
+          "emoji": "🍅",
+          "en": "tomato",
+          "hi": "टमाटर",
+          "hiSay": "Tamaatar",
+          "note": "ट for टमाटर"
+        },
+        {
+          "emoji": "🥁",
+          "en": "small drum",
+          "hi": "डमरू",
+          "hiSay": "Damroo",
+          "note": "ड for डमरू"
+        },
+        {
+          "emoji": "🪘",
+          "en": "big drum",
+          "hi": "ढोल",
+          "hiSay": "Dhol",
+          "note": "ढ for ढोल"
+        },
+        {
+          "emoji": "🍌",
+          "en": "banana",
+          "hi": "केला",
+          "hiSay": "Kelaa",
+          "note": "क for केला"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "🕊️ ___ for कबूतर (pigeon)",
+          "options": [
+            "ङ",
+            "ञ",
+            "क"
+          ],
+          "answer": "क"
+        },
+        {
+          "text": "🐇 ___ for खरगोश (rabbit)",
+          "options": [
+            "ड",
+            "ख",
+            "ज"
+          ],
+          "answer": "ख"
+        },
+        {
+          "text": "🪴 ___ for गमला (flowerpot)",
+          "options": [
+            "ग",
+            "ट",
+            "क"
+          ],
+          "answer": "ग"
+        },
+        {
+          "text": "⌚ ___ for घड़ी (watch)",
+          "options": [
+            "ढ",
+            "ङ",
+            "घ"
+          ],
+          "answer": "घ"
+        },
+        {
+          "text": "🥄 ___ for चम्मच (spoon)",
+          "options": [
+            "ज",
+            "च",
+            "ख"
+          ],
+          "answer": "च"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write क, ख, ग, घ on paper. Draw a pigeon next to क."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "कबूतर (Kabootar) means pigeon. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ङ"
+          },
+          {
+            "label": "ञ"
+          },
+          {
+            "label": "क"
+          }
+        ],
+        "answer": "क",
+        "hintLadder": [
+          "Say it slowly: Kabootar.",
+          "Listen to the very first sound: \"Ka\".",
+          "🕊️ क for कबूतर."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "खरगोश (Khargosh) means rabbit. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ड"
+          },
+          {
+            "label": "ख"
+          },
+          {
+            "label": "ज"
+          }
+        ],
+        "answer": "ख",
+        "hintLadder": [
+          "Say it slowly: Khargosh.",
+          "Listen to the very first sound: \"Kha\".",
+          "🐇 ख for खरगोश."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "गमला (Gamlaa) means flowerpot. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ग"
+          },
+          {
+            "label": "ट"
+          },
+          {
+            "label": "क"
+          }
+        ],
+        "answer": "ग",
+        "hintLadder": [
+          "Say it slowly: Gamlaa.",
+          "Listen to the very first sound: \"Ga\".",
+          "🪴 ग for गमला."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is घड़ी (Gharee)?",
+        "options": [
+          {
+            "label": "rabbit",
+            "emoji": "🐇"
+          },
+          {
+            "label": "flag",
+            "emoji": "🇮🇳"
+          },
+          {
+            "label": "watch",
+            "emoji": "⌚"
+          }
+        ],
+        "answer": "watch",
+        "hintLadder": [
+          "Say the word: Gharee.",
+          "It begins with घ.",
+          "It means watch."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is चम्मच (Chammach)?",
+        "options": [
+          {
+            "label": "big drum",
+            "emoji": "🪘"
+          },
+          {
+            "label": "spoon",
+            "emoji": "🥄"
+          },
+          {
+            "label": "umbrella",
+            "emoji": "☂️"
+          }
+        ],
+        "answer": "spoon",
+        "hintLadder": [
+          "Say the word: Chammach.",
+          "It begins with च.",
+          "It means spoon."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "छतरी (Chhatree) means umbrella. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "छ"
+          },
+          {
+            "label": "ङ"
+          },
+          {
+            "label": "ट"
+          }
+        ],
+        "answer": "छ",
+        "hintLadder": [
+          "Say it slowly: Chhatree.",
+          "Listen to the very first sound: \"Chha\".",
+          "☂️ छ for छतरी."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with ज (Ja)?",
+        "options": [
+          {
+            "label": "केला",
+            "emoji": "🍌"
+          },
+          {
+            "label": "चम्मच",
+            "emoji": "🥄"
+          },
+          {
+            "label": "जहाज़",
+            "emoji": "🚢"
+          }
+        ],
+        "answer": "जहाज़",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Ja\".",
+          "It is the word for ship."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with झ (Jha)?",
+        "options": [
+          {
+            "label": "टमाटर",
+            "emoji": "🍅"
+          },
+          {
+            "label": "झंडा",
+            "emoji": "🇮🇳"
+          },
+          {
+            "label": "गमला",
+            "emoji": "🪴"
+          }
+        ],
+        "answer": "झंडा",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Jha\".",
+          "It is the word for flag."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "टमाटर (Tamaatar) means tomato. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ट"
+          },
+          {
+            "label": "ण"
+          },
+          {
+            "label": "ङ"
+          }
+        ],
+        "answer": "ट",
+        "hintLadder": [
+          "Say it slowly: Tamaatar.",
+          "Listen to the very first sound: \"Ta\".",
+          "🍅 ट for टमाटर."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is डमरू (Damroo)?",
+        "options": [
+          {
+            "label": "tomato",
+            "emoji": "🍅"
+          },
+          {
+            "label": "flowerpot",
+            "emoji": "🪴"
+          },
+          {
+            "label": "small drum",
+            "emoji": "🥁"
+          }
+        ],
+        "answer": "small drum",
+        "hintLadder": [
+          "Say the word: Damroo.",
+          "It begins with ड.",
+          "It means small drum."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with ढ (Dha)?",
+        "options": [
+          {
+            "label": "छतरी",
+            "emoji": "☂️"
+          },
+          {
+            "label": "ढोल",
+            "emoji": "🪘"
+          },
+          {
+            "label": "कबूतर",
+            "emoji": "🕊️"
+          }
+        ],
+        "answer": "ढोल",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Dha\".",
+          "It is the word for big drum."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "केला (Kelaa) means banana. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "क"
+          },
+          {
+            "label": "ञ"
+          },
+          {
+            "label": "ण"
+          }
+        ],
+        "answer": "क",
+        "hintLadder": [
+          "Say it slowly: Kelaa.",
+          "Listen to the very first sound: \"Ka\".",
+          "🍌 क for केला."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the consonants from क to ण, with one word for five letters, to someone at home.",
+  "revisionCard": {
+    "summary": "क कबूतर, ख खरगोश, ग गमला, घ घड़ी, च चम्मच, छ छतरी, ज जहाज़, झ झंडा, ट टमाटर, ड डमरू, ढ ढोल.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · Hindi · व्यंजन (consonants), part 1",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "LinguKid src/data/foundationFrameworkData.ts (PP1 vowels, PP2 consonants)"
+    ]
+  }
+}

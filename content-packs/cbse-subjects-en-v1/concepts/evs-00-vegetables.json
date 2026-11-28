@@ -1,0 +1,517 @@
+{
+  "id": "evs-00-vegetables",
+  "subject": "evs",
+  "cls": "PP2",
+  "name": "Vegetables We Eat",
+  "grade": 0,
+  "strand": "food-water",
+  "prerequisites": [],
+  "whatIsIt": "Vegetables are parts of plants we cook and eat: roots, stems, leaves, fruits and seeds.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🧺",
+        "🥕"
+      ],
+      "text": "At the vegetable shop there are red tomatoes, purple brinjals, orange carrots and green chillies.",
+      "question": "Which vegetable did you eat today?"
+    },
+    {
+      "kind": "cards",
+      "title": "Vegetables",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🍅",
+          "en": "Tomato",
+          "te": "టమాటా",
+          "teSay": "Tamaataa",
+          "hi": "टमाटर",
+          "hiSay": "Tamaatar",
+          "note": "Red and juicy; used in curries and rasam."
+        },
+        {
+          "emoji": "🥔",
+          "en": "Potato",
+          "te": "బంగాళాదుంప",
+          "teSay": "Bangaalaadumpa",
+          "hi": "आलू",
+          "hiSay": "Aaloo",
+          "note": "Grows under the ground."
+        },
+        {
+          "emoji": "🥕",
+          "en": "Carrot",
+          "te": "క్యారెట్",
+          "teSay": "Kyaaret",
+          "hi": "गाजर",
+          "hiSay": "Gaajar",
+          "note": "An orange root; good for our eyes."
+        },
+        {
+          "emoji": "🧅",
+          "en": "Onion",
+          "te": "ఉల్లిపాయ",
+          "teSay": "Ullipaaya",
+          "hi": "प्याज़",
+          "hiSay": "Pyaaz",
+          "note": "Cutting it makes us cry!"
+        },
+        {
+          "emoji": "🍆",
+          "en": "Brinjal",
+          "te": "వంకాయ",
+          "teSay": "Vankaaya",
+          "hi": "बैंगन",
+          "hiSay": "Baingan",
+          "note": "Purple and shiny."
+        },
+        {
+          "emoji": "🌽",
+          "en": "Corn",
+          "te": "మొక్కజొన్న",
+          "teSay": "Mokkajonna",
+          "hi": "भुट्टा",
+          "hiSay": "Bhuttaa",
+          "note": "Yellow seeds on a cob; we roast it in the rain."
+        },
+        {
+          "emoji": "🥒",
+          "en": "Cucumber",
+          "te": "దోసకాయ",
+          "teSay": "Dōsakaaya",
+          "hi": "खीरा",
+          "hiSay": "Kheeraa",
+          "note": "Green and cool; we eat it raw."
+        },
+        {
+          "emoji": "🌶️",
+          "en": "Chilli",
+          "te": "మిరపకాయ",
+          "teSay": "Mirapakaaya",
+          "hi": "मिर्च",
+          "hiSay": "Mirch",
+          "note": "Small and very hot!"
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Fruit or vegetable?",
+      "prompt": "Tap a picture, then tap where it belongs.",
+      "groups": [
+        {
+          "id": "fruit",
+          "label": "Fruit",
+          "emoji": "🍎"
+        },
+        {
+          "id": "veg",
+          "label": "Vegetable",
+          "emoji": "🥕"
+        }
+      ],
+      "items": [
+        {
+          "label": "Banana",
+          "emoji": "🍌",
+          "group": "fruit"
+        },
+        {
+          "label": "Mango",
+          "emoji": "🥭",
+          "group": "fruit"
+        },
+        {
+          "label": "Grapes",
+          "emoji": "🍇",
+          "group": "fruit"
+        },
+        {
+          "label": "Potato",
+          "emoji": "🥔",
+          "group": "veg"
+        },
+        {
+          "label": "Carrot",
+          "emoji": "🥕",
+          "group": "veg"
+        },
+        {
+          "label": "Brinjal",
+          "emoji": "🍆",
+          "group": "veg"
+        }
+      ],
+      "after": "We usually eat fruits sweet and raw; most vegetables are cooked."
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "🌱"
+      ],
+      "text": "Vegetables come from different parts of plants. Carrot and potato grow under the ground. Spinach is leaves. Brinjal and tomato grow on plants above the ground.",
+      "points": [
+        "Vegetables make us strong and healthy.",
+        "Wash vegetables before cooking.",
+        "Eat vegetables of many colours."
+      ],
+      "remember": "Vegetables are plant parts we eat. Carrots and potatoes grow under the ground. Eat many colours."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "🧑‍🍳"
+      ],
+      "text": "Help in the kitchen (with an elder).",
+      "steps": [
+        "Wash the vegetables in water.",
+        "Name each one in English and in Telugu or Hindi.",
+        "Which one grows under the ground?"
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "Why do our elders say 'eat your vegetables'?",
+      "hint": "Think of growing strong.",
+      "idea": "Vegetables give our body what it needs to grow, stay strong and not fall ill."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the tomato.",
+        "options": [
+          {
+            "label": "Brinjal",
+            "emoji": "🍆"
+          },
+          {
+            "label": "Carrot",
+            "emoji": "🥕"
+          },
+          {
+            "label": "Tomato",
+            "emoji": "🍅"
+          }
+        ],
+        "answer": "Tomato",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Red and juicy; used in curries and rasam.",
+          "In Telugu it is టమాటా (Tamaataa); in Hindi टमाटर (Tamaatar)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the potato.",
+        "options": [
+          {
+            "label": "Corn",
+            "emoji": "🌽"
+          },
+          {
+            "label": "Potato",
+            "emoji": "🥔"
+          },
+          {
+            "label": "Chilli",
+            "emoji": "🌶️"
+          }
+        ],
+        "answer": "Potato",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Grows under the ground.",
+          "In Telugu it is బంగాళాదుంప (Bangaalaadumpa); in Hindi आलू (Aaloo)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the carrot.",
+        "options": [
+          {
+            "label": "Carrot",
+            "emoji": "🥕"
+          },
+          {
+            "label": "Onion",
+            "emoji": "🧅"
+          },
+          {
+            "label": "Tomato",
+            "emoji": "🍅"
+          }
+        ],
+        "answer": "Carrot",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "An orange root; good for our eyes.",
+          "In Telugu it is క్యారెట్ (Kyaaret); in Hindi गाजर (Gaajar)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which vegetable is red and juicy?",
+        "options": [
+          {
+            "label": "Corn",
+            "emoji": "🌽"
+          },
+          {
+            "label": "Tomato",
+            "emoji": "🍅"
+          },
+          {
+            "label": "Chilli",
+            "emoji": "🌶️"
+          }
+        ],
+        "answer": "Tomato",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Red and juicy; used in curries and rasam.",
+          "It begins with the sound \"T\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which vegetable grows under the ground and is brown?",
+        "options": [
+          {
+            "label": "Potato",
+            "emoji": "🥔"
+          },
+          {
+            "label": "Onion",
+            "emoji": "🧅"
+          },
+          {
+            "label": "Tomato",
+            "emoji": "🍅"
+          }
+        ],
+        "answer": "Potato",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Grows under the ground.",
+          "It begins with the sound \"P\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "Which vegetable is an orange root?",
+        "options": [
+          {
+            "label": "Cucumber",
+            "emoji": "🥒"
+          },
+          {
+            "label": "Brinjal",
+            "emoji": "🍆"
+          },
+          {
+            "label": "Carrot",
+            "emoji": "🥕"
+          }
+        ],
+        "answer": "Carrot",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "An orange root; good for our eyes.",
+          "It begins with the sound \"C\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say ఉల్లిపాయ (Ullipaaya). Which one is it?",
+        "options": [
+          {
+            "label": "Cucumber",
+            "emoji": "🥒"
+          },
+          {
+            "label": "Brinjal",
+            "emoji": "🍆"
+          },
+          {
+            "label": "Onion",
+            "emoji": "🧅"
+          }
+        ],
+        "answer": "Onion",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "Cutting it makes us cry!",
+          "In Hindi it is प्याज़ (Pyaaz)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say बैंगन (Baingan). Which one is it?",
+        "options": [
+          {
+            "label": "Chilli",
+            "emoji": "🌶️"
+          },
+          {
+            "label": "Brinjal",
+            "emoji": "🍆"
+          },
+          {
+            "label": "Potato",
+            "emoji": "🥔"
+          }
+        ],
+        "answer": "Brinjal",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "Purple and shiny.",
+          "In Telugu it is వంకాయ (Vankaaya)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which vegetable makes us cry when we cut it?",
+        "options": [
+          {
+            "label": "Onion",
+            "emoji": "🧅"
+          },
+          {
+            "label": "Corn",
+            "emoji": "🌽"
+          },
+          {
+            "label": "Carrot",
+            "emoji": "🥕"
+          }
+        ],
+        "answer": "Onion",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Cutting it makes us cry!",
+          "It begins with the sound \"O\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which vegetable is purple?",
+        "options": [
+          {
+            "label": "Tomato",
+            "emoji": "🍅"
+          },
+          {
+            "label": "Cucumber",
+            "emoji": "🥒"
+          },
+          {
+            "label": "Brinjal",
+            "emoji": "🍆"
+          }
+        ],
+        "answer": "Brinjal",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Purple and shiny.",
+          "It begins with the sound \"B\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"corn\"?",
+        "options": [
+          {
+            "label": "Tomato",
+            "emoji": "🍅"
+          },
+          {
+            "label": "Cucumber",
+            "emoji": "🥒"
+          },
+          {
+            "label": "Corn",
+            "emoji": "🌽"
+          }
+        ],
+        "answer": "Corn",
+        "hintLadder": [
+          "Look at each picture.",
+          "Yellow seeds on a cob; we roast it in the rain.",
+          "Telugu: మొక్కజొన్న · Hindi: भुट्टा."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"cucumber\"?",
+        "options": [
+          {
+            "label": "Potato",
+            "emoji": "🥔"
+          },
+          {
+            "label": "Cucumber",
+            "emoji": "🥒"
+          },
+          {
+            "label": "Onion",
+            "emoji": "🧅"
+          }
+        ],
+        "answer": "Cucumber",
+        "hintLadder": [
+          "Look at each picture.",
+          "Green and cool; we eat it raw.",
+          "Telugu: దోసకాయ · Hindi: खीरा."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Name four vegetables and tell someone one that grows under the ground.",
+  "revisionCard": {
+    "summary": "Vegetables are plant parts we eat. Carrots and potatoes grow under the ground. Eat many colours.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · EVS · Food: vegetables",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8",
+      "LinguKid src/data/vegetablesData.ts (words, Telugu and Hindi names checked)"
+    ]
+  }
+}

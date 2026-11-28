@@ -1,0 +1,522 @@
+{
+  "id": "evs-00-colours",
+  "subject": "evs",
+  "cls": "PP1",
+  "name": "Colours Around Me",
+  "grade": 0,
+  "strand": "me",
+  "prerequisites": [],
+  "whatIsIt": "Things around us have colours: red, yellow, green, blue, white, black and more.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🌈",
+        "🌸"
+      ],
+      "text": "After the rain, a rainbow comes out. The leaves are green, the flowers are pink and the sun is yellow.",
+      "question": "What colour is your shirt today?"
+    },
+    {
+      "kind": "cards",
+      "title": "Colours",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🍅",
+          "en": "Red",
+          "te": "ఎరుపు",
+          "teSay": "Erupu",
+          "hi": "लाल",
+          "hiSay": "Laal",
+          "note": "A tomato is red."
+        },
+        {
+          "emoji": "🍌",
+          "en": "Yellow",
+          "te": "పసుపు",
+          "teSay": "Pasupu",
+          "hi": "पीला",
+          "hiSay": "Peelaa",
+          "note": "A banana is yellow."
+        },
+        {
+          "emoji": "🍃",
+          "en": "Green",
+          "te": "ఆకుపచ్చ",
+          "teSay": "Aakupachcha",
+          "hi": "हरा",
+          "hiSay": "Haraa",
+          "note": "Leaves are green."
+        },
+        {
+          "emoji": "🌊",
+          "en": "Blue",
+          "te": "నీలం",
+          "teSay": "Neelam",
+          "hi": "नीला",
+          "hiSay": "Neelaa",
+          "note": "The sea and the sky look blue."
+        },
+        {
+          "emoji": "🥛",
+          "en": "White",
+          "te": "తెలుపు",
+          "teSay": "Telupu",
+          "hi": "सफ़ेद",
+          "hiSay": "Safed",
+          "note": "Milk is white."
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "en": "Black",
+          "te": "నలుపు",
+          "teSay": "Nalupu",
+          "hi": "काला",
+          "hiSay": "Kaalaa",
+          "note": "A crow is black."
+        },
+        {
+          "emoji": "🥕",
+          "en": "Orange",
+          "te": "నారింజ రంగు",
+          "teSay": "Naarinja rangu",
+          "hi": "नारंगी",
+          "hiSay": "Naarangee",
+          "note": "A carrot is orange."
+        },
+        {
+          "emoji": "🌸",
+          "en": "Pink",
+          "te": "గులాబీ రంగు",
+          "teSay": "Gulaabee rangu",
+          "hi": "गुलाबी",
+          "hiSay": "Gulaabee",
+          "note": "Many flowers are pink."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Colour sort",
+      "prompt": "Tap a picture, then tap where it belongs.",
+      "groups": [
+        {
+          "id": "red",
+          "label": "Red",
+          "emoji": "🔴"
+        },
+        {
+          "id": "yellow",
+          "label": "Yellow",
+          "emoji": "🟡"
+        },
+        {
+          "id": "green",
+          "label": "Green",
+          "emoji": "🟢"
+        }
+      ],
+      "items": [
+        {
+          "label": "Tomato",
+          "emoji": "🍅",
+          "group": "red"
+        },
+        {
+          "label": "Strawberry",
+          "emoji": "🍓",
+          "group": "red"
+        },
+        {
+          "label": "Banana",
+          "emoji": "🍌",
+          "group": "yellow"
+        },
+        {
+          "label": "Sunflower",
+          "emoji": "🌻",
+          "group": "yellow"
+        },
+        {
+          "label": "Leaf",
+          "emoji": "🍃",
+          "group": "green"
+        },
+        {
+          "label": "Cucumber",
+          "emoji": "🥒",
+          "group": "green"
+        }
+      ]
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "🎨"
+      ],
+      "text": "We see colours with our eyes. Mixing colours makes new ones: yellow and blue make green; red and yellow make orange.",
+      "points": [
+        "Red, yellow and blue are the main colours.",
+        "Our national flag is saffron, white and green with a blue wheel.",
+        "A rainbow has seven colours."
+      ],
+      "remember": "We see colours with our eyes. Yellow and blue make green; red and yellow make orange."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "🎨"
+      ],
+      "text": "Go on a colour hunt at home.",
+      "steps": [
+        "Find one red thing.",
+        "Find one green thing.",
+        "Find one yellow thing.",
+        "Say each colour in Telugu or Hindi too."
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "If everything in the world were grey, what would you miss?",
+      "hint": "Think of flowers, fruits and the sky.",
+      "idea": "I would miss the green leaves, red tomatoes, blue sky and colourful flowers. Colours make the world beautiful and help us tell things apart."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the red.",
+        "options": [
+          {
+            "label": "White",
+            "emoji": "🥛"
+          },
+          {
+            "label": "Green",
+            "emoji": "🍃"
+          },
+          {
+            "label": "Red",
+            "emoji": "🍅"
+          }
+        ],
+        "answer": "Red",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "A tomato is red.",
+          "In Telugu it is ఎరుపు (Erupu); in Hindi लाल (Laal)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the yellow.",
+        "options": [
+          {
+            "label": "Black",
+            "emoji": "🐦‍⬛"
+          },
+          {
+            "label": "Yellow",
+            "emoji": "🍌"
+          },
+          {
+            "label": "Pink",
+            "emoji": "🌸"
+          }
+        ],
+        "answer": "Yellow",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "A banana is yellow.",
+          "In Telugu it is పసుపు (Pasupu); in Hindi पीला (Peelaa)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the green.",
+        "options": [
+          {
+            "label": "Green",
+            "emoji": "🍃"
+          },
+          {
+            "label": "Blue",
+            "emoji": "🌊"
+          },
+          {
+            "label": "Red",
+            "emoji": "🍅"
+          }
+        ],
+        "answer": "Green",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Leaves are green.",
+          "In Telugu it is ఆకుపచ్చ (Aakupachcha); in Hindi हरा (Haraa)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What colour is a tomato?",
+        "options": [
+          {
+            "label": "Black",
+            "emoji": "🐦‍⬛"
+          },
+          {
+            "label": "Red",
+            "emoji": "🍅"
+          },
+          {
+            "label": "Pink",
+            "emoji": "🌸"
+          }
+        ],
+        "answer": "Red",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "A tomato is red.",
+          "It begins with the sound \"R\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What colour is a ripe banana?",
+        "options": [
+          {
+            "label": "Yellow",
+            "emoji": "🍌"
+          },
+          {
+            "label": "Blue",
+            "emoji": "🌊"
+          },
+          {
+            "label": "Red",
+            "emoji": "🍅"
+          }
+        ],
+        "answer": "Yellow",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "A banana is yellow.",
+          "It begins with the sound \"Y\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What colour are leaves?",
+        "options": [
+          {
+            "label": "Orange",
+            "emoji": "🥕"
+          },
+          {
+            "label": "White",
+            "emoji": "🥛"
+          },
+          {
+            "label": "Green",
+            "emoji": "🍃"
+          }
+        ],
+        "answer": "Green",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Leaves are green.",
+          "It begins with the sound \"G\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say నీలం (Neelam). Which one is it?",
+        "options": [
+          {
+            "label": "Orange",
+            "emoji": "🥕"
+          },
+          {
+            "label": "White",
+            "emoji": "🥛"
+          },
+          {
+            "label": "Blue",
+            "emoji": "🌊"
+          }
+        ],
+        "answer": "Blue",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "The sea and the sky look blue.",
+          "In Hindi it is नीला (Neelaa)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say सफ़ेद (Safed). Which one is it?",
+        "options": [
+          {
+            "label": "Pink",
+            "emoji": "🌸"
+          },
+          {
+            "label": "White",
+            "emoji": "🥛"
+          },
+          {
+            "label": "Yellow",
+            "emoji": "🍌"
+          }
+        ],
+        "answer": "White",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "Milk is white.",
+          "In Telugu it is తెలుపు (Telupu)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What colour does the sky look on a clear day?",
+        "options": [
+          {
+            "label": "Blue",
+            "emoji": "🌊"
+          },
+          {
+            "label": "Black",
+            "emoji": "🐦‍⬛"
+          },
+          {
+            "label": "Green",
+            "emoji": "🍃"
+          }
+        ],
+        "answer": "Blue",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "The sea and the sky look blue.",
+          "It begins with the sound \"B\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What colour is milk?",
+        "options": [
+          {
+            "label": "Red",
+            "emoji": "🍅"
+          },
+          {
+            "label": "Orange",
+            "emoji": "🥕"
+          },
+          {
+            "label": "White",
+            "emoji": "🥛"
+          }
+        ],
+        "answer": "White",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Milk is white.",
+          "It begins with the sound \"W\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"black\"?",
+        "options": [
+          {
+            "label": "Red",
+            "emoji": "🍅"
+          },
+          {
+            "label": "Orange",
+            "emoji": "🥕"
+          },
+          {
+            "label": "Black",
+            "emoji": "🐦‍⬛"
+          }
+        ],
+        "answer": "Black",
+        "hintLadder": [
+          "Look at each picture.",
+          "A crow is black.",
+          "Telugu: నలుపు · Hindi: काला."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"orange\"?",
+        "options": [
+          {
+            "label": "Yellow",
+            "emoji": "🍌"
+          },
+          {
+            "label": "Orange",
+            "emoji": "🥕"
+          },
+          {
+            "label": "Blue",
+            "emoji": "🌊"
+          }
+        ],
+        "answer": "Orange",
+        "hintLadder": [
+          "Look at each picture.",
+          "A carrot is orange.",
+          "Telugu: నారింజ రంగు · Hindi: नारंगी."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Show someone at home one thing each that is red, yellow and green, and name the colour.",
+  "revisionCard": {
+    "summary": "We see colours with our eyes. Yellow and blue make green; red and yellow make orange.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · EVS · Colours (sensing and sorting)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8",
+      "LinguKid src/data/colorsData.ts (words, Telugu and Hindi names checked)"
+    ]
+  }
+}

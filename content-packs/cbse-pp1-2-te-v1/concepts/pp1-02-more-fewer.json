@@ -2,6 +2,7 @@
   "id": "pp1-02-more-fewer",
   "name": "ఎక్కువ, తక్కువ, లేదా సమానం — గుంపుల పోలిక",
   "grade": 0,
+  "cls": "PP2",
   "strand": "numbers",
   "prerequisites": [
     "pp1-01-count-to-10"

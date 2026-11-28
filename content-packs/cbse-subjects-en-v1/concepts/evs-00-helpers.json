@@ -1,0 +1,490 @@
+{
+  "id": "evs-00-helpers",
+  "subject": "evs",
+  "cls": "PP2",
+  "name": "People Who Help Us",
+  "grade": 0,
+  "strand": "work-things",
+  "prerequisites": [],
+  "whatIsIt": "Many people work every day to help us: doctors, teachers, farmers, police and more.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🏘️",
+        "🧑‍🏫"
+      ],
+      "text": "At school, the teacher reads a story. On the way home, a police officer helps children cross the road. At the clinic, the doctor gives medicine.",
+      "question": "Who helped you today?"
+    },
+    {
+      "kind": "cards",
+      "title": "Our helpers",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🧑‍⚕️",
+          "en": "Doctor",
+          "te": "వైద్యుడు",
+          "teSay": "Vaidyudu",
+          "hi": "डॉक्टर",
+          "hiSay": "Daktar",
+          "note": "Makes us well when we are ill."
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "en": "Teacher",
+          "te": "ఉపాధ్యాయుడు",
+          "teSay": "Upaadhyaayudu",
+          "hi": "शिक्षक",
+          "hiSay": "Shikshak",
+          "note": "Teaches us at school."
+        },
+        {
+          "emoji": "🧑‍🌾",
+          "en": "Farmer",
+          "te": "రైతు",
+          "teSay": "Raitu",
+          "hi": "किसान",
+          "hiSay": "Kisaan",
+          "note": "Grows our food."
+        },
+        {
+          "emoji": "👮",
+          "en": "Police officer",
+          "te": "పోలీసు",
+          "teSay": "Pōleesu",
+          "hi": "पुलिस",
+          "hiSay": "Pulis",
+          "note": "Keeps us safe."
+        },
+        {
+          "emoji": "📮",
+          "en": "Postman",
+          "te": "పోస్ట్‌మ్యాన్",
+          "teSay": "Pōstmyaan",
+          "hi": "डाकिया",
+          "hiSay": "Daakiyaa",
+          "note": "Brings letters."
+        },
+        {
+          "emoji": "🧑‍🚒",
+          "en": "Firefighter",
+          "te": "అగ్నిమాపక సిబ్బంది",
+          "teSay": "Agnimaapaka sibbandi",
+          "hi": "अग्निशमन कर्मी",
+          "hiSay": "Agnishman karmee",
+          "note": "Puts out fires."
+        },
+        {
+          "emoji": "🧑‍🍳",
+          "en": "Cook",
+          "te": "వంటవాడు",
+          "teSay": "Vantavaadu",
+          "hi": "रसोइया",
+          "hiSay": "Rasoiyaa",
+          "note": "Cooks tasty food."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Helpers and their tools",
+      "prompt": "Tap a helper, then tap the thing they use.",
+      "pairs": [
+        {
+          "emoji": "🧑‍⚕️",
+          "left": "Doctor",
+          "right": "🩺 Stethoscope"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "left": "Teacher",
+          "right": "📚 Books"
+        },
+        {
+          "emoji": "🧑‍🌾",
+          "left": "Farmer",
+          "right": "🚜 Tractor"
+        },
+        {
+          "emoji": "🧑‍🚒",
+          "left": "Firefighter",
+          "right": "🧯 Fire extinguisher"
+        },
+        {
+          "emoji": "📮",
+          "left": "Postman",
+          "right": "✉️ Letters"
+        }
+      ]
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "🤝"
+      ],
+      "text": "People who help everyone around them are called community helpers. Every kind of work is important.",
+      "points": [
+        "In an emergency, call 112 with an elder.",
+        "Helpers use special tools for their work.",
+        "Always say thank you to a helper."
+      ],
+      "remember": "Doctors, teachers, farmers, police and postmen all help us. Every work is important; say thank you."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "💌"
+      ],
+      "text": "Make a thank-you card.",
+      "steps": [
+        "Choose one helper near your home.",
+        "Draw them at work.",
+        "Give the card and say thank you."
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "What would happen if there were no farmers?",
+      "hint": "Where does rice come from?",
+      "idea": "We would have no rice, vegetables or fruits to eat. Farmers feed us all."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the doctor.",
+        "options": [
+          {
+            "label": "Postman",
+            "emoji": "📮"
+          },
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          },
+          {
+            "label": "Doctor",
+            "emoji": "🧑‍⚕️"
+          }
+        ],
+        "answer": "Doctor",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Makes us well when we are ill.",
+          "In Telugu it is వైద్యుడు (Vaidyudu); in Hindi डॉक्टर (Daktar)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the teacher.",
+        "options": [
+          {
+            "label": "Cook",
+            "emoji": "🧑‍🍳"
+          },
+          {
+            "label": "Teacher",
+            "emoji": "🧑‍🏫"
+          },
+          {
+            "label": "Doctor",
+            "emoji": "🧑‍⚕️"
+          }
+        ],
+        "answer": "Teacher",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Teaches us at school.",
+          "In Telugu it is ఉపాధ్యాయుడు (Upaadhyaayudu); in Hindi शिक्षक (Shikshak)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the farmer.",
+        "options": [
+          {
+            "label": "Farmer",
+            "emoji": "🧑‍🌾"
+          },
+          {
+            "label": "Postman",
+            "emoji": "📮"
+          },
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          }
+        ],
+        "answer": "Farmer",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Grows our food.",
+          "In Telugu it is రైతు (Raitu); in Hindi किसान (Kisaan)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Who makes us well when we are ill?",
+        "options": [
+          {
+            "label": "Cook",
+            "emoji": "🧑‍🍳"
+          },
+          {
+            "label": "Doctor",
+            "emoji": "🧑‍⚕️"
+          },
+          {
+            "label": "Teacher",
+            "emoji": "🧑‍🏫"
+          }
+        ],
+        "answer": "Doctor",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Makes us well when we are ill.",
+          "It begins with the sound \"D\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Who teaches us at school?",
+        "options": [
+          {
+            "label": "Teacher",
+            "emoji": "🧑‍🏫"
+          },
+          {
+            "label": "Postman",
+            "emoji": "📮"
+          },
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          }
+        ],
+        "answer": "Teacher",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Teaches us at school.",
+          "It begins with the sound \"T\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "Who grows rice and vegetables?",
+        "options": [
+          {
+            "label": "Doctor",
+            "emoji": "🧑‍⚕️"
+          },
+          {
+            "label": "Cook",
+            "emoji": "🧑‍🍳"
+          },
+          {
+            "label": "Farmer",
+            "emoji": "🧑‍🌾"
+          }
+        ],
+        "answer": "Farmer",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Grows our food.",
+          "It begins with the sound \"F\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say పోలీసు (Pōleesu). Which one is it?",
+        "options": [
+          {
+            "label": "Doctor",
+            "emoji": "🧑‍⚕️"
+          },
+          {
+            "label": "Cook",
+            "emoji": "🧑‍🍳"
+          },
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          }
+        ],
+        "answer": "Police officer",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "Keeps us safe.",
+          "In Hindi it is पुलिस (Pulis)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say डाकिया (Daakiyaa). Which one is it?",
+        "options": [
+          {
+            "label": "Farmer",
+            "emoji": "🧑‍🌾"
+          },
+          {
+            "label": "Postman",
+            "emoji": "📮"
+          },
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          }
+        ],
+        "answer": "Postman",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "Brings letters.",
+          "In Telugu it is పోస్ట్‌మ్యాన్ (Pōstmyaan)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Who keeps us safe?",
+        "options": [
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          },
+          {
+            "label": "Doctor",
+            "emoji": "🧑‍⚕️"
+          },
+          {
+            "label": "Cook",
+            "emoji": "🧑‍🍳"
+          }
+        ],
+        "answer": "Police officer",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Keeps us safe.",
+          "It begins with the sound \"P\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Who brings letters to our home?",
+        "options": [
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          },
+          {
+            "label": "Farmer",
+            "emoji": "🧑‍🌾"
+          },
+          {
+            "label": "Postman",
+            "emoji": "📮"
+          }
+        ],
+        "answer": "Postman",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Brings letters.",
+          "It begins with the sound \"P\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"firefighter\"?",
+        "options": [
+          {
+            "label": "Police officer",
+            "emoji": "👮"
+          },
+          {
+            "label": "Farmer",
+            "emoji": "🧑‍🌾"
+          },
+          {
+            "label": "Firefighter",
+            "emoji": "🧑‍🚒"
+          }
+        ],
+        "answer": "Firefighter",
+        "hintLadder": [
+          "Look at each picture.",
+          "Puts out fires.",
+          "Telugu: అగ్నిమాపక సిబ్బంది · Hindi: अग्निशमन कर्मी."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"cook\"?",
+        "options": [
+          {
+            "label": "Firefighter",
+            "emoji": "🧑‍🚒"
+          },
+          {
+            "label": "Cook",
+            "emoji": "🧑‍🍳"
+          },
+          {
+            "label": "Doctor",
+            "emoji": "🧑‍⚕️"
+          }
+        ],
+        "answer": "Cook",
+        "hintLadder": [
+          "Look at each picture.",
+          "Cooks tasty food.",
+          "Telugu: వంటవాడు · Hindi: रसोइया."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone about three helpers and how each one helps us.",
+  "revisionCard": {
+    "summary": "Doctors, teachers, farmers, police and postmen all help us. Every work is important; say thank you.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · EVS · Community helpers",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8",
+      "LinguKid src/data/communityHelpersData.ts (words, Telugu and Hindi names checked)"
+    ]
+  }
+}

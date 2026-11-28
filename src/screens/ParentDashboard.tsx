@@ -19,7 +19,7 @@ const FALLBACK_PROVIDERS: ProviderInfo[] = [
 ];
 
 const classLabel = (g: number) => (g <= 2 ? "🌱 Foundation (PP1–Class 2)" : `Class ${g}`);
-const kidClassLabel = (g: number) => (g <= 2 ? ["PP1", "Class 1", "Class 2"][g] : g === 9 ? "Class 10" : g === 10 ? "Class 11" : g === 11 ? "Class 12" : "Class " + g);
+const kidClassLabel = (g: number) => (g <= 2 ? ["PP1 · PP2", "Class 1", "Class 2"][g] : g === 9 ? "Class 10" : g === 10 ? "Class 11" : g === 11 ? "Class 12" : "Class " + g);
 
 const PIN_KEY = "fm_parent_pin";
 const getPin = () => localStorage.getItem(PIN_KEY) || "1234";

@@ -1,0 +1,608 @@
+{
+  "id": "tel-00-hallulu-1",
+  "subject": "telugu",
+  "cls": "PP2",
+  "name": "హల్లులు 1 · క to న",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [
+    "tel-00-achulu"
+  ],
+  "whatIsIt": "Consonants (హల్లులు) are the letters క, ఖ, గ… They come in families of five, said from the throat to the lips.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each consonant. Then say the word.",
+      "items": [
+        {
+          "text": "క",
+          "lang": "te",
+          "say": "Ka, as in Kappa",
+          "en": "frog",
+          "emoji": "🐸"
+        },
+        {
+          "text": "ఖ",
+          "lang": "te",
+          "say": "Kha, as in Khadgam",
+          "en": "sword",
+          "emoji": "🗡️"
+        },
+        {
+          "text": "గ",
+          "lang": "te",
+          "say": "Ga, as in Ganta",
+          "en": "bell",
+          "emoji": "🔔"
+        },
+        {
+          "text": "ఘ",
+          "lang": "te",
+          "say": "Gha, as in Ghatam",
+          "en": "pot",
+          "emoji": "🏺"
+        },
+        {
+          "text": "చ",
+          "lang": "te",
+          "say": "Cha, as in Chēpa",
+          "en": "fish",
+          "emoji": "🐟"
+        },
+        {
+          "text": "జ",
+          "lang": "te",
+          "say": "Ja, as in Jendaa",
+          "en": "flag",
+          "emoji": "🇮🇳"
+        },
+        {
+          "text": "ట",
+          "lang": "te",
+          "say": "Ta, as in Tamaataa",
+          "en": "tomato",
+          "emoji": "🍅"
+        },
+        {
+          "text": "డ",
+          "lang": "te",
+          "say": "Da, as in Dappu",
+          "en": "drum",
+          "emoji": "🥁"
+        },
+        {
+          "text": "త",
+          "lang": "te",
+          "say": "Ta, as in Taabēlu",
+          "en": "tortoise",
+          "emoji": "🐢"
+        },
+        {
+          "text": "ద",
+          "lang": "te",
+          "say": "Da, as in Deepam",
+          "en": "lamp",
+          "emoji": "🪔"
+        },
+        {
+          "text": "న",
+          "lang": "te",
+          "say": "Na, as in Nemali",
+          "en": "peacock",
+          "emoji": "🦚"
+        },
+        {
+          "text": "చ",
+          "lang": "te",
+          "say": "Cha, as in Chettu",
+          "en": "tree",
+          "emoji": "🌳"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "క to న",
+      "lang": "te",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "క",
+          "ఖ",
+          "గ",
+          "ఘ",
+          "ఙ"
+        ],
+        [
+          "చ",
+          "ఛ",
+          "జ",
+          "ఝ",
+          "ఞ"
+        ],
+        [
+          "ట",
+          "ఠ",
+          "డ",
+          "ఢ",
+          "ణ"
+        ],
+        [
+          "త",
+          "థ",
+          "ద",
+          "ధ",
+          "న"
+        ]
+      ],
+      "note": "Each row is one family. The 2nd and 4th letters have a puff of air: క–ఖ, గ–ఘ."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "🐸",
+          "en": "frog",
+          "te": "కప్ప",
+          "teSay": "Kappa",
+          "note": "క for కప్ప"
+        },
+        {
+          "emoji": "🗡️",
+          "en": "sword",
+          "te": "ఖడ్గం",
+          "teSay": "Khadgam",
+          "note": "ఖ for ఖడ్గం"
+        },
+        {
+          "emoji": "🔔",
+          "en": "bell",
+          "te": "గంట",
+          "teSay": "Ganta",
+          "note": "గ for గంట"
+        },
+        {
+          "emoji": "🏺",
+          "en": "pot",
+          "te": "ఘటం",
+          "teSay": "Ghatam",
+          "note": "ఘ for ఘటం"
+        },
+        {
+          "emoji": "🐟",
+          "en": "fish",
+          "te": "చేప",
+          "teSay": "Chēpa",
+          "note": "చ for చేప"
+        },
+        {
+          "emoji": "🇮🇳",
+          "en": "flag",
+          "te": "జెండా",
+          "teSay": "Jendaa",
+          "note": "జ for జెండా"
+        },
+        {
+          "emoji": "🍅",
+          "en": "tomato",
+          "te": "టమాటా",
+          "teSay": "Tamaataa",
+          "note": "ట for టమాటా"
+        },
+        {
+          "emoji": "🥁",
+          "en": "drum",
+          "te": "డప్పు",
+          "teSay": "Dappu",
+          "note": "డ for డప్పు"
+        },
+        {
+          "emoji": "🐢",
+          "en": "tortoise",
+          "te": "తాబేలు",
+          "teSay": "Taabēlu",
+          "note": "త for తాబేలు"
+        },
+        {
+          "emoji": "🪔",
+          "en": "lamp",
+          "te": "దీపం",
+          "teSay": "Deepam",
+          "note": "ద for దీపం"
+        },
+        {
+          "emoji": "🦚",
+          "en": "peacock",
+          "te": "నెమలి",
+          "teSay": "Nemali",
+          "note": "న for నెమలి"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "te": "చెట్టు",
+          "teSay": "Chettu",
+          "note": "చ for చెట్టు"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "te",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "🐸 ___ for కప్ప (frog)",
+          "options": [
+            "ఙ",
+            "ఞ",
+            "క"
+          ],
+          "answer": "క"
+        },
+        {
+          "text": "🗡️ ___ for ఖడ్గం (sword)",
+          "options": [
+            "డ",
+            "ఖ",
+            "జ"
+          ],
+          "answer": "ఖ"
+        },
+        {
+          "text": "🔔 ___ for గంట (bell)",
+          "options": [
+            "గ",
+            "ట",
+            "త"
+          ],
+          "answer": "గ"
+        },
+        {
+          "text": "🏺 ___ for ఘటం (pot)",
+          "options": [
+            "ఢ",
+            "ధ",
+            "ఘ"
+          ],
+          "answer": "ఘ"
+        },
+        {
+          "text": "🐟 ___ for చేప (fish)",
+          "options": [
+            "ఖ",
+            "చ",
+            "థ"
+          ],
+          "answer": "చ"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write క, గ, చ, ట, త on paper. Draw a frog next to క."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "కప్ప (Kappa) means frog. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ఙ"
+          },
+          {
+            "label": "ఞ"
+          },
+          {
+            "label": "క"
+          }
+        ],
+        "answer": "క",
+        "hintLadder": [
+          "Say it slowly: Kappa.",
+          "Listen to the very first sound: \"Ka\".",
+          "🐸 క for కప్ప."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "ఖడ్గం (Khadgam) means sword. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "డ"
+          },
+          {
+            "label": "ఖ"
+          },
+          {
+            "label": "జ"
+          }
+        ],
+        "answer": "ఖ",
+        "hintLadder": [
+          "Say it slowly: Khadgam.",
+          "Listen to the very first sound: \"Kha\".",
+          "🗡️ ఖ for ఖడ్గం."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "గంట (Ganta) means bell. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "గ"
+          },
+          {
+            "label": "ట"
+          },
+          {
+            "label": "త"
+          }
+        ],
+        "answer": "గ",
+        "hintLadder": [
+          "Say it slowly: Ganta.",
+          "Listen to the very first sound: \"Ga\".",
+          "🔔 గ for గంట."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is ఘటం (Ghatam)?",
+        "options": [
+          {
+            "label": "sword",
+            "emoji": "🗡️"
+          },
+          {
+            "label": "drum",
+            "emoji": "🥁"
+          },
+          {
+            "label": "pot",
+            "emoji": "🏺"
+          }
+        ],
+        "answer": "pot",
+        "hintLadder": [
+          "Say the word: Ghatam.",
+          "It begins with ఘ.",
+          "It means pot."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is చేప (Chēpa)?",
+        "options": [
+          {
+            "label": "peacock",
+            "emoji": "🦚"
+          },
+          {
+            "label": "fish",
+            "emoji": "🐟"
+          },
+          {
+            "label": "flag",
+            "emoji": "🇮🇳"
+          }
+        ],
+        "answer": "fish",
+        "hintLadder": [
+          "Say the word: Chēpa.",
+          "It begins with చ.",
+          "It means fish."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "జెండా (Jendaa) means flag. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "జ"
+          },
+          {
+            "label": "న"
+          },
+          {
+            "label": "ఙ"
+          }
+        ],
+        "answer": "జ",
+        "hintLadder": [
+          "Say it slowly: Jendaa.",
+          "Listen to the very first sound: \"Ja\".",
+          "🇮🇳 జ for జెండా."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with ట (Ta)?",
+        "options": [
+          {
+            "label": "చెట్టు",
+            "emoji": "🌳"
+          },
+          {
+            "label": "చేప",
+            "emoji": "🐟"
+          },
+          {
+            "label": "టమాటా",
+            "emoji": "🍅"
+          }
+        ],
+        "answer": "టమాటా",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Ta\".",
+          "It is the word for tomato."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with డ (Da)?",
+        "options": [
+          {
+            "label": "తాబేలు",
+            "emoji": "🐢"
+          },
+          {
+            "label": "డప్పు",
+            "emoji": "🥁"
+          },
+          {
+            "label": "గంట",
+            "emoji": "🔔"
+          }
+        ],
+        "answer": "డప్పు",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Da\".",
+          "It is the word for drum."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "తాబేలు (Taabēlu) means tortoise. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "త"
+          },
+          {
+            "label": "ఝ"
+          },
+          {
+            "label": "ఢ"
+          }
+        ],
+        "answer": "త",
+        "hintLadder": [
+          "Say it slowly: Taabēlu.",
+          "Listen to the very first sound: \"Ta\".",
+          "🐢 త for తాబేలు."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is దీపం (Deepam)?",
+        "options": [
+          {
+            "label": "tortoise",
+            "emoji": "🐢"
+          },
+          {
+            "label": "bell",
+            "emoji": "🔔"
+          },
+          {
+            "label": "lamp",
+            "emoji": "🪔"
+          }
+        ],
+        "answer": "lamp",
+        "hintLadder": [
+          "Say the word: Deepam.",
+          "It begins with ద.",
+          "It means lamp."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with న (Na)?",
+        "options": [
+          {
+            "label": "జెండా",
+            "emoji": "🇮🇳"
+          },
+          {
+            "label": "నెమలి",
+            "emoji": "🦚"
+          },
+          {
+            "label": "కప్ప",
+            "emoji": "🐸"
+          }
+        ],
+        "answer": "నెమలి",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Na\".",
+          "It is the word for peacock."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "చెట్టు (Chettu) means tree. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "చ"
+          },
+          {
+            "label": "ధ"
+          },
+          {
+            "label": "ఘ"
+          }
+        ],
+        "answer": "చ",
+        "hintLadder": [
+          "Say it slowly: Chettu.",
+          "Listen to the very first sound: \"Cha\".",
+          "🌳 చ for చెట్టు."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the first four rows of హల్లులు (క to న), with one word for five letters, to someone at home.",
+  "revisionCard": {
+    "summary": "క కప్ప, ఖ ఖడ్గం, గ గంట, ఘ ఘటం, చ చేప, జ జెండా, ట టమాటా, డ డప్పు, త తాబేలు, ద దీపం, న నెమలి.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · Telugu · హల్లులు (consonants), part 1",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "BhashaAcadamy PP1 / PP2 Telugu lessons (letter order and words)",
+      "LinguKid src/data/foundationFrameworkData.ts (PP1 vowels, PP2 consonants)"
+    ]
+  }
+}

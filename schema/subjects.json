@@ -1,5 +1,5 @@
 {
-  "_about": "CBSE / NCERT subjects the lesson engine knows. A concept's `subject` must be a key here (no subject = maths) and its `strand` one of that subject's strands. Order = order on the home map. `classes` = CBSE classes where it is taught (0 = PP1). A concept's `grade` is the app's level used for the class tabs (PP1-Class 7 = the class; Class 8-9 = 8, Class 10 = 9, Class 11 = 10, Class 12 = 11). Add a subject here before adding its content pack. `flow` = the lesson flow (docs/SUBJECT-LEARNING-FLOWS.md): maths | evs | science | social | language | gk.",
+  "_about": "CBSE / NCERT subjects the lesson engine knows. A concept's `subject` must be a key here (no subject = maths) and its `strand` one of that subject's strands. Order = order on the home map. `classes` = CBSE classes where it is taught (0 = PP1 and PP2; a level-0 concept says which with `cls`). A concept's `grade` is the app's level used for the class tabs (PP1-Class 7 = the class; Class 8-9 = 8, Class 10 = 9, Class 11 = 10, Class 12 = 11). Add a subject here before adding its content pack. `flow` = the lesson flow (docs/SUBJECT-LEARNING-FLOWS.md): maths | evs | science | social | language | gk.",
   "maths": {
     "name": "Mathematics",
     "icon": "➗",
@@ -56,6 +56,7 @@
     "name": "EVS · The World Around Us",
     "icon": "🌳",
     "classes": [
+      0,
       1,
       2,
       3,
@@ -63,6 +64,11 @@
       5
     ],
     "strands": {
+      "me": {
+        "name": "Me & My Body",
+        "icon": "🧒",
+        "world": "My Corner"
+      },
       "family": {
         "name": "Family & Friends",
         "icon": "👨‍👩‍👧",

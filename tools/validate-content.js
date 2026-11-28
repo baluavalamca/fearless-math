@@ -112,6 +112,7 @@ function validateFlowConcept(c) {
   if (!TAG_RE.test(c.id || "")) err("id missing or not kebab-case");
   if (!isStr(c.name, 3)) err("name missing");
   if (!Number.isInteger(c.grade) || c.grade < 0 || c.grade > 13) err("grade must be 0-13");
+  if (c.cls !== undefined && (!["PP1", "PP2"].includes(c.cls) || c.grade !== 0)) err("cls must be PP1 or PP2, on a grade 0 concept");
   if (!sub.strands[c.strand]) err(`strand "${c.strand}" is not a ${c.subject} strand (${Object.keys(sub.strands).join(", ")})`);
   if (!Array.isArray(c.prerequisites)) err("prerequisites must be an array");
   if (!isStr(c.whatIsIt, 10)) err("whatIsIt (one-line summary) missing/too short");
@@ -171,6 +172,7 @@ function validateConcept(file) {
   if (!TAG_RE.test(c.id || "")) err("id missing or not kebab-case");
   if (!isStr(c.name, 3)) err("name missing");
   if (!Number.isInteger(c.grade) || c.grade < 0 || c.grade > 13) err("grade must be 0-13");
+  if (c.cls !== undefined && (!["PP1", "PP2"].includes(c.cls) || c.grade !== 0)) err("cls must be PP1 or PP2, on a grade 0 concept");
   if (!["numbers","operations","fractions","geometry","measurement","data"].includes(c.strand))
     err(`strand "${c.strand}" invalid`);
   if (!Array.isArray(c.prerequisites)) err("prerequisites must be an array");

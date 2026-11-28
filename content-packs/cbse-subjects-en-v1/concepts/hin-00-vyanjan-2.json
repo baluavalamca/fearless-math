@@ -1,0 +1,666 @@
+{
+  "id": "hin-00-vyanjan-2",
+  "subject": "hindi",
+  "cls": "PP2",
+  "name": "व्यंजन 2 · त to ज्ञ",
+  "grade": 0,
+  "strand": "akshara",
+  "prerequisites": [
+    "hin-00-vyanjan-1"
+  ],
+  "whatIsIt": "The rest of the consonants: त थ द ध न, प फ ब भ म, य र ल व, श ष स ह, and the joined letters क्ष त्र ज्ञ.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Tap 🔊, listen, and say each consonant. Then say the word.",
+      "items": [
+        {
+          "text": "त",
+          "lang": "hi",
+          "say": "Ta, as in Tarbooz",
+          "en": "watermelon",
+          "emoji": "🍉"
+        },
+        {
+          "text": "थ",
+          "lang": "hi",
+          "say": "Tha, as in Thaalee",
+          "en": "plate",
+          "emoji": "🍽️"
+        },
+        {
+          "text": "द",
+          "lang": "hi",
+          "say": "Da, as in Darvaazaa",
+          "en": "door",
+          "emoji": "🚪"
+        },
+        {
+          "text": "ध",
+          "lang": "hi",
+          "say": "Dha, as in Dhanush",
+          "en": "bow",
+          "emoji": "🏹"
+        },
+        {
+          "text": "न",
+          "lang": "hi",
+          "say": "Na, as in Naav",
+          "en": "boat",
+          "emoji": "⛵"
+        },
+        {
+          "text": "प",
+          "lang": "hi",
+          "say": "Pa, as in Patang",
+          "en": "kite",
+          "emoji": "🪁"
+        },
+        {
+          "text": "फ",
+          "lang": "hi",
+          "say": "Pha, as in Phool",
+          "en": "flower",
+          "emoji": "🌸"
+        },
+        {
+          "text": "ब",
+          "lang": "hi",
+          "say": "Ba, as in Bakree",
+          "en": "goat",
+          "emoji": "🐐"
+        },
+        {
+          "text": "भ",
+          "lang": "hi",
+          "say": "Bha, as in Bhaaloo",
+          "en": "bear",
+          "emoji": "🐻"
+        },
+        {
+          "text": "म",
+          "lang": "hi",
+          "say": "Ma, as in Machhlee",
+          "en": "fish",
+          "emoji": "🐟"
+        },
+        {
+          "text": "स",
+          "lang": "hi",
+          "say": "Sa, as in Seb",
+          "en": "apple",
+          "emoji": "🍎"
+        },
+        {
+          "text": "ह",
+          "lang": "hi",
+          "say": "Ha, as in Haathee",
+          "en": "elephant",
+          "emoji": "🐘"
+        },
+        {
+          "text": "र",
+          "lang": "hi",
+          "say": "Ra, as in Rassee",
+          "en": "rope",
+          "emoji": "🪢"
+        },
+        {
+          "text": "ल",
+          "lang": "hi",
+          "say": "La, as in Lakree",
+          "en": "wood",
+          "emoji": "🪵"
+        },
+        {
+          "text": "श",
+          "lang": "hi",
+          "say": "Sha, as in Sher",
+          "en": "lion",
+          "emoji": "🦁"
+        },
+        {
+          "text": "त्र",
+          "lang": "hi",
+          "say": "Tra, as in Tribhuj",
+          "en": "triangle",
+          "emoji": "🔺"
+        }
+      ]
+    },
+    {
+      "kind": "akshara",
+      "title": "त to ज्ञ",
+      "lang": "hi",
+      "text": "Tap a letter to hear it. Read across each row.",
+      "rows": [
+        [
+          "त",
+          "थ",
+          "द",
+          "ध",
+          "न"
+        ],
+        [
+          "प",
+          "फ",
+          "ब",
+          "भ",
+          "म"
+        ],
+        [
+          "य",
+          "र",
+          "ल",
+          "व"
+        ],
+        [
+          "श",
+          "ष",
+          "स",
+          "ह"
+        ],
+        [
+          "क्ष",
+          "त्र",
+          "ज्ञ"
+        ]
+      ],
+      "note": "क्ष, त्र and ज्ञ are joined letters: क + ष, त + र, ज + ञ."
+    },
+    {
+      "kind": "cards",
+      "title": "Letter words",
+      "text": "Each word begins with a letter you just learned.",
+      "items": [
+        {
+          "emoji": "🍉",
+          "en": "watermelon",
+          "hi": "तरबूज़",
+          "hiSay": "Tarbooz",
+          "note": "त for तरबूज़"
+        },
+        {
+          "emoji": "🍽️",
+          "en": "plate",
+          "hi": "थाली",
+          "hiSay": "Thaalee",
+          "note": "थ for थाली"
+        },
+        {
+          "emoji": "🚪",
+          "en": "door",
+          "hi": "दरवाज़ा",
+          "hiSay": "Darvaazaa",
+          "note": "द for दरवाज़ा"
+        },
+        {
+          "emoji": "🏹",
+          "en": "bow",
+          "hi": "धनुष",
+          "hiSay": "Dhanush",
+          "note": "ध for धनुष"
+        },
+        {
+          "emoji": "⛵",
+          "en": "boat",
+          "hi": "नाव",
+          "hiSay": "Naav",
+          "note": "न for नाव"
+        },
+        {
+          "emoji": "🪁",
+          "en": "kite",
+          "hi": "पतंग",
+          "hiSay": "Patang",
+          "note": "प for पतंग"
+        },
+        {
+          "emoji": "🌸",
+          "en": "flower",
+          "hi": "फूल",
+          "hiSay": "Phool",
+          "note": "फ for फूल"
+        },
+        {
+          "emoji": "🐐",
+          "en": "goat",
+          "hi": "बकरी",
+          "hiSay": "Bakree",
+          "note": "ब for बकरी"
+        },
+        {
+          "emoji": "🐻",
+          "en": "bear",
+          "hi": "भालू",
+          "hiSay": "Bhaaloo",
+          "note": "भ for भालू"
+        },
+        {
+          "emoji": "🐟",
+          "en": "fish",
+          "hi": "मछली",
+          "hiSay": "Machhlee",
+          "note": "म for मछली"
+        },
+        {
+          "emoji": "🍎",
+          "en": "apple",
+          "hi": "सेब",
+          "hiSay": "Seb",
+          "note": "स for सेब"
+        },
+        {
+          "emoji": "🐘",
+          "en": "elephant",
+          "hi": "हाथी",
+          "hiSay": "Haathee",
+          "note": "ह for हाथी"
+        },
+        {
+          "emoji": "🪢",
+          "en": "rope",
+          "hi": "रस्सी",
+          "hiSay": "Rassee",
+          "note": "र for रस्सी"
+        },
+        {
+          "emoji": "🪵",
+          "en": "wood",
+          "hi": "लकड़ी",
+          "hiSay": "Lakree",
+          "note": "ल for लकड़ी"
+        },
+        {
+          "emoji": "🦁",
+          "en": "lion",
+          "hi": "शेर",
+          "hiSay": "Sher",
+          "note": "श for शेर"
+        },
+        {
+          "emoji": "🔺",
+          "en": "triangle",
+          "hi": "त्रिभुज",
+          "hiSay": "Tribhuj",
+          "note": "त्र for त्रिभुज"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "hi",
+      "prompt": "Which letter does the word begin with?",
+      "items": [
+        {
+          "text": "🍉 ___ for तरबूज़ (watermelon)",
+          "options": [
+            "न",
+            "म",
+            "त"
+          ],
+          "answer": "त"
+        },
+        {
+          "text": "🍽️ ___ for थाली (plate)",
+          "options": [
+            "ल",
+            "थ",
+            "ब"
+          ],
+          "answer": "थ"
+        },
+        {
+          "text": "🚪 ___ for दरवाज़ा (door)",
+          "options": [
+            "द",
+            "य",
+            "ष"
+          ],
+          "answer": "द"
+        },
+        {
+          "text": "🏹 ___ for धनुष (bow)",
+          "options": [
+            "व",
+            "क्ष",
+            "ध"
+          ],
+          "answer": "ध"
+        },
+        {
+          "text": "⛵ ___ for नाव (boat)",
+          "options": [
+            "त",
+            "न",
+            "स"
+          ],
+          "answer": "न"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write त, प, म, स, ह on paper. Draw a fish next to म."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "तरबूज़ (Tarbooz) means watermelon. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "न"
+          },
+          {
+            "label": "म"
+          },
+          {
+            "label": "त"
+          }
+        ],
+        "answer": "त",
+        "hintLadder": [
+          "Say it slowly: Tarbooz.",
+          "Listen to the very first sound: \"Ta\".",
+          "🍉 त for तरबूज़."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "थाली (Thaalee) means plate. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ल"
+          },
+          {
+            "label": "थ"
+          },
+          {
+            "label": "ब"
+          }
+        ],
+        "answer": "थ",
+        "hintLadder": [
+          "Say it slowly: Thaalee.",
+          "Listen to the very first sound: \"Tha\".",
+          "🍽️ थ for थाली."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "दरवाज़ा (Darvaazaa) means door. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "द"
+          },
+          {
+            "label": "य"
+          },
+          {
+            "label": "ष"
+          }
+        ],
+        "answer": "द",
+        "hintLadder": [
+          "Say it slowly: Darvaazaa.",
+          "Listen to the very first sound: \"Da\".",
+          "🚪 द for दरवाज़ा."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which picture is धनुष (Dhanush)?",
+        "options": [
+          {
+            "label": "wood",
+            "emoji": "🪵"
+          },
+          {
+            "label": "door",
+            "emoji": "🚪"
+          },
+          {
+            "label": "bow",
+            "emoji": "🏹"
+          }
+        ],
+        "answer": "bow",
+        "hintLadder": [
+          "Say the word: Dhanush.",
+          "It begins with ध.",
+          "It means bow."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which picture is नाव (Naav)?",
+        "options": [
+          {
+            "label": "flower",
+            "emoji": "🌸"
+          },
+          {
+            "label": "boat",
+            "emoji": "⛵"
+          },
+          {
+            "label": "watermelon",
+            "emoji": "🍉"
+          }
+        ],
+        "answer": "boat",
+        "hintLadder": [
+          "Say the word: Naav.",
+          "It begins with न.",
+          "It means boat."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "पतंग (Patang) means kite. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "प"
+          },
+          {
+            "label": "त्र"
+          },
+          {
+            "label": "ध"
+          }
+        ],
+        "answer": "प",
+        "hintLadder": [
+          "Say it slowly: Patang.",
+          "Listen to the very first sound: \"Pa\".",
+          "🪁 प for पतंग."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word begins with फ (Pha)?",
+        "options": [
+          {
+            "label": "बकरी",
+            "emoji": "🐐"
+          },
+          {
+            "label": "रस्सी",
+            "emoji": "🪢"
+          },
+          {
+            "label": "फूल",
+            "emoji": "🌸"
+          }
+        ],
+        "answer": "फूल",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Pha\".",
+          "It is the word for flower."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word begins with ब (Ba)?",
+        "options": [
+          {
+            "label": "त्रिभुज",
+            "emoji": "🔺"
+          },
+          {
+            "label": "बकरी",
+            "emoji": "🐐"
+          },
+          {
+            "label": "सेब",
+            "emoji": "🍎"
+          }
+        ],
+        "answer": "बकरी",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Ba\".",
+          "It is the word for goat."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "भालू (Bhaaloo) means bear. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "भ"
+          },
+          {
+            "label": "ब"
+          },
+          {
+            "label": "व"
+          }
+        ],
+        "answer": "भ",
+        "hintLadder": [
+          "Say it slowly: Bhaaloo.",
+          "Listen to the very first sound: \"Bha\".",
+          "🐻 भ for भालू."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which picture is मछली (Machhlee)?",
+        "options": [
+          {
+            "label": "watermelon",
+            "emoji": "🍉"
+          },
+          {
+            "label": "kite",
+            "emoji": "🪁"
+          },
+          {
+            "label": "fish",
+            "emoji": "🐟"
+          }
+        ],
+        "answer": "fish",
+        "hintLadder": [
+          "Say the word: Machhlee.",
+          "It begins with म.",
+          "It means fish."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word begins with स (Sa)?",
+        "options": [
+          {
+            "label": "भालू",
+            "emoji": "🐻"
+          },
+          {
+            "label": "सेब",
+            "emoji": "🍎"
+          },
+          {
+            "label": "धनुष",
+            "emoji": "🏹"
+          }
+        ],
+        "answer": "सेब",
+        "hintLadder": [
+          "Say each word aloud.",
+          "Listen for the first sound \"Sa\".",
+          "It is the word for apple."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "हाथी (Haathee) means elephant. Which letter does it begin with?",
+        "options": [
+          {
+            "label": "ह"
+          },
+          {
+            "label": "स"
+          },
+          {
+            "label": "थ"
+          }
+        ],
+        "answer": "ह",
+        "hintLadder": [
+          "Say it slowly: Haathee.",
+          "Listen to the very first sound: \"Ha\".",
+          "🐘 ह for हाथी."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Say the consonants from त to ज्ञ, with one word for five letters, to someone at home.",
+  "revisionCard": {
+    "summary": "त तरबूज़, थ थाली, द दरवाज़ा, ध धनुष, न नाव, प पतंग, फ फूल, ब बकरी, भ भालू, म मछली, र रस्सी, ल लकड़ी, श शेर, स सेब, ह हाथी, त्र त्रिभुज.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · Hindi · व्यंजन (consonants), part 2",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "LinguKid src/data/foundationFrameworkData.ts (PP1 vowels, PP2 consonants)"
+    ]
+  }
+}

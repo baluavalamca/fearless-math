@@ -1,6 +1,6 @@
 # Subject learning flows: research → design → build plan
 
-**Status:** engine built and six reference lessons shipped (2026-11-28); scaling out chapter by chapter next.
+**Status:** engine built, six reference lessons and the PP1 / PP2 foundation set (22 lessons: EVS, English, Telugu, Hindi; `tools/pp/`) shipped (2026-11-28); scaling out chapter by chapter next.
 **Scope:** CBSE / NCERT, PP1 → Class 12. Maths keeps its existing flow. Every other subject gets
 its *own* lesson flow, chosen from evidence about how that subject is learned, not copied from maths.
 

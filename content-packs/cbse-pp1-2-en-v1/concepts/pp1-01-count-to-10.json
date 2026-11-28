@@ -2,6 +2,7 @@
   "id": "pp1-01-count-to-10",
   "name": "Counting 1 to 10 — One Touch, One Number",
   "grade": 0,
+  "cls": "PP1",
   "strand": "numbers",
   "prerequisites": [
     "found-01-prenumber"

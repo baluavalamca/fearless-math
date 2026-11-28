@@ -1,0 +1,526 @@
+{
+  "id": "evs-00-transport",
+  "subject": "evs",
+  "cls": "PP2",
+  "name": "Going Places",
+  "grade": 0,
+  "strand": "places",
+  "prerequisites": [],
+  "whatIsIt": "We travel by land, water and air. Buses, boats and aeroplanes take us from place to place.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🚌",
+        "🛺"
+      ],
+      "text": "Every morning Meena goes to school by bus. Her father goes to work in an auto-rickshaw. Her uncle flew to Delhi in an aeroplane!",
+      "question": "How do you come to school?"
+    },
+    {
+      "kind": "cards",
+      "title": "Ways to travel",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🚌",
+          "en": "Bus",
+          "te": "బస్సు",
+          "teSay": "Bassu",
+          "hi": "बस",
+          "hiSay": "Bas",
+          "note": "Carries many people on the road."
+        },
+        {
+          "emoji": "🚆",
+          "en": "Train",
+          "te": "రైలు",
+          "teSay": "Railu",
+          "hi": "रेलगाड़ी",
+          "hiSay": "Relgaaree",
+          "note": "Runs on rails."
+        },
+        {
+          "emoji": "✈️",
+          "en": "Aeroplane",
+          "te": "విమానం",
+          "teSay": "Vimaanam",
+          "hi": "हवाई जहाज़",
+          "hiSay": "Havaaee jahaaz",
+          "note": "Flies in the sky."
+        },
+        {
+          "emoji": "🚢",
+          "en": "Ship",
+          "te": "ఓడ",
+          "teSay": "Ōda",
+          "hi": "जहाज़",
+          "hiSay": "Jahaaz",
+          "note": "Sails on the sea."
+        },
+        {
+          "emoji": "🚲",
+          "en": "Bicycle",
+          "te": "సైకిల్",
+          "teSay": "Saikil",
+          "hi": "साइकिल",
+          "hiSay": "Saaikil",
+          "note": "Two wheels; we pedal it."
+        },
+        {
+          "emoji": "🛺",
+          "en": "Auto-rickshaw",
+          "te": "ఆటో",
+          "teSay": "Aatō",
+          "hi": "ऑटो रिक्शा",
+          "hiSay": "To rikshaa",
+          "note": "Three wheels."
+        },
+        {
+          "emoji": "🚗",
+          "en": "Car",
+          "te": "కారు",
+          "teSay": "Kaaru",
+          "hi": "कार",
+          "hiSay": "Kaar",
+          "note": "Four wheels; carries a family."
+        },
+        {
+          "emoji": "⛵",
+          "en": "Boat",
+          "te": "పడవ",
+          "teSay": "Padava",
+          "hi": "नाव",
+          "hiSay": "Naav",
+          "note": "Floats on rivers and lakes."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Land, water or air?",
+      "prompt": "Tap a picture, then tap where it belongs.",
+      "groups": [
+        {
+          "id": "land",
+          "label": "Land",
+          "emoji": "🛣️"
+        },
+        {
+          "id": "water",
+          "label": "Water",
+          "emoji": "🌊"
+        },
+        {
+          "id": "air",
+          "label": "Air",
+          "emoji": "☁️"
+        }
+      ],
+      "items": [
+        {
+          "label": "Bus",
+          "emoji": "🚌",
+          "group": "land"
+        },
+        {
+          "label": "Bicycle",
+          "emoji": "🚲",
+          "group": "land"
+        },
+        {
+          "label": "Train",
+          "emoji": "🚆",
+          "group": "land"
+        },
+        {
+          "label": "Ship",
+          "emoji": "🚢",
+          "group": "water"
+        },
+        {
+          "label": "Boat",
+          "emoji": "⛵",
+          "group": "water"
+        },
+        {
+          "label": "Aeroplane",
+          "emoji": "✈️",
+          "group": "air"
+        },
+        {
+          "label": "Helicopter",
+          "emoji": "🚁",
+          "group": "air"
+        }
+      ]
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "🚦"
+      ],
+      "text": "Some vehicles go on land (bus, car, train), some on water (boat, ship) and some in the air (aeroplane, helicopter).",
+      "points": [
+        "At a traffic light: red means stop, yellow means wait, green means go.",
+        "Always cross the road holding an elder's hand, at the zebra crossing.",
+        "Wear a helmet on a bicycle or scooter."
+      ],
+      "remember": "We travel by land, water and air. Red light stop, yellow wait, green go."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "🪟"
+      ],
+      "text": "Be a road watcher (from a safe place, with an elder).",
+      "steps": [
+        "Count the buses, cars and bikes you see in five minutes.",
+        "Which did you see the most?",
+        "Find a traffic light or a zebra crossing."
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "How would you go to a place across the sea?",
+      "hint": "Think of water and air.",
+      "idea": "By ship over the water, or by aeroplane through the air."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the bus.",
+        "options": [
+          {
+            "label": "Bicycle",
+            "emoji": "🚲"
+          },
+          {
+            "label": "Aeroplane",
+            "emoji": "✈️"
+          },
+          {
+            "label": "Bus",
+            "emoji": "🚌"
+          }
+        ],
+        "answer": "Bus",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Carries many people on the road.",
+          "In Telugu it is బస్సు (Bassu); in Hindi बस (Bas)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the train.",
+        "options": [
+          {
+            "label": "Auto-rickshaw",
+            "emoji": "🛺"
+          },
+          {
+            "label": "Train",
+            "emoji": "🚆"
+          },
+          {
+            "label": "Boat",
+            "emoji": "⛵"
+          }
+        ],
+        "answer": "Train",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Runs on rails.",
+          "In Telugu it is రైలు (Railu); in Hindi रेलगाड़ी (Relgaaree)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the aeroplane.",
+        "options": [
+          {
+            "label": "Aeroplane",
+            "emoji": "✈️"
+          },
+          {
+            "label": "Ship",
+            "emoji": "🚢"
+          },
+          {
+            "label": "Bus",
+            "emoji": "🚌"
+          }
+        ],
+        "answer": "Aeroplane",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Flies in the sky.",
+          "In Telugu it is విమానం (Vimaanam); in Hindi हवाई जहाज़ (Havaaee jahaaz)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which one carries many people on the road?",
+        "options": [
+          {
+            "label": "Auto-rickshaw",
+            "emoji": "🛺"
+          },
+          {
+            "label": "Bus",
+            "emoji": "🚌"
+          },
+          {
+            "label": "Boat",
+            "emoji": "⛵"
+          }
+        ],
+        "answer": "Bus",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Carries many people on the road.",
+          "It begins with the sound \"B\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which one runs on rails?",
+        "options": [
+          {
+            "label": "Train",
+            "emoji": "🚆"
+          },
+          {
+            "label": "Ship",
+            "emoji": "🚢"
+          },
+          {
+            "label": "Bus",
+            "emoji": "🚌"
+          }
+        ],
+        "answer": "Train",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Runs on rails.",
+          "It begins with the sound \"T\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "Which one flies in the sky?",
+        "options": [
+          {
+            "label": "Car",
+            "emoji": "🚗"
+          },
+          {
+            "label": "Bicycle",
+            "emoji": "🚲"
+          },
+          {
+            "label": "Aeroplane",
+            "emoji": "✈️"
+          }
+        ],
+        "answer": "Aeroplane",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Flies in the sky.",
+          "It begins with the sound \"A\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say ఓడ (Ōda). Which one is it?",
+        "options": [
+          {
+            "label": "Car",
+            "emoji": "🚗"
+          },
+          {
+            "label": "Bicycle",
+            "emoji": "🚲"
+          },
+          {
+            "label": "Ship",
+            "emoji": "🚢"
+          }
+        ],
+        "answer": "Ship",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "Sails on the sea.",
+          "In Hindi it is जहाज़ (Jahaaz)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say साइकिल (Saaikil). Which one is it?",
+        "options": [
+          {
+            "label": "Boat",
+            "emoji": "⛵"
+          },
+          {
+            "label": "Bicycle",
+            "emoji": "🚲"
+          },
+          {
+            "label": "Train",
+            "emoji": "🚆"
+          }
+        ],
+        "answer": "Bicycle",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "Two wheels; we pedal it.",
+          "In Telugu it is సైకిల్ (Saikil)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which big one sails on the sea?",
+        "options": [
+          {
+            "label": "Ship",
+            "emoji": "🚢"
+          },
+          {
+            "label": "Auto-rickshaw",
+            "emoji": "🛺"
+          },
+          {
+            "label": "Aeroplane",
+            "emoji": "✈️"
+          }
+        ],
+        "answer": "Ship",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Sails on the sea.",
+          "It begins with the sound \"S\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which one has two wheels and pedals?",
+        "options": [
+          {
+            "label": "Bus",
+            "emoji": "🚌"
+          },
+          {
+            "label": "Car",
+            "emoji": "🚗"
+          },
+          {
+            "label": "Bicycle",
+            "emoji": "🚲"
+          }
+        ],
+        "answer": "Bicycle",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Two wheels; we pedal it.",
+          "It begins with the sound \"B\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"auto-rickshaw\"?",
+        "options": [
+          {
+            "label": "Bus",
+            "emoji": "🚌"
+          },
+          {
+            "label": "Car",
+            "emoji": "🚗"
+          },
+          {
+            "label": "Auto-rickshaw",
+            "emoji": "🛺"
+          }
+        ],
+        "answer": "Auto-rickshaw",
+        "hintLadder": [
+          "Look at each picture.",
+          "Three wheels.",
+          "Telugu: ఆటో · Hindi: ऑटो रिक्शा."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"car\"?",
+        "options": [
+          {
+            "label": "Train",
+            "emoji": "🚆"
+          },
+          {
+            "label": "Car",
+            "emoji": "🚗"
+          },
+          {
+            "label": "Ship",
+            "emoji": "🚢"
+          }
+        ],
+        "answer": "Car",
+        "hintLadder": [
+          "Look at each picture.",
+          "Four wheels; carries a family.",
+          "Telugu: కారు · Hindi: कार."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone one vehicle each for land, water and air, and what the three traffic-light colours mean.",
+  "revisionCard": {
+    "summary": "We travel by land, water and air. Red light stop, yellow wait, green go.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · EVS · Transport",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8",
+      "LinguKid src/data/vehiclesData.ts (words, Telugu and Hindi names checked)"
+    ]
+  }
+}

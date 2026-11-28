@@ -88,6 +88,13 @@ spaced revision as maths:
   and fact-checked (`meta.sources`): EVS 3 *Helpers in our neighbourhood*, Science 6
   *Mindful eating*, Social 8 *How India won its freedom*, Telugu 1 *గుణింతాలు*, Hindi 3
   *सर्वनाम*, GK 4 *National symbols of India*.
+- **PP1 / PP2 foundation** (Balvatika, NCF Foundational Stage 2022): 22 lessons with a PP1 / PP2 badge on the
+  map. EVS: my body, family, fruits, animals, colours (PP1); vegetables, good habits, my home, transport,
+  helpers, weather (PP2). English: letter sounds A–M, N–Z (PP1); three-letter words, action words, opposites
+  (PP2). Telugu అచ్చులు (PP1), హల్లులు 1–2 (PP2); Hindi स्वर (PP1), व्यंजन 1–2 (PP2). Maths keeps its PP
+  lessons (tagged). Built by `node tools/pp/build.js` from the checked word lists in `tools/pp/`
+  (pictures must be bundled; pronunciation from `electron/translit.js`); edit the lists, not the JSON.
+  PP1 and PP2 share level 0 and a concept says which with `cls`.
 
 ## Pictures (credits)
 

@@ -8,7 +8,7 @@ import { AiStatus, Concept, Question, Verdict, aiUsable, api } from "../api";
 import { VisualRenderer, VisualSpec } from "../components/VisualRenderer";
 import { SpeakButton } from "../components/SpeakButton";
 import { Character } from "../components/Characters";
-import { ObjectIcon, hasObjectIcon } from "../components/ObjectIcon";
+import { ObjectIcon, hasObjectIcon, Emoji3D } from "../components/ObjectIcon";
 import { autoSpeak, speak, isAutoRead, randomPraise } from "../speech";
 import { cheer, bigCheer } from "../celebrate";
 import { Level, nextAdaptiveQuestion } from "../practiceFactory";
@@ -246,7 +246,7 @@ export function Practice({
             <div className="fm-options">
               {q.options!.map((o) => (
                 <button key={o.label} className="fm-option" onClick={() => submit(o.label)}>
-                  {hasObjectIcon(o.label) && <ObjectIcon name={o.label} size={40} />}
+                  {o.emoji ? <Emoji3D char={o.emoji} size={44} /> : hasObjectIcon(o.label) && <ObjectIcon name={o.label} size={40} />}
                   <span>{o.label}</span>
                 </button>
               ))}

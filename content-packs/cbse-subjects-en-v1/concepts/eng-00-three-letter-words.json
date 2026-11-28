@@ -1,0 +1,539 @@
+{
+  "id": "eng-00-three-letter-words",
+  "subject": "english",
+  "cls": "PP2",
+  "name": "Three-Letter Words",
+  "grade": 0,
+  "strand": "reading",
+  "prerequisites": [
+    "eng-00-letters-n-z"
+  ],
+  "whatIsIt": "Put three letter sounds together and you can read a word: c-a-t makes cat!",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Say each sound, then say them fast together.",
+      "items": [
+        {
+          "text": "c · a · t",
+          "lang": "en",
+          "say": "c, a, t. cat",
+          "en": "cat",
+          "emoji": "🐈"
+        },
+        {
+          "text": "h · e · n",
+          "lang": "en",
+          "say": "h, e, n. hen",
+          "en": "hen",
+          "emoji": "🐔"
+        },
+        {
+          "text": "p · i · g",
+          "lang": "en",
+          "say": "p, i, g. pig",
+          "en": "pig",
+          "emoji": "🐖"
+        },
+        {
+          "text": "d · o · g",
+          "lang": "en",
+          "say": "d, o, g. dog",
+          "en": "dog",
+          "emoji": "🐕"
+        },
+        {
+          "text": "s · u · n",
+          "lang": "en",
+          "say": "s, u, n. sun",
+          "en": "sun",
+          "emoji": "☀️"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Learn the rule",
+      "lang": "en",
+      "rule": "Say the sound of each letter, left to right, then blend them quickly into one word. The middle letter is a vowel: a, e, i, o or u.",
+      "examples": [
+        {
+          "text": "b · a · t → bat",
+          "say": "bat",
+          "en": "🦇"
+        },
+        {
+          "text": "p · e · n → pen",
+          "say": "pen",
+          "en": "🖊️"
+        },
+        {
+          "text": "b · o · x → box",
+          "say": "box",
+          "en": "📦"
+        },
+        {
+          "text": "b · u · s → bus",
+          "say": "bus",
+          "en": "🚌"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Words to read",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🐈",
+          "en": "cat",
+          "te": "పిల్లి",
+          "teSay": "Pilli",
+          "hi": "बिल्ली",
+          "hiSay": "Billee"
+        },
+        {
+          "emoji": "🦇",
+          "en": "bat",
+          "te": "గబ్బిలం",
+          "teSay": "Gabbilam",
+          "hi": "चमगादड़",
+          "hiSay": "Chamgaadar"
+        },
+        {
+          "emoji": "🎩",
+          "en": "hat",
+          "te": "టోపీ",
+          "teSay": "Tōpee",
+          "hi": "टोपी",
+          "hiSay": "Topee"
+        },
+        {
+          "emoji": "🐔",
+          "en": "hen",
+          "te": "కోడి",
+          "teSay": "Kōdi",
+          "hi": "मुर्गी",
+          "hiSay": "Murgee"
+        },
+        {
+          "emoji": "🖊️",
+          "en": "pen",
+          "te": "కలం",
+          "teSay": "Kalam",
+          "hi": "कलम",
+          "hiSay": "Kalam"
+        },
+        {
+          "emoji": "🐖",
+          "en": "pig",
+          "te": "పంది",
+          "teSay": "Pandi",
+          "hi": "सूअर",
+          "hiSay": "Sooar"
+        },
+        {
+          "emoji": "🦊",
+          "en": "fox",
+          "te": "నక్క",
+          "teSay": "Nakka",
+          "hi": "लोमड़ी",
+          "hiSay": "Lomree"
+        },
+        {
+          "emoji": "📦",
+          "en": "box",
+          "te": "పెట్టె",
+          "teSay": "Pette",
+          "hi": "डिब्बा",
+          "hiSay": "Dibbaa"
+        },
+        {
+          "emoji": "🚌",
+          "en": "bus",
+          "te": "బస్సు",
+          "teSay": "Bassu",
+          "hi": "बस",
+          "hiSay": "Bas"
+        },
+        {
+          "emoji": "☕",
+          "en": "cup",
+          "te": "కప్పు",
+          "teSay": "Kappu",
+          "hi": "कप",
+          "hiSay": "Kap"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Which letter is missing?",
+      "items": [
+        {
+          "text": "🐈 c _ t",
+          "options": [
+            "a",
+            "o",
+            "i"
+          ],
+          "answer": "a"
+        },
+        {
+          "text": "🐔 h _ n",
+          "options": [
+            "u",
+            "e",
+            "a"
+          ],
+          "answer": "e"
+        },
+        {
+          "text": "🐖 p _ g",
+          "options": [
+            "i",
+            "o",
+            "e"
+          ],
+          "answer": "i"
+        },
+        {
+          "text": "🦊 f _ x",
+          "options": [
+            "a",
+            "u",
+            "o"
+          ],
+          "answer": "o"
+        },
+        {
+          "text": "🚌 b _ s",
+          "options": [
+            "u",
+            "i",
+            "a"
+          ],
+          "answer": "u"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write cat, hen and sun on paper and draw a picture for each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Which picture is 'cat'?",
+        "options": [
+          {
+            "label": "cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "hat",
+            "emoji": "🎩"
+          },
+          {
+            "label": "bat",
+            "emoji": "🦇"
+          }
+        ],
+        "answer": "cat",
+        "hintLadder": [
+          "Say c-a-t.",
+          "It says meow.",
+          "It is the animal with whiskers."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Which picture is 'sun'?",
+        "options": [
+          {
+            "label": "bus",
+            "emoji": "🚌"
+          },
+          {
+            "label": "sun",
+            "emoji": "☀️"
+          },
+          {
+            "label": "cup",
+            "emoji": "☕"
+          }
+        ],
+        "answer": "sun",
+        "hintLadder": [
+          "Say s-u-n.",
+          "It shines in the sky.",
+          "It starts with the sound sss."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Which picture is 'pen'?",
+        "options": [
+          {
+            "label": "pen",
+            "emoji": "🖊️"
+          },
+          {
+            "label": "hen",
+            "emoji": "🐔"
+          },
+          {
+            "label": "pig",
+            "emoji": "🐖"
+          }
+        ],
+        "answer": "pen",
+        "hintLadder": [
+          "Say p-e-n.",
+          "We write with it.",
+          "It starts with puh."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "c _ t: which letter is missing? (🐈)",
+        "options": [
+          {
+            "label": "a"
+          },
+          {
+            "label": "o"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        "answer": "a",
+        "hintLadder": [
+          "Say cat slowly.",
+          "c… a… t.",
+          "The middle sound is /a/ as in apple."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "b _ x: which letter is missing? (📦)",
+        "options": [
+          {
+            "label": "i"
+          },
+          {
+            "label": "o"
+          },
+          {
+            "label": "e"
+          }
+        ],
+        "answer": "o",
+        "hintLadder": [
+          "Say box slowly.",
+          "b… o… x.",
+          "The middle sound is /o/ as in octopus."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "h _ n: which letter is missing? (🐔)",
+        "options": [
+          {
+            "label": "e"
+          },
+          {
+            "label": "a"
+          },
+          {
+            "label": "i"
+          }
+        ],
+        "answer": "e",
+        "hintLadder": [
+          "Say hen slowly.",
+          "h… e… n.",
+          "The middle sound is /e/ as in egg."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Which word rhymes with 'cat'?",
+        "options": [
+          {
+            "label": "hat"
+          },
+          {
+            "label": "cup"
+          },
+          {
+            "label": "pen"
+          }
+        ],
+        "answer": "hat",
+        "hintLadder": [
+          "Rhyming words end with the same sound.",
+          "Listen for -at.",
+          "c-at, h-at."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Which word rhymes with 'pig'?",
+        "options": [
+          {
+            "label": "big"
+          },
+          {
+            "label": "box"
+          },
+          {
+            "label": "bus"
+          }
+        ],
+        "answer": "big",
+        "hintLadder": [
+          "Rhyming words end with the same sound.",
+          "Listen for -ig.",
+          "p-ig, b-ig."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which picture is 'fox'?",
+        "options": [
+          {
+            "label": "box",
+            "emoji": "📦"
+          },
+          {
+            "label": "fox",
+            "emoji": "🦊"
+          },
+          {
+            "label": "dog",
+            "emoji": "🐕"
+          }
+        ],
+        "answer": "fox",
+        "hintLadder": [
+          "Say f-o-x.",
+          "It is an animal with a bushy tail.",
+          "It starts with fff."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "b _ s: which letter is missing? (🚌)",
+        "options": [
+          {
+            "label": "u"
+          },
+          {
+            "label": "a"
+          },
+          {
+            "label": "o"
+          }
+        ],
+        "answer": "u",
+        "hintLadder": [
+          "Say bus slowly.",
+          "b… u… s.",
+          "The middle sound is /u/ as in umbrella."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which word rhymes with 'hen'?",
+        "options": [
+          {
+            "label": "pen"
+          },
+          {
+            "label": "hat"
+          },
+          {
+            "label": "pig"
+          }
+        ],
+        "answer": "pen",
+        "hintLadder": [
+          "Listen for the end sound.",
+          "h-en ends in -en.",
+          "p-en."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "p _ g: which letter is missing? (🐖)",
+        "options": [
+          {
+            "label": "i"
+          },
+          {
+            "label": "e"
+          },
+          {
+            "label": "u"
+          }
+        ],
+        "answer": "i",
+        "hintLadder": [
+          "Say pig slowly.",
+          "p… i… g.",
+          "The middle sound is /i/ as in insect."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Read cat, hen, pig, fox and bus to someone at home, sound by sound.",
+  "revisionCard": {
+    "summary": "Say each sound and blend: c-a-t cat, h-e-n hen, p-i-g pig, f-o-x fox, b-u-s bus.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · English · blending CVC words",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): CG-9, CG-10, CG-11 (language and literacy)",
+      "Synthetic phonics: blending consonant-vowel-consonant words"
+    ]
+  }
+}

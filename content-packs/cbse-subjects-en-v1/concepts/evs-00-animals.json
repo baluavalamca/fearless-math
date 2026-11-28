@@ -1,0 +1,530 @@
+{
+  "id": "evs-00-animals",
+  "subject": "evs",
+  "cls": "PP1",
+  "name": "Animals Around Us",
+  "grade": 0,
+  "strand": "plants-animals",
+  "prerequisites": [],
+  "whatIsIt": "Some animals live with us at home or on farms; others live in the forest.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "🐄",
+        "🐕"
+      ],
+      "text": "In the village, a cow is eating grass and a dog is wagging its tail. Far away in the forest, an elephant is taking a bath.",
+      "question": "Which animals have you seen near your home?"
+    },
+    {
+      "kind": "cards",
+      "title": "Animals",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "🐄",
+          "en": "Cow",
+          "te": "ఆవు",
+          "teSay": "Aavu",
+          "hi": "गाय",
+          "hiSay": "Gaay",
+          "note": "Gives us milk."
+        },
+        {
+          "emoji": "🐕",
+          "en": "Dog",
+          "te": "కుక్క",
+          "teSay": "Kukka",
+          "hi": "कुत्ता",
+          "hiSay": "Kuttaa",
+          "note": "Guards our home; says bow-wow."
+        },
+        {
+          "emoji": "🐈",
+          "en": "Cat",
+          "te": "పిల్లి",
+          "teSay": "Pilli",
+          "hi": "बिल्ली",
+          "hiSay": "Billee",
+          "note": "Says meow; loves milk."
+        },
+        {
+          "emoji": "🐐",
+          "en": "Goat",
+          "te": "మేక",
+          "teSay": "Mēka",
+          "hi": "बकरी",
+          "hiSay": "Bakree",
+          "note": "Eats leaves; says maa-maa."
+        },
+        {
+          "emoji": "🐒",
+          "en": "Monkey",
+          "te": "కోతి",
+          "teSay": "Kōti",
+          "hi": "बंदर",
+          "hiSay": "Bandar",
+          "note": "Jumps from tree to tree."
+        },
+        {
+          "emoji": "🐘",
+          "en": "Elephant",
+          "te": "ఏనుగు",
+          "teSay": "Ēnugu",
+          "hi": "हाथी",
+          "hiSay": "Haathee",
+          "note": "The biggest; has a long trunk."
+        },
+        {
+          "emoji": "🦁",
+          "en": "Lion",
+          "te": "సింహం",
+          "teSay": "Sinham",
+          "hi": "शेर",
+          "hiSay": "Sher",
+          "note": "Roars; lives in the forest."
+        },
+        {
+          "emoji": "🐅",
+          "en": "Tiger",
+          "te": "పులి",
+          "teSay": "Puli",
+          "hi": "बाघ",
+          "hiSay": "Baagh",
+          "note": "Has stripes; our national animal."
+        },
+        {
+          "emoji": "🦜",
+          "en": "Parrot",
+          "te": "చిలుక",
+          "teSay": "Chiluka",
+          "hi": "तोता",
+          "hiSay": "Totaa",
+          "note": "A green bird with a red beak."
+        }
+      ]
+    },
+    {
+      "kind": "sort",
+      "title": "Where do they live?",
+      "prompt": "Tap a picture, then tap where it belongs.",
+      "groups": [
+        {
+          "id": "home",
+          "label": "With us (home or farm)",
+          "emoji": "🏡"
+        },
+        {
+          "id": "forest",
+          "label": "In the forest",
+          "emoji": "🌳"
+        }
+      ],
+      "items": [
+        {
+          "label": "Cow",
+          "emoji": "🐄",
+          "group": "home"
+        },
+        {
+          "label": "Dog",
+          "emoji": "🐕",
+          "group": "home"
+        },
+        {
+          "label": "Cat",
+          "emoji": "🐈",
+          "group": "home"
+        },
+        {
+          "label": "Goat",
+          "emoji": "🐐",
+          "group": "home"
+        },
+        {
+          "label": "Lion",
+          "emoji": "🦁",
+          "group": "forest"
+        },
+        {
+          "label": "Tiger",
+          "emoji": "🐅",
+          "group": "forest"
+        },
+        {
+          "label": "Elephant",
+          "emoji": "🐘",
+          "group": "forest"
+        }
+      ],
+      "after": "Animals that live with us are pet or farm animals. Animals of the forest are wild animals."
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "🌳"
+      ],
+      "text": "Animals that live with people are pet animals (like dogs and cats) and farm animals (like cows and goats). Animals that live in forests are wild animals (like lions and tigers).",
+      "points": [
+        "Be kind to animals; never hurt them.",
+        "Give water to birds and animals in summer.",
+        "Never go near a wild animal."
+      ],
+      "remember": "Pet and farm animals live with us; wild animals live in the forest. Be kind to all animals."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "🥣"
+      ],
+      "text": "Keep a bowl of water outside for birds and animals (ask an elder first).",
+      "steps": [
+        "Put the bowl in a shady place.",
+        "Watch from far away.",
+        "Who came to drink?"
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "Why can't a lion live in our house like a cat?",
+      "hint": "Think about size, food and danger.",
+      "idea": "A lion is a wild animal. It is big, needs to hunt and can hurt people, so it lives in the forest."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the cow.",
+        "options": [
+          {
+            "label": "Monkey",
+            "emoji": "🐒"
+          },
+          {
+            "label": "Dog",
+            "emoji": "🐕"
+          },
+          {
+            "label": "Cow",
+            "emoji": "🐄"
+          }
+        ],
+        "answer": "Cow",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Gives us milk.",
+          "In Telugu it is ఆవు (Aavu); in Hindi गाय (Gaay)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the dog.",
+        "options": [
+          {
+            "label": "Monkey",
+            "emoji": "🐒"
+          },
+          {
+            "label": "Dog",
+            "emoji": "🐕"
+          },
+          {
+            "label": "Tiger",
+            "emoji": "🐅"
+          }
+        ],
+        "answer": "Dog",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Guards our home; says bow-wow.",
+          "In Telugu it is కుక్క (Kukka); in Hindi कुत्ता (Kuttaa)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the cat.",
+        "options": [
+          {
+            "label": "Cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "Dog",
+            "emoji": "🐕"
+          },
+          {
+            "label": "Tiger",
+            "emoji": "🐅"
+          }
+        ],
+        "answer": "Cat",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Says meow; loves milk.",
+          "In Telugu it is పిల్లి (Pilli); in Hindi बिल्ली (Billee)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "Which animal gives us milk?",
+        "options": [
+          {
+            "label": "Monkey",
+            "emoji": "🐒"
+          },
+          {
+            "label": "Cow",
+            "emoji": "🐄"
+          },
+          {
+            "label": "Tiger",
+            "emoji": "🐅"
+          }
+        ],
+        "answer": "Cow",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Gives us milk.",
+          "It begins with the sound \"C\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "Which animal says bow-wow?",
+        "options": [
+          {
+            "label": "Dog",
+            "emoji": "🐕"
+          },
+          {
+            "label": "Cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "Tiger",
+            "emoji": "🐅"
+          }
+        ],
+        "answer": "Dog",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Guards our home; says bow-wow.",
+          "It begins with the sound \"D\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "Which animal says meow?",
+        "options": [
+          {
+            "label": "Elephant",
+            "emoji": "🐘"
+          },
+          {
+            "label": "Dog",
+            "emoji": "🐕"
+          },
+          {
+            "label": "Cat",
+            "emoji": "🐈"
+          }
+        ],
+        "answer": "Cat",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Says meow; loves milk.",
+          "It begins with the sound \"C\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say మేక (Mēka). Which one is it?",
+        "options": [
+          {
+            "label": "Elephant",
+            "emoji": "🐘"
+          },
+          {
+            "label": "Dog",
+            "emoji": "🐕"
+          },
+          {
+            "label": "Goat",
+            "emoji": "🐐"
+          }
+        ],
+        "answer": "Goat",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "Eats leaves; says maa-maa.",
+          "In Hindi it is बकरी (Bakree)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say बंदर (Bandar). Which one is it?",
+        "options": [
+          {
+            "label": "Elephant",
+            "emoji": "🐘"
+          },
+          {
+            "label": "Monkey",
+            "emoji": "🐒"
+          },
+          {
+            "label": "Parrot",
+            "emoji": "🦜"
+          }
+        ],
+        "answer": "Monkey",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "Jumps from tree to tree.",
+          "In Telugu it is కోతి (Kōti)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "Which animal jumps from tree to tree?",
+        "options": [
+          {
+            "label": "Monkey",
+            "emoji": "🐒"
+          },
+          {
+            "label": "Cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "Parrot",
+            "emoji": "🦜"
+          }
+        ],
+        "answer": "Monkey",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Jumps from tree to tree.",
+          "It begins with the sound \"M\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "Which animal has a long trunk?",
+        "options": [
+          {
+            "label": "Lion",
+            "emoji": "🦁"
+          },
+          {
+            "label": "Cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "Elephant",
+            "emoji": "🐘"
+          }
+        ],
+        "answer": "Elephant",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "The biggest; has a long trunk.",
+          "It begins with the sound \"E\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"lion\"?",
+        "options": [
+          {
+            "label": "Elephant",
+            "emoji": "🐘"
+          },
+          {
+            "label": "Cat",
+            "emoji": "🐈"
+          },
+          {
+            "label": "Lion",
+            "emoji": "🦁"
+          }
+        ],
+        "answer": "Lion",
+        "hintLadder": [
+          "Look at each picture.",
+          "Roars; lives in the forest.",
+          "Telugu: సింహం · Hindi: शेर."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"tiger\"?",
+        "options": [
+          {
+            "label": "Elephant",
+            "emoji": "🐘"
+          },
+          {
+            "label": "Tiger",
+            "emoji": "🐅"
+          },
+          {
+            "label": "Cow",
+            "emoji": "🐄"
+          }
+        ],
+        "answer": "Tiger",
+        "hintLadder": [
+          "Look at each picture.",
+          "Has stripes; our national animal.",
+          "Telugu: పులి · Hindi: बाघ."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone two animals that live with us and two that live in the forest.",
+  "revisionCard": {
+    "summary": "Pet and farm animals live with us; wild animals live in the forest. Be kind to all animals.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP1 · EVS · Animals",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8"
+    ]
+  }
+}

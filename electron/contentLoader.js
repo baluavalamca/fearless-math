@@ -44,6 +44,8 @@ function conceptCard(c) {
     id: c.id, name: c.name, grade: c.grade, strand: c.strand,
     // Subject of the lesson (no subject = maths, the original content).
     subject: c.subject || "maths",
+    // PP1 / PP2 share level 0; `cls` tells them apart (null for other classes).
+    cls: c.cls || null,
     prerequisites: c.prerequisites,
     world: c.gameMission?.world || null,
     character: c.gameMission?.character || null,

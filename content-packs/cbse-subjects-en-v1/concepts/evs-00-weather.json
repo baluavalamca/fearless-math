@@ -1,0 +1,476 @@
+{
+  "id": "evs-00-weather",
+  "subject": "evs",
+  "cls": "PP2",
+  "name": "Weather and Seasons",
+  "grade": 0,
+  "strand": "places",
+  "prerequisites": [],
+  "whatIsIt": "Weather is how the sky and air are today: sunny, rainy, cloudy, windy or cold.",
+  "steps": [
+    {
+      "kind": "look",
+      "pictures": [
+        "☀️",
+        "🌧️"
+      ],
+      "text": "Yesterday it was hot and sunny. Today dark clouds came and it rained. We took our umbrellas!",
+      "question": "What is the weather like today?"
+    },
+    {
+      "kind": "cards",
+      "title": "Kinds of weather",
+      "text": "Tap 🔊 to hear each word in English, Telugu and Hindi.",
+      "items": [
+        {
+          "emoji": "☀️",
+          "en": "Sunny",
+          "te": "ఎండ",
+          "teSay": "Enda",
+          "hi": "धूप",
+          "hiSay": "Dhoop",
+          "note": "The sun shines; it is hot."
+        },
+        {
+          "emoji": "🌧️",
+          "en": "Rainy",
+          "te": "వర్షం",
+          "teSay": "Varsham",
+          "hi": "बारिश",
+          "hiSay": "Baarish",
+          "note": "Rain falls from clouds."
+        },
+        {
+          "emoji": "☁️",
+          "en": "Cloudy",
+          "te": "మేఘాలు",
+          "teSay": "Mēghaalu",
+          "hi": "बादल",
+          "hiSay": "Baadal",
+          "note": "Clouds hide the sun."
+        },
+        {
+          "emoji": "🌬️",
+          "en": "Windy",
+          "te": "గాలి",
+          "teSay": "Gaali",
+          "hi": "हवा",
+          "hiSay": "Havaa",
+          "note": "Strong wind blows; kites fly high."
+        },
+        {
+          "emoji": "🥶",
+          "en": "Cold",
+          "te": "చలి",
+          "teSay": "Chali",
+          "hi": "ठंड",
+          "hiSay": "Thand",
+          "note": "We wear a sweater."
+        },
+        {
+          "emoji": "🌈",
+          "en": "Rainbow",
+          "te": "ఇంద్రధనుస్సు",
+          "teSay": "Indradhanussu",
+          "hi": "इंद्रधनुष",
+          "hiSay": "Indradhnush",
+          "note": "Comes when the sun shines during rain."
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "What do we need?",
+      "prompt": "Tap the weather, then tap what we need.",
+      "pairs": [
+        {
+          "emoji": "☀️",
+          "left": "Sunny",
+          "right": "🧢 Cap and water"
+        },
+        {
+          "emoji": "🌧️",
+          "left": "Rainy",
+          "right": "☂️ Umbrella"
+        },
+        {
+          "emoji": "🥶",
+          "left": "Cold",
+          "right": "🧥 Sweater"
+        },
+        {
+          "emoji": "🌬️",
+          "left": "Windy",
+          "right": "🪁 A kite!"
+        }
+      ]
+    },
+    {
+      "kind": "explain",
+      "title": "Find out",
+      "pictures": [
+        "📅"
+      ],
+      "text": "In India we have three main seasons: summer (వేసవి · गर्मी) is hot, the rainy season (వర్షాకాలం · बरसात) brings rain, and winter (చలికాలం · सर्दी) is cold.",
+      "points": [
+        "In summer, drink plenty of water and wear cotton clothes.",
+        "In the rainy season, carry an umbrella; plants grow green.",
+        "In winter, wear warm clothes."
+      ],
+      "remember": "Weather can be sunny, rainy, cloudy, windy or cold. India has summer, the rainy season and winter."
+    },
+    {
+      "kind": "tryHome",
+      "title": "Try at home",
+      "pictures": [
+        "📅"
+      ],
+      "text": "Be a weather watcher for one week.",
+      "steps": [
+        "Every morning look at the sky.",
+        "Draw ☀️, 🌧️ or ☁️ for that day.",
+        "At the end of the week, which weather came most?"
+      ]
+    },
+    {
+      "kind": "think",
+      "question": "Why do we wear cotton clothes in summer and woollen clothes in winter?",
+      "hint": "Which one keeps us warm?",
+      "idea": "Cotton is light and keeps us cool in the heat; wool keeps the warmth in our body when it is cold."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "Tap the sunny.",
+        "options": [
+          {
+            "label": "Cold",
+            "emoji": "🥶"
+          },
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          }
+        ],
+        "answer": "Sunny",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "The sun shines; it is hot.",
+          "In Telugu it is ఎండ (Enda); in Hindi धूप (Dhoop)."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "Tap the rainy.",
+        "options": [
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          },
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Cloudy",
+            "emoji": "☁️"
+          }
+        ],
+        "answer": "Rainy",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Rain falls from clouds.",
+          "In Telugu it is వర్షం (Varsham); in Hindi बारिश (Baarish)."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "Tap the cloudy.",
+        "options": [
+          {
+            "label": "Cloudy",
+            "emoji": "☁️"
+          },
+          {
+            "label": "Rainbow",
+            "emoji": "🌈"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          }
+        ],
+        "answer": "Cloudy",
+        "hintLadder": [
+          "Look at each picture carefully.",
+          "Clouds hide the sun.",
+          "In Telugu it is మేఘాలు (Mēghaalu); in Hindi बादल (Baadal)."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "When the sun shines brightly, the day is…",
+        "options": [
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          },
+          {
+            "label": "Cloudy",
+            "emoji": "☁️"
+          }
+        ],
+        "answer": "Sunny",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "The sun shines; it is hot.",
+          "It begins with the sound \"S\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "When we need an umbrella, the day is…",
+        "options": [
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Rainbow",
+            "emoji": "🌈"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          }
+        ],
+        "answer": "Rainy",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Rain falls from clouds.",
+          "It begins with the sound \"R\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "When clouds hide the sun, the day is…",
+        "options": [
+          {
+            "label": "Windy",
+            "emoji": "🌬️"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          },
+          {
+            "label": "Cloudy",
+            "emoji": "☁️"
+          }
+        ],
+        "answer": "Cloudy",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Clouds hide the sun.",
+          "It begins with the sound \"C\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "In Telugu we say గాలి (Gaali). Which one is it?",
+        "options": [
+          {
+            "label": "Cloudy",
+            "emoji": "☁️"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          },
+          {
+            "label": "Windy",
+            "emoji": "🌬️"
+          }
+        ],
+        "answer": "Windy",
+        "hintLadder": [
+          "Say the Telugu word aloud.",
+          "Strong wind blows; kites fly high.",
+          "In Hindi it is हवा (Havaa)."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "In Hindi we say ठंड (Thand). Which one is it?",
+        "options": [
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Cold",
+            "emoji": "🥶"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          }
+        ],
+        "answer": "Cold",
+        "hintLadder": [
+          "Say the Hindi word aloud.",
+          "We wear a sweater.",
+          "In Telugu it is చలి (Chali)."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "When kites fly high and leaves blow, the day is…",
+        "options": [
+          {
+            "label": "Windy",
+            "emoji": "🌬️"
+          },
+          {
+            "label": "Cold",
+            "emoji": "🥶"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          }
+        ],
+        "answer": "Windy",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "Strong wind blows; kites fly high.",
+          "It begins with the sound \"W\"."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "When we need a sweater, the day is…",
+        "options": [
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          },
+          {
+            "label": "Cold",
+            "emoji": "🥶"
+          }
+        ],
+        "answer": "Cold",
+        "hintLadder": [
+          "Think about what you see at home and outside.",
+          "We wear a sweater.",
+          "It begins with the sound \"C\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Which picture shows \"rainbow\"?",
+        "options": [
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          },
+          {
+            "label": "Rainbow",
+            "emoji": "🌈"
+          }
+        ],
+        "answer": "Rainbow",
+        "hintLadder": [
+          "Look at each picture.",
+          "Comes when the sun shines during rain.",
+          "Telugu: ఇంద్రధనుస్సు · Hindi: इंद्रधनुष."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Which picture shows \"sunny\"?",
+        "options": [
+          {
+            "label": "Rainy",
+            "emoji": "🌧️"
+          },
+          {
+            "label": "Sunny",
+            "emoji": "☀️"
+          },
+          {
+            "label": "Rainbow",
+            "emoji": "🌈"
+          }
+        ],
+        "answer": "Sunny",
+        "hintLadder": [
+          "Look at each picture.",
+          "The sun shines; it is hot.",
+          "Telugu: ఎండ · Hindi: धूप."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Tell someone what the weather is today and what we wear in summer and in winter.",
+  "revisionCard": {
+    "summary": "Weather can be sunny, rainy, cloudy, windy or cold. India has summer, the rainy season and winter.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Balvatika PP2 · EVS · Weather and seasons",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "NCF for the Foundational Stage 2022 (NCERT): Balvatika themes, curricular goals CG-1, CG-4, CG-7, CG-8",
+      "LinguKid src/data/natureScienceData.ts (words, Telugu and Hindi names checked)"
+    ]
+  }
+}
