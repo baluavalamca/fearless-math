@@ -1,0 +1,627 @@
+{
+  "id": "tri-22-places",
+  "subject": "trilingual",
+  "name": "Places in Town · ఊరిలో ప్రదేశాలు · शहर की जगहें",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Market, hospital, bank and other places in town, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "బజారు",
+          "lang": "te",
+          "say": "Bajaaru",
+          "en": "market",
+          "emoji": "🛒"
+        },
+        {
+          "text": "बाज़ार",
+          "lang": "hi",
+          "say": "Baazaar",
+          "en": "market"
+        },
+        {
+          "text": "ఆసుపత్రి",
+          "lang": "te",
+          "say": "Aasupatri",
+          "en": "hospital",
+          "emoji": "🏥"
+        },
+        {
+          "text": "अस्पताल",
+          "lang": "hi",
+          "say": "Aspataal",
+          "en": "hospital"
+        },
+        {
+          "text": "బ్యాంకు",
+          "lang": "te",
+          "say": "Byaanku",
+          "en": "bank",
+          "emoji": "🏦"
+        },
+        {
+          "text": "बैंक",
+          "lang": "hi",
+          "say": "Baink",
+          "en": "bank"
+        },
+        {
+          "text": "తపాలా కార్యాలయం",
+          "lang": "te",
+          "say": "Tapaalaa kaaryaalayam",
+          "en": "post office",
+          "emoji": "🏤"
+        },
+        {
+          "text": "डाकघर",
+          "lang": "hi",
+          "say": "Daakghar",
+          "en": "post office"
+        },
+        {
+          "text": "పార్కు",
+          "lang": "te",
+          "say": "Paarku",
+          "en": "park",
+          "emoji": "🌳"
+        },
+        {
+          "text": "पार्क",
+          "lang": "hi",
+          "say": "Paark",
+          "en": "park"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Ask the way to a place.",
+      "examples": [
+        {
+          "text": "Where is the hospital?",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఆసుపత్రి ఎక్కడ ఉంది?",
+          "lang": "te",
+          "say": "Aasupatri ekkada undi?",
+          "en": "Telugu"
+        },
+        {
+          "text": "अस्पताल कहाँ है?",
+          "lang": "hi",
+          "say": "Aspataal kahaan hai?",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🛒",
+          "en": "market",
+          "te": "బజారు",
+          "teSay": "Bajaaru",
+          "hi": "बाज़ार",
+          "hiSay": "Baazaar"
+        },
+        {
+          "emoji": "🏥",
+          "en": "hospital",
+          "te": "ఆసుపత్రి",
+          "teSay": "Aasupatri",
+          "hi": "अस्पताल",
+          "hiSay": "Aspataal"
+        },
+        {
+          "emoji": "🏦",
+          "en": "bank",
+          "te": "బ్యాంకు",
+          "teSay": "Byaanku",
+          "hi": "बैंक",
+          "hiSay": "Baink"
+        },
+        {
+          "emoji": "🏤",
+          "en": "post office",
+          "te": "తపాలా కార్యాలయం",
+          "teSay": "Tapaalaa kaaryaalayam",
+          "hi": "डाकघर",
+          "hiSay": "Daakghar"
+        },
+        {
+          "emoji": "🌳",
+          "en": "park",
+          "te": "పార్కు",
+          "teSay": "Paarku",
+          "hi": "पार्क",
+          "hiSay": "Paark"
+        },
+        {
+          "emoji": "🏪",
+          "en": "shop",
+          "te": "దుకాణం",
+          "teSay": "Dukaanam",
+          "hi": "दुकान",
+          "hiSay": "Dukaan"
+        },
+        {
+          "emoji": "🚏",
+          "en": "bus stand",
+          "te": "బస్టాండ్",
+          "teSay": "Bastaand",
+          "hi": "बस अड्डा",
+          "hiSay": "Bas addaa"
+        },
+        {
+          "emoji": "🚓",
+          "en": "police station",
+          "te": "పోలీస్ స్టేషన్",
+          "teSay": "Pōlees stēshan",
+          "hi": "पुलिस थाना",
+          "hiSay": "Pulis thaanaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🛒",
+          "left": "బజారు",
+          "right": "बाज़ार"
+        },
+        {
+          "emoji": "🏥",
+          "left": "ఆసుపత్రి",
+          "right": "अस्पताल"
+        },
+        {
+          "emoji": "🏦",
+          "left": "బ్యాంకు",
+          "right": "बैंक"
+        },
+        {
+          "emoji": "🏤",
+          "left": "తపాలా కార్యాలయం",
+          "right": "डाकघर"
+        },
+        {
+          "emoji": "🌳",
+          "left": "పార్కు",
+          "right": "पार्क"
+        },
+        {
+          "emoji": "🏪",
+          "left": "దుకాణం",
+          "right": "दुकान"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🛒 market → ___ (Telugu)",
+          "options": [
+            "పార్కు",
+            "బ్యాంకు",
+            "బజారు"
+          ],
+          "answer": "బజారు"
+        },
+        {
+          "text": "🏥 hospital → ___ (Hindi)",
+          "options": [
+            "दुकान",
+            "अस्पताल",
+            "पुलिस थाना"
+          ],
+          "answer": "अस्पताल"
+        },
+        {
+          "text": "🏦 bank → ___ (Telugu)",
+          "options": [
+            "బ్యాంకు",
+            "తపాలా కార్యాలయం",
+            "బజారు"
+          ],
+          "answer": "బ్యాంకు"
+        },
+        {
+          "text": "🏤 post office → ___ (Hindi)",
+          "options": [
+            "बस अड्डा",
+            "पार्क",
+            "डाकघर"
+          ],
+          "answer": "डाकघर"
+        },
+        {
+          "text": "🌳 park → ___ (Telugu)",
+          "options": [
+            "పోలీస్ స్టేషన్",
+            "పార్కు",
+            "ఆసుపత్రి"
+          ],
+          "answer": "పార్కు"
+        },
+        {
+          "text": "🏪 shop → ___ (Hindi)",
+          "options": [
+            "दुकान",
+            "पार्क",
+            "बैंक"
+          ],
+          "answer": "दुकान"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four place words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🛒 What is \"market\" in Telugu?",
+        "options": [
+          {
+            "label": "పార్కు"
+          },
+          {
+            "label": "బ్యాంకు"
+          },
+          {
+            "label": "బజారు"
+          }
+        ],
+        "answer": "బజారు",
+        "hintLadder": [
+          "Think of the picture card for market.",
+          "The Telugu word begins with బ.",
+          "Say it: Bajaaru."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🛒 What is \"market\" in Hindi?",
+        "options": [
+          {
+            "label": "दुकान"
+          },
+          {
+            "label": "बाज़ार"
+          },
+          {
+            "label": "पुलिस थाना"
+          }
+        ],
+        "answer": "बाज़ार",
+        "hintLadder": [
+          "Think of the picture card for market.",
+          "The Hindi word begins with ब.",
+          "Say it: Baazaar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🏥 What is \"hospital\" in Telugu?",
+        "options": [
+          {
+            "label": "ఆసుపత్రి"
+          },
+          {
+            "label": "తపాలా కార్యాలయం"
+          },
+          {
+            "label": "బజారు"
+          }
+        ],
+        "answer": "ఆసుపత్రి",
+        "hintLadder": [
+          "Think of the picture card for hospital.",
+          "The Telugu word begins with ఆ.",
+          "Say it: Aasupatri."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does బ్యాంకు (Byaanku) mean in English?",
+        "options": [
+          {
+            "label": "bus stand"
+          },
+          {
+            "label": "park"
+          },
+          {
+            "label": "bank"
+          }
+        ],
+        "answer": "bank",
+        "hintLadder": [
+          "Say it aloud: Byaanku.",
+          "In Hindi it is बैंक.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does डाकघर (Daakghar) mean in English?",
+        "options": [
+          {
+            "label": "police station"
+          },
+          {
+            "label": "post office"
+          },
+          {
+            "label": "hospital"
+          }
+        ],
+        "answer": "post office",
+        "hintLadder": [
+          "Say it aloud: Daakghar.",
+          "In Telugu it is తపాలా కార్యాలయం.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does తపాలా కార్యాలయం (Tapaalaa kaaryaalayam) mean in English?",
+        "options": [
+          {
+            "label": "post office"
+          },
+          {
+            "label": "shop"
+          },
+          {
+            "label": "bank"
+          }
+        ],
+        "answer": "post office",
+        "hintLadder": [
+          "Say it aloud: Tapaalaa kaaryaalayam.",
+          "In Hindi it is डाकघर.",
+          "It begins with \"p\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu పార్కు (Paarku) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बाज़ार"
+          },
+          {
+            "label": "बस अड्डा"
+          },
+          {
+            "label": "पार्क"
+          }
+        ],
+        "answer": "पार्क",
+        "hintLadder": [
+          "పార్కు means \"park\".",
+          "Think of \"park\" in Hindi.",
+          "Say it: Paark."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi दुकान (Dukaan) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "ఆసుపత్రి"
+          },
+          {
+            "label": "దుకాణం"
+          },
+          {
+            "label": "తపాలా కార్యాలయం"
+          }
+        ],
+        "answer": "దుకాణం",
+        "hintLadder": [
+          "दुकान means \"shop\".",
+          "Think of \"shop\" in Telugu.",
+          "Say it: Dukaanam."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu దుకాణం (Dukaanam) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दुकान"
+          },
+          {
+            "label": "पुलिस थाना"
+          },
+          {
+            "label": "पार्क"
+          }
+        ],
+        "answer": "दुकान",
+        "hintLadder": [
+          "దుకాణం means \"shop\".",
+          "Think of \"shop\" in Hindi.",
+          "Say it: Dukaan."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🏪 What is \"shop\" in Telugu?",
+        "options": [
+          {
+            "label": "బ్యాంకు"
+          },
+          {
+            "label": "బజారు"
+          },
+          {
+            "label": "దుకాణం"
+          }
+        ],
+        "answer": "దుకాణం",
+        "hintLadder": [
+          "Think of the picture card for shop.",
+          "The Telugu word begins with ద.",
+          "Say it: Dukaanam."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does बस अड्डा (Bas addaa) mean in English?",
+        "options": [
+          {
+            "label": "post office"
+          },
+          {
+            "label": "bus stand"
+          },
+          {
+            "label": "shop"
+          }
+        ],
+        "answer": "bus stand",
+        "hintLadder": [
+          "Say it aloud: Bas addaa.",
+          "In Telugu it is బస్టాండ్.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu ఆసుపత్రి (Aasupatri) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "अस्पताल"
+          },
+          {
+            "label": "बैंक"
+          },
+          {
+            "label": "पुलिस थाना"
+          }
+        ],
+        "answer": "अस्पताल",
+        "hintLadder": [
+          "ఆసుపత్రి means \"hospital\".",
+          "Think of \"hospital\" in Hindi.",
+          "Say it: Aspataal."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🚓 What is \"police station\" in Hindi?",
+        "options": [
+          {
+            "label": "पार्क"
+          },
+          {
+            "label": "बैंक"
+          },
+          {
+            "label": "पुलिस थाना"
+          }
+        ],
+        "answer": "पुलिस थाना",
+        "hintLadder": [
+          "Think of the picture card for police station.",
+          "The Hindi word begins with प.",
+          "Say it: Pulis thaanaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi बैंक (Baink) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "బస్టాండ్"
+          },
+          {
+            "label": "బ్యాంకు"
+          },
+          {
+            "label": "బజారు"
+          }
+        ],
+        "answer": "బ్యాంకు",
+        "hintLadder": [
+          "बैंक means \"bank\".",
+          "Think of \"bank\" in Telugu.",
+          "Say it: Byaanku."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four place words in all three languages.",
+  "revisionCard": {
+    "summary": "market బజారు बाज़ार, hospital ఆసుపత్రి अस्पताल, shop దుకాణం दुकान, post office తపాలా కార్యాలయం डाकघर.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 220
+}

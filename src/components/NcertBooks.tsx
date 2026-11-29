@@ -23,6 +23,10 @@ export const chapterCount = (classes: string[], subject: string) =>
 
 const label = (c: string) => `Class ${c}`;
 
+/** Lesson ids that belong to an NCERT chapter (linked in the syllabus, or made for a chapter). */
+const LINKED = new Set(Object.values(CLASSES).flatMap((subs) => Object.values(subs).flat()).flatMap((b) => (b.units || []).flatMap((u) => u.chapters.flatMap((ch) => ch.lessons || []))));
+export const isChapterLesson = (id: string) => id.startsWith("ncert-") || LINKED.has(id);
+
 type MakeState = { busy?: boolean; msg?: string };
 
 export function NcertBooks({ classes, subject, subjectName, byId, onOpen, onAsk, onMade }: {
@@ -51,9 +55,11 @@ export function NcertBooks({ classes, subject, subjectName, byId, onOpen, onAsk,
     return first ? shown[0] + ":" + (first.code || first.title) : null;
   });
   if (!shown.length) return null;
+  const anyNcert = shown.some((c) => booksOf(c, subject).some((b) => b.code));
   return (
     <section className="fl-ncert" aria-label="NCERT textbooks">
-      <h2 className="fl-ncert-title">📚 Your NCERT books</h2>
+      <h2 className="fl-ncert-title">📚 {anyNcert ? "Your NCERT books" : "Your textbook"}</h2>
+      {anyNcert && <p className="fl-ncert-intro">Pick a chapter. <b>▶ Learn</b> opens its lesson; <b>✨ Make lesson</b> asks Robo to write one for you; <b>🔬</b> asks Robo about the chapter.</p>}
       {shown.map((cls) => (
         <div key={cls} className="fl-ncert-class">
           {shown.length > 1 && <h3 className="fl-ncert-cls">{label(cls)}</h3>}
@@ -83,24 +89,26 @@ export function NcertBooks({ classes, subject, subjectName, byId, onOpen, onAsk,
                               <li key={ch.n} className={"fl-ncert-ch" + (lessons.length ? " has-lesson" : "")}>
                                 <span className="fl-ncert-n">{ch.n}</span>
                                 <span className="fl-ncert-ch-title">{ch.title}</span>
-                                {lessons.map((l) => (
-                                  <button key={l.id} className="fl-ncert-learn" onClick={() => onOpen(l.id)} title={l.name}>
-                                    {l.status === "mastered" ? "⭐ Revise" : "▶ Learn"}{l.aiMade ? " ✨" : ""}
-                                  </button>
-                                ))}
-                                {canMake && (
-                                  <button className="fl-ncert-make" disabled={st.busy} onClick={() => make(cls, b, u.name, ch)}
-                                    title="Robo writes a full lesson for this chapter: explore, learn, practise, then show you know it">
-                                    {st.busy ? "✍️ Writing your lesson…" : "✨ Make this lesson"}
-                                  </button>
-                                )}
+                                <span className="fl-ncert-actions">
+                                  {lessons.slice(0, 1).map((l) => (
+                                    <button key={l.id} className="fl-ncert-learn" onClick={() => onOpen(l.id)} title={l.name}>
+                                      {l.status === "mastered" ? "⭐ Revise" : "▶ Learn"}{l.aiMade ? " ✨" : ""}
+                                    </button>
+                                  ))}
+                                  {canMake && (
+                                    <button className="fl-ncert-make" disabled={st.busy} onClick={() => make(cls, b, u.name, ch)}
+                                      aria-label={`Make a lesson for ${ch.title}`}>
+                                      {st.busy ? "✍️ Writing…" : "✨ Make lesson"}
+                                    </button>
+                                  )}
+                                  {!lessons.length && !b.unitsOnly && onAsk && (
+                                    <button className="fl-ncert-ask" onClick={() => onAsk(`ncert:${b.code}:${ch.n}`, `${ch.title} (${label(cls)} ${subjectName}, NCERT ${b.title}, chapter ${ch.n})`)}
+                                      aria-label={`Ask Robo about ${ch.title}`} title="Ask Robo about this chapter">
+                                      🔬
+                                    </button>
+                                  )}
+                                </span>
                                 {st.msg && <span className="fl-ncert-msg">{st.msg}</span>}
-                                {!lessons.length && !b.unitsOnly && onAsk && (
-                                  <button className="fl-ncert-ask" onClick={() => onAsk(`ncert:${b.code}:${ch.n}`, `${ch.title} (${label(cls)} ${subjectName}, NCERT ${b.title}, chapter ${ch.n})`)}
-                                    title="Lesson coming soon — explore this chapter with Robo">
-                                    🔬
-                                  </button>
-                                )}
                               </li>
                             );
                           })}

@@ -16,6 +16,8 @@ const EVS = require("./evs");
 const LANG = require("./languages");
 const FOUNDATION = [...require("./foundation"), ...require("./primary")];
 const localLesson = require("./local-lesson");
+const TRI = require("./trilingual");
+const triLesson = require("./tri-lesson");
 
 const ROOT = path.join(__dirname, "..", "..");
 const OUT = path.join(ROOT, "content-packs", "cbse-subjects-en-v1", "concepts");
@@ -190,6 +192,7 @@ const built = [
   ...LANG.letters.map(letterLesson),
   ...LANG.words.map(wordLesson),
   // Teaching order: the position in tools/pp/foundation.js (per subject), in steps of 10.
+  ...TRI.map((s, i) => ({ ...triLesson(s, { pic, say, choices, mcq, finish, common }), order: i * 10 + 10 })),
   ...FOUNDATION.map((s, i, all) => ({ ...localLesson(s, { pic, say, choices, mcq, finish, common }), order: all.filter((x, j) => j < i && x.subject === s.subject).length * 10 + 10 })),
 ];
 const ids = new Set();

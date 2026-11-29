@@ -1,0 +1,659 @@
+{
+  "id": "tri-30-shopping",
+  "subject": "trilingual",
+  "name": "Shopping and Money · కొనుగోలు · ख़रीदारी",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Words and sentences for buying things: money, price, cheap, costly and how much.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "డబ్బు",
+          "lang": "te",
+          "say": "Dabbu",
+          "en": "money",
+          "emoji": "💰"
+        },
+        {
+          "text": "पैसा",
+          "lang": "hi",
+          "say": "Paisaa",
+          "en": "money"
+        },
+        {
+          "text": "రూపాయి",
+          "lang": "te",
+          "say": "Roopaayi",
+          "en": "rupee",
+          "emoji": "🪙"
+        },
+        {
+          "text": "रुपया",
+          "lang": "hi",
+          "say": "Rupyaa",
+          "en": "rupee"
+        },
+        {
+          "text": "ధర",
+          "lang": "te",
+          "say": "Dhara",
+          "en": "price",
+          "emoji": "🏷️"
+        },
+        {
+          "text": "दाम",
+          "lang": "hi",
+          "say": "Daam",
+          "en": "price"
+        },
+        {
+          "text": "దుకాణం",
+          "lang": "te",
+          "say": "Dukaanam",
+          "en": "shop",
+          "emoji": "🏪"
+        },
+        {
+          "text": "दुकान",
+          "lang": "hi",
+          "say": "Dukaan",
+          "en": "shop"
+        },
+        {
+          "text": "చౌక",
+          "lang": "te",
+          "say": "Chauka",
+          "en": "cheap"
+        },
+        {
+          "text": "सस्ता",
+          "lang": "hi",
+          "say": "Sastaa",
+          "en": "cheap"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Ask the price politely.",
+      "examples": [
+        {
+          "text": "How much is this?",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఇది ఎంత?",
+          "lang": "te",
+          "say": "Idi enta?",
+          "en": "Telugu"
+        },
+        {
+          "text": "यह कितने का है?",
+          "lang": "hi",
+          "say": "Yah kitne kaa hai?",
+          "en": "Hindi"
+        },
+        {
+          "text": "Give me two bananas, please.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "దయచేసి రెండు అరటిపళ్ళు ఇవ్వండి.",
+          "lang": "te",
+          "say": "Dayachēsi rendu aratipallu ivvandi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "कृपया दो केले दीजिए।",
+          "lang": "hi",
+          "say": "Kripyaa do kele deejie.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "💰",
+          "en": "money",
+          "te": "డబ్బు",
+          "teSay": "Dabbu",
+          "hi": "पैसा",
+          "hiSay": "Paisaa"
+        },
+        {
+          "emoji": "🪙",
+          "en": "rupee",
+          "te": "రూపాయి",
+          "teSay": "Roopaayi",
+          "hi": "रुपया",
+          "hiSay": "Rupyaa"
+        },
+        {
+          "emoji": "🏷️",
+          "en": "price",
+          "te": "ధర",
+          "teSay": "Dhara",
+          "hi": "दाम",
+          "hiSay": "Daam"
+        },
+        {
+          "emoji": "🏪",
+          "en": "shop",
+          "te": "దుకాణం",
+          "teSay": "Dukaanam",
+          "hi": "दुकान",
+          "hiSay": "Dukaan"
+        },
+        {
+          "en": "cheap",
+          "te": "చౌక",
+          "teSay": "Chauka",
+          "hi": "सस्ता",
+          "hiSay": "Sastaa"
+        },
+        {
+          "en": "costly",
+          "te": "ఖరీదైన",
+          "teSay": "Khareedaina",
+          "hi": "महँगा",
+          "hiSay": "Mahangaa"
+        },
+        {
+          "emoji": "🛍️",
+          "en": "to buy",
+          "te": "కొనడం",
+          "teSay": "Konadam",
+          "hi": "ख़रीदना",
+          "hiSay": "Khareednaa"
+        },
+        {
+          "en": "how much",
+          "te": "ఎంత",
+          "teSay": "Enta",
+          "hi": "कितना",
+          "hiSay": "Kitnaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "💰",
+          "left": "డబ్బు",
+          "right": "पैसा"
+        },
+        {
+          "emoji": "🪙",
+          "left": "రూపాయి",
+          "right": "रुपया"
+        },
+        {
+          "emoji": "🏷️",
+          "left": "ధర",
+          "right": "दाम"
+        },
+        {
+          "emoji": "🏪",
+          "left": "దుకాణం",
+          "right": "दुकान"
+        },
+        {
+          "left": "చౌక",
+          "right": "सस्ता"
+        },
+        {
+          "left": "ఖరీదైన",
+          "right": "महँगा"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "💰 money → ___ (Telugu)",
+          "options": [
+            "చౌక",
+            "ధర",
+            "డబ్బు"
+          ],
+          "answer": "డబ్బు"
+        },
+        {
+          "text": "🪙 rupee → ___ (Hindi)",
+          "options": [
+            "महँगा",
+            "रुपया",
+            "कितना"
+          ],
+          "answer": "रुपया"
+        },
+        {
+          "text": "🏷️ price → ___ (Telugu)",
+          "options": [
+            "ధర",
+            "దుకాణం",
+            "డబ్బు"
+          ],
+          "answer": "ధర"
+        },
+        {
+          "text": "🏪 shop → ___ (Hindi)",
+          "options": [
+            "ख़रीदना",
+            "सस्ता",
+            "दुकान"
+          ],
+          "answer": "दुकान"
+        },
+        {
+          "text": "cheap → ___ (Telugu)",
+          "options": [
+            "ఎంత",
+            "చౌక",
+            "రూపాయి"
+          ],
+          "answer": "చౌక"
+        },
+        {
+          "text": "costly → ___ (Hindi)",
+          "options": [
+            "महँगा",
+            "सस्ता",
+            "दाम"
+          ],
+          "answer": "महँगा"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read: useful sentences",
+      "lang": "en",
+      "lines": [
+        {
+          "text": "This is costly.",
+          "lang": "en"
+        },
+        {
+          "text": "ఇది ఖరీదైనది.",
+          "lang": "te",
+          "en": "This is costly."
+        },
+        {
+          "text": "यह महँगा है।",
+          "lang": "hi",
+          "en": "This is costly."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four shopping words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "💰 What is \"money\" in Telugu?",
+        "options": [
+          {
+            "label": "చౌక"
+          },
+          {
+            "label": "ధర"
+          },
+          {
+            "label": "డబ్బు"
+          }
+        ],
+        "answer": "డబ్బు",
+        "hintLadder": [
+          "Think of the picture card for money.",
+          "The Telugu word begins with డ.",
+          "Say it: Dabbu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "💰 What is \"money\" in Hindi?",
+        "options": [
+          {
+            "label": "महँगा"
+          },
+          {
+            "label": "पैसा"
+          },
+          {
+            "label": "कितना"
+          }
+        ],
+        "answer": "पैसा",
+        "hintLadder": [
+          "Think of the picture card for money.",
+          "The Hindi word begins with प.",
+          "Say it: Paisaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🪙 What is \"rupee\" in Telugu?",
+        "options": [
+          {
+            "label": "రూపాయి"
+          },
+          {
+            "label": "దుకాణం"
+          },
+          {
+            "label": "డబ్బు"
+          }
+        ],
+        "answer": "రూపాయి",
+        "hintLadder": [
+          "Think of the picture card for rupee.",
+          "The Telugu word begins with ర.",
+          "Say it: Roopaayi."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ధర (Dhara) mean in English?",
+        "options": [
+          {
+            "label": "to buy"
+          },
+          {
+            "label": "cheap"
+          },
+          {
+            "label": "price"
+          }
+        ],
+        "answer": "price",
+        "hintLadder": [
+          "Say it aloud: Dhara.",
+          "In Hindi it is दाम.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does दुकान (Dukaan) mean in English?",
+        "options": [
+          {
+            "label": "how much"
+          },
+          {
+            "label": "shop"
+          },
+          {
+            "label": "rupee"
+          }
+        ],
+        "answer": "shop",
+        "hintLadder": [
+          "Say it aloud: Dukaan.",
+          "In Telugu it is దుకాణం.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does దుకాణం (Dukaanam) mean in English?",
+        "options": [
+          {
+            "label": "shop"
+          },
+          {
+            "label": "costly"
+          },
+          {
+            "label": "price"
+          }
+        ],
+        "answer": "shop",
+        "hintLadder": [
+          "Say it aloud: Dukaanam.",
+          "In Hindi it is दुकान.",
+          "It begins with \"s\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu చౌక (Chauka) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "पैसा"
+          },
+          {
+            "label": "ख़रीदना"
+          },
+          {
+            "label": "सस्ता"
+          }
+        ],
+        "answer": "सस्ता",
+        "hintLadder": [
+          "చౌక means \"cheap\".",
+          "Think of \"cheap\" in Hindi.",
+          "Say it: Sastaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi महँगा (Mahangaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "రూపాయి"
+          },
+          {
+            "label": "ఖరీదైన"
+          },
+          {
+            "label": "దుకాణం"
+          }
+        ],
+        "answer": "ఖరీదైన",
+        "hintLadder": [
+          "महँगा means \"costly\".",
+          "Think of \"costly\" in Telugu.",
+          "Say it: Khareedaina."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu ఖరీదైన (Khareedaina) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "महँगा"
+          },
+          {
+            "label": "कितना"
+          },
+          {
+            "label": "सस्ता"
+          }
+        ],
+        "answer": "महँगा",
+        "hintLadder": [
+          "ఖరీదైన means \"costly\".",
+          "Think of \"costly\" in Hindi.",
+          "Say it: Mahangaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is \"costly\" in Telugu?",
+        "options": [
+          {
+            "label": "ధర"
+          },
+          {
+            "label": "డబ్బు"
+          },
+          {
+            "label": "ఖరీదైన"
+          }
+        ],
+        "answer": "ఖరీదైన",
+        "hintLadder": [
+          "Think of the picture card for costly.",
+          "The Telugu word begins with ఖ.",
+          "Say it: Khareedaina."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does ख़रीदना (Khareednaa) mean in English?",
+        "options": [
+          {
+            "label": "shop"
+          },
+          {
+            "label": "to buy"
+          },
+          {
+            "label": "costly"
+          }
+        ],
+        "answer": "to buy",
+        "hintLadder": [
+          "Say it aloud: Khareednaa.",
+          "In Telugu it is కొనడం.",
+          "It begins with \"t\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu రూపాయి (Roopaayi) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "रुपया"
+          },
+          {
+            "label": "दाम"
+          },
+          {
+            "label": "कितना"
+          }
+        ],
+        "answer": "रुपया",
+        "hintLadder": [
+          "రూపాయి means \"rupee\".",
+          "Think of \"rupee\" in Hindi.",
+          "Say it: Rupyaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is \"how much\" in Hindi?",
+        "options": [
+          {
+            "label": "सस्ता"
+          },
+          {
+            "label": "दाम"
+          },
+          {
+            "label": "कितना"
+          }
+        ],
+        "answer": "कितना",
+        "hintLadder": [
+          "Think of the picture card for how much.",
+          "The Hindi word begins with क.",
+          "Say it: Kitnaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi दाम (Daam) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "కొనడం"
+          },
+          {
+            "label": "ధర"
+          },
+          {
+            "label": "డబ్బు"
+          }
+        ],
+        "answer": "ధర",
+        "hintLadder": [
+          "दाम means \"price\".",
+          "Think of \"price\" in Telugu.",
+          "Say it: Dhara."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four shopping words in all three languages.",
+  "revisionCard": {
+    "summary": "money డబ్బు पैसा, price ధర दाम, cheap చౌక सस्ता, costly ఖరీదైన महँगा, how much ఎంత कितना.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 300
+}

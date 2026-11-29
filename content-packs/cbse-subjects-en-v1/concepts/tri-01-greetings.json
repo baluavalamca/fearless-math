@@ -1,0 +1,673 @@
+{
+  "id": "tri-01-greetings",
+  "subject": "trilingual",
+  "name": "Greetings and Polite Words · నమస్కారం · नमस्ते",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Hello, thank you, please and sorry in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "నమస్కారం",
+          "lang": "te",
+          "say": "Namaskaaram",
+          "en": "hello",
+          "emoji": "🙏"
+        },
+        {
+          "text": "नमस्ते",
+          "lang": "hi",
+          "say": "Namaste",
+          "en": "hello"
+        },
+        {
+          "text": "ధన్యవాదాలు",
+          "lang": "te",
+          "say": "Dhanyavaadaalu",
+          "en": "thank you",
+          "emoji": "😊"
+        },
+        {
+          "text": "धन्यवाद",
+          "lang": "hi",
+          "say": "Dhanyavaad",
+          "en": "thank you"
+        },
+        {
+          "text": "దయచేసి",
+          "lang": "te",
+          "say": "Dayachēsi",
+          "en": "please"
+        },
+        {
+          "text": "कृपया",
+          "lang": "hi",
+          "say": "Kripyaa",
+          "en": "please"
+        },
+        {
+          "text": "క్షమించండి",
+          "lang": "te",
+          "say": "Kshaminchandi",
+          "en": "sorry"
+        },
+        {
+          "text": "माफ़ कीजिए",
+          "lang": "hi",
+          "say": "Maaf keejie",
+          "en": "sorry"
+        },
+        {
+          "text": "శుభోదయం",
+          "lang": "te",
+          "say": "Shubhōdayam",
+          "en": "good morning",
+          "emoji": "🌅"
+        },
+        {
+          "text": "सुप्रभात",
+          "lang": "hi",
+          "say": "Suprabhaat",
+          "en": "good morning"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "When we meet someone we greet them, and we ask how they are. Learn the same sentence in all three languages.",
+      "examples": [
+        {
+          "text": "How are you?",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మీరు ఎలా ఉన్నారు?",
+          "lang": "te",
+          "say": "Meeru elaa unnaaru?",
+          "en": "Telugu"
+        },
+        {
+          "text": "आप कैसे हैं?",
+          "lang": "hi",
+          "say": "Aap kaise hain?",
+          "en": "Hindi"
+        },
+        {
+          "text": "I am fine.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నేను బాగున్నాను.",
+          "lang": "te",
+          "say": "Nēnu baagunnaanu.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मैं ठीक हूँ।",
+          "lang": "hi",
+          "say": "Main theek hoon.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🙏",
+          "en": "hello",
+          "te": "నమస్కారం",
+          "teSay": "Namaskaaram",
+          "hi": "नमस्ते",
+          "hiSay": "Namaste"
+        },
+        {
+          "emoji": "😊",
+          "en": "thank you",
+          "te": "ధన్యవాదాలు",
+          "teSay": "Dhanyavaadaalu",
+          "hi": "धन्यवाद",
+          "hiSay": "Dhanyavaad"
+        },
+        {
+          "en": "please",
+          "te": "దయచేసి",
+          "teSay": "Dayachēsi",
+          "hi": "कृपया",
+          "hiSay": "Kripyaa"
+        },
+        {
+          "en": "sorry",
+          "te": "క్షమించండి",
+          "teSay": "Kshaminchandi",
+          "hi": "माफ़ कीजिए",
+          "hiSay": "Maaf keejie"
+        },
+        {
+          "emoji": "🌅",
+          "en": "good morning",
+          "te": "శుభోదయం",
+          "teSay": "Shubhōdayam",
+          "hi": "सुप्रभात",
+          "hiSay": "Suprabhaat"
+        },
+        {
+          "emoji": "🌙",
+          "en": "good night",
+          "te": "శుభరాత్రి",
+          "teSay": "Shubharaatri",
+          "hi": "शुभ रात्रि",
+          "hiSay": "Shubh raatri"
+        },
+        {
+          "emoji": "👍",
+          "en": "yes",
+          "te": "అవును",
+          "teSay": "Avunu",
+          "hi": "हाँ",
+          "hiSay": "Haan"
+        },
+        {
+          "emoji": "👎",
+          "en": "no",
+          "te": "కాదు",
+          "teSay": "Kaadu",
+          "hi": "नहीं",
+          "hiSay": "Naheen"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🙏",
+          "left": "నమస్కారం",
+          "right": "नमस्ते"
+        },
+        {
+          "emoji": "😊",
+          "left": "ధన్యవాదాలు",
+          "right": "धन्यवाद"
+        },
+        {
+          "left": "దయచేసి",
+          "right": "कृपया"
+        },
+        {
+          "left": "క్షమించండి",
+          "right": "माफ़ कीजिए"
+        },
+        {
+          "emoji": "🌅",
+          "left": "శుభోదయం",
+          "right": "सुप्रभात"
+        },
+        {
+          "emoji": "🌙",
+          "left": "శుభరాత్రి",
+          "right": "शुभ रात्रि"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🙏 hello → ___ (Telugu)",
+          "options": [
+            "శుభోదయం",
+            "దయచేసి",
+            "నమస్కారం"
+          ],
+          "answer": "నమస్కారం"
+        },
+        {
+          "text": "😊 thank you → ___ (Hindi)",
+          "options": [
+            "शुभ रात्रि",
+            "धन्यवाद",
+            "नहीं"
+          ],
+          "answer": "धन्यवाद"
+        },
+        {
+          "text": "please → ___ (Telugu)",
+          "options": [
+            "దయచేసి",
+            "క్షమించండి",
+            "నమస్కారం"
+          ],
+          "answer": "దయచేసి"
+        },
+        {
+          "text": "sorry → ___ (Hindi)",
+          "options": [
+            "हाँ",
+            "सुप्रभात",
+            "माफ़ कीजिए"
+          ],
+          "answer": "माफ़ कीजिए"
+        },
+        {
+          "text": "🌅 good morning → ___ (Telugu)",
+          "options": [
+            "కాదు",
+            "శుభోదయం",
+            "ధన్యవాదాలు"
+          ],
+          "answer": "శుభోదయం"
+        },
+        {
+          "text": "🌙 good night → ___ (Hindi)",
+          "options": [
+            "शुभ रात्रि",
+            "सुप्रभात",
+            "कृपया"
+          ],
+          "answer": "शुभ रात्रि"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read: useful sentences",
+      "lang": "en",
+      "lines": [
+        {
+          "text": "Good morning, Mother!",
+          "lang": "en"
+        },
+        {
+          "text": "శుభోదయం, అమ్మా!",
+          "lang": "te",
+          "en": "Good morning, Mother!"
+        },
+        {
+          "text": "सुप्रभात, माँ!",
+          "lang": "hi",
+          "en": "Good morning, Mother!"
+        },
+        {
+          "text": "Thank you very much.",
+          "lang": "en"
+        },
+        {
+          "text": "చాలా ధన్యవాదాలు.",
+          "lang": "te",
+          "en": "Thank you very much."
+        },
+        {
+          "text": "बहुत-बहुत धन्यवाद।",
+          "lang": "hi",
+          "en": "Thank you very much."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four greeting words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🙏 What is \"hello\" in Telugu?",
+        "options": [
+          {
+            "label": "శుభోదయం"
+          },
+          {
+            "label": "దయచేసి"
+          },
+          {
+            "label": "నమస్కారం"
+          }
+        ],
+        "answer": "నమస్కారం",
+        "hintLadder": [
+          "Think of the picture card for hello.",
+          "The Telugu word begins with న.",
+          "Say it: Namaskaaram."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🙏 What is \"hello\" in Hindi?",
+        "options": [
+          {
+            "label": "शुभ रात्रि"
+          },
+          {
+            "label": "नमस्ते"
+          },
+          {
+            "label": "नहीं"
+          }
+        ],
+        "answer": "नमस्ते",
+        "hintLadder": [
+          "Think of the picture card for hello.",
+          "The Hindi word begins with न.",
+          "Say it: Namaste."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "😊 What is \"thank you\" in Telugu?",
+        "options": [
+          {
+            "label": "ధన్యవాదాలు"
+          },
+          {
+            "label": "క్షమించండి"
+          },
+          {
+            "label": "నమస్కారం"
+          }
+        ],
+        "answer": "ధన్యవాదాలు",
+        "hintLadder": [
+          "Think of the picture card for thank you.",
+          "The Telugu word begins with ధ.",
+          "Say it: Dhanyavaadaalu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does దయచేసి (Dayachēsi) mean in English?",
+        "options": [
+          {
+            "label": "yes"
+          },
+          {
+            "label": "good morning"
+          },
+          {
+            "label": "please"
+          }
+        ],
+        "answer": "please",
+        "hintLadder": [
+          "Say it aloud: Dayachēsi.",
+          "In Hindi it is कृपया.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does माफ़ कीजिए (Maaf keejie) mean in English?",
+        "options": [
+          {
+            "label": "no"
+          },
+          {
+            "label": "sorry"
+          },
+          {
+            "label": "thank you"
+          }
+        ],
+        "answer": "sorry",
+        "hintLadder": [
+          "Say it aloud: Maaf keejie.",
+          "In Telugu it is క్షమించండి.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does క్షమించండి (Kshaminchandi) mean in English?",
+        "options": [
+          {
+            "label": "sorry"
+          },
+          {
+            "label": "good night"
+          },
+          {
+            "label": "please"
+          }
+        ],
+        "answer": "sorry",
+        "hintLadder": [
+          "Say it aloud: Kshaminchandi.",
+          "In Hindi it is माफ़ कीजिए.",
+          "It begins with \"s\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu శుభోదయం (Shubhōdayam) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "नमस्ते"
+          },
+          {
+            "label": "हाँ"
+          },
+          {
+            "label": "सुप्रभात"
+          }
+        ],
+        "answer": "सुप्रभात",
+        "hintLadder": [
+          "శుభోదయం means \"good morning\".",
+          "Think of \"good morning\" in Hindi.",
+          "Say it: Suprabhaat."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi शुभ रात्रि (Shubh raatri) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "ధన్యవాదాలు"
+          },
+          {
+            "label": "శుభరాత్రి"
+          },
+          {
+            "label": "క్షమించండి"
+          }
+        ],
+        "answer": "శుభరాత్రి",
+        "hintLadder": [
+          "शुभ रात्रि means \"good night\".",
+          "Think of \"good night\" in Telugu.",
+          "Say it: Shubharaatri."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu శుభరాత్రి (Shubharaatri) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "शुभ रात्रि"
+          },
+          {
+            "label": "नहीं"
+          },
+          {
+            "label": "सुप्रभात"
+          }
+        ],
+        "answer": "शुभ रात्रि",
+        "hintLadder": [
+          "శుభరాత్రి means \"good night\".",
+          "Think of \"good night\" in Hindi.",
+          "Say it: Shubh raatri."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🌙 What is \"good night\" in Telugu?",
+        "options": [
+          {
+            "label": "దయచేసి"
+          },
+          {
+            "label": "నమస్కారం"
+          },
+          {
+            "label": "శుభరాత్రి"
+          }
+        ],
+        "answer": "శుభరాత్రి",
+        "hintLadder": [
+          "Think of the picture card for good night.",
+          "The Telugu word begins with శ.",
+          "Say it: Shubharaatri."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does हाँ (Haan) mean in English?",
+        "options": [
+          {
+            "label": "sorry"
+          },
+          {
+            "label": "yes"
+          },
+          {
+            "label": "good night"
+          }
+        ],
+        "answer": "yes",
+        "hintLadder": [
+          "Say it aloud: Haan.",
+          "In Telugu it is అవును.",
+          "It begins with \"y\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu ధన్యవాదాలు (Dhanyavaadaalu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "धन्यवाद"
+          },
+          {
+            "label": "कृपया"
+          },
+          {
+            "label": "नहीं"
+          }
+        ],
+        "answer": "धन्यवाद",
+        "hintLadder": [
+          "ధన్యవాదాలు means \"thank you\".",
+          "Think of \"thank you\" in Hindi.",
+          "Say it: Dhanyavaad."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "👎 What is \"no\" in Hindi?",
+        "options": [
+          {
+            "label": "सुप्रभात"
+          },
+          {
+            "label": "कृपया"
+          },
+          {
+            "label": "नहीं"
+          }
+        ],
+        "answer": "नहीं",
+        "hintLadder": [
+          "Think of the picture card for no.",
+          "The Hindi word begins with न.",
+          "Say it: Naheen."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi कृपया (Kripyaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "అవును"
+          },
+          {
+            "label": "దయచేసి"
+          },
+          {
+            "label": "నమస్కారం"
+          }
+        ],
+        "answer": "దయచేసి",
+        "hintLadder": [
+          "कृपया means \"please\".",
+          "Think of \"please\" in Telugu.",
+          "Say it: Dayachēsi."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four greeting words in all three languages.",
+  "revisionCard": {
+    "summary": "hello · నమస్కారం · नमस्ते; thank you · ధన్యవాదాలు · धन्यवाद; please · దయచేసి · कृपया; sorry · క్షమించండి · माफ़ कीजिए.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 10
+}

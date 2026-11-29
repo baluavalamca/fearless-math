@@ -1,0 +1,625 @@
+{
+  "id": "tri-24-weather",
+  "subject": "trilingual",
+  "name": "Weather and Seasons · వాతావరణం · मौसम",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Sunny, rainy, cold, summer and winter in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "ఎండ",
+          "lang": "te",
+          "say": "Enda",
+          "en": "sunshine",
+          "emoji": "☀️"
+        },
+        {
+          "text": "धूप",
+          "lang": "hi",
+          "say": "Dhoop",
+          "en": "sunshine"
+        },
+        {
+          "text": "వర్షం",
+          "lang": "te",
+          "say": "Varsham",
+          "en": "rain",
+          "emoji": "🌧️"
+        },
+        {
+          "text": "बारिश",
+          "lang": "hi",
+          "say": "Baarish",
+          "en": "rain"
+        },
+        {
+          "text": "మేఘాలు",
+          "lang": "te",
+          "say": "Mēghaalu",
+          "en": "clouds",
+          "emoji": "☁️"
+        },
+        {
+          "text": "बादल",
+          "lang": "hi",
+          "say": "Baadal",
+          "en": "clouds"
+        },
+        {
+          "text": "గాలి",
+          "lang": "te",
+          "say": "Gaali",
+          "en": "wind",
+          "emoji": "🌬️"
+        },
+        {
+          "text": "हवा",
+          "lang": "hi",
+          "say": "Havaa",
+          "en": "wind"
+        },
+        {
+          "text": "చలి",
+          "lang": "te",
+          "say": "Chali",
+          "en": "cold",
+          "emoji": "🥶"
+        },
+        {
+          "text": "ठंड",
+          "lang": "hi",
+          "say": "Thand",
+          "en": "cold"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say what the weather is like today.",
+      "examples": [
+        {
+          "text": "It is raining today.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఈ రోజు వర్షం పడుతోంది.",
+          "lang": "te",
+          "say": "Ee rōju varsham padutōndi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "आज बारिश हो रही है।",
+          "lang": "hi",
+          "say": "Aaj baarish ho rahee hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "☀️",
+          "en": "sunshine",
+          "te": "ఎండ",
+          "teSay": "Enda",
+          "hi": "धूप",
+          "hiSay": "Dhoop"
+        },
+        {
+          "emoji": "🌧️",
+          "en": "rain",
+          "te": "వర్షం",
+          "teSay": "Varsham",
+          "hi": "बारिश",
+          "hiSay": "Baarish"
+        },
+        {
+          "emoji": "☁️",
+          "en": "clouds",
+          "te": "మేఘాలు",
+          "teSay": "Mēghaalu",
+          "hi": "बादल",
+          "hiSay": "Baadal"
+        },
+        {
+          "emoji": "🌬️",
+          "en": "wind",
+          "te": "గాలి",
+          "teSay": "Gaali",
+          "hi": "हवा",
+          "hiSay": "Havaa"
+        },
+        {
+          "emoji": "🥶",
+          "en": "cold",
+          "te": "చలి",
+          "teSay": "Chali",
+          "hi": "ठंड",
+          "hiSay": "Thand"
+        },
+        {
+          "emoji": "🥵",
+          "en": "heat",
+          "te": "వేడి",
+          "teSay": "Vēdi",
+          "hi": "गरमी",
+          "hiSay": "Garmee"
+        },
+        {
+          "en": "summer",
+          "te": "వేసవికాలం",
+          "teSay": "Vēsavikaalam",
+          "hi": "ग्रीष्म ऋतु",
+          "hiSay": "Greeshm ritu"
+        },
+        {
+          "en": "winter",
+          "te": "చలికాలం",
+          "teSay": "Chalikaalam",
+          "hi": "शीत ऋतु",
+          "hiSay": "Sheet ritu"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "☀️",
+          "left": "ఎండ",
+          "right": "धूप"
+        },
+        {
+          "emoji": "🌧️",
+          "left": "వర్షం",
+          "right": "बारिश"
+        },
+        {
+          "emoji": "☁️",
+          "left": "మేఘాలు",
+          "right": "बादल"
+        },
+        {
+          "emoji": "🌬️",
+          "left": "గాలి",
+          "right": "हवा"
+        },
+        {
+          "emoji": "🥶",
+          "left": "చలి",
+          "right": "ठंड"
+        },
+        {
+          "emoji": "🥵",
+          "left": "వేడి",
+          "right": "गरमी"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "☀️ sunshine → ___ (Telugu)",
+          "options": [
+            "చలి",
+            "మేఘాలు",
+            "ఎండ"
+          ],
+          "answer": "ఎండ"
+        },
+        {
+          "text": "🌧️ rain → ___ (Hindi)",
+          "options": [
+            "गरमी",
+            "बारिश",
+            "शीत ऋतु"
+          ],
+          "answer": "बारिश"
+        },
+        {
+          "text": "☁️ clouds → ___ (Telugu)",
+          "options": [
+            "మేఘాలు",
+            "గాలి",
+            "ఎండ"
+          ],
+          "answer": "మేఘాలు"
+        },
+        {
+          "text": "🌬️ wind → ___ (Hindi)",
+          "options": [
+            "ग्रीष्म ऋतु",
+            "ठंड",
+            "हवा"
+          ],
+          "answer": "हवा"
+        },
+        {
+          "text": "🥶 cold → ___ (Telugu)",
+          "options": [
+            "చలికాలం",
+            "చలి",
+            "వర్షం"
+          ],
+          "answer": "చలి"
+        },
+        {
+          "text": "🥵 heat → ___ (Hindi)",
+          "options": [
+            "गरमी",
+            "ठंड",
+            "बादल"
+          ],
+          "answer": "गरमी"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four weather words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "☀️ What is \"sunshine\" in Telugu?",
+        "options": [
+          {
+            "label": "చలి"
+          },
+          {
+            "label": "మేఘాలు"
+          },
+          {
+            "label": "ఎండ"
+          }
+        ],
+        "answer": "ఎండ",
+        "hintLadder": [
+          "Think of the picture card for sunshine.",
+          "The Telugu word begins with ఎ.",
+          "Say it: Enda."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "☀️ What is \"sunshine\" in Hindi?",
+        "options": [
+          {
+            "label": "गरमी"
+          },
+          {
+            "label": "धूप"
+          },
+          {
+            "label": "शीत ऋतु"
+          }
+        ],
+        "answer": "धूप",
+        "hintLadder": [
+          "Think of the picture card for sunshine.",
+          "The Hindi word begins with ध.",
+          "Say it: Dhoop."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🌧️ What is \"rain\" in Telugu?",
+        "options": [
+          {
+            "label": "వర్షం"
+          },
+          {
+            "label": "గాలి"
+          },
+          {
+            "label": "ఎండ"
+          }
+        ],
+        "answer": "వర్షం",
+        "hintLadder": [
+          "Think of the picture card for rain.",
+          "The Telugu word begins with వ.",
+          "Say it: Varsham."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does మేఘాలు (Mēghaalu) mean in English?",
+        "options": [
+          {
+            "label": "summer"
+          },
+          {
+            "label": "cold"
+          },
+          {
+            "label": "clouds"
+          }
+        ],
+        "answer": "clouds",
+        "hintLadder": [
+          "Say it aloud: Mēghaalu.",
+          "In Hindi it is बादल.",
+          "It begins with \"c\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does हवा (Havaa) mean in English?",
+        "options": [
+          {
+            "label": "winter"
+          },
+          {
+            "label": "wind"
+          },
+          {
+            "label": "rain"
+          }
+        ],
+        "answer": "wind",
+        "hintLadder": [
+          "Say it aloud: Havaa.",
+          "In Telugu it is గాలి.",
+          "It begins with \"w\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does గాలి (Gaali) mean in English?",
+        "options": [
+          {
+            "label": "wind"
+          },
+          {
+            "label": "heat"
+          },
+          {
+            "label": "clouds"
+          }
+        ],
+        "answer": "wind",
+        "hintLadder": [
+          "Say it aloud: Gaali.",
+          "In Hindi it is हवा.",
+          "It begins with \"w\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu చలి (Chali) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "धूप"
+          },
+          {
+            "label": "ग्रीष्म ऋतु"
+          },
+          {
+            "label": "ठंड"
+          }
+        ],
+        "answer": "ठंड",
+        "hintLadder": [
+          "చలి means \"cold\".",
+          "Think of \"cold\" in Hindi.",
+          "Say it: Thand."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi गरमी (Garmee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "వర్షం"
+          },
+          {
+            "label": "వేడి"
+          },
+          {
+            "label": "గాలి"
+          }
+        ],
+        "answer": "వేడి",
+        "hintLadder": [
+          "गरमी means \"heat\".",
+          "Think of \"heat\" in Telugu.",
+          "Say it: Vēdi."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu వేడి (Vēdi) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "गरमी"
+          },
+          {
+            "label": "शीत ऋतु"
+          },
+          {
+            "label": "ठंड"
+          }
+        ],
+        "answer": "गरमी",
+        "hintLadder": [
+          "వేడి means \"heat\".",
+          "Think of \"heat\" in Hindi.",
+          "Say it: Garmee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🥵 What is \"heat\" in Telugu?",
+        "options": [
+          {
+            "label": "మేఘాలు"
+          },
+          {
+            "label": "ఎండ"
+          },
+          {
+            "label": "వేడి"
+          }
+        ],
+        "answer": "వేడి",
+        "hintLadder": [
+          "Think of the picture card for heat.",
+          "The Telugu word begins with వ.",
+          "Say it: Vēdi."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does ग्रीष्म ऋतु (Greeshm ritu) mean in English?",
+        "options": [
+          {
+            "label": "wind"
+          },
+          {
+            "label": "summer"
+          },
+          {
+            "label": "heat"
+          }
+        ],
+        "answer": "summer",
+        "hintLadder": [
+          "Say it aloud: Greeshm ritu.",
+          "In Telugu it is వేసవికాలం.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu వర్షం (Varsham) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बारिश"
+          },
+          {
+            "label": "बादल"
+          },
+          {
+            "label": "शीत ऋतु"
+          }
+        ],
+        "answer": "बारिश",
+        "hintLadder": [
+          "వర్షం means \"rain\".",
+          "Think of \"rain\" in Hindi.",
+          "Say it: Baarish."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is \"winter\" in Hindi?",
+        "options": [
+          {
+            "label": "ठंड"
+          },
+          {
+            "label": "बादल"
+          },
+          {
+            "label": "शीत ऋतु"
+          }
+        ],
+        "answer": "शीत ऋतु",
+        "hintLadder": [
+          "Think of the picture card for winter.",
+          "The Hindi word begins with श.",
+          "Say it: Sheet ritu."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi बादल (Baadal) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "వేసవికాలం"
+          },
+          {
+            "label": "మేఘాలు"
+          },
+          {
+            "label": "ఎండ"
+          }
+        ],
+        "answer": "మేఘాలు",
+        "hintLadder": [
+          "बादल means \"clouds\".",
+          "Think of \"clouds\" in Telugu.",
+          "Say it: Mēghaalu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four weather words in all three languages.",
+  "revisionCard": {
+    "summary": "rain వర్షం बारिश, clouds మేఘాలు बादल, cold చలి ठंड, summer వేసవికాలం ग्रीष्म ऋतु.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 240
+}

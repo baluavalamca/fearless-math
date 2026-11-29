@@ -1,0 +1,644 @@
+{
+  "id": "tri-13-birds-creatures",
+  "subject": "trilingual",
+  "name": "Birds and Small Creatures · పక్షులు, చిన్న జీవులు · पक्षी, छोटे जीव",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Birds, insects and small creatures in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "చిలుక",
+          "lang": "te",
+          "say": "Chiluka",
+          "en": "parrot",
+          "emoji": "🦜"
+        },
+        {
+          "text": "तोता",
+          "lang": "hi",
+          "say": "Totaa",
+          "en": "parrot"
+        },
+        {
+          "text": "కాకి",
+          "lang": "te",
+          "say": "Kaaki",
+          "en": "crow",
+          "emoji": "🐦‍⬛"
+        },
+        {
+          "text": "कौआ",
+          "lang": "hi",
+          "say": "Kauaa",
+          "en": "crow"
+        },
+        {
+          "text": "నెమలి",
+          "lang": "te",
+          "say": "Nemali",
+          "en": "peacock",
+          "emoji": "🦚"
+        },
+        {
+          "text": "मोर",
+          "lang": "hi",
+          "say": "Mor",
+          "en": "peacock"
+        },
+        {
+          "text": "కోడి",
+          "lang": "te",
+          "say": "Kōdi",
+          "en": "hen",
+          "emoji": "🐔"
+        },
+        {
+          "text": "मुर्गी",
+          "lang": "hi",
+          "say": "Murgee",
+          "en": "hen"
+        },
+        {
+          "text": "చీమ",
+          "lang": "te",
+          "say": "Cheema",
+          "en": "ant",
+          "emoji": "🐜"
+        },
+        {
+          "text": "चींटी",
+          "lang": "hi",
+          "say": "Cheentee",
+          "en": "ant"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say how they move.",
+      "examples": [
+        {
+          "text": "The bird flies.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "పక్షి ఎగురుతుంది.",
+          "lang": "te",
+          "say": "Pakshi egurutundi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "चिड़िया उड़ती है।",
+          "lang": "hi",
+          "say": "Chiriyaa urtee hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "The fish swims.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "చేప ఈదుతుంది.",
+          "lang": "te",
+          "say": "Chēpa eedutundi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मछली तैरती है।",
+          "lang": "hi",
+          "say": "Machhlee tairtee hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🦜",
+          "en": "parrot",
+          "te": "చిలుక",
+          "teSay": "Chiluka",
+          "hi": "तोता",
+          "hiSay": "Totaa"
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "en": "crow",
+          "te": "కాకి",
+          "teSay": "Kaaki",
+          "hi": "कौआ",
+          "hiSay": "Kauaa"
+        },
+        {
+          "emoji": "🦚",
+          "en": "peacock",
+          "te": "నెమలి",
+          "teSay": "Nemali",
+          "hi": "मोर",
+          "hiSay": "Mor"
+        },
+        {
+          "emoji": "🐔",
+          "en": "hen",
+          "te": "కోడి",
+          "teSay": "Kōdi",
+          "hi": "मुर्गी",
+          "hiSay": "Murgee"
+        },
+        {
+          "emoji": "🐜",
+          "en": "ant",
+          "te": "చీమ",
+          "teSay": "Cheema",
+          "hi": "चींटी",
+          "hiSay": "Cheentee"
+        },
+        {
+          "emoji": "🦋",
+          "en": "butterfly",
+          "te": "సీతాకోకచిలుక",
+          "teSay": "Seetaakōkachiluka",
+          "hi": "तितली",
+          "hiSay": "Titlee"
+        },
+        {
+          "emoji": "🐟",
+          "en": "fish",
+          "te": "చేప",
+          "teSay": "Chēpa",
+          "hi": "मछली",
+          "hiSay": "Machhlee"
+        },
+        {
+          "emoji": "🐸",
+          "en": "frog",
+          "te": "కప్ప",
+          "teSay": "Kappa",
+          "hi": "मेंढक",
+          "hiSay": "Mendhak"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🦜",
+          "left": "చిలుక",
+          "right": "तोता"
+        },
+        {
+          "emoji": "🐦‍⬛",
+          "left": "కాకి",
+          "right": "कौआ"
+        },
+        {
+          "emoji": "🦚",
+          "left": "నెమలి",
+          "right": "मोर"
+        },
+        {
+          "emoji": "🐔",
+          "left": "కోడి",
+          "right": "मुर्गी"
+        },
+        {
+          "emoji": "🐜",
+          "left": "చీమ",
+          "right": "चींटी"
+        },
+        {
+          "emoji": "🦋",
+          "left": "సీతాకోకచిలుక",
+          "right": "तितली"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🦜 parrot → ___ (Telugu)",
+          "options": [
+            "చీమ",
+            "నెమలి",
+            "చిలుక"
+          ],
+          "answer": "చిలుక"
+        },
+        {
+          "text": "🐦‍⬛ crow → ___ (Hindi)",
+          "options": [
+            "तितली",
+            "कौआ",
+            "मेंढक"
+          ],
+          "answer": "कौआ"
+        },
+        {
+          "text": "🦚 peacock → ___ (Telugu)",
+          "options": [
+            "నెమలి",
+            "కోడి",
+            "చిలుక"
+          ],
+          "answer": "నెమలి"
+        },
+        {
+          "text": "🐔 hen → ___ (Hindi)",
+          "options": [
+            "मछली",
+            "चींटी",
+            "मुर्गी"
+          ],
+          "answer": "मुर्गी"
+        },
+        {
+          "text": "🐜 ant → ___ (Telugu)",
+          "options": [
+            "కప్ప",
+            "చీమ",
+            "కాకి"
+          ],
+          "answer": "చీమ"
+        },
+        {
+          "text": "🦋 butterfly → ___ (Hindi)",
+          "options": [
+            "तितली",
+            "चींटी",
+            "मोर"
+          ],
+          "answer": "तितली"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four bird and creature words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🦜 What is \"parrot\" in Telugu?",
+        "options": [
+          {
+            "label": "చీమ"
+          },
+          {
+            "label": "నెమలి"
+          },
+          {
+            "label": "చిలుక"
+          }
+        ],
+        "answer": "చిలుక",
+        "hintLadder": [
+          "Think of the picture card for parrot.",
+          "The Telugu word begins with చ.",
+          "Say it: Chiluka."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🦜 What is \"parrot\" in Hindi?",
+        "options": [
+          {
+            "label": "तितली"
+          },
+          {
+            "label": "तोता"
+          },
+          {
+            "label": "मेंढक"
+          }
+        ],
+        "answer": "तोता",
+        "hintLadder": [
+          "Think of the picture card for parrot.",
+          "The Hindi word begins with त.",
+          "Say it: Totaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐦‍⬛ What is \"crow\" in Telugu?",
+        "options": [
+          {
+            "label": "కాకి"
+          },
+          {
+            "label": "కోడి"
+          },
+          {
+            "label": "చిలుక"
+          }
+        ],
+        "answer": "కాకి",
+        "hintLadder": [
+          "Think of the picture card for crow.",
+          "The Telugu word begins with క.",
+          "Say it: Kaaki."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నెమలి (Nemali) mean in English?",
+        "options": [
+          {
+            "label": "fish"
+          },
+          {
+            "label": "ant"
+          },
+          {
+            "label": "peacock"
+          }
+        ],
+        "answer": "peacock",
+        "hintLadder": [
+          "Say it aloud: Nemali.",
+          "In Hindi it is मोर.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does मुर्गी (Murgee) mean in English?",
+        "options": [
+          {
+            "label": "frog"
+          },
+          {
+            "label": "hen"
+          },
+          {
+            "label": "crow"
+          }
+        ],
+        "answer": "hen",
+        "hintLadder": [
+          "Say it aloud: Murgee.",
+          "In Telugu it is కోడి.",
+          "It begins with \"h\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కోడి (Kōdi) mean in English?",
+        "options": [
+          {
+            "label": "hen"
+          },
+          {
+            "label": "butterfly"
+          },
+          {
+            "label": "peacock"
+          }
+        ],
+        "answer": "hen",
+        "hintLadder": [
+          "Say it aloud: Kōdi.",
+          "In Hindi it is मुर्गी.",
+          "It begins with \"h\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu చీమ (Cheema) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "तोता"
+          },
+          {
+            "label": "मछली"
+          },
+          {
+            "label": "चींटी"
+          }
+        ],
+        "answer": "चींटी",
+        "hintLadder": [
+          "చీమ means \"ant\".",
+          "Think of \"ant\" in Hindi.",
+          "Say it: Cheentee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi तितली (Titlee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "కాకి"
+          },
+          {
+            "label": "సీతాకోకచిలుక"
+          },
+          {
+            "label": "కోడి"
+          }
+        ],
+        "answer": "సీతాకోకచిలుక",
+        "hintLadder": [
+          "तितली means \"butterfly\".",
+          "Think of \"butterfly\" in Telugu.",
+          "Say it: Seetaakōkachiluka."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu సీతాకోకచిలుక (Seetaakōkachiluka) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "तितली"
+          },
+          {
+            "label": "मेंढक"
+          },
+          {
+            "label": "चींटी"
+          }
+        ],
+        "answer": "तितली",
+        "hintLadder": [
+          "సీతాకోకచిలుక means \"butterfly\".",
+          "Think of \"butterfly\" in Hindi.",
+          "Say it: Titlee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🦋 What is \"butterfly\" in Telugu?",
+        "options": [
+          {
+            "label": "నెమలి"
+          },
+          {
+            "label": "చిలుక"
+          },
+          {
+            "label": "సీతాకోకచిలుక"
+          }
+        ],
+        "answer": "సీతాకోకచిలుక",
+        "hintLadder": [
+          "Think of the picture card for butterfly.",
+          "The Telugu word begins with స.",
+          "Say it: Seetaakōkachiluka."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does मछली (Machhlee) mean in English?",
+        "options": [
+          {
+            "label": "hen"
+          },
+          {
+            "label": "fish"
+          },
+          {
+            "label": "butterfly"
+          }
+        ],
+        "answer": "fish",
+        "hintLadder": [
+          "Say it aloud: Machhlee.",
+          "In Telugu it is చేప.",
+          "It begins with \"f\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu కాకి (Kaaki) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "कौआ"
+          },
+          {
+            "label": "मोर"
+          },
+          {
+            "label": "मेंढक"
+          }
+        ],
+        "answer": "कौआ",
+        "hintLadder": [
+          "కాకి means \"crow\".",
+          "Think of \"crow\" in Hindi.",
+          "Say it: Kauaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🐸 What is \"frog\" in Hindi?",
+        "options": [
+          {
+            "label": "चींटी"
+          },
+          {
+            "label": "मोर"
+          },
+          {
+            "label": "मेंढक"
+          }
+        ],
+        "answer": "मेंढक",
+        "hintLadder": [
+          "Think of the picture card for frog.",
+          "The Hindi word begins with म.",
+          "Say it: Mendhak."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi मोर (Mor) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "చేప"
+          },
+          {
+            "label": "నెమలి"
+          },
+          {
+            "label": "చిలుక"
+          }
+        ],
+        "answer": "నెమలి",
+        "hintLadder": [
+          "मोर means \"peacock\".",
+          "Think of \"peacock\" in Telugu.",
+          "Say it: Nemali."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four bird and creature words in all three languages.",
+  "revisionCard": {
+    "summary": "parrot చిలుక तोता, peacock నెమలి मोर, butterfly సీతాకోకచిలుక तितली, fish చేప मछली.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 130
+}

@@ -1,0 +1,627 @@
+{
+  "id": "tri-14-home",
+  "subject": "trilingual",
+  "name": "At Home · ఇంట్లో · घर में",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Things at home in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "ఇల్లు",
+          "lang": "te",
+          "say": "Illu",
+          "en": "house",
+          "emoji": "🏠"
+        },
+        {
+          "text": "घर",
+          "lang": "hi",
+          "say": "Ghar",
+          "en": "house"
+        },
+        {
+          "text": "తలుపు",
+          "lang": "te",
+          "say": "Talupu",
+          "en": "door",
+          "emoji": "🚪"
+        },
+        {
+          "text": "दरवाज़ा",
+          "lang": "hi",
+          "say": "Darvaazaa",
+          "en": "door"
+        },
+        {
+          "text": "కిటికీ",
+          "lang": "te",
+          "say": "Kitikee",
+          "en": "window",
+          "emoji": "🪟"
+        },
+        {
+          "text": "खिड़की",
+          "lang": "hi",
+          "say": "Khirkee",
+          "en": "window"
+        },
+        {
+          "text": "మంచం",
+          "lang": "te",
+          "say": "Mancham",
+          "en": "bed",
+          "emoji": "🛏️"
+        },
+        {
+          "text": "पलंग",
+          "lang": "hi",
+          "say": "Palang",
+          "en": "bed"
+        },
+        {
+          "text": "కుర్చీ",
+          "lang": "te",
+          "say": "Kurchee",
+          "en": "chair",
+          "emoji": "🪑"
+        },
+        {
+          "text": "कुर्सी",
+          "lang": "hi",
+          "say": "Kursee",
+          "en": "chair"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Ask politely at home.",
+      "examples": [
+        {
+          "text": "Please open the door.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "దయచేసి తలుపు తెరవండి.",
+          "lang": "te",
+          "say": "Dayachēsi talupu teravandi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "कृपया दरवाज़ा खोलिए।",
+          "lang": "hi",
+          "say": "Kripyaa darvaazaa kholie.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🏠",
+          "en": "house",
+          "te": "ఇల్లు",
+          "teSay": "Illu",
+          "hi": "घर",
+          "hiSay": "Ghar"
+        },
+        {
+          "emoji": "🚪",
+          "en": "door",
+          "te": "తలుపు",
+          "teSay": "Talupu",
+          "hi": "दरवाज़ा",
+          "hiSay": "Darvaazaa"
+        },
+        {
+          "emoji": "🪟",
+          "en": "window",
+          "te": "కిటికీ",
+          "teSay": "Kitikee",
+          "hi": "खिड़की",
+          "hiSay": "Khirkee"
+        },
+        {
+          "emoji": "🛏️",
+          "en": "bed",
+          "te": "మంచం",
+          "teSay": "Mancham",
+          "hi": "पलंग",
+          "hiSay": "Palang"
+        },
+        {
+          "emoji": "🪑",
+          "en": "chair",
+          "te": "కుర్చీ",
+          "teSay": "Kurchee",
+          "hi": "कुर्सी",
+          "hiSay": "Kursee"
+        },
+        {
+          "emoji": "🍽️",
+          "en": "plate",
+          "te": "కంచం",
+          "teSay": "Kancham",
+          "hi": "थाली",
+          "hiSay": "Thaalee"
+        },
+        {
+          "emoji": "🧹",
+          "en": "broom",
+          "te": "చీపురు",
+          "teSay": "Cheepuru",
+          "hi": "झाड़ू",
+          "hiSay": "Jhaaroo"
+        },
+        {
+          "emoji": "🕰️",
+          "en": "clock",
+          "te": "గడియారం",
+          "teSay": "Gadiyaaram",
+          "hi": "घड़ी",
+          "hiSay": "Gharee"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🏠",
+          "left": "ఇల్లు",
+          "right": "घर"
+        },
+        {
+          "emoji": "🚪",
+          "left": "తలుపు",
+          "right": "दरवाज़ा"
+        },
+        {
+          "emoji": "🪟",
+          "left": "కిటికీ",
+          "right": "खिड़की"
+        },
+        {
+          "emoji": "🛏️",
+          "left": "మంచం",
+          "right": "पलंग"
+        },
+        {
+          "emoji": "🪑",
+          "left": "కుర్చీ",
+          "right": "कुर्सी"
+        },
+        {
+          "emoji": "🍽️",
+          "left": "కంచం",
+          "right": "थाली"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🏠 house → ___ (Telugu)",
+          "options": [
+            "కుర్చీ",
+            "కిటికీ",
+            "ఇల్లు"
+          ],
+          "answer": "ఇల్లు"
+        },
+        {
+          "text": "🚪 door → ___ (Hindi)",
+          "options": [
+            "थाली",
+            "दरवाज़ा",
+            "घड़ी"
+          ],
+          "answer": "दरवाज़ा"
+        },
+        {
+          "text": "🪟 window → ___ (Telugu)",
+          "options": [
+            "కిటికీ",
+            "మంచం",
+            "ఇల్లు"
+          ],
+          "answer": "కిటికీ"
+        },
+        {
+          "text": "🛏️ bed → ___ (Hindi)",
+          "options": [
+            "झाड़ू",
+            "कुर्सी",
+            "पलंग"
+          ],
+          "answer": "पलंग"
+        },
+        {
+          "text": "🪑 chair → ___ (Telugu)",
+          "options": [
+            "గడియారం",
+            "కుర్చీ",
+            "తలుపు"
+          ],
+          "answer": "కుర్చీ"
+        },
+        {
+          "text": "🍽️ plate → ___ (Hindi)",
+          "options": [
+            "थाली",
+            "कुर्सी",
+            "खिड़की"
+          ],
+          "answer": "थाली"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four home words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🏠 What is \"house\" in Telugu?",
+        "options": [
+          {
+            "label": "కుర్చీ"
+          },
+          {
+            "label": "కిటికీ"
+          },
+          {
+            "label": "ఇల్లు"
+          }
+        ],
+        "answer": "ఇల్లు",
+        "hintLadder": [
+          "Think of the picture card for house.",
+          "The Telugu word begins with ఇ.",
+          "Say it: Illu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🏠 What is \"house\" in Hindi?",
+        "options": [
+          {
+            "label": "थाली"
+          },
+          {
+            "label": "घर"
+          },
+          {
+            "label": "घड़ी"
+          }
+        ],
+        "answer": "घर",
+        "hintLadder": [
+          "Think of the picture card for house.",
+          "The Hindi word begins with घ.",
+          "Say it: Ghar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🚪 What is \"door\" in Telugu?",
+        "options": [
+          {
+            "label": "తలుపు"
+          },
+          {
+            "label": "మంచం"
+          },
+          {
+            "label": "ఇల్లు"
+          }
+        ],
+        "answer": "తలుపు",
+        "hintLadder": [
+          "Think of the picture card for door.",
+          "The Telugu word begins with త.",
+          "Say it: Talupu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does కిటికీ (Kitikee) mean in English?",
+        "options": [
+          {
+            "label": "broom"
+          },
+          {
+            "label": "chair"
+          },
+          {
+            "label": "window"
+          }
+        ],
+        "answer": "window",
+        "hintLadder": [
+          "Say it aloud: Kitikee.",
+          "In Hindi it is खिड़की.",
+          "It begins with \"w\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पलंग (Palang) mean in English?",
+        "options": [
+          {
+            "label": "clock"
+          },
+          {
+            "label": "bed"
+          },
+          {
+            "label": "door"
+          }
+        ],
+        "answer": "bed",
+        "hintLadder": [
+          "Say it aloud: Palang.",
+          "In Telugu it is మంచం.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does మంచం (Mancham) mean in English?",
+        "options": [
+          {
+            "label": "bed"
+          },
+          {
+            "label": "plate"
+          },
+          {
+            "label": "window"
+          }
+        ],
+        "answer": "bed",
+        "hintLadder": [
+          "Say it aloud: Mancham.",
+          "In Hindi it is पलंग.",
+          "It begins with \"b\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu కుర్చీ (Kurchee) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "घर"
+          },
+          {
+            "label": "झाड़ू"
+          },
+          {
+            "label": "कुर्सी"
+          }
+        ],
+        "answer": "कुर्सी",
+        "hintLadder": [
+          "కుర్చీ means \"chair\".",
+          "Think of \"chair\" in Hindi.",
+          "Say it: Kursee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi थाली (Thaalee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "తలుపు"
+          },
+          {
+            "label": "కంచం"
+          },
+          {
+            "label": "మంచం"
+          }
+        ],
+        "answer": "కంచం",
+        "hintLadder": [
+          "थाली means \"plate\".",
+          "Think of \"plate\" in Telugu.",
+          "Say it: Kancham."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu కంచం (Kancham) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "थाली"
+          },
+          {
+            "label": "घड़ी"
+          },
+          {
+            "label": "कुर्सी"
+          }
+        ],
+        "answer": "थाली",
+        "hintLadder": [
+          "కంచం means \"plate\".",
+          "Think of \"plate\" in Hindi.",
+          "Say it: Thaalee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🍽️ What is \"plate\" in Telugu?",
+        "options": [
+          {
+            "label": "కిటికీ"
+          },
+          {
+            "label": "ఇల్లు"
+          },
+          {
+            "label": "కంచం"
+          }
+        ],
+        "answer": "కంచం",
+        "hintLadder": [
+          "Think of the picture card for plate.",
+          "The Telugu word begins with క.",
+          "Say it: Kancham."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does झाड़ू (Jhaaroo) mean in English?",
+        "options": [
+          {
+            "label": "bed"
+          },
+          {
+            "label": "broom"
+          },
+          {
+            "label": "plate"
+          }
+        ],
+        "answer": "broom",
+        "hintLadder": [
+          "Say it aloud: Jhaaroo.",
+          "In Telugu it is చీపురు.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu తలుపు (Talupu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दरवाज़ा"
+          },
+          {
+            "label": "खिड़की"
+          },
+          {
+            "label": "घड़ी"
+          }
+        ],
+        "answer": "दरवाज़ा",
+        "hintLadder": [
+          "తలుపు means \"door\".",
+          "Think of \"door\" in Hindi.",
+          "Say it: Darvaazaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🕰️ What is \"clock\" in Hindi?",
+        "options": [
+          {
+            "label": "कुर्सी"
+          },
+          {
+            "label": "खिड़की"
+          },
+          {
+            "label": "घड़ी"
+          }
+        ],
+        "answer": "घड़ी",
+        "hintLadder": [
+          "Think of the picture card for clock.",
+          "The Hindi word begins with घ.",
+          "Say it: Gharee."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi खिड़की (Khirkee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "చీపురు"
+          },
+          {
+            "label": "కిటికీ"
+          },
+          {
+            "label": "ఇల్లు"
+          }
+        ],
+        "answer": "కిటికీ",
+        "hintLadder": [
+          "खिड़की means \"window\".",
+          "Think of \"window\" in Telugu.",
+          "Say it: Kitikee."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four home words in all three languages.",
+  "revisionCard": {
+    "summary": "house ఇల్లు घर, door తలుపు दरवाज़ा, window కిటికీ खिड़की, chair కుర్చీ कुर्सी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 140
+}

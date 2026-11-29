@@ -1,0 +1,627 @@
+{
+  "id": "tri-23-jobs",
+  "subject": "trilingual",
+  "name": "Jobs · వృత్తులు · पेशे",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "People and their work, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "వైద్యుడు",
+          "lang": "te",
+          "say": "Vaidyudu",
+          "en": "doctor",
+          "emoji": "🧑‍⚕️"
+        },
+        {
+          "text": "डॉक्टर",
+          "lang": "hi",
+          "say": "Daktar",
+          "en": "doctor"
+        },
+        {
+          "text": "ఉపాధ్యాయుడు",
+          "lang": "te",
+          "say": "Upaadhyaayudu",
+          "en": "teacher",
+          "emoji": "🧑‍🏫"
+        },
+        {
+          "text": "शिक्षक",
+          "lang": "hi",
+          "say": "Shikshak",
+          "en": "teacher"
+        },
+        {
+          "text": "రైతు",
+          "lang": "te",
+          "say": "Raitu",
+          "en": "farmer",
+          "emoji": "🧑‍🌾"
+        },
+        {
+          "text": "किसान",
+          "lang": "hi",
+          "say": "Kisaan",
+          "en": "farmer"
+        },
+        {
+          "text": "పోలీసు",
+          "lang": "te",
+          "say": "Pōleesu",
+          "en": "police officer",
+          "emoji": "👮"
+        },
+        {
+          "text": "पुलिस",
+          "lang": "hi",
+          "say": "Pulis",
+          "en": "police officer"
+        },
+        {
+          "text": "డ్రైవర్",
+          "lang": "te",
+          "say": "Draivar",
+          "en": "driver",
+          "emoji": "🚕"
+        },
+        {
+          "text": "ड्राइवर",
+          "lang": "hi",
+          "say": "Draaivar",
+          "en": "driver"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say what someone does.",
+      "examples": [
+        {
+          "text": "My father is a farmer.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మా నాన్న రైతు.",
+          "lang": "te",
+          "say": "Maa naanna raitu.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मेरे पिता किसान हैं।",
+          "lang": "hi",
+          "say": "Mere pitaa kisaan hain.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🧑‍⚕️",
+          "en": "doctor",
+          "te": "వైద్యుడు",
+          "teSay": "Vaidyudu",
+          "hi": "डॉक्टर",
+          "hiSay": "Daktar"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "en": "teacher",
+          "te": "ఉపాధ్యాయుడు",
+          "teSay": "Upaadhyaayudu",
+          "hi": "शिक्षक",
+          "hiSay": "Shikshak"
+        },
+        {
+          "emoji": "🧑‍🌾",
+          "en": "farmer",
+          "te": "రైతు",
+          "teSay": "Raitu",
+          "hi": "किसान",
+          "hiSay": "Kisaan"
+        },
+        {
+          "emoji": "👮",
+          "en": "police officer",
+          "te": "పోలీసు",
+          "teSay": "Pōleesu",
+          "hi": "पुलिस",
+          "hiSay": "Pulis"
+        },
+        {
+          "emoji": "🚕",
+          "en": "driver",
+          "te": "డ్రైవర్",
+          "teSay": "Draivar",
+          "hi": "ड्राइवर",
+          "hiSay": "Draaivar"
+        },
+        {
+          "emoji": "🧑‍🍳",
+          "en": "cook",
+          "te": "వంటవాడు",
+          "teSay": "Vantavaadu",
+          "hi": "रसोइया",
+          "hiSay": "Rasoiyaa"
+        },
+        {
+          "emoji": "🧵",
+          "en": "tailor",
+          "te": "దర్జీ",
+          "teSay": "Darjee",
+          "hi": "दर्ज़ी",
+          "hiSay": "Darzee"
+        },
+        {
+          "emoji": "🏪",
+          "en": "shopkeeper",
+          "te": "దుకాణదారు",
+          "teSay": "Dukaanadaaru",
+          "hi": "दुकानदार",
+          "hiSay": "Dukaandaar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🧑‍⚕️",
+          "left": "వైద్యుడు",
+          "right": "डॉक्टर"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "left": "ఉపాధ్యాయుడు",
+          "right": "शिक्षक"
+        },
+        {
+          "emoji": "🧑‍🌾",
+          "left": "రైతు",
+          "right": "किसान"
+        },
+        {
+          "emoji": "👮",
+          "left": "పోలీసు",
+          "right": "पुलिस"
+        },
+        {
+          "emoji": "🚕",
+          "left": "డ్రైవర్",
+          "right": "ड्राइवर"
+        },
+        {
+          "emoji": "🧑‍🍳",
+          "left": "వంటవాడు",
+          "right": "रसोइया"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🧑‍⚕️ doctor → ___ (Telugu)",
+          "options": [
+            "డ్రైవర్",
+            "రైతు",
+            "వైద్యుడు"
+          ],
+          "answer": "వైద్యుడు"
+        },
+        {
+          "text": "🧑‍🏫 teacher → ___ (Hindi)",
+          "options": [
+            "रसोइया",
+            "शिक्षक",
+            "दुकानदार"
+          ],
+          "answer": "शिक्षक"
+        },
+        {
+          "text": "🧑‍🌾 farmer → ___ (Telugu)",
+          "options": [
+            "రైతు",
+            "పోలీసు",
+            "వైద్యుడు"
+          ],
+          "answer": "రైతు"
+        },
+        {
+          "text": "👮 police officer → ___ (Hindi)",
+          "options": [
+            "दर्ज़ी",
+            "ड्राइवर",
+            "पुलिस"
+          ],
+          "answer": "पुलिस"
+        },
+        {
+          "text": "🚕 driver → ___ (Telugu)",
+          "options": [
+            "దుకాణదారు",
+            "డ్రైవర్",
+            "ఉపాధ్యాయుడు"
+          ],
+          "answer": "డ్రైవర్"
+        },
+        {
+          "text": "🧑‍🍳 cook → ___ (Hindi)",
+          "options": [
+            "रसोइया",
+            "ड्राइवर",
+            "किसान"
+          ],
+          "answer": "रसोइया"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four job words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🧑‍⚕️ What is \"doctor\" in Telugu?",
+        "options": [
+          {
+            "label": "డ్రైవర్"
+          },
+          {
+            "label": "రైతు"
+          },
+          {
+            "label": "వైద్యుడు"
+          }
+        ],
+        "answer": "వైద్యుడు",
+        "hintLadder": [
+          "Think of the picture card for doctor.",
+          "The Telugu word begins with వ.",
+          "Say it: Vaidyudu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🧑‍⚕️ What is \"doctor\" in Hindi?",
+        "options": [
+          {
+            "label": "रसोइया"
+          },
+          {
+            "label": "डॉक्टर"
+          },
+          {
+            "label": "दुकानदार"
+          }
+        ],
+        "answer": "डॉक्टर",
+        "hintLadder": [
+          "Think of the picture card for doctor.",
+          "The Hindi word begins with ड.",
+          "Say it: Daktar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🧑‍🏫 What is \"teacher\" in Telugu?",
+        "options": [
+          {
+            "label": "ఉపాధ్యాయుడు"
+          },
+          {
+            "label": "పోలీసు"
+          },
+          {
+            "label": "వైద్యుడు"
+          }
+        ],
+        "answer": "ఉపాధ్యాయుడు",
+        "hintLadder": [
+          "Think of the picture card for teacher.",
+          "The Telugu word begins with ఉ.",
+          "Say it: Upaadhyaayudu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does రైతు (Raitu) mean in English?",
+        "options": [
+          {
+            "label": "tailor"
+          },
+          {
+            "label": "driver"
+          },
+          {
+            "label": "farmer"
+          }
+        ],
+        "answer": "farmer",
+        "hintLadder": [
+          "Say it aloud: Raitu.",
+          "In Hindi it is किसान.",
+          "It begins with \"f\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पुलिस (Pulis) mean in English?",
+        "options": [
+          {
+            "label": "shopkeeper"
+          },
+          {
+            "label": "police officer"
+          },
+          {
+            "label": "teacher"
+          }
+        ],
+        "answer": "police officer",
+        "hintLadder": [
+          "Say it aloud: Pulis.",
+          "In Telugu it is పోలీసు.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does పోలీసు (Pōleesu) mean in English?",
+        "options": [
+          {
+            "label": "police officer"
+          },
+          {
+            "label": "cook"
+          },
+          {
+            "label": "farmer"
+          }
+        ],
+        "answer": "police officer",
+        "hintLadder": [
+          "Say it aloud: Pōleesu.",
+          "In Hindi it is पुलिस.",
+          "It begins with \"p\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu డ్రైవర్ (Draivar) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "डॉक्टर"
+          },
+          {
+            "label": "दर्ज़ी"
+          },
+          {
+            "label": "ड्राइवर"
+          }
+        ],
+        "answer": "ड्राइवर",
+        "hintLadder": [
+          "డ్రైవర్ means \"driver\".",
+          "Think of \"driver\" in Hindi.",
+          "Say it: Draaivar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi रसोइया (Rasoiyaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "ఉపాధ్యాయుడు"
+          },
+          {
+            "label": "వంటవాడు"
+          },
+          {
+            "label": "పోలీసు"
+          }
+        ],
+        "answer": "వంటవాడు",
+        "hintLadder": [
+          "रसोइया means \"cook\".",
+          "Think of \"cook\" in Telugu.",
+          "Say it: Vantavaadu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu వంటవాడు (Vantavaadu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "रसोइया"
+          },
+          {
+            "label": "दुकानदार"
+          },
+          {
+            "label": "ड्राइवर"
+          }
+        ],
+        "answer": "रसोइया",
+        "hintLadder": [
+          "వంటవాడు means \"cook\".",
+          "Think of \"cook\" in Hindi.",
+          "Say it: Rasoiyaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🧑‍🍳 What is \"cook\" in Telugu?",
+        "options": [
+          {
+            "label": "రైతు"
+          },
+          {
+            "label": "వైద్యుడు"
+          },
+          {
+            "label": "వంటవాడు"
+          }
+        ],
+        "answer": "వంటవాడు",
+        "hintLadder": [
+          "Think of the picture card for cook.",
+          "The Telugu word begins with వ.",
+          "Say it: Vantavaadu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does दर्ज़ी (Darzee) mean in English?",
+        "options": [
+          {
+            "label": "police officer"
+          },
+          {
+            "label": "tailor"
+          },
+          {
+            "label": "cook"
+          }
+        ],
+        "answer": "tailor",
+        "hintLadder": [
+          "Say it aloud: Darzee.",
+          "In Telugu it is దర్జీ.",
+          "It begins with \"t\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu ఉపాధ్యాయుడు (Upaadhyaayudu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "शिक्षक"
+          },
+          {
+            "label": "किसान"
+          },
+          {
+            "label": "दुकानदार"
+          }
+        ],
+        "answer": "शिक्षक",
+        "hintLadder": [
+          "ఉపాధ్యాయుడు means \"teacher\".",
+          "Think of \"teacher\" in Hindi.",
+          "Say it: Shikshak."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🏪 What is \"shopkeeper\" in Hindi?",
+        "options": [
+          {
+            "label": "ड्राइवर"
+          },
+          {
+            "label": "किसान"
+          },
+          {
+            "label": "दुकानदार"
+          }
+        ],
+        "answer": "दुकानदार",
+        "hintLadder": [
+          "Think of the picture card for shopkeeper.",
+          "The Hindi word begins with द.",
+          "Say it: Dukaandaar."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi किसान (Kisaan) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "దర్జీ"
+          },
+          {
+            "label": "రైతు"
+          },
+          {
+            "label": "వైద్యుడు"
+          }
+        ],
+        "answer": "రైతు",
+        "hintLadder": [
+          "किसान means \"farmer\".",
+          "Think of \"farmer\" in Telugu.",
+          "Say it: Raitu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four job words in all three languages.",
+  "revisionCard": {
+    "summary": "doctor వైద్యుడు डॉक्टर, farmer రైతు किसान, cook వంటవాడు रसोइया, tailor దర్జీ दर्ज़ी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 230
+}

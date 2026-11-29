@@ -1,0 +1,684 @@
+{
+  "id": "tri-19-introduce",
+  "subject": "trilingual",
+  "name": "Introducing Yourself · నా పరిచయం · अपना परिचय",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Say your name, age, class and where you live, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "పేరు",
+          "lang": "te",
+          "say": "Pēru",
+          "en": "name"
+        },
+        {
+          "text": "नाम",
+          "lang": "hi",
+          "say": "Naam",
+          "en": "name"
+        },
+        {
+          "text": "వయస్సు",
+          "lang": "te",
+          "say": "Vayassu",
+          "en": "age"
+        },
+        {
+          "text": "उम्र",
+          "lang": "hi",
+          "say": "Umr",
+          "en": "age"
+        },
+        {
+          "text": "సంవత్సరం",
+          "lang": "te",
+          "say": "Sanvatsaram",
+          "en": "year"
+        },
+        {
+          "text": "साल",
+          "lang": "hi",
+          "say": "Saal",
+          "en": "year"
+        },
+        {
+          "text": "తరగతి",
+          "lang": "te",
+          "say": "Taragati",
+          "en": "class"
+        },
+        {
+          "text": "कक्षा",
+          "lang": "hi",
+          "say": "Kakshaa",
+          "en": "class"
+        },
+        {
+          "text": "పాఠశాల",
+          "lang": "te",
+          "say": "Paathashaala",
+          "en": "school",
+          "emoji": "🏫"
+        },
+        {
+          "text": "विद्यालय",
+          "lang": "hi",
+          "say": "Vidyaalay",
+          "en": "school"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Use these sentences to introduce yourself. Change the name and number to your own.",
+      "examples": [
+        {
+          "text": "My name is Ravi.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నా పేరు రవి.",
+          "lang": "te",
+          "say": "Naa pēru ravi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मेरा नाम रवि है।",
+          "lang": "hi",
+          "say": "Meraa naam ravi hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "I am eight years old.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నా వయస్సు ఎనిమిది సంవత్సరాలు.",
+          "lang": "te",
+          "say": "Naa vayassu enimidi sanvatsaraalu.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मेरी उम्र आठ साल है।",
+          "lang": "hi",
+          "say": "Meree umr aath saal hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "I am in class three.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నేను మూడో తరగతిలో ఉన్నాను.",
+          "lang": "te",
+          "say": "Nēnu moodō taragatilō unnaanu.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मैं तीसरी कक्षा में हूँ।",
+          "lang": "hi",
+          "say": "Main teesree kakshaa men hoon.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "en": "name",
+          "te": "పేరు",
+          "teSay": "Pēru",
+          "hi": "नाम",
+          "hiSay": "Naam"
+        },
+        {
+          "en": "age",
+          "te": "వయస్సు",
+          "teSay": "Vayassu",
+          "hi": "उम्र",
+          "hiSay": "Umr"
+        },
+        {
+          "en": "year",
+          "te": "సంవత్సరం",
+          "teSay": "Sanvatsaram",
+          "hi": "साल",
+          "hiSay": "Saal"
+        },
+        {
+          "en": "class",
+          "te": "తరగతి",
+          "teSay": "Taragati",
+          "hi": "कक्षा",
+          "hiSay": "Kakshaa"
+        },
+        {
+          "emoji": "🏫",
+          "en": "school",
+          "te": "పాఠశాల",
+          "teSay": "Paathashaala",
+          "hi": "विद्यालय",
+          "hiSay": "Vidyaalay"
+        },
+        {
+          "emoji": "🤝",
+          "en": "friend",
+          "te": "స్నేహితుడు",
+          "teSay": "Snēhitudu",
+          "hi": "दोस्त",
+          "hiSay": "Dost"
+        },
+        {
+          "emoji": "🏙️",
+          "en": "city",
+          "te": "నగరం",
+          "teSay": "Nagaram",
+          "hi": "शहर",
+          "hiSay": "Shahar"
+        },
+        {
+          "emoji": "🏠",
+          "en": "home",
+          "te": "ఇల్లు",
+          "teSay": "Illu",
+          "hi": "घर",
+          "hiSay": "Ghar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "left": "పేరు",
+          "right": "नाम"
+        },
+        {
+          "left": "వయస్సు",
+          "right": "उम्र"
+        },
+        {
+          "left": "సంవత్సరం",
+          "right": "साल"
+        },
+        {
+          "left": "తరగతి",
+          "right": "कक्षा"
+        },
+        {
+          "emoji": "🏫",
+          "left": "పాఠశాల",
+          "right": "विद्यालय"
+        },
+        {
+          "emoji": "🤝",
+          "left": "స్నేహితుడు",
+          "right": "दोस्त"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "name → ___ (Telugu)",
+          "options": [
+            "పాఠశాల",
+            "సంవత్సరం",
+            "పేరు"
+          ],
+          "answer": "పేరు"
+        },
+        {
+          "text": "age → ___ (Hindi)",
+          "options": [
+            "दोस्त",
+            "उम्र",
+            "घर"
+          ],
+          "answer": "उम्र"
+        },
+        {
+          "text": "year → ___ (Telugu)",
+          "options": [
+            "సంవత్సరం",
+            "తరగతి",
+            "పేరు"
+          ],
+          "answer": "సంవత్సరం"
+        },
+        {
+          "text": "class → ___ (Hindi)",
+          "options": [
+            "शहर",
+            "विद्यालय",
+            "कक्षा"
+          ],
+          "answer": "कक्षा"
+        },
+        {
+          "text": "🏫 school → ___ (Telugu)",
+          "options": [
+            "ఇల్లు",
+            "పాఠశాల",
+            "వయస్సు"
+          ],
+          "answer": "పాఠశాల"
+        },
+        {
+          "text": "🤝 friend → ___ (Hindi)",
+          "options": [
+            "दोस्त",
+            "विद्यालय",
+            "साल"
+          ],
+          "answer": "दोस्त"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read: useful sentences",
+      "lang": "en",
+      "lines": [
+        {
+          "text": "My home is in Hyderabad.",
+          "lang": "en"
+        },
+        {
+          "text": "మా ఇల్లు హైదరాబాదులో ఉంది.",
+          "lang": "te",
+          "en": "My home is in Hyderabad."
+        },
+        {
+          "text": "मेरा घर हैदराबाद में है।",
+          "lang": "hi",
+          "en": "My home is in Hyderabad."
+        },
+        {
+          "text": "My favourite colour is blue.",
+          "lang": "en"
+        },
+        {
+          "text": "నాకు ఇష్టమైన రంగు నీలం.",
+          "lang": "te",
+          "en": "My favourite colour is blue."
+        },
+        {
+          "text": "मेरा पसंदीदा रंग नीला है।",
+          "lang": "hi",
+          "en": "My favourite colour is blue."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four introduction words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "What is \"name\" in Telugu?",
+        "options": [
+          {
+            "label": "పాఠశాల"
+          },
+          {
+            "label": "సంవత్సరం"
+          },
+          {
+            "label": "పేరు"
+          }
+        ],
+        "answer": "పేరు",
+        "hintLadder": [
+          "Think of the picture card for name.",
+          "The Telugu word begins with ప.",
+          "Say it: Pēru."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "What is \"name\" in Hindi?",
+        "options": [
+          {
+            "label": "दोस्त"
+          },
+          {
+            "label": "नाम"
+          },
+          {
+            "label": "घर"
+          }
+        ],
+        "answer": "नाम",
+        "hintLadder": [
+          "Think of the picture card for name.",
+          "The Hindi word begins with न.",
+          "Say it: Naam."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "What is \"age\" in Telugu?",
+        "options": [
+          {
+            "label": "వయస్సు"
+          },
+          {
+            "label": "తరగతి"
+          },
+          {
+            "label": "పేరు"
+          }
+        ],
+        "answer": "వయస్సు",
+        "hintLadder": [
+          "Think of the picture card for age.",
+          "The Telugu word begins with వ.",
+          "Say it: Vayassu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does సంవత్సరం (Sanvatsaram) mean in English?",
+        "options": [
+          {
+            "label": "city"
+          },
+          {
+            "label": "school"
+          },
+          {
+            "label": "year"
+          }
+        ],
+        "answer": "year",
+        "hintLadder": [
+          "Say it aloud: Sanvatsaram.",
+          "In Hindi it is साल.",
+          "It begins with \"y\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does कक्षा (Kakshaa) mean in English?",
+        "options": [
+          {
+            "label": "home"
+          },
+          {
+            "label": "class"
+          },
+          {
+            "label": "age"
+          }
+        ],
+        "answer": "class",
+        "hintLadder": [
+          "Say it aloud: Kakshaa.",
+          "In Telugu it is తరగతి.",
+          "It begins with \"c\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does తరగతి (Taragati) mean in English?",
+        "options": [
+          {
+            "label": "class"
+          },
+          {
+            "label": "friend"
+          },
+          {
+            "label": "year"
+          }
+        ],
+        "answer": "class",
+        "hintLadder": [
+          "Say it aloud: Taragati.",
+          "In Hindi it is कक्षा.",
+          "It begins with \"c\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu పాఠశాల (Paathashaala) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "नाम"
+          },
+          {
+            "label": "शहर"
+          },
+          {
+            "label": "विद्यालय"
+          }
+        ],
+        "answer": "विद्यालय",
+        "hintLadder": [
+          "పాఠశాల means \"school\".",
+          "Think of \"school\" in Hindi.",
+          "Say it: Vidyaalay."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi दोस्त (Dost) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "వయస్సు"
+          },
+          {
+            "label": "స్నేహితుడు"
+          },
+          {
+            "label": "తరగతి"
+          }
+        ],
+        "answer": "స్నేహితుడు",
+        "hintLadder": [
+          "दोस्त means \"friend\".",
+          "Think of \"friend\" in Telugu.",
+          "Say it: Snēhitudu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu స్నేహితుడు (Snēhitudu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दोस्त"
+          },
+          {
+            "label": "घर"
+          },
+          {
+            "label": "विद्यालय"
+          }
+        ],
+        "answer": "दोस्त",
+        "hintLadder": [
+          "స్నేహితుడు means \"friend\".",
+          "Think of \"friend\" in Hindi.",
+          "Say it: Dost."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🤝 What is \"friend\" in Telugu?",
+        "options": [
+          {
+            "label": "సంవత్సరం"
+          },
+          {
+            "label": "పేరు"
+          },
+          {
+            "label": "స్నేహితుడు"
+          }
+        ],
+        "answer": "స్నేహితుడు",
+        "hintLadder": [
+          "Think of the picture card for friend.",
+          "The Telugu word begins with స.",
+          "Say it: Snēhitudu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does शहर (Shahar) mean in English?",
+        "options": [
+          {
+            "label": "class"
+          },
+          {
+            "label": "city"
+          },
+          {
+            "label": "friend"
+          }
+        ],
+        "answer": "city",
+        "hintLadder": [
+          "Say it aloud: Shahar.",
+          "In Telugu it is నగరం.",
+          "It begins with \"c\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu వయస్సు (Vayassu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "उम्र"
+          },
+          {
+            "label": "साल"
+          },
+          {
+            "label": "घर"
+          }
+        ],
+        "answer": "उम्र",
+        "hintLadder": [
+          "వయస్సు means \"age\".",
+          "Think of \"age\" in Hindi.",
+          "Say it: Umr."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🏠 What is \"home\" in Hindi?",
+        "options": [
+          {
+            "label": "विद्यालय"
+          },
+          {
+            "label": "साल"
+          },
+          {
+            "label": "घर"
+          }
+        ],
+        "answer": "घर",
+        "hintLadder": [
+          "Think of the picture card for home.",
+          "The Hindi word begins with घ.",
+          "Say it: Ghar."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi साल (Saal) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "నగరం"
+          },
+          {
+            "label": "సంవత్సరం"
+          },
+          {
+            "label": "పేరు"
+          }
+        ],
+        "answer": "సంవత్సరం",
+        "hintLadder": [
+          "साल means \"year\".",
+          "Think of \"year\" in Telugu.",
+          "Say it: Sanvatsaram."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four introduction words in all three languages.",
+  "revisionCard": {
+    "summary": "My name is … · నా పేరు … · मेरा नाम … है. I am … years old · నా వయస్సు … · मेरी उम्र … साल है.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 190
+}

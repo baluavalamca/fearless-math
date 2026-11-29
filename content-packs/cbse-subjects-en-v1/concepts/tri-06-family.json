@@ -1,0 +1,648 @@
+{
+  "id": "tri-06-family",
+  "subject": "trilingual",
+  "name": "Family · కుటుంబం · परिवार",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Family words in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "అమ్మ",
+          "lang": "te",
+          "say": "Amma",
+          "en": "mother",
+          "emoji": "👩"
+        },
+        {
+          "text": "माँ",
+          "lang": "hi",
+          "say": "Maan",
+          "en": "mother"
+        },
+        {
+          "text": "నాన్న",
+          "lang": "te",
+          "say": "Naanna",
+          "en": "father",
+          "emoji": "👨"
+        },
+        {
+          "text": "पिता",
+          "lang": "hi",
+          "say": "Pitaa",
+          "en": "father"
+        },
+        {
+          "text": "సోదరుడు",
+          "lang": "te",
+          "say": "Sōdarudu",
+          "en": "brother",
+          "emoji": "👦"
+        },
+        {
+          "text": "भाई",
+          "lang": "hi",
+          "say": "Bhaaee",
+          "en": "brother"
+        },
+        {
+          "text": "సోదరి",
+          "lang": "te",
+          "say": "Sōdari",
+          "en": "sister",
+          "emoji": "👧"
+        },
+        {
+          "text": "बहन",
+          "lang": "hi",
+          "say": "Bahan",
+          "en": "sister"
+        },
+        {
+          "text": "తాతయ్య",
+          "lang": "te",
+          "say": "Taatayya",
+          "en": "grandfather",
+          "emoji": "👴"
+        },
+        {
+          "text": "दादा",
+          "lang": "hi",
+          "say": "Daadaa",
+          "en": "grandfather"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Show someone your family photo and say who is who.",
+      "examples": [
+        {
+          "text": "This is my family.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఇది మా కుటుంబం.",
+          "lang": "te",
+          "say": "Idi maa kutumbam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "यह मेरा परिवार है।",
+          "lang": "hi",
+          "say": "Yah meraa parivaar hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "This is my mother.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఈమె మా అమ్మ.",
+          "lang": "te",
+          "say": "Eeme maa amma.",
+          "en": "Telugu"
+        },
+        {
+          "text": "ये मेरी माँ हैं।",
+          "lang": "hi",
+          "say": "Ye meree maan hain.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "👩",
+          "en": "mother",
+          "te": "అమ్మ",
+          "teSay": "Amma",
+          "hi": "माँ",
+          "hiSay": "Maan"
+        },
+        {
+          "emoji": "👨",
+          "en": "father",
+          "te": "నాన్న",
+          "teSay": "Naanna",
+          "hi": "पिता",
+          "hiSay": "Pitaa"
+        },
+        {
+          "emoji": "👦",
+          "en": "brother",
+          "te": "సోదరుడు",
+          "teSay": "Sōdarudu",
+          "hi": "भाई",
+          "hiSay": "Bhaaee",
+          "note": "Telugu also says అన్నయ్య (elder) and తమ్ముడు (younger)."
+        },
+        {
+          "emoji": "👧",
+          "en": "sister",
+          "te": "సోదరి",
+          "teSay": "Sōdari",
+          "hi": "बहन",
+          "hiSay": "Bahan",
+          "note": "Telugu also says అక్క (elder) and చెల్లి (younger)."
+        },
+        {
+          "emoji": "👴",
+          "en": "grandfather",
+          "te": "తాతయ్య",
+          "teSay": "Taatayya",
+          "hi": "दादा",
+          "hiSay": "Daadaa",
+          "note": "Hindi दादा is father's father; mother's father is नाना."
+        },
+        {
+          "emoji": "👵",
+          "en": "grandmother",
+          "te": "నానమ్మ",
+          "teSay": "Naanamma",
+          "hi": "दादी",
+          "hiSay": "Daadee",
+          "note": "Both mean father's mother; mother's mother is అమ్మమ్మ · नानी."
+        },
+        {
+          "emoji": "👶",
+          "en": "baby",
+          "te": "పాపాయి",
+          "teSay": "Paapaayi",
+          "hi": "शिशु",
+          "hiSay": "Shishu"
+        },
+        {
+          "emoji": "👨‍👩‍👧",
+          "en": "family",
+          "te": "కుటుంబం",
+          "teSay": "Kutumbam",
+          "hi": "परिवार",
+          "hiSay": "Parivaar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "👩",
+          "left": "అమ్మ",
+          "right": "माँ"
+        },
+        {
+          "emoji": "👨",
+          "left": "నాన్న",
+          "right": "पिता"
+        },
+        {
+          "emoji": "👦",
+          "left": "సోదరుడు",
+          "right": "भाई"
+        },
+        {
+          "emoji": "👧",
+          "left": "సోదరి",
+          "right": "बहन"
+        },
+        {
+          "emoji": "👴",
+          "left": "తాతయ్య",
+          "right": "दादा"
+        },
+        {
+          "emoji": "👵",
+          "left": "నానమ్మ",
+          "right": "दादी"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👩 mother → ___ (Telugu)",
+          "options": [
+            "తాతయ్య",
+            "సోదరుడు",
+            "అమ్మ"
+          ],
+          "answer": "అమ్మ"
+        },
+        {
+          "text": "👨 father → ___ (Hindi)",
+          "options": [
+            "दादी",
+            "पिता",
+            "परिवार"
+          ],
+          "answer": "पिता"
+        },
+        {
+          "text": "👦 brother → ___ (Telugu)",
+          "options": [
+            "సోదరుడు",
+            "సోదరి",
+            "అమ్మ"
+          ],
+          "answer": "సోదరుడు"
+        },
+        {
+          "text": "👧 sister → ___ (Hindi)",
+          "options": [
+            "शिशु",
+            "दादा",
+            "बहन"
+          ],
+          "answer": "बहन"
+        },
+        {
+          "text": "👴 grandfather → ___ (Telugu)",
+          "options": [
+            "కుటుంబం",
+            "తాతయ్య",
+            "నాన్న"
+          ],
+          "answer": "తాతయ్య"
+        },
+        {
+          "text": "👵 grandmother → ___ (Hindi)",
+          "options": [
+            "दादी",
+            "दादा",
+            "भाई"
+          ],
+          "answer": "दादी"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four family words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👩 What is \"mother\" in Telugu?",
+        "options": [
+          {
+            "label": "తాతయ్య"
+          },
+          {
+            "label": "సోదరుడు"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "అమ్మ",
+        "hintLadder": [
+          "Think of the picture card for mother.",
+          "The Telugu word begins with అ.",
+          "Say it: Amma."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👩 What is \"mother\" in Hindi?",
+        "options": [
+          {
+            "label": "दादी"
+          },
+          {
+            "label": "माँ"
+          },
+          {
+            "label": "परिवार"
+          }
+        ],
+        "answer": "माँ",
+        "hintLadder": [
+          "Think of the picture card for mother.",
+          "The Hindi word begins with म.",
+          "Say it: Maan."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👨 What is \"father\" in Telugu?",
+        "options": [
+          {
+            "label": "నాన్న"
+          },
+          {
+            "label": "సోదరి"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "నాన్న",
+        "hintLadder": [
+          "Think of the picture card for father.",
+          "The Telugu word begins with న.",
+          "Say it: Naanna."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does సోదరుడు (Sōdarudu) mean in English?",
+        "options": [
+          {
+            "label": "baby"
+          },
+          {
+            "label": "grandfather"
+          },
+          {
+            "label": "brother"
+          }
+        ],
+        "answer": "brother",
+        "hintLadder": [
+          "Say it aloud: Sōdarudu.",
+          "In Hindi it is भाई.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बहन (Bahan) mean in English?",
+        "options": [
+          {
+            "label": "family"
+          },
+          {
+            "label": "sister"
+          },
+          {
+            "label": "father"
+          }
+        ],
+        "answer": "sister",
+        "hintLadder": [
+          "Say it aloud: Bahan.",
+          "In Telugu it is సోదరి.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does సోదరి (Sōdari) mean in English?",
+        "options": [
+          {
+            "label": "sister"
+          },
+          {
+            "label": "grandmother"
+          },
+          {
+            "label": "brother"
+          }
+        ],
+        "answer": "sister",
+        "hintLadder": [
+          "Say it aloud: Sōdari.",
+          "In Hindi it is बहन.",
+          "It begins with \"s\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu తాతయ్య (Taatayya) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "माँ"
+          },
+          {
+            "label": "शिशु"
+          },
+          {
+            "label": "दादा"
+          }
+        ],
+        "answer": "दादा",
+        "hintLadder": [
+          "తాతయ్య means \"grandfather\".",
+          "Think of \"grandfather\" in Hindi.",
+          "Say it: Daadaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi दादी (Daadee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "నాన్న"
+          },
+          {
+            "label": "నానమ్మ"
+          },
+          {
+            "label": "సోదరి"
+          }
+        ],
+        "answer": "నానమ్మ",
+        "hintLadder": [
+          "दादी means \"grandmother\".",
+          "Think of \"grandmother\" in Telugu.",
+          "Say it: Naanamma."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu నానమ్మ (Naanamma) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दादी"
+          },
+          {
+            "label": "परिवार"
+          },
+          {
+            "label": "दादा"
+          }
+        ],
+        "answer": "दादी",
+        "hintLadder": [
+          "నానమ్మ means \"grandmother\".",
+          "Think of \"grandmother\" in Hindi.",
+          "Say it: Daadee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "👵 What is \"grandmother\" in Telugu?",
+        "options": [
+          {
+            "label": "సోదరుడు"
+          },
+          {
+            "label": "అమ్మ"
+          },
+          {
+            "label": "నానమ్మ"
+          }
+        ],
+        "answer": "నానమ్మ",
+        "hintLadder": [
+          "Think of the picture card for grandmother.",
+          "The Telugu word begins with న.",
+          "Say it: Naanamma."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does शिशु (Shishu) mean in English?",
+        "options": [
+          {
+            "label": "sister"
+          },
+          {
+            "label": "baby"
+          },
+          {
+            "label": "grandmother"
+          }
+        ],
+        "answer": "baby",
+        "hintLadder": [
+          "Say it aloud: Shishu.",
+          "In Telugu it is పాపాయి.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu నాన్న (Naanna) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "पिता"
+          },
+          {
+            "label": "भाई"
+          },
+          {
+            "label": "परिवार"
+          }
+        ],
+        "answer": "पिता",
+        "hintLadder": [
+          "నాన్న means \"father\".",
+          "Think of \"father\" in Hindi.",
+          "Say it: Pitaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "👨‍👩‍👧 What is \"family\" in Hindi?",
+        "options": [
+          {
+            "label": "दादा"
+          },
+          {
+            "label": "भाई"
+          },
+          {
+            "label": "परिवार"
+          }
+        ],
+        "answer": "परिवार",
+        "hintLadder": [
+          "Think of the picture card for family.",
+          "The Hindi word begins with प.",
+          "Say it: Parivaar."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi भाई (Bhaaee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "పాపాయి"
+          },
+          {
+            "label": "సోదరుడు"
+          },
+          {
+            "label": "అమ్మ"
+          }
+        ],
+        "answer": "సోదరుడు",
+        "hintLadder": [
+          "भाई means \"brother\".",
+          "Think of \"brother\" in Telugu.",
+          "Say it: Sōdarudu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four family words in all three languages.",
+  "revisionCard": {
+    "summary": "mother అమ్మ माँ, father నాన్న पिता, brother సోదరుడు भाई, sister సోదరి बहन, family కుటుంబం परिवार.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 60
+}

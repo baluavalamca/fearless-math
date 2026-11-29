@@ -1,0 +1,625 @@
+{
+  "id": "tri-25-positions",
+  "subject": "trilingual",
+  "name": "Positions and Directions · దిశలు · दिशाएँ",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Up, down, left, right, inside, outside, near and far, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "పైకి",
+          "lang": "te",
+          "say": "Paiki",
+          "en": "up"
+        },
+        {
+          "text": "ऊपर",
+          "lang": "hi",
+          "say": "Oopar",
+          "en": "up"
+        },
+        {
+          "text": "కిందికి",
+          "lang": "te",
+          "say": "Kindiki",
+          "en": "down"
+        },
+        {
+          "text": "नीचे",
+          "lang": "hi",
+          "say": "Neeche",
+          "en": "down"
+        },
+        {
+          "text": "ఎడమ",
+          "lang": "te",
+          "say": "Edama",
+          "en": "left"
+        },
+        {
+          "text": "बाएँ",
+          "lang": "hi",
+          "say": "Baaen",
+          "en": "left"
+        },
+        {
+          "text": "కుడి",
+          "lang": "te",
+          "say": "Kudi",
+          "en": "right"
+        },
+        {
+          "text": "दाएँ",
+          "lang": "hi",
+          "say": "Daaen",
+          "en": "right"
+        },
+        {
+          "text": "లోపల",
+          "lang": "te",
+          "say": "Lōpala",
+          "en": "inside"
+        },
+        {
+          "text": "अंदर",
+          "lang": "hi",
+          "say": "Andar",
+          "en": "inside"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Give and follow directions.",
+      "examples": [
+        {
+          "text": "Turn left.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఎడమవైపు తిరగండి.",
+          "lang": "te",
+          "say": "Edamavaipu tiragandi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "बाएँ मुड़िए।",
+          "lang": "hi",
+          "say": "Baaen murie.",
+          "en": "Hindi"
+        },
+        {
+          "text": "The school is near.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "బడి దగ్గర్లో ఉంది.",
+          "lang": "te",
+          "say": "Badi daggarlō undi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "स्कूल पास है।",
+          "lang": "hi",
+          "say": "Skool paas hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "en": "up",
+          "te": "పైకి",
+          "teSay": "Paiki",
+          "hi": "ऊपर",
+          "hiSay": "Oopar"
+        },
+        {
+          "en": "down",
+          "te": "కిందికి",
+          "teSay": "Kindiki",
+          "hi": "नीचे",
+          "hiSay": "Neeche"
+        },
+        {
+          "en": "left",
+          "te": "ఎడమ",
+          "teSay": "Edama",
+          "hi": "बाएँ",
+          "hiSay": "Baaen"
+        },
+        {
+          "en": "right",
+          "te": "కుడి",
+          "teSay": "Kudi",
+          "hi": "दाएँ",
+          "hiSay": "Daaen"
+        },
+        {
+          "en": "inside",
+          "te": "లోపల",
+          "teSay": "Lōpala",
+          "hi": "अंदर",
+          "hiSay": "Andar"
+        },
+        {
+          "en": "outside",
+          "te": "బయట",
+          "teSay": "Bayata",
+          "hi": "बाहर",
+          "hiSay": "Baahar"
+        },
+        {
+          "en": "near",
+          "te": "దగ్గర",
+          "teSay": "Daggara",
+          "hi": "पास",
+          "hiSay": "Paas"
+        },
+        {
+          "en": "far",
+          "te": "దూరం",
+          "teSay": "Dooram",
+          "hi": "दूर",
+          "hiSay": "Door"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "left": "పైకి",
+          "right": "ऊपर"
+        },
+        {
+          "left": "కిందికి",
+          "right": "नीचे"
+        },
+        {
+          "left": "ఎడమ",
+          "right": "बाएँ"
+        },
+        {
+          "left": "కుడి",
+          "right": "दाएँ"
+        },
+        {
+          "left": "లోపల",
+          "right": "अंदर"
+        },
+        {
+          "left": "బయట",
+          "right": "बाहर"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "up → ___ (Telugu)",
+          "options": [
+            "లోపల",
+            "ఎడమ",
+            "పైకి"
+          ],
+          "answer": "పైకి"
+        },
+        {
+          "text": "down → ___ (Hindi)",
+          "options": [
+            "बाहर",
+            "नीचे",
+            "दूर"
+          ],
+          "answer": "नीचे"
+        },
+        {
+          "text": "left → ___ (Telugu)",
+          "options": [
+            "ఎడమ",
+            "కుడి",
+            "పైకి"
+          ],
+          "answer": "ఎడమ"
+        },
+        {
+          "text": "right → ___ (Hindi)",
+          "options": [
+            "पास",
+            "अंदर",
+            "दाएँ"
+          ],
+          "answer": "दाएँ"
+        },
+        {
+          "text": "inside → ___ (Telugu)",
+          "options": [
+            "దూరం",
+            "లోపల",
+            "కిందికి"
+          ],
+          "answer": "లోపల"
+        },
+        {
+          "text": "outside → ___ (Hindi)",
+          "options": [
+            "बाहर",
+            "अंदर",
+            "बाएँ"
+          ],
+          "answer": "बाहर"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four direction words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "What is \"up\" in Telugu?",
+        "options": [
+          {
+            "label": "లోపల"
+          },
+          {
+            "label": "ఎడమ"
+          },
+          {
+            "label": "పైకి"
+          }
+        ],
+        "answer": "పైకి",
+        "hintLadder": [
+          "Think of the picture card for up.",
+          "The Telugu word begins with ప.",
+          "Say it: Paiki."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "What is \"up\" in Hindi?",
+        "options": [
+          {
+            "label": "बाहर"
+          },
+          {
+            "label": "ऊपर"
+          },
+          {
+            "label": "दूर"
+          }
+        ],
+        "answer": "ऊपर",
+        "hintLadder": [
+          "Think of the picture card for up.",
+          "The Hindi word begins with ऊ.",
+          "Say it: Oopar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "What is \"down\" in Telugu?",
+        "options": [
+          {
+            "label": "కిందికి"
+          },
+          {
+            "label": "కుడి"
+          },
+          {
+            "label": "పైకి"
+          }
+        ],
+        "answer": "కిందికి",
+        "hintLadder": [
+          "Think of the picture card for down.",
+          "The Telugu word begins with క.",
+          "Say it: Kindiki."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ఎడమ (Edama) mean in English?",
+        "options": [
+          {
+            "label": "near"
+          },
+          {
+            "label": "inside"
+          },
+          {
+            "label": "left"
+          }
+        ],
+        "answer": "left",
+        "hintLadder": [
+          "Say it aloud: Edama.",
+          "In Hindi it is बाएँ.",
+          "It begins with \"l\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does दाएँ (Daaen) mean in English?",
+        "options": [
+          {
+            "label": "far"
+          },
+          {
+            "label": "right"
+          },
+          {
+            "label": "down"
+          }
+        ],
+        "answer": "right",
+        "hintLadder": [
+          "Say it aloud: Daaen.",
+          "In Telugu it is కుడి.",
+          "It begins with \"r\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కుడి (Kudi) mean in English?",
+        "options": [
+          {
+            "label": "right"
+          },
+          {
+            "label": "outside"
+          },
+          {
+            "label": "left"
+          }
+        ],
+        "answer": "right",
+        "hintLadder": [
+          "Say it aloud: Kudi.",
+          "In Hindi it is दाएँ.",
+          "It begins with \"r\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu లోపల (Lōpala) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "ऊपर"
+          },
+          {
+            "label": "पास"
+          },
+          {
+            "label": "अंदर"
+          }
+        ],
+        "answer": "अंदर",
+        "hintLadder": [
+          "లోపల means \"inside\".",
+          "Think of \"inside\" in Hindi.",
+          "Say it: Andar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi बाहर (Baahar) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "కిందికి"
+          },
+          {
+            "label": "బయట"
+          },
+          {
+            "label": "కుడి"
+          }
+        ],
+        "answer": "బయట",
+        "hintLadder": [
+          "बाहर means \"outside\".",
+          "Think of \"outside\" in Telugu.",
+          "Say it: Bayata."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu బయట (Bayata) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बाहर"
+          },
+          {
+            "label": "दूर"
+          },
+          {
+            "label": "अंदर"
+          }
+        ],
+        "answer": "बाहर",
+        "hintLadder": [
+          "బయట means \"outside\".",
+          "Think of \"outside\" in Hindi.",
+          "Say it: Baahar."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is \"outside\" in Telugu?",
+        "options": [
+          {
+            "label": "ఎడమ"
+          },
+          {
+            "label": "పైకి"
+          },
+          {
+            "label": "బయట"
+          }
+        ],
+        "answer": "బయట",
+        "hintLadder": [
+          "Think of the picture card for outside.",
+          "The Telugu word begins with బ.",
+          "Say it: Bayata."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does पास (Paas) mean in English?",
+        "options": [
+          {
+            "label": "right"
+          },
+          {
+            "label": "near"
+          },
+          {
+            "label": "outside"
+          }
+        ],
+        "answer": "near",
+        "hintLadder": [
+          "Say it aloud: Paas.",
+          "In Telugu it is దగ్గర.",
+          "It begins with \"n\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu కిందికి (Kindiki) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "नीचे"
+          },
+          {
+            "label": "बाएँ"
+          },
+          {
+            "label": "दूर"
+          }
+        ],
+        "answer": "नीचे",
+        "hintLadder": [
+          "కిందికి means \"down\".",
+          "Think of \"down\" in Hindi.",
+          "Say it: Neeche."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is \"far\" in Hindi?",
+        "options": [
+          {
+            "label": "अंदर"
+          },
+          {
+            "label": "बाएँ"
+          },
+          {
+            "label": "दूर"
+          }
+        ],
+        "answer": "दूर",
+        "hintLadder": [
+          "Think of the picture card for far.",
+          "The Hindi word begins with द.",
+          "Say it: Door."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi बाएँ (Baaen) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "దగ్గర"
+          },
+          {
+            "label": "ఎడమ"
+          },
+          {
+            "label": "పైకి"
+          }
+        ],
+        "answer": "ఎడమ",
+        "hintLadder": [
+          "बाएँ means \"left\".",
+          "Think of \"left\" in Telugu.",
+          "Say it: Edama."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four direction words in all three languages.",
+  "revisionCard": {
+    "summary": "up పైకి ऊपर, down కిందికి नीचे, left ఎడమ बाएँ, right కుడి दाएँ, near దగ్గర पास, far దూరం दूर.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 250
+}

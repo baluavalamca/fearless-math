@@ -1,0 +1,627 @@
+{
+  "id": "tri-16-transport",
+  "subject": "trilingual",
+  "name": "Transport · వాహనాలు · वाहन",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Ways to travel in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "బస్సు",
+          "lang": "te",
+          "say": "Bassu",
+          "en": "bus",
+          "emoji": "🚌"
+        },
+        {
+          "text": "बस",
+          "lang": "hi",
+          "say": "Bas",
+          "en": "bus"
+        },
+        {
+          "text": "కారు",
+          "lang": "te",
+          "say": "Kaaru",
+          "en": "car",
+          "emoji": "🚗"
+        },
+        {
+          "text": "कार",
+          "lang": "hi",
+          "say": "Kaar",
+          "en": "car"
+        },
+        {
+          "text": "రైలు",
+          "lang": "te",
+          "say": "Railu",
+          "en": "train",
+          "emoji": "🚆"
+        },
+        {
+          "text": "रेलगाड़ी",
+          "lang": "hi",
+          "say": "Relgaaree",
+          "en": "train"
+        },
+        {
+          "text": "విమానం",
+          "lang": "te",
+          "say": "Vimaanam",
+          "en": "aeroplane",
+          "emoji": "✈️"
+        },
+        {
+          "text": "हवाई जहाज़",
+          "lang": "hi",
+          "say": "Havaaee jahaaz",
+          "en": "aeroplane"
+        },
+        {
+          "text": "సైకిల్",
+          "lang": "te",
+          "say": "Saikil",
+          "en": "bicycle",
+          "emoji": "🚲"
+        },
+        {
+          "text": "साइकिल",
+          "lang": "hi",
+          "say": "Saaikil",
+          "en": "bicycle"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say how you travel.",
+      "examples": [
+        {
+          "text": "We go to school by bus.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మనం బస్సులో బడికి వెళ్తాం.",
+          "lang": "te",
+          "say": "Manam bassulō badiki veltaam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "हम बस से स्कूल जाते हैं।",
+          "lang": "hi",
+          "say": "Ham bas se skool jaate hain.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🚌",
+          "en": "bus",
+          "te": "బస్సు",
+          "teSay": "Bassu",
+          "hi": "बस",
+          "hiSay": "Bas"
+        },
+        {
+          "emoji": "🚗",
+          "en": "car",
+          "te": "కారు",
+          "teSay": "Kaaru",
+          "hi": "कार",
+          "hiSay": "Kaar"
+        },
+        {
+          "emoji": "🚆",
+          "en": "train",
+          "te": "రైలు",
+          "teSay": "Railu",
+          "hi": "रेलगाड़ी",
+          "hiSay": "Relgaaree"
+        },
+        {
+          "emoji": "✈️",
+          "en": "aeroplane",
+          "te": "విమానం",
+          "teSay": "Vimaanam",
+          "hi": "हवाई जहाज़",
+          "hiSay": "Havaaee jahaaz"
+        },
+        {
+          "emoji": "🚲",
+          "en": "bicycle",
+          "te": "సైకిల్",
+          "teSay": "Saikil",
+          "hi": "साइकिल",
+          "hiSay": "Saaikil"
+        },
+        {
+          "emoji": "🚢",
+          "en": "ship",
+          "te": "ఓడ",
+          "teSay": "Ōda",
+          "hi": "जहाज़",
+          "hiSay": "Jahaaz"
+        },
+        {
+          "emoji": "⛵",
+          "en": "boat",
+          "te": "పడవ",
+          "teSay": "Padava",
+          "hi": "नाव",
+          "hiSay": "Naav"
+        },
+        {
+          "emoji": "🛺",
+          "en": "auto-rickshaw",
+          "te": "ఆటో",
+          "teSay": "Aatō",
+          "hi": "ऑटो रिक्शा",
+          "hiSay": "To rikshaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🚌",
+          "left": "బస్సు",
+          "right": "बस"
+        },
+        {
+          "emoji": "🚗",
+          "left": "కారు",
+          "right": "कार"
+        },
+        {
+          "emoji": "🚆",
+          "left": "రైలు",
+          "right": "रेलगाड़ी"
+        },
+        {
+          "emoji": "✈️",
+          "left": "విమానం",
+          "right": "हवाई जहाज़"
+        },
+        {
+          "emoji": "🚲",
+          "left": "సైకిల్",
+          "right": "साइकिल"
+        },
+        {
+          "emoji": "🚢",
+          "left": "ఓడ",
+          "right": "जहाज़"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🚌 bus → ___ (Telugu)",
+          "options": [
+            "సైకిల్",
+            "రైలు",
+            "బస్సు"
+          ],
+          "answer": "బస్సు"
+        },
+        {
+          "text": "🚗 car → ___ (Hindi)",
+          "options": [
+            "जहाज़",
+            "कार",
+            "ऑटो रिक्शा"
+          ],
+          "answer": "कार"
+        },
+        {
+          "text": "🚆 train → ___ (Telugu)",
+          "options": [
+            "రైలు",
+            "విమానం",
+            "బస్సు"
+          ],
+          "answer": "రైలు"
+        },
+        {
+          "text": "✈️ aeroplane → ___ (Hindi)",
+          "options": [
+            "नाव",
+            "साइकिल",
+            "हवाई जहाज़"
+          ],
+          "answer": "हवाई जहाज़"
+        },
+        {
+          "text": "🚲 bicycle → ___ (Telugu)",
+          "options": [
+            "ఆటో",
+            "సైకిల్",
+            "కారు"
+          ],
+          "answer": "సైకిల్"
+        },
+        {
+          "text": "🚢 ship → ___ (Hindi)",
+          "options": [
+            "जहाज़",
+            "साइकिल",
+            "रेलगाड़ी"
+          ],
+          "answer": "जहाज़"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four transport words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🚌 What is \"bus\" in Telugu?",
+        "options": [
+          {
+            "label": "సైకిల్"
+          },
+          {
+            "label": "రైలు"
+          },
+          {
+            "label": "బస్సు"
+          }
+        ],
+        "answer": "బస్సు",
+        "hintLadder": [
+          "Think of the picture card for bus.",
+          "The Telugu word begins with బ.",
+          "Say it: Bassu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🚌 What is \"bus\" in Hindi?",
+        "options": [
+          {
+            "label": "जहाज़"
+          },
+          {
+            "label": "बस"
+          },
+          {
+            "label": "ऑटो रिक्शा"
+          }
+        ],
+        "answer": "बस",
+        "hintLadder": [
+          "Think of the picture card for bus.",
+          "The Hindi word begins with ब.",
+          "Say it: Bas."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🚗 What is \"car\" in Telugu?",
+        "options": [
+          {
+            "label": "కారు"
+          },
+          {
+            "label": "విమానం"
+          },
+          {
+            "label": "బస్సు"
+          }
+        ],
+        "answer": "కారు",
+        "hintLadder": [
+          "Think of the picture card for car.",
+          "The Telugu word begins with క.",
+          "Say it: Kaaru."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does రైలు (Railu) mean in English?",
+        "options": [
+          {
+            "label": "boat"
+          },
+          {
+            "label": "bicycle"
+          },
+          {
+            "label": "train"
+          }
+        ],
+        "answer": "train",
+        "hintLadder": [
+          "Say it aloud: Railu.",
+          "In Hindi it is रेलगाड़ी.",
+          "It begins with \"t\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does हवाई जहाज़ (Havaaee jahaaz) mean in English?",
+        "options": [
+          {
+            "label": "auto-rickshaw"
+          },
+          {
+            "label": "aeroplane"
+          },
+          {
+            "label": "car"
+          }
+        ],
+        "answer": "aeroplane",
+        "hintLadder": [
+          "Say it aloud: Havaaee jahaaz.",
+          "In Telugu it is విమానం.",
+          "It begins with \"a\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does విమానం (Vimaanam) mean in English?",
+        "options": [
+          {
+            "label": "aeroplane"
+          },
+          {
+            "label": "ship"
+          },
+          {
+            "label": "train"
+          }
+        ],
+        "answer": "aeroplane",
+        "hintLadder": [
+          "Say it aloud: Vimaanam.",
+          "In Hindi it is हवाई जहाज़.",
+          "It begins with \"a\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu సైకిల్ (Saikil) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बस"
+          },
+          {
+            "label": "नाव"
+          },
+          {
+            "label": "साइकिल"
+          }
+        ],
+        "answer": "साइकिल",
+        "hintLadder": [
+          "సైకిల్ means \"bicycle\".",
+          "Think of \"bicycle\" in Hindi.",
+          "Say it: Saaikil."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi जहाज़ (Jahaaz) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "కారు"
+          },
+          {
+            "label": "ఓడ"
+          },
+          {
+            "label": "విమానం"
+          }
+        ],
+        "answer": "ఓడ",
+        "hintLadder": [
+          "जहाज़ means \"ship\".",
+          "Think of \"ship\" in Telugu.",
+          "Say it: Ōda."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu ఓడ (Ōda) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "जहाज़"
+          },
+          {
+            "label": "ऑटो रिक्शा"
+          },
+          {
+            "label": "साइकिल"
+          }
+        ],
+        "answer": "जहाज़",
+        "hintLadder": [
+          "ఓడ means \"ship\".",
+          "Think of \"ship\" in Hindi.",
+          "Say it: Jahaaz."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🚢 What is \"ship\" in Telugu?",
+        "options": [
+          {
+            "label": "రైలు"
+          },
+          {
+            "label": "బస్సు"
+          },
+          {
+            "label": "ఓడ"
+          }
+        ],
+        "answer": "ఓడ",
+        "hintLadder": [
+          "Think of the picture card for ship.",
+          "The Telugu word begins with ఓ.",
+          "Say it: Ōda."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does नाव (Naav) mean in English?",
+        "options": [
+          {
+            "label": "aeroplane"
+          },
+          {
+            "label": "boat"
+          },
+          {
+            "label": "ship"
+          }
+        ],
+        "answer": "boat",
+        "hintLadder": [
+          "Say it aloud: Naav.",
+          "In Telugu it is పడవ.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu కారు (Kaaru) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "कार"
+          },
+          {
+            "label": "रेलगाड़ी"
+          },
+          {
+            "label": "ऑटो रिक्शा"
+          }
+        ],
+        "answer": "कार",
+        "hintLadder": [
+          "కారు means \"car\".",
+          "Think of \"car\" in Hindi.",
+          "Say it: Kaar."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🛺 What is \"auto-rickshaw\" in Hindi?",
+        "options": [
+          {
+            "label": "साइकिल"
+          },
+          {
+            "label": "रेलगाड़ी"
+          },
+          {
+            "label": "ऑटो रिक्शा"
+          }
+        ],
+        "answer": "ऑटो रिक्शा",
+        "hintLadder": [
+          "Think of the picture card for auto-rickshaw.",
+          "The Hindi word begins with ऑ.",
+          "Say it: To rikshaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi रेलगाड़ी (Relgaaree) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "పడవ"
+          },
+          {
+            "label": "రైలు"
+          },
+          {
+            "label": "బస్సు"
+          }
+        ],
+        "answer": "రైలు",
+        "hintLadder": [
+          "रेलगाड़ी means \"train\".",
+          "Think of \"train\" in Telugu.",
+          "Say it: Railu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four transport words in all three languages.",
+  "revisionCard": {
+    "summary": "bus బస్సు बस, train రైలు रेलगाड़ी, aeroplane విమానం हवाई जहाज़, boat పడవ नाव.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 160
+}

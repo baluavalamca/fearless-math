@@ -1,0 +1,673 @@
+{
+  "id": "tri-32-help-safety",
+  "subject": "trilingual",
+  "name": "Help and Safety · సహాయం, భద్రత · मदद और सुरक्षा",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "What to say when you need help, in English, Telugu and Hindi. In an emergency in India, call 112.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "సహాయం",
+          "lang": "te",
+          "say": "Sahaayam",
+          "en": "help",
+          "emoji": "🙋"
+        },
+        {
+          "text": "मदद",
+          "lang": "hi",
+          "say": "Madad",
+          "en": "help"
+        },
+        {
+          "text": "పోలీసు",
+          "lang": "te",
+          "say": "Pōleesu",
+          "en": "police",
+          "emoji": "👮"
+        },
+        {
+          "text": "पुलिस",
+          "lang": "hi",
+          "say": "Pulis",
+          "en": "police"
+        },
+        {
+          "text": "ప్రమాదం",
+          "lang": "te",
+          "say": "Pramaadam",
+          "en": "danger",
+          "emoji": "⚠️"
+        },
+        {
+          "text": "ख़तरा",
+          "lang": "hi",
+          "say": "Khatraa",
+          "en": "danger"
+        },
+        {
+          "text": "ఆగు",
+          "lang": "te",
+          "say": "Aagu",
+          "en": "stop",
+          "emoji": "🛑"
+        },
+        {
+          "text": "रुको",
+          "lang": "hi",
+          "say": "Ruko",
+          "en": "stop"
+        },
+        {
+          "text": "జాగ్రత్త",
+          "lang": "te",
+          "say": "Jaagratta",
+          "en": "be careful"
+        },
+        {
+          "text": "सावधान",
+          "lang": "hi",
+          "say": "Saavdhaan",
+          "en": "be careful"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "If you are lost or in danger, ask a police officer, a shopkeeper or a mother with children for help, and call 112. In Hindi a girl says खो गई हूँ, a boy says खो गया हूँ.",
+      "examples": [
+        {
+          "text": "Help! I am lost.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "సహాయం చేయండి! నేను తప్పిపోయాను.",
+          "lang": "te",
+          "say": "Sahaayam chēyandi! nēnu tappipōyaanu.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मदद कीजिए! मैं खो गया हूँ।",
+          "lang": "hi",
+          "say": "Madad keejie! main kho gayaa hoon.",
+          "en": "Hindi"
+        },
+        {
+          "text": "Please call my mother.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "దయచేసి మా అమ్మకు ఫోన్ చేయండి.",
+          "lang": "te",
+          "say": "Dayachēsi maa ammaku phōn chēyandi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "कृपया मेरी माँ को फ़ोन कीजिए।",
+          "lang": "hi",
+          "say": "Kripyaa meree maan ko fon keejie.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🙋",
+          "en": "help",
+          "te": "సహాయం",
+          "teSay": "Sahaayam",
+          "hi": "मदद",
+          "hiSay": "Madad"
+        },
+        {
+          "emoji": "👮",
+          "en": "police",
+          "te": "పోలీసు",
+          "teSay": "Pōleesu",
+          "hi": "पुलिस",
+          "hiSay": "Pulis"
+        },
+        {
+          "emoji": "⚠️",
+          "en": "danger",
+          "te": "ప్రమాదం",
+          "teSay": "Pramaadam",
+          "hi": "ख़तरा",
+          "hiSay": "Khatraa"
+        },
+        {
+          "emoji": "🛑",
+          "en": "stop",
+          "te": "ఆగు",
+          "teSay": "Aagu",
+          "hi": "रुको",
+          "hiSay": "Ruko"
+        },
+        {
+          "en": "be careful",
+          "te": "జాగ్రత్త",
+          "teSay": "Jaagratta",
+          "hi": "सावधान",
+          "hiSay": "Saavdhaan"
+        },
+        {
+          "en": "lost",
+          "te": "తప్పిపోవడం",
+          "teSay": "Tappipōvadam",
+          "hi": "खो जाना",
+          "hiSay": "Kho jaanaa"
+        },
+        {
+          "en": "toilet",
+          "te": "మరుగుదొడ్డి",
+          "teSay": "Marugudoddi",
+          "hi": "शौचालय",
+          "hiSay": "Shauchaalay"
+        },
+        {
+          "emoji": "📞",
+          "en": "phone",
+          "te": "ఫోన్",
+          "teSay": "Phōn",
+          "hi": "फ़ोन",
+          "hiSay": "Fon"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🙋",
+          "left": "సహాయం",
+          "right": "मदद"
+        },
+        {
+          "emoji": "👮",
+          "left": "పోలీసు",
+          "right": "पुलिस"
+        },
+        {
+          "emoji": "⚠️",
+          "left": "ప్రమాదం",
+          "right": "ख़तरा"
+        },
+        {
+          "emoji": "🛑",
+          "left": "ఆగు",
+          "right": "रुको"
+        },
+        {
+          "left": "జాగ్రత్త",
+          "right": "सावधान"
+        },
+        {
+          "left": "తప్పిపోవడం",
+          "right": "खो जाना"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🙋 help → ___ (Telugu)",
+          "options": [
+            "జాగ్రత్త",
+            "ప్రమాదం",
+            "సహాయం"
+          ],
+          "answer": "సహాయం"
+        },
+        {
+          "text": "👮 police → ___ (Hindi)",
+          "options": [
+            "खो जाना",
+            "पुलिस",
+            "फ़ोन"
+          ],
+          "answer": "पुलिस"
+        },
+        {
+          "text": "⚠️ danger → ___ (Telugu)",
+          "options": [
+            "ప్రమాదం",
+            "ఆగు",
+            "సహాయం"
+          ],
+          "answer": "ప్రమాదం"
+        },
+        {
+          "text": "🛑 stop → ___ (Hindi)",
+          "options": [
+            "शौचालय",
+            "सावधान",
+            "रुको"
+          ],
+          "answer": "रुको"
+        },
+        {
+          "text": "be careful → ___ (Telugu)",
+          "options": [
+            "ఫోన్",
+            "జాగ్రత్త",
+            "పోలీసు"
+          ],
+          "answer": "జాగ్రత్త"
+        },
+        {
+          "text": "lost → ___ (Hindi)",
+          "options": [
+            "खो जाना",
+            "सावधान",
+            "ख़तरा"
+          ],
+          "answer": "खो जाना"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read: useful sentences",
+      "lang": "en",
+      "lines": [
+        {
+          "text": "In an emergency, call 112.",
+          "lang": "en"
+        },
+        {
+          "text": "అత్యవసర పరిస్థితిలో 112కి ఫోన్ చేయండి.",
+          "lang": "te",
+          "en": "In an emergency, call 112."
+        },
+        {
+          "text": "आपात स्थिति में 112 पर फ़ोन करें।",
+          "lang": "hi",
+          "en": "In an emergency, call 112."
+        },
+        {
+          "text": "Where is the toilet?",
+          "lang": "en"
+        },
+        {
+          "text": "మరుగుదొడ్డి ఎక్కడ ఉంది?",
+          "lang": "te",
+          "en": "Where is the toilet?"
+        },
+        {
+          "text": "शौचालय कहाँ है?",
+          "lang": "hi",
+          "en": "Where is the toilet?"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four safety words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🙋 What is \"help\" in Telugu?",
+        "options": [
+          {
+            "label": "జాగ్రత్త"
+          },
+          {
+            "label": "ప్రమాదం"
+          },
+          {
+            "label": "సహాయం"
+          }
+        ],
+        "answer": "సహాయం",
+        "hintLadder": [
+          "Think of the picture card for help.",
+          "The Telugu word begins with స.",
+          "Say it: Sahaayam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🙋 What is \"help\" in Hindi?",
+        "options": [
+          {
+            "label": "खो जाना"
+          },
+          {
+            "label": "मदद"
+          },
+          {
+            "label": "फ़ोन"
+          }
+        ],
+        "answer": "मदद",
+        "hintLadder": [
+          "Think of the picture card for help.",
+          "The Hindi word begins with म.",
+          "Say it: Madad."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👮 What is \"police\" in Telugu?",
+        "options": [
+          {
+            "label": "పోలీసు"
+          },
+          {
+            "label": "ఆగు"
+          },
+          {
+            "label": "సహాయం"
+          }
+        ],
+        "answer": "పోలీసు",
+        "hintLadder": [
+          "Think of the picture card for police.",
+          "The Telugu word begins with ప.",
+          "Say it: Pōleesu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ప్రమాదం (Pramaadam) mean in English?",
+        "options": [
+          {
+            "label": "toilet"
+          },
+          {
+            "label": "be careful"
+          },
+          {
+            "label": "danger"
+          }
+        ],
+        "answer": "danger",
+        "hintLadder": [
+          "Say it aloud: Pramaadam.",
+          "In Hindi it is ख़तरा.",
+          "It begins with \"d\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does रुको (Ruko) mean in English?",
+        "options": [
+          {
+            "label": "phone"
+          },
+          {
+            "label": "stop"
+          },
+          {
+            "label": "police"
+          }
+        ],
+        "answer": "stop",
+        "hintLadder": [
+          "Say it aloud: Ruko.",
+          "In Telugu it is ఆగు.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఆగు (Aagu) mean in English?",
+        "options": [
+          {
+            "label": "stop"
+          },
+          {
+            "label": "lost"
+          },
+          {
+            "label": "danger"
+          }
+        ],
+        "answer": "stop",
+        "hintLadder": [
+          "Say it aloud: Aagu.",
+          "In Hindi it is रुको.",
+          "It begins with \"s\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu జాగ్రత్త (Jaagratta) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "मदद"
+          },
+          {
+            "label": "शौचालय"
+          },
+          {
+            "label": "सावधान"
+          }
+        ],
+        "answer": "सावधान",
+        "hintLadder": [
+          "జాగ్రత్త means \"be careful\".",
+          "Think of \"be careful\" in Hindi.",
+          "Say it: Saavdhaan."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi खो जाना (Kho jaanaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "పోలీసు"
+          },
+          {
+            "label": "తప్పిపోవడం"
+          },
+          {
+            "label": "ఆగు"
+          }
+        ],
+        "answer": "తప్పిపోవడం",
+        "hintLadder": [
+          "खो जाना means \"lost\".",
+          "Think of \"lost\" in Telugu.",
+          "Say it: Tappipōvadam."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu తప్పిపోవడం (Tappipōvadam) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "खो जाना"
+          },
+          {
+            "label": "फ़ोन"
+          },
+          {
+            "label": "सावधान"
+          }
+        ],
+        "answer": "खो जाना",
+        "hintLadder": [
+          "తప్పిపోవడం means \"lost\".",
+          "Think of \"lost\" in Hindi.",
+          "Say it: Kho jaanaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is \"lost\" in Telugu?",
+        "options": [
+          {
+            "label": "ప్రమాదం"
+          },
+          {
+            "label": "సహాయం"
+          },
+          {
+            "label": "తప్పిపోవడం"
+          }
+        ],
+        "answer": "తప్పిపోవడం",
+        "hintLadder": [
+          "Think of the picture card for lost.",
+          "The Telugu word begins with త.",
+          "Say it: Tappipōvadam."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does शौचालय (Shauchaalay) mean in English?",
+        "options": [
+          {
+            "label": "stop"
+          },
+          {
+            "label": "toilet"
+          },
+          {
+            "label": "lost"
+          }
+        ],
+        "answer": "toilet",
+        "hintLadder": [
+          "Say it aloud: Shauchaalay.",
+          "In Telugu it is మరుగుదొడ్డి.",
+          "It begins with \"t\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu పోలీసు (Pōleesu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "पुलिस"
+          },
+          {
+            "label": "ख़तरा"
+          },
+          {
+            "label": "फ़ोन"
+          }
+        ],
+        "answer": "पुलिस",
+        "hintLadder": [
+          "పోలీసు means \"police\".",
+          "Think of \"police\" in Hindi.",
+          "Say it: Pulis."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "📞 What is \"phone\" in Hindi?",
+        "options": [
+          {
+            "label": "सावधान"
+          },
+          {
+            "label": "ख़तरा"
+          },
+          {
+            "label": "फ़ोन"
+          }
+        ],
+        "answer": "फ़ोन",
+        "hintLadder": [
+          "Think of the picture card for phone.",
+          "The Hindi word begins with फ.",
+          "Say it: Fon."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi ख़तरा (Khatraa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "మరుగుదొడ్డి"
+          },
+          {
+            "label": "ప్రమాదం"
+          },
+          {
+            "label": "సహాయం"
+          }
+        ],
+        "answer": "ప్రమాదం",
+        "hintLadder": [
+          "ख़तरा means \"danger\".",
+          "Think of \"danger\" in Telugu.",
+          "Say it: Pramaadam."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four safety words in all three languages.",
+  "revisionCard": {
+    "summary": "help సహాయం मदद, police పోలీసు पुलिस, danger ప్రమాదం ख़तरा, be careful జాగ్రత్త सावधान. Emergency: 112.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 320
+}

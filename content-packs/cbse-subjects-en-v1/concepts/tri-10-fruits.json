@@ -1,0 +1,627 @@
+{
+  "id": "tri-10-fruits",
+  "subject": "trilingual",
+  "name": "Fruits · పండ్లు · फल",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Fruits in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "మామిడిపండు",
+          "lang": "te",
+          "say": "Maamidipandu",
+          "en": "mango",
+          "emoji": "🥭"
+        },
+        {
+          "text": "आम",
+          "lang": "hi",
+          "say": "Aam",
+          "en": "mango"
+        },
+        {
+          "text": "అరటిపండు",
+          "lang": "te",
+          "say": "Aratipandu",
+          "en": "banana",
+          "emoji": "🍌"
+        },
+        {
+          "text": "केला",
+          "lang": "hi",
+          "say": "Kelaa",
+          "en": "banana"
+        },
+        {
+          "text": "ఆపిల్",
+          "lang": "te",
+          "say": "Aapil",
+          "en": "apple",
+          "emoji": "🍎"
+        },
+        {
+          "text": "सेब",
+          "lang": "hi",
+          "say": "Seb",
+          "en": "apple"
+        },
+        {
+          "text": "ద్రాక్ష",
+          "lang": "te",
+          "say": "Draaksha",
+          "en": "grapes",
+          "emoji": "🍇"
+        },
+        {
+          "text": "अंगूर",
+          "lang": "hi",
+          "say": "Angoor",
+          "en": "grapes"
+        },
+        {
+          "text": "కమలాపండు",
+          "lang": "te",
+          "say": "Kamalaapandu",
+          "en": "orange",
+          "emoji": "🍊"
+        },
+        {
+          "text": "संतरा",
+          "lang": "hi",
+          "say": "Santaraa",
+          "en": "orange"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say how a fruit tastes.",
+      "examples": [
+        {
+          "text": "The mango is sweet.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మామిడిపండు తియ్యగా ఉంటుంది.",
+          "lang": "te",
+          "say": "Maamidipandu tiyyagaa untundi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "आम मीठा होता है।",
+          "lang": "hi",
+          "say": "Aam meethaa hotaa hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🥭",
+          "en": "mango",
+          "te": "మామిడిపండు",
+          "teSay": "Maamidipandu",
+          "hi": "आम",
+          "hiSay": "Aam"
+        },
+        {
+          "emoji": "🍌",
+          "en": "banana",
+          "te": "అరటిపండు",
+          "teSay": "Aratipandu",
+          "hi": "केला",
+          "hiSay": "Kelaa"
+        },
+        {
+          "emoji": "🍎",
+          "en": "apple",
+          "te": "ఆపిల్",
+          "teSay": "Aapil",
+          "hi": "सेब",
+          "hiSay": "Seb"
+        },
+        {
+          "emoji": "🍇",
+          "en": "grapes",
+          "te": "ద్రాక్ష",
+          "teSay": "Draaksha",
+          "hi": "अंगूर",
+          "hiSay": "Angoor"
+        },
+        {
+          "emoji": "🍊",
+          "en": "orange",
+          "te": "కమలాపండు",
+          "teSay": "Kamalaapandu",
+          "hi": "संतरा",
+          "hiSay": "Santaraa"
+        },
+        {
+          "emoji": "🍉",
+          "en": "watermelon",
+          "te": "పుచ్చకాయ",
+          "teSay": "Puchchakaaya",
+          "hi": "तरबूज़",
+          "hiSay": "Tarbooz"
+        },
+        {
+          "emoji": "🍍",
+          "en": "pineapple",
+          "te": "అనాస",
+          "teSay": "Anaasa",
+          "hi": "अनानास",
+          "hiSay": "Anaanaas"
+        },
+        {
+          "emoji": "🥥",
+          "en": "coconut",
+          "te": "కొబ్బరికాయ",
+          "teSay": "Kobbarikaaya",
+          "hi": "नारियल",
+          "hiSay": "Naariyal"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🥭",
+          "left": "మామిడిపండు",
+          "right": "आम"
+        },
+        {
+          "emoji": "🍌",
+          "left": "అరటిపండు",
+          "right": "केला"
+        },
+        {
+          "emoji": "🍎",
+          "left": "ఆపిల్",
+          "right": "सेब"
+        },
+        {
+          "emoji": "🍇",
+          "left": "ద్రాక్ష",
+          "right": "अंगूर"
+        },
+        {
+          "emoji": "🍊",
+          "left": "కమలాపండు",
+          "right": "संतरा"
+        },
+        {
+          "emoji": "🍉",
+          "left": "పుచ్చకాయ",
+          "right": "तरबूज़"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🥭 mango → ___ (Telugu)",
+          "options": [
+            "కమలాపండు",
+            "ఆపిల్",
+            "మామిడిపండు"
+          ],
+          "answer": "మామిడిపండు"
+        },
+        {
+          "text": "🍌 banana → ___ (Hindi)",
+          "options": [
+            "तरबूज़",
+            "केला",
+            "नारियल"
+          ],
+          "answer": "केला"
+        },
+        {
+          "text": "🍎 apple → ___ (Telugu)",
+          "options": [
+            "ఆపిల్",
+            "ద్రాక్ష",
+            "మామిడిపండు"
+          ],
+          "answer": "ఆపిల్"
+        },
+        {
+          "text": "🍇 grapes → ___ (Hindi)",
+          "options": [
+            "अनानास",
+            "संतरा",
+            "अंगूर"
+          ],
+          "answer": "अंगूर"
+        },
+        {
+          "text": "🍊 orange → ___ (Telugu)",
+          "options": [
+            "కొబ్బరికాయ",
+            "కమలాపండు",
+            "అరటిపండు"
+          ],
+          "answer": "కమలాపండు"
+        },
+        {
+          "text": "🍉 watermelon → ___ (Hindi)",
+          "options": [
+            "तरबूज़",
+            "संतरा",
+            "सेब"
+          ],
+          "answer": "तरबूज़"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four fruit words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🥭 What is \"mango\" in Telugu?",
+        "options": [
+          {
+            "label": "కమలాపండు"
+          },
+          {
+            "label": "ఆపిల్"
+          },
+          {
+            "label": "మామిడిపండు"
+          }
+        ],
+        "answer": "మామిడిపండు",
+        "hintLadder": [
+          "Think of the picture card for mango.",
+          "The Telugu word begins with మ.",
+          "Say it: Maamidipandu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🥭 What is \"mango\" in Hindi?",
+        "options": [
+          {
+            "label": "तरबूज़"
+          },
+          {
+            "label": "आम"
+          },
+          {
+            "label": "नारियल"
+          }
+        ],
+        "answer": "आम",
+        "hintLadder": [
+          "Think of the picture card for mango.",
+          "The Hindi word begins with आ.",
+          "Say it: Aam."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🍌 What is \"banana\" in Telugu?",
+        "options": [
+          {
+            "label": "అరటిపండు"
+          },
+          {
+            "label": "ద్రాక్ష"
+          },
+          {
+            "label": "మామిడిపండు"
+          }
+        ],
+        "answer": "అరటిపండు",
+        "hintLadder": [
+          "Think of the picture card for banana.",
+          "The Telugu word begins with అ.",
+          "Say it: Aratipandu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ఆపిల్ (Aapil) mean in English?",
+        "options": [
+          {
+            "label": "pineapple"
+          },
+          {
+            "label": "orange"
+          },
+          {
+            "label": "apple"
+          }
+        ],
+        "answer": "apple",
+        "hintLadder": [
+          "Say it aloud: Aapil.",
+          "In Hindi it is सेब.",
+          "It begins with \"a\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does अंगूर (Angoor) mean in English?",
+        "options": [
+          {
+            "label": "coconut"
+          },
+          {
+            "label": "grapes"
+          },
+          {
+            "label": "banana"
+          }
+        ],
+        "answer": "grapes",
+        "hintLadder": [
+          "Say it aloud: Angoor.",
+          "In Telugu it is ద్రాక్ష.",
+          "It begins with \"g\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ద్రాక్ష (Draaksha) mean in English?",
+        "options": [
+          {
+            "label": "grapes"
+          },
+          {
+            "label": "watermelon"
+          },
+          {
+            "label": "apple"
+          }
+        ],
+        "answer": "grapes",
+        "hintLadder": [
+          "Say it aloud: Draaksha.",
+          "In Hindi it is अंगूर.",
+          "It begins with \"g\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu కమలాపండు (Kamalaapandu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "आम"
+          },
+          {
+            "label": "अनानास"
+          },
+          {
+            "label": "संतरा"
+          }
+        ],
+        "answer": "संतरा",
+        "hintLadder": [
+          "కమలాపండు means \"orange\".",
+          "Think of \"orange\" in Hindi.",
+          "Say it: Santaraa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi तरबूज़ (Tarbooz) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "అరటిపండు"
+          },
+          {
+            "label": "పుచ్చకాయ"
+          },
+          {
+            "label": "ద్రాక్ష"
+          }
+        ],
+        "answer": "పుచ్చకాయ",
+        "hintLadder": [
+          "तरबूज़ means \"watermelon\".",
+          "Think of \"watermelon\" in Telugu.",
+          "Say it: Puchchakaaya."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu పుచ్చకాయ (Puchchakaaya) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "तरबूज़"
+          },
+          {
+            "label": "नारियल"
+          },
+          {
+            "label": "संतरा"
+          }
+        ],
+        "answer": "तरबूज़",
+        "hintLadder": [
+          "పుచ్చకాయ means \"watermelon\".",
+          "Think of \"watermelon\" in Hindi.",
+          "Say it: Tarbooz."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🍉 What is \"watermelon\" in Telugu?",
+        "options": [
+          {
+            "label": "ఆపిల్"
+          },
+          {
+            "label": "మామిడిపండు"
+          },
+          {
+            "label": "పుచ్చకాయ"
+          }
+        ],
+        "answer": "పుచ్చకాయ",
+        "hintLadder": [
+          "Think of the picture card for watermelon.",
+          "The Telugu word begins with ప.",
+          "Say it: Puchchakaaya."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does अनानास (Anaanaas) mean in English?",
+        "options": [
+          {
+            "label": "grapes"
+          },
+          {
+            "label": "pineapple"
+          },
+          {
+            "label": "watermelon"
+          }
+        ],
+        "answer": "pineapple",
+        "hintLadder": [
+          "Say it aloud: Anaanaas.",
+          "In Telugu it is అనాస.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu అరటిపండు (Aratipandu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "केला"
+          },
+          {
+            "label": "सेब"
+          },
+          {
+            "label": "नारियल"
+          }
+        ],
+        "answer": "केला",
+        "hintLadder": [
+          "అరటిపండు means \"banana\".",
+          "Think of \"banana\" in Hindi.",
+          "Say it: Kelaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🥥 What is \"coconut\" in Hindi?",
+        "options": [
+          {
+            "label": "संतरा"
+          },
+          {
+            "label": "सेब"
+          },
+          {
+            "label": "नारियल"
+          }
+        ],
+        "answer": "नारियल",
+        "hintLadder": [
+          "Think of the picture card for coconut.",
+          "The Hindi word begins with न.",
+          "Say it: Naariyal."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi सेब (Seb) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "అనాస"
+          },
+          {
+            "label": "ఆపిల్"
+          },
+          {
+            "label": "మామిడిపండు"
+          }
+        ],
+        "answer": "ఆపిల్",
+        "hintLadder": [
+          "सेब means \"apple\".",
+          "Think of \"apple\" in Telugu.",
+          "Say it: Aapil."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four fruit words in all three languages.",
+  "revisionCard": {
+    "summary": "mango మామిడిపండు आम, banana అరటిపండు केला, apple ఆపిల్ सेब, orange కమలాపండు संतरा.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 100
+}

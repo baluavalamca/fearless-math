@@ -1,0 +1,644 @@
+{
+  "id": "tri-08-clothes",
+  "subject": "trilingual",
+  "name": "Clothes · బట్టలు · कपड़े",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "What we wear, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "చొక్కా",
+          "lang": "te",
+          "say": "Chokkaa",
+          "en": "shirt",
+          "emoji": "👕"
+        },
+        {
+          "text": "कमीज़",
+          "lang": "hi",
+          "say": "Kameez",
+          "en": "shirt"
+        },
+        {
+          "text": "గౌను",
+          "lang": "te",
+          "say": "Gaunu",
+          "en": "frock",
+          "emoji": "👗"
+        },
+        {
+          "text": "फ्रॉक",
+          "lang": "hi",
+          "say": "Phrak",
+          "en": "frock"
+        },
+        {
+          "text": "ప్యాంటు",
+          "lang": "te",
+          "say": "Pyaantu",
+          "en": "trousers",
+          "emoji": "👖"
+        },
+        {
+          "text": "पैंट",
+          "lang": "hi",
+          "say": "Paint",
+          "en": "trousers"
+        },
+        {
+          "text": "చీర",
+          "lang": "te",
+          "say": "Cheera",
+          "en": "saree",
+          "emoji": "🥻"
+        },
+        {
+          "text": "साड़ी",
+          "lang": "hi",
+          "say": "Saaree",
+          "en": "saree"
+        },
+        {
+          "text": "టోపీ",
+          "lang": "te",
+          "say": "Tōpee",
+          "en": "cap",
+          "emoji": "🧢"
+        },
+        {
+          "text": "टोपी",
+          "lang": "hi",
+          "say": "Topee",
+          "en": "cap"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "We wear different clothes for sun, rain and cold.",
+      "examples": [
+        {
+          "text": "We wear a cap in the sun.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మనం ఎండలో టోపీ పెట్టుకుంటాం.",
+          "lang": "te",
+          "say": "Manam endalō tōpee pettukuntaam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "हम धूप में टोपी पहनते हैं।",
+          "lang": "hi",
+          "say": "Ham dhoop men topee pahante hain.",
+          "en": "Hindi"
+        },
+        {
+          "text": "We wear a sweater in the cold.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మనం చలిలో స్వెటర్ వేసుకుంటాం.",
+          "lang": "te",
+          "say": "Manam chalilō svetar vēsukuntaam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "हम ठंड में स्वेटर पहनते हैं।",
+          "lang": "hi",
+          "say": "Ham thand men svetar pahante hain.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "👕",
+          "en": "shirt",
+          "te": "చొక్కా",
+          "teSay": "Chokkaa",
+          "hi": "कमीज़",
+          "hiSay": "Kameez"
+        },
+        {
+          "emoji": "👗",
+          "en": "frock",
+          "te": "గౌను",
+          "teSay": "Gaunu",
+          "hi": "फ्रॉक",
+          "hiSay": "Phrak"
+        },
+        {
+          "emoji": "👖",
+          "en": "trousers",
+          "te": "ప్యాంటు",
+          "teSay": "Pyaantu",
+          "hi": "पैंट",
+          "hiSay": "Paint"
+        },
+        {
+          "emoji": "🥻",
+          "en": "saree",
+          "te": "చీర",
+          "teSay": "Cheera",
+          "hi": "साड़ी",
+          "hiSay": "Saaree"
+        },
+        {
+          "emoji": "🧢",
+          "en": "cap",
+          "te": "టోపీ",
+          "teSay": "Tōpee",
+          "hi": "टोपी",
+          "hiSay": "Topee"
+        },
+        {
+          "emoji": "👟",
+          "en": "shoes",
+          "te": "బూట్లు",
+          "teSay": "Bootlu",
+          "hi": "जूते",
+          "hiSay": "Joote"
+        },
+        {
+          "emoji": "🧦",
+          "en": "socks",
+          "te": "మేజోళ్ళు",
+          "teSay": "Mējōllu",
+          "hi": "मोज़े",
+          "hiSay": "Moze"
+        },
+        {
+          "emoji": "🧥",
+          "en": "sweater",
+          "te": "స్వెటర్",
+          "teSay": "Svetar",
+          "hi": "स्वेटर",
+          "hiSay": "Svetar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "👕",
+          "left": "చొక్కా",
+          "right": "कमीज़"
+        },
+        {
+          "emoji": "👗",
+          "left": "గౌను",
+          "right": "फ्रॉक"
+        },
+        {
+          "emoji": "👖",
+          "left": "ప్యాంటు",
+          "right": "पैंट"
+        },
+        {
+          "emoji": "🥻",
+          "left": "చీర",
+          "right": "साड़ी"
+        },
+        {
+          "emoji": "🧢",
+          "left": "టోపీ",
+          "right": "टोपी"
+        },
+        {
+          "emoji": "👟",
+          "left": "బూట్లు",
+          "right": "जूते"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "👕 shirt → ___ (Telugu)",
+          "options": [
+            "టోపీ",
+            "ప్యాంటు",
+            "చొక్కా"
+          ],
+          "answer": "చొక్కా"
+        },
+        {
+          "text": "👗 frock → ___ (Hindi)",
+          "options": [
+            "जूते",
+            "फ्रॉक",
+            "स्वेटर"
+          ],
+          "answer": "फ्रॉक"
+        },
+        {
+          "text": "👖 trousers → ___ (Telugu)",
+          "options": [
+            "ప్యాంటు",
+            "చీర",
+            "చొక్కా"
+          ],
+          "answer": "ప్యాంటు"
+        },
+        {
+          "text": "🥻 saree → ___ (Hindi)",
+          "options": [
+            "मोज़े",
+            "टोपी",
+            "साड़ी"
+          ],
+          "answer": "साड़ी"
+        },
+        {
+          "text": "🧢 cap → ___ (Telugu)",
+          "options": [
+            "స్వెటర్",
+            "టోపీ",
+            "గౌను"
+          ],
+          "answer": "టోపీ"
+        },
+        {
+          "text": "👟 shoes → ___ (Hindi)",
+          "options": [
+            "जूते",
+            "टोपी",
+            "पैंट"
+          ],
+          "answer": "जूते"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four clothes words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "👕 What is \"shirt\" in Telugu?",
+        "options": [
+          {
+            "label": "టోపీ"
+          },
+          {
+            "label": "ప్యాంటు"
+          },
+          {
+            "label": "చొక్కా"
+          }
+        ],
+        "answer": "చొక్కా",
+        "hintLadder": [
+          "Think of the picture card for shirt.",
+          "The Telugu word begins with చ.",
+          "Say it: Chokkaa."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "👕 What is \"shirt\" in Hindi?",
+        "options": [
+          {
+            "label": "जूते"
+          },
+          {
+            "label": "कमीज़"
+          },
+          {
+            "label": "स्वेटर"
+          }
+        ],
+        "answer": "कमीज़",
+        "hintLadder": [
+          "Think of the picture card for shirt.",
+          "The Hindi word begins with क.",
+          "Say it: Kameez."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "👗 What is \"frock\" in Telugu?",
+        "options": [
+          {
+            "label": "గౌను"
+          },
+          {
+            "label": "చీర"
+          },
+          {
+            "label": "చొక్కా"
+          }
+        ],
+        "answer": "గౌను",
+        "hintLadder": [
+          "Think of the picture card for frock.",
+          "The Telugu word begins with గ.",
+          "Say it: Gaunu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does ప్యాంటు (Pyaantu) mean in English?",
+        "options": [
+          {
+            "label": "socks"
+          },
+          {
+            "label": "cap"
+          },
+          {
+            "label": "trousers"
+          }
+        ],
+        "answer": "trousers",
+        "hintLadder": [
+          "Say it aloud: Pyaantu.",
+          "In Hindi it is पैंट.",
+          "It begins with \"t\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does साड़ी (Saaree) mean in English?",
+        "options": [
+          {
+            "label": "sweater"
+          },
+          {
+            "label": "saree"
+          },
+          {
+            "label": "frock"
+          }
+        ],
+        "answer": "saree",
+        "hintLadder": [
+          "Say it aloud: Saaree.",
+          "In Telugu it is చీర.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does చీర (Cheera) mean in English?",
+        "options": [
+          {
+            "label": "saree"
+          },
+          {
+            "label": "shoes"
+          },
+          {
+            "label": "trousers"
+          }
+        ],
+        "answer": "saree",
+        "hintLadder": [
+          "Say it aloud: Cheera.",
+          "In Hindi it is साड़ी.",
+          "It begins with \"s\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu టోపీ (Tōpee) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "कमीज़"
+          },
+          {
+            "label": "मोज़े"
+          },
+          {
+            "label": "टोपी"
+          }
+        ],
+        "answer": "टोपी",
+        "hintLadder": [
+          "టోపీ means \"cap\".",
+          "Think of \"cap\" in Hindi.",
+          "Say it: Topee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi जूते (Joote) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "గౌను"
+          },
+          {
+            "label": "బూట్లు"
+          },
+          {
+            "label": "చీర"
+          }
+        ],
+        "answer": "బూట్లు",
+        "hintLadder": [
+          "जूते means \"shoes\".",
+          "Think of \"shoes\" in Telugu.",
+          "Say it: Bootlu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu బూట్లు (Bootlu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "जूते"
+          },
+          {
+            "label": "स्वेटर"
+          },
+          {
+            "label": "टोपी"
+          }
+        ],
+        "answer": "जूते",
+        "hintLadder": [
+          "బూట్లు means \"shoes\".",
+          "Think of \"shoes\" in Hindi.",
+          "Say it: Joote."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "👟 What is \"shoes\" in Telugu?",
+        "options": [
+          {
+            "label": "ప్యాంటు"
+          },
+          {
+            "label": "చొక్కా"
+          },
+          {
+            "label": "బూట్లు"
+          }
+        ],
+        "answer": "బూట్లు",
+        "hintLadder": [
+          "Think of the picture card for shoes.",
+          "The Telugu word begins with బ.",
+          "Say it: Bootlu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does मोज़े (Moze) mean in English?",
+        "options": [
+          {
+            "label": "saree"
+          },
+          {
+            "label": "socks"
+          },
+          {
+            "label": "shoes"
+          }
+        ],
+        "answer": "socks",
+        "hintLadder": [
+          "Say it aloud: Moze.",
+          "In Telugu it is మేజోళ్ళు.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu గౌను (Gaunu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "फ्रॉक"
+          },
+          {
+            "label": "पैंट"
+          },
+          {
+            "label": "स्वेटर"
+          }
+        ],
+        "answer": "फ्रॉक",
+        "hintLadder": [
+          "గౌను means \"frock\".",
+          "Think of \"frock\" in Hindi.",
+          "Say it: Phrak."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🧥 What is \"sweater\" in Hindi?",
+        "options": [
+          {
+            "label": "टोपी"
+          },
+          {
+            "label": "पैंट"
+          },
+          {
+            "label": "स्वेटर"
+          }
+        ],
+        "answer": "स्वेटर",
+        "hintLadder": [
+          "Think of the picture card for sweater.",
+          "The Hindi word begins with स.",
+          "Say it: Svetar."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi पैंट (Paint) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "మేజోళ్ళు"
+          },
+          {
+            "label": "ప్యాంటు"
+          },
+          {
+            "label": "చొక్కా"
+          }
+        ],
+        "answer": "ప్యాంటు",
+        "hintLadder": [
+          "पैंट means \"trousers\".",
+          "Think of \"trousers\" in Telugu.",
+          "Say it: Pyaantu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four clothes words in all three languages.",
+  "revisionCard": {
+    "summary": "shirt చొక్కా कमीज़, cap టోపీ टोपी, shoes బూట్లు जूते, saree చీర साड़ी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 80
+}

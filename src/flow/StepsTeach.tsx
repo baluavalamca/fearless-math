@@ -288,7 +288,7 @@ export function Akshara({ s }: { s: S }) {
 /** Language grammar: the rule, then many examples (explicit rule + examples + practice). */
 export function Rule({ s }: { s: S }) {
   const lang = (s.lang as Lang) || "en";
-  const ex = (s.examples as { text: string; en?: string; say?: string }[]) || [];
+  const ex = (s.examples as { text: string; en?: string; say?: string; lang?: Lang }[]) || [];
   return (
     <div>
       <div className="fl-rulebox"><Prose text={s.rule} /></div>
@@ -296,8 +296,8 @@ export function Rule({ s }: { s: S }) {
       <ul className="fl-examples">
         {ex.map((e, i) => (
           <li key={i}>
-            <span lang={lang} className="fl-ex-text">{e.text}</span>
-            <SayButton text={e.text} bcp={BCP[lang]} small />
+            <span lang={e.lang || lang} className="fl-ex-text">{e.text}</span>
+            <SayButton text={e.text} bcp={BCP[e.lang || lang]} small />
             {e.say && <i className="fl-say">{e.say}</i>}
             {e.en && <span className="fl-dim">— {e.en}</span>}
           </li>
@@ -311,12 +311,12 @@ export function Rule({ s }: { s: S }) {
 export function Read({ s }: { s: S }) {
   const lang = (s.lang as Lang) || "en";
   const [tr, setTr] = useState(false);
-  const lines = (s.lines as { text: string; en?: string }[]) || [];
+  const lines = (s.lines as { text: string; en?: string; lang?: Lang }[]) || [];
   return (
     <div className="fl-read">
       {s.title && <h3>{s.title}</h3>}
       {lines.map((l, i) => (
-        <p key={i}><span lang={lang} className="fl-read-line">{l.text}</span> <SayButton text={l.text} bcp={BCP[lang]} small />
+        <p key={i}><span lang={l.lang || lang} className="fl-read-line">{l.text}</span> <SayButton text={l.text} bcp={BCP[l.lang || lang]} small />
           {tr && l.en && <span className="fl-dim"> — {l.en}</span>}</p>
       ))}
       {lines.some((l) => l.en) && <button className="fm-secondary" onClick={() => setTr(!tr)}>{tr ? "Hide meaning" : "Show meaning in English"}</button>}

@@ -1,0 +1,627 @@
+{
+  "id": "tri-17-nature",
+  "subject": "trilingual",
+  "name": "Nature · ప్రకృతి · प्रकृति",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Sun, moon, sky, trees and more in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "సూర్యుడు",
+          "lang": "te",
+          "say": "Sooryudu",
+          "en": "sun",
+          "emoji": "☀️"
+        },
+        {
+          "text": "सूरज",
+          "lang": "hi",
+          "say": "Sooraj",
+          "en": "sun"
+        },
+        {
+          "text": "చంద్రుడు",
+          "lang": "te",
+          "say": "Chandrudu",
+          "en": "moon",
+          "emoji": "🌙"
+        },
+        {
+          "text": "चाँद",
+          "lang": "hi",
+          "say": "Chaand",
+          "en": "moon"
+        },
+        {
+          "text": "నక్షత్రం",
+          "lang": "te",
+          "say": "Nakshatram",
+          "en": "star",
+          "emoji": "⭐"
+        },
+        {
+          "text": "तारा",
+          "lang": "hi",
+          "say": "Taaraa",
+          "en": "star"
+        },
+        {
+          "text": "ఆకాశం",
+          "lang": "te",
+          "say": "Aakaasham",
+          "en": "sky",
+          "emoji": "🌌"
+        },
+        {
+          "text": "आसमान",
+          "lang": "hi",
+          "say": "Aasmaan",
+          "en": "sky"
+        },
+        {
+          "text": "చెట్టు",
+          "lang": "te",
+          "say": "Chettu",
+          "en": "tree",
+          "emoji": "🌳"
+        },
+        {
+          "text": "पेड़",
+          "lang": "hi",
+          "say": "Per",
+          "en": "tree"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Talk about what you see outside.",
+      "examples": [
+        {
+          "text": "The sun rises in the east.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "సూర్యుడు తూర్పున ఉదయిస్తాడు.",
+          "lang": "te",
+          "say": "Sooryudu toorpuna udayistaadu.",
+          "en": "Telugu"
+        },
+        {
+          "text": "सूरज पूर्व में उगता है।",
+          "lang": "hi",
+          "say": "Sooraj poorv men ugtaa hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "☀️",
+          "en": "sun",
+          "te": "సూర్యుడు",
+          "teSay": "Sooryudu",
+          "hi": "सूरज",
+          "hiSay": "Sooraj"
+        },
+        {
+          "emoji": "🌙",
+          "en": "moon",
+          "te": "చంద్రుడు",
+          "teSay": "Chandrudu",
+          "hi": "चाँद",
+          "hiSay": "Chaand"
+        },
+        {
+          "emoji": "⭐",
+          "en": "star",
+          "te": "నక్షత్రం",
+          "teSay": "Nakshatram",
+          "hi": "तारा",
+          "hiSay": "Taaraa"
+        },
+        {
+          "emoji": "🌌",
+          "en": "sky",
+          "te": "ఆకాశం",
+          "teSay": "Aakaasham",
+          "hi": "आसमान",
+          "hiSay": "Aasmaan"
+        },
+        {
+          "emoji": "🌳",
+          "en": "tree",
+          "te": "చెట్టు",
+          "teSay": "Chettu",
+          "hi": "पेड़",
+          "hiSay": "Per"
+        },
+        {
+          "emoji": "🌸",
+          "en": "flower",
+          "te": "పువ్వు",
+          "teSay": "Puvvu",
+          "hi": "फूल",
+          "hiSay": "Phool"
+        },
+        {
+          "emoji": "🏞️",
+          "en": "river",
+          "te": "నది",
+          "teSay": "Nadi",
+          "hi": "नदी",
+          "hiSay": "Nadee"
+        },
+        {
+          "emoji": "⛰️",
+          "en": "mountain",
+          "te": "కొండ",
+          "teSay": "Konda",
+          "hi": "पहाड़",
+          "hiSay": "Pahaar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "☀️",
+          "left": "సూర్యుడు",
+          "right": "सूरज"
+        },
+        {
+          "emoji": "🌙",
+          "left": "చంద్రుడు",
+          "right": "चाँद"
+        },
+        {
+          "emoji": "⭐",
+          "left": "నక్షత్రం",
+          "right": "तारा"
+        },
+        {
+          "emoji": "🌌",
+          "left": "ఆకాశం",
+          "right": "आसमान"
+        },
+        {
+          "emoji": "🌳",
+          "left": "చెట్టు",
+          "right": "पेड़"
+        },
+        {
+          "emoji": "🌸",
+          "left": "పువ్వు",
+          "right": "फूल"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "☀️ sun → ___ (Telugu)",
+          "options": [
+            "చెట్టు",
+            "నక్షత్రం",
+            "సూర్యుడు"
+          ],
+          "answer": "సూర్యుడు"
+        },
+        {
+          "text": "🌙 moon → ___ (Hindi)",
+          "options": [
+            "फूल",
+            "चाँद",
+            "पहाड़"
+          ],
+          "answer": "चाँद"
+        },
+        {
+          "text": "⭐ star → ___ (Telugu)",
+          "options": [
+            "నక్షత్రం",
+            "ఆకాశం",
+            "సూర్యుడు"
+          ],
+          "answer": "నక్షత్రం"
+        },
+        {
+          "text": "🌌 sky → ___ (Hindi)",
+          "options": [
+            "नदी",
+            "पेड़",
+            "आसमान"
+          ],
+          "answer": "आसमान"
+        },
+        {
+          "text": "🌳 tree → ___ (Telugu)",
+          "options": [
+            "కొండ",
+            "చెట్టు",
+            "చంద్రుడు"
+          ],
+          "answer": "చెట్టు"
+        },
+        {
+          "text": "🌸 flower → ___ (Hindi)",
+          "options": [
+            "फूल",
+            "पेड़",
+            "तारा"
+          ],
+          "answer": "फूल"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four nature words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "☀️ What is \"sun\" in Telugu?",
+        "options": [
+          {
+            "label": "చెట్టు"
+          },
+          {
+            "label": "నక్షత్రం"
+          },
+          {
+            "label": "సూర్యుడు"
+          }
+        ],
+        "answer": "సూర్యుడు",
+        "hintLadder": [
+          "Think of the picture card for sun.",
+          "The Telugu word begins with స.",
+          "Say it: Sooryudu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "☀️ What is \"sun\" in Hindi?",
+        "options": [
+          {
+            "label": "फूल"
+          },
+          {
+            "label": "सूरज"
+          },
+          {
+            "label": "पहाड़"
+          }
+        ],
+        "answer": "सूरज",
+        "hintLadder": [
+          "Think of the picture card for sun.",
+          "The Hindi word begins with स.",
+          "Say it: Sooraj."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🌙 What is \"moon\" in Telugu?",
+        "options": [
+          {
+            "label": "చంద్రుడు"
+          },
+          {
+            "label": "ఆకాశం"
+          },
+          {
+            "label": "సూర్యుడు"
+          }
+        ],
+        "answer": "చంద్రుడు",
+        "hintLadder": [
+          "Think of the picture card for moon.",
+          "The Telugu word begins with చ.",
+          "Say it: Chandrudu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నక్షత్రం (Nakshatram) mean in English?",
+        "options": [
+          {
+            "label": "river"
+          },
+          {
+            "label": "tree"
+          },
+          {
+            "label": "star"
+          }
+        ],
+        "answer": "star",
+        "hintLadder": [
+          "Say it aloud: Nakshatram.",
+          "In Hindi it is तारा.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does आसमान (Aasmaan) mean in English?",
+        "options": [
+          {
+            "label": "mountain"
+          },
+          {
+            "label": "sky"
+          },
+          {
+            "label": "moon"
+          }
+        ],
+        "answer": "sky",
+        "hintLadder": [
+          "Say it aloud: Aasmaan.",
+          "In Telugu it is ఆకాశం.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఆకాశం (Aakaasham) mean in English?",
+        "options": [
+          {
+            "label": "sky"
+          },
+          {
+            "label": "flower"
+          },
+          {
+            "label": "star"
+          }
+        ],
+        "answer": "sky",
+        "hintLadder": [
+          "Say it aloud: Aakaasham.",
+          "In Hindi it is आसमान.",
+          "It begins with \"s\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu చెట్టు (Chettu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "सूरज"
+          },
+          {
+            "label": "नदी"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "पेड़",
+        "hintLadder": [
+          "చెట్టు means \"tree\".",
+          "Think of \"tree\" in Hindi.",
+          "Say it: Per."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi फूल (Phool) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "చంద్రుడు"
+          },
+          {
+            "label": "పువ్వు"
+          },
+          {
+            "label": "ఆకాశం"
+          }
+        ],
+        "answer": "పువ్వు",
+        "hintLadder": [
+          "फूल means \"flower\".",
+          "Think of \"flower\" in Telugu.",
+          "Say it: Puvvu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu పువ్వు (Puvvu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "फूल"
+          },
+          {
+            "label": "पहाड़"
+          },
+          {
+            "label": "पेड़"
+          }
+        ],
+        "answer": "फूल",
+        "hintLadder": [
+          "పువ్వు means \"flower\".",
+          "Think of \"flower\" in Hindi.",
+          "Say it: Phool."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🌸 What is \"flower\" in Telugu?",
+        "options": [
+          {
+            "label": "నక్షత్రం"
+          },
+          {
+            "label": "సూర్యుడు"
+          },
+          {
+            "label": "పువ్వు"
+          }
+        ],
+        "answer": "పువ్వు",
+        "hintLadder": [
+          "Think of the picture card for flower.",
+          "The Telugu word begins with ప.",
+          "Say it: Puvvu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does नदी (Nadee) mean in English?",
+        "options": [
+          {
+            "label": "sky"
+          },
+          {
+            "label": "river"
+          },
+          {
+            "label": "flower"
+          }
+        ],
+        "answer": "river",
+        "hintLadder": [
+          "Say it aloud: Nadee.",
+          "In Telugu it is నది.",
+          "It begins with \"r\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu చంద్రుడు (Chandrudu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "चाँद"
+          },
+          {
+            "label": "तारा"
+          },
+          {
+            "label": "पहाड़"
+          }
+        ],
+        "answer": "चाँद",
+        "hintLadder": [
+          "చంద్రుడు means \"moon\".",
+          "Think of \"moon\" in Hindi.",
+          "Say it: Chaand."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "⛰️ What is \"mountain\" in Hindi?",
+        "options": [
+          {
+            "label": "पेड़"
+          },
+          {
+            "label": "तारा"
+          },
+          {
+            "label": "पहाड़"
+          }
+        ],
+        "answer": "पहाड़",
+        "hintLadder": [
+          "Think of the picture card for mountain.",
+          "The Hindi word begins with प.",
+          "Say it: Pahaar."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi तारा (Taaraa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "నది"
+          },
+          {
+            "label": "నక్షత్రం"
+          },
+          {
+            "label": "సూర్యుడు"
+          }
+        ],
+        "answer": "నక్షత్రం",
+        "hintLadder": [
+          "तारा means \"star\".",
+          "Think of \"star\" in Telugu.",
+          "Say it: Nakshatram."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four nature words in all three languages.",
+  "revisionCard": {
+    "summary": "sun సూర్యుడు सूरज, moon చంద్రుడు चाँद, tree చెట్టు पेड़, river నది नदी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 170
+}

@@ -1,0 +1,648 @@
+{
+  "id": "tri-09-food",
+  "subject": "trilingual",
+  "name": "Food and Drinks · ఆహారం · खाना",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Everyday food and drinks in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "అన్నం",
+          "lang": "te",
+          "say": "Annam",
+          "en": "rice",
+          "emoji": "🍚"
+        },
+        {
+          "text": "चावल",
+          "lang": "hi",
+          "say": "Chaaval",
+          "en": "rice"
+        },
+        {
+          "text": "రొట్టె",
+          "lang": "te",
+          "say": "Rotte",
+          "en": "roti",
+          "emoji": "🫓"
+        },
+        {
+          "text": "रोटी",
+          "lang": "hi",
+          "say": "Rotee",
+          "en": "roti"
+        },
+        {
+          "text": "పప్పు",
+          "lang": "te",
+          "say": "Pappu",
+          "en": "dal",
+          "emoji": "🍲"
+        },
+        {
+          "text": "दाल",
+          "lang": "hi",
+          "say": "Daal",
+          "en": "dal"
+        },
+        {
+          "text": "పాలు",
+          "lang": "te",
+          "say": "Paalu",
+          "en": "milk",
+          "emoji": "🥛"
+        },
+        {
+          "text": "दूध",
+          "lang": "hi",
+          "say": "Doodh",
+          "en": "milk"
+        },
+        {
+          "text": "నీళ్ళు",
+          "lang": "te",
+          "say": "Neellu",
+          "en": "water",
+          "emoji": "💧"
+        },
+        {
+          "text": "पानी",
+          "lang": "hi",
+          "say": "Paanee",
+          "en": "water"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Ask politely for what you want.",
+      "examples": [
+        {
+          "text": "I want water, please.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "దయచేసి నాకు నీళ్ళు కావాలి.",
+          "lang": "te",
+          "say": "Dayachēsi naaku neellu kaavaali.",
+          "en": "Telugu"
+        },
+        {
+          "text": "कृपया मुझे पानी चाहिए।",
+          "lang": "hi",
+          "say": "Kripyaa mujhe paanee chaahie.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🍚",
+          "en": "rice",
+          "te": "అన్నం",
+          "teSay": "Annam",
+          "hi": "चावल",
+          "hiSay": "Chaaval"
+        },
+        {
+          "emoji": "🫓",
+          "en": "roti",
+          "te": "రొట్టె",
+          "teSay": "Rotte",
+          "hi": "रोटी",
+          "hiSay": "Rotee"
+        },
+        {
+          "emoji": "🍲",
+          "en": "dal",
+          "te": "పప్పు",
+          "teSay": "Pappu",
+          "hi": "दाल",
+          "hiSay": "Daal"
+        },
+        {
+          "emoji": "🥛",
+          "en": "milk",
+          "te": "పాలు",
+          "teSay": "Paalu",
+          "hi": "दूध",
+          "hiSay": "Doodh"
+        },
+        {
+          "emoji": "💧",
+          "en": "water",
+          "te": "నీళ్ళు",
+          "teSay": "Neellu",
+          "hi": "पानी",
+          "hiSay": "Paanee"
+        },
+        {
+          "emoji": "🥚",
+          "en": "egg",
+          "te": "గుడ్డు",
+          "teSay": "Guddu",
+          "hi": "अंडा",
+          "hiSay": "Andaa"
+        },
+        {
+          "emoji": "🍬",
+          "en": "sweet",
+          "te": "మిఠాయి",
+          "teSay": "Mithaayi",
+          "hi": "मिठाई",
+          "hiSay": "Mithaaee"
+        },
+        {
+          "emoji": "🍵",
+          "en": "tea",
+          "te": "టీ",
+          "teSay": "Tee",
+          "hi": "चाय",
+          "hiSay": "Chaay"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🍚",
+          "left": "అన్నం",
+          "right": "चावल"
+        },
+        {
+          "emoji": "🫓",
+          "left": "రొట్టె",
+          "right": "रोटी"
+        },
+        {
+          "emoji": "🍲",
+          "left": "పప్పు",
+          "right": "दाल"
+        },
+        {
+          "emoji": "🥛",
+          "left": "పాలు",
+          "right": "दूध"
+        },
+        {
+          "emoji": "💧",
+          "left": "నీళ్ళు",
+          "right": "पानी"
+        },
+        {
+          "emoji": "🥚",
+          "left": "గుడ్డు",
+          "right": "अंडा"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🍚 rice → ___ (Telugu)",
+          "options": [
+            "నీళ్ళు",
+            "పప్పు",
+            "అన్నం"
+          ],
+          "answer": "అన్నం"
+        },
+        {
+          "text": "🫓 roti → ___ (Hindi)",
+          "options": [
+            "अंडा",
+            "रोटी",
+            "चाय"
+          ],
+          "answer": "रोटी"
+        },
+        {
+          "text": "🍲 dal → ___ (Telugu)",
+          "options": [
+            "పప్పు",
+            "పాలు",
+            "అన్నం"
+          ],
+          "answer": "పప్పు"
+        },
+        {
+          "text": "🥛 milk → ___ (Hindi)",
+          "options": [
+            "मिठाई",
+            "पानी",
+            "दूध"
+          ],
+          "answer": "दूध"
+        },
+        {
+          "text": "💧 water → ___ (Telugu)",
+          "options": [
+            "టీ",
+            "నీళ్ళు",
+            "రొట్టె"
+          ],
+          "answer": "నీళ్ళు"
+        },
+        {
+          "text": "🥚 egg → ___ (Hindi)",
+          "options": [
+            "अंडा",
+            "पानी",
+            "दाल"
+          ],
+          "answer": "अंडा"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read: useful sentences",
+      "lang": "en",
+      "lines": [
+        {
+          "text": "I eat rice and dal.",
+          "lang": "en"
+        },
+        {
+          "text": "నేను అన్నం, పప్పు తింటాను.",
+          "lang": "te",
+          "en": "I eat rice and dal."
+        },
+        {
+          "text": "मैं चावल और दाल खाता हूँ।",
+          "lang": "hi",
+          "en": "I eat rice and dal."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four food words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🍚 What is \"rice\" in Telugu?",
+        "options": [
+          {
+            "label": "నీళ్ళు"
+          },
+          {
+            "label": "పప్పు"
+          },
+          {
+            "label": "అన్నం"
+          }
+        ],
+        "answer": "అన్నం",
+        "hintLadder": [
+          "Think of the picture card for rice.",
+          "The Telugu word begins with అ.",
+          "Say it: Annam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🍚 What is \"rice\" in Hindi?",
+        "options": [
+          {
+            "label": "अंडा"
+          },
+          {
+            "label": "चावल"
+          },
+          {
+            "label": "चाय"
+          }
+        ],
+        "answer": "चावल",
+        "hintLadder": [
+          "Think of the picture card for rice.",
+          "The Hindi word begins with च.",
+          "Say it: Chaaval."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🫓 What is \"roti\" in Telugu?",
+        "options": [
+          {
+            "label": "రొట్టె"
+          },
+          {
+            "label": "పాలు"
+          },
+          {
+            "label": "అన్నం"
+          }
+        ],
+        "answer": "రొట్టె",
+        "hintLadder": [
+          "Think of the picture card for roti.",
+          "The Telugu word begins with ర.",
+          "Say it: Rotte."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does పప్పు (Pappu) mean in English?",
+        "options": [
+          {
+            "label": "sweet"
+          },
+          {
+            "label": "water"
+          },
+          {
+            "label": "dal"
+          }
+        ],
+        "answer": "dal",
+        "hintLadder": [
+          "Say it aloud: Pappu.",
+          "In Hindi it is दाल.",
+          "It begins with \"d\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does दूध (Doodh) mean in English?",
+        "options": [
+          {
+            "label": "tea"
+          },
+          {
+            "label": "milk"
+          },
+          {
+            "label": "roti"
+          }
+        ],
+        "answer": "milk",
+        "hintLadder": [
+          "Say it aloud: Doodh.",
+          "In Telugu it is పాలు.",
+          "It begins with \"m\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does పాలు (Paalu) mean in English?",
+        "options": [
+          {
+            "label": "milk"
+          },
+          {
+            "label": "egg"
+          },
+          {
+            "label": "dal"
+          }
+        ],
+        "answer": "milk",
+        "hintLadder": [
+          "Say it aloud: Paalu.",
+          "In Hindi it is दूध.",
+          "It begins with \"m\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu నీళ్ళు (Neellu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "चावल"
+          },
+          {
+            "label": "मिठाई"
+          },
+          {
+            "label": "पानी"
+          }
+        ],
+        "answer": "पानी",
+        "hintLadder": [
+          "నీళ్ళు means \"water\".",
+          "Think of \"water\" in Hindi.",
+          "Say it: Paanee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi अंडा (Andaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "రొట్టె"
+          },
+          {
+            "label": "గుడ్డు"
+          },
+          {
+            "label": "పాలు"
+          }
+        ],
+        "answer": "గుడ్డు",
+        "hintLadder": [
+          "अंडा means \"egg\".",
+          "Think of \"egg\" in Telugu.",
+          "Say it: Guddu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu గుడ్డు (Guddu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "अंडा"
+          },
+          {
+            "label": "चाय"
+          },
+          {
+            "label": "पानी"
+          }
+        ],
+        "answer": "अंडा",
+        "hintLadder": [
+          "గుడ్డు means \"egg\".",
+          "Think of \"egg\" in Hindi.",
+          "Say it: Andaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🥚 What is \"egg\" in Telugu?",
+        "options": [
+          {
+            "label": "పప్పు"
+          },
+          {
+            "label": "అన్నం"
+          },
+          {
+            "label": "గుడ్డు"
+          }
+        ],
+        "answer": "గుడ్డు",
+        "hintLadder": [
+          "Think of the picture card for egg.",
+          "The Telugu word begins with గ.",
+          "Say it: Guddu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does मिठाई (Mithaaee) mean in English?",
+        "options": [
+          {
+            "label": "milk"
+          },
+          {
+            "label": "sweet"
+          },
+          {
+            "label": "egg"
+          }
+        ],
+        "answer": "sweet",
+        "hintLadder": [
+          "Say it aloud: Mithaaee.",
+          "In Telugu it is మిఠాయి.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu రొట్టె (Rotte) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "रोटी"
+          },
+          {
+            "label": "दाल"
+          },
+          {
+            "label": "चाय"
+          }
+        ],
+        "answer": "रोटी",
+        "hintLadder": [
+          "రొట్టె means \"roti\".",
+          "Think of \"roti\" in Hindi.",
+          "Say it: Rotee."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🍵 What is \"tea\" in Hindi?",
+        "options": [
+          {
+            "label": "पानी"
+          },
+          {
+            "label": "दाल"
+          },
+          {
+            "label": "चाय"
+          }
+        ],
+        "answer": "चाय",
+        "hintLadder": [
+          "Think of the picture card for tea.",
+          "The Hindi word begins with च.",
+          "Say it: Chaay."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi दाल (Daal) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "మిఠాయి"
+          },
+          {
+            "label": "పప్పు"
+          },
+          {
+            "label": "అన్నం"
+          }
+        ],
+        "answer": "పప్పు",
+        "hintLadder": [
+          "दाल means \"dal\".",
+          "Think of \"dal\" in Telugu.",
+          "Say it: Pappu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four food words in all three languages.",
+  "revisionCard": {
+    "summary": "rice అన్నం चावल, roti రొట్టె रोटी, milk పాలు दूध, water నీళ్ళు पानी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 90
+}

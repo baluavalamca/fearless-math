@@ -109,6 +109,30 @@ spaced revision as maths:
   tenses, persons, idioms, parts of a letter, sandhi / समास, prefixes and suffixes, case endings
   (విభక్తులు, कारक), kinds of sentences, verbs with and without an object, proverbs, correct spelling.
 
+## Study kit in every lesson (maths too)
+
+- **📖 Hard words**: up to 8 hard words of the lesson with how to say them, the meaning in English · తెలుగు ·
+  हिंदी, **≈ similar words** and **↔ opposite words**, a picture when the word is a thing, and voice. Robo chooses
+  them; a second strict "language teacher" pass removes any similar / opposite word that is not a true match;
+  Telugu / Hindi meanings come from Sarvam Translate when a key is saved. Without the AI tutor, the lesson's own
+  key words show. `electron/lessonKit.js`, `src/components/StudyKit.tsx`.
+- **📝 Test paper**: fill in the blanks and MCQ (1 mark), short answers / SAQ (3 marks) and long answers / LAQ
+  (5 marks), CBSE style. **✨ Robo's paper** is written from the lesson (Homework's paper builder and checker);
+  **📄 Quick paper** is made offline from the lesson itself (`src/flow/offlinePaper.ts`). Answer on screen
+  (Telugu / Hindi typing for language lessons): fill-ins and MCQ are marked at once, written answers by Robo
+  against the model answer (half marks, one line of feedback) or by the child. **⬇️ Question paper / With
+  answers** as A4 PDF, and **🖨️ Print**. Tries are kept per lesson.
+
+## Three languages at once (English · తెలుగు · हिंदी)
+
+`docs/THREE-LANGUAGES.md`: 32 everyday topics every child should know (Cambridge Young Learners / CEFR A1–A2
+themes plus safety language), taught in all three languages on the same screen: greetings, numbers, colours,
+shapes, body, family, feelings, clothes, food, fruits, vegetables, animals, birds, home, school, transport,
+nature, days (Level 1); introducing yourself, months, time words, places, jobs, weather, directions, actions,
+describing words, questions, my day, shopping and money, health, help and safety with 112 (Level 2). Every word
+with picture, three spellings, pronunciation and voice; practice in every direction (English ↔ Telugu ↔ Hindi);
+all lesson features. Word lists `tools/pp/trilingual.js`, generator `tools/pp/tri-lesson.js`.
+
 ## In every subject lesson
 
 - **🔊 Read this page** on every lesson screen reads all of its text aloud, English, Telugu and Hindi each in

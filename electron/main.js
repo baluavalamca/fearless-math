@@ -11,6 +11,7 @@ const mistakeFamilies = require("./mistakeFamilies");
 const homework = require("./homeworkService");
 const chapters = require("./chapterLessons");
 const more = require("./moreContent");
+const kit = require("./lessonKit");
 
 // Some Windows GPU driver / virtual-display combinations leave the Chromium
 // compositor unable to flush a frame to the actual window surface — the DOM
@@ -451,6 +452,47 @@ function registerIpc() {
     try { return await more.moreQuestions(c, Math.min(Math.max(Number(n) || 6, 3), 10), Number(seed) || Date.now(), { callProvider: ai.callProvider, extractJson: ai.extractJson, model: ai.studyModel() }); }
     catch (e) { return { ok: false, reason: String(e && e.message || e).slice(0, 200) }; }
   });
+  // Study kit for any lesson: hard words and a test paper (cached per lesson; only lesson text is sent).
+  const kitStore = kit.store(path.join(app.getPath("userData"), "lesson-kits"));
+  const kitDeps = () => ({ callProvider: ai.callProvider, extractJson: ai.extractJson, model: ai.studyModel(),
+    translate: media.hasSarvamKey() ? media.sarvamTranslate : undefined, usable: ai.isUsable() });
+  ipcMain.handle("kit:get", (_e, { conceptId }) => {
+    const k = kitStore.get(conceptId);
+    return { hardWords: k.hardWords || null, paper: k.paper || null, attempts: (k.attempts || []).slice(-10), aiOn: ai.isUsable() };
+  });
+  ipcMain.handle("kit:hardWords", async (_e, { conceptId }) => {
+    const c = resolveConcept(conceptId);
+    if (!c) return { ok: false, reason: "unknown" };
+    if (!ai.isUsable()) return { ok: false, reason: "disabled" };
+    try {
+      const r = await kit.makeHardWords(c, kitDeps());
+      if (r.ok) kitStore.set(conceptId, { hardWords: { words: r.words, at: new Date().toISOString() } });
+      return r;
+    } catch (e) { return { ok: false, reason: String(e && e.message || e).slice(0, 200) }; }
+  });
+  ipcMain.handle("kit:paper", async (_e, { conceptId, counts }) => {
+    const c = resolveConcept(conceptId);
+    if (!c) return { ok: false, reason: "unknown" };
+    if (!ai.isUsable()) return { ok: false, reason: "disabled" };
+    try {
+      const r = await kit.makePaper(c, kitDeps(), counts);
+      if (r.ok) kitStore.set(conceptId, { paper: r.paper });
+      return r;
+    } catch (e) { return { ok: false, reason: String(e && e.message || e).slice(0, 200) }; }
+  });
+  ipcMain.handle("kit:mark", async (_e, { conceptId, questions, answers }) => {
+    const c = resolveConcept(conceptId);
+    if (!c) return { ok: false, reason: "unknown" };
+    const r = await kit.markPaper(c, Array.isArray(questions) ? questions.slice(0, 40) : [], answers || {}, kitDeps());
+    return r;
+  });
+  ipcMain.handle("kit:saveAttempt", (_e, { conceptId, attempt }) => {
+    const k = kitStore.get(conceptId);
+    const attempts = [...(k.attempts || []), { ...attempt, at: new Date().toISOString() }].slice(-20);
+    kitStore.set(conceptId, { attempts });
+    return { ok: true };
+  });
+
   ipcMain.handle("chapter:remove", (_e, id) => {
     if (!/^ncert-[a-z0-9]+-\d+$/.test(String(id))) return { ok: false };
     removeUserConcept(id); content.concepts.delete(id);
@@ -637,6 +679,21 @@ function registerIpc() {
     fs.writeFileSync(filePath, pdf);
     savedPdfs.add(filePath);
     return { ok: true, path: filePath };
+  }));
+  /* ---- Print a renderer-built HTML document (system print dialog) ---- */
+  ipcMain.handle("pdf:print", safe(async (_e, { html }) => {
+    if (typeof html !== "string" || html.length > 20_000_000) return { ok: false, reason: "bad-html" };
+    const tmp = path.join(app.getPath("temp"), `fearlessmath-print-${Date.now()}.html`);
+    fs.writeFileSync(tmp, html, "utf8");
+    const w = new BrowserWindow({ show: false, webPreferences: { sandbox: true, javascript: false } });
+    try {
+      await w.loadFile(tmp);
+      const ok = await new Promise((resolve) => w.webContents.print({ silent: false, printBackground: true }, (success) => resolve(success)));
+      return { ok };
+    } finally {
+      w.destroy();
+      try { fs.unlinkSync(tmp); } catch { /* temp file already gone */ }
+    }
   }));
   ipcMain.handle("pdf:open", async (_e, p) => {
     if (!savedPdfs.has(p)) return { ok: false };

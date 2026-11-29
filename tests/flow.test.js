@@ -116,7 +116,7 @@ t("cls must be PP1 or PP2 on a grade 0 lesson", () => {
 });
 t("the PP builder is in step with the lessons on disk", () => {
   const dir = path.join(__dirname, "..", "content-packs", "cbse-subjects-en-v1", "concepts");
-  const read = () => fs.readdirSync(dir).filter((f) => /^(evs|eng|tel|hin)-0[0-2]-/.test(f)).map((f) => fs.readFileSync(path.join(dir, f), "utf8")).join("");
+  const read = () => fs.readdirSync(dir).filter((f) => /^((evs|eng|tel|hin)-0[0-5]|tri)-/.test(f)).map((f) => fs.readFileSync(path.join(dir, f), "utf8")).join("");
   const before = read();
   execFileSync(process.execPath, [path.join(__dirname, "..", "tools", "pp", "build.js")]);
   assert.strictEqual(read(), before, "run node tools/pp/build.js and keep its output");
@@ -167,6 +167,33 @@ t("Robo's examples drop links and empty cards; only lesson text is sent", () => 
   const lesson = require("../content-packs/cbse-subjects-en-v1/concepts/evs-00-animals.json");
   const p = more.buildQuestionsPrompt(lesson, 6);
   assert.ok(/Animals Around Us/.test(p) && /PP1|pre-primary/.test(p) && !/data:/.test(p));
+});
+
+t("Three Languages: every lesson in docs/THREE-LANGUAGES.md exists, each word in all three scripts", () => {
+  const { concepts } = loadPacks(path.join(__dirname, "..", "content-packs"));
+  const tri = [...concepts.values()].filter((c) => c.subject === "trilingual");
+  const doc = fs.readFileSync(path.join(__dirname, "..", "docs", "THREE-LANGUAGES.md"), "utf8");
+  const rows = doc.split(/\r?\n/).filter((l) => /^\| \d+ \|/.test(l));
+  assert.strictEqual(tri.length, rows.length);
+  for (const c of tri) for (const w of c.steps.find((x) => x.kind === "cards").items) {
+    assert.ok(/[ఀ-౿]/.test(w.te) && /[ऀ-ॿ]/.test(w.hi) && /[A-Za-z]/.test(w.en), c.id + " " + w.en);
+    assert.ok(w.teSay && w.hiSay, c.id + " pronunciation");
+  }
+});
+t("study kit: hard words keep only the lesson language's script; the paper uses CBSE marks", () => {
+  const kit = require("../electron/lessonKit");
+  const words = kit.cleanHardWords({ words: [
+    { word: "nutrients", meaning: "food parts we need", similar: ["nourishment", "పోషకాలు"], opposite: [] },
+    { word: "పోషకాలు", meaning: "wrong script for an English lesson" },
+  ] }, "en");
+  assert.strictEqual(words.length, 1);
+  assert.deepStrictEqual(words[0].similar.map((x) => x.word), ["nourishment"]);
+  const te = kit.cleanHardWords({ words: [{ word: "అయస్కాంతం", meaning: "magnet", similar: ["చుంబకం"], opposite: [] }] }, "te");
+  assert.strictEqual(te[0].pronunciation, "Ayaskaantam");
+  const sci = require("../content-packs/cbse-subjects-en-v1/concepts/sci-06-mindful-eating.json");
+  assert.strictEqual(kit.langOf(sci), "en");
+  assert.deepStrictEqual(kit.COUNTS(sci), { fill: 4, mcq: 6, short: 3, long: 2 });
+  assert.ok(!/hintLadder/.test(kit.material(sci)), "practice is not sent as study material");
 });
 
 console.log("\nflow.syllabus");
@@ -263,6 +290,14 @@ t("Telugu / Hindi words keep only checked script, with pronunciation computed, n
   assert.ok(!("te" in p) && !("hi" in p), "unsure or wrong-script words are left out");
   chapters.applyWordCheck(L, null);
   assert.ok(!("te" in L.steps[0].words[0]), "no second look: words are left out, not shown unchecked");
+});
+
+ta("study kit: fill-in and MCQ are marked here; written answers wait for Robo or the child", async () => {
+  const kit = require("../electron/lessonKit");
+  const c = require("../content-packs/cbse-subjects-en-v1/concepts/hin-00-greetings.json");
+  const qs = [{ id: "a", type: "mcq", q: "q", options: ["x", "y"], answer: "x", marks: 1 }, { id: "b", type: "fill", q: "_____", answer: "नमस्ते", marks: 1 }, { id: "c", type: "short", q: "q", answer: "m", marks: 3 }];
+  const r = await kit.markPaper(c, qs, { a: "x", b: "namaste", c: "my answer" }, { usable: false });
+  assert.deepStrictEqual(r.results.map((x) => x.score), [1, 1, null]);
 });
 
 Promise.all(pending).then(() => console.log(`\n${passed} flow tests passed`));

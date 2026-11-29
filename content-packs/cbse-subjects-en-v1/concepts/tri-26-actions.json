@@ -1,0 +1,644 @@
+{
+  "id": "tri-26-actions",
+  "subject": "trilingual",
+  "name": "Action Words · క్రియలు · क्रियाएँ",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Eat, drink, sleep, run, read, write, play and sing in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "తిను",
+          "lang": "te",
+          "say": "Tinu",
+          "en": "eat",
+          "emoji": "😋"
+        },
+        {
+          "text": "खाना",
+          "lang": "hi",
+          "say": "Khaanaa",
+          "en": "eat"
+        },
+        {
+          "text": "తాగు",
+          "lang": "te",
+          "say": "Taagu",
+          "en": "drink",
+          "emoji": "🥤"
+        },
+        {
+          "text": "पीना",
+          "lang": "hi",
+          "say": "Peenaa",
+          "en": "drink"
+        },
+        {
+          "text": "నిద్రపో",
+          "lang": "te",
+          "say": "Nidrapō",
+          "en": "sleep",
+          "emoji": "😴"
+        },
+        {
+          "text": "सोना",
+          "lang": "hi",
+          "say": "Sonaa",
+          "en": "sleep"
+        },
+        {
+          "text": "పరుగెత్తు",
+          "lang": "te",
+          "say": "Parugettu",
+          "en": "run",
+          "emoji": "🏃"
+        },
+        {
+          "text": "दौड़ना",
+          "lang": "hi",
+          "say": "Daurnaa",
+          "en": "run"
+        },
+        {
+          "text": "చదువు",
+          "lang": "te",
+          "say": "Chaduvu",
+          "en": "read",
+          "emoji": "📖"
+        },
+        {
+          "text": "पढ़ना",
+          "lang": "hi",
+          "say": "Parhnaa",
+          "en": "read"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say what you like to do.",
+      "examples": [
+        {
+          "text": "I like to play.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నాకు ఆడటం ఇష్టం.",
+          "lang": "te",
+          "say": "Naaku aadatam ishtam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मुझे खेलना पसंद है।",
+          "lang": "hi",
+          "say": "Mujhe khelnaa pasand hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "I like to read.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నాకు చదవటం ఇష్టం.",
+          "lang": "te",
+          "say": "Naaku chadavatam ishtam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मुझे पढ़ना पसंद है।",
+          "lang": "hi",
+          "say": "Mujhe parhnaa pasand hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "😋",
+          "en": "eat",
+          "te": "తిను",
+          "teSay": "Tinu",
+          "hi": "खाना",
+          "hiSay": "Khaanaa"
+        },
+        {
+          "emoji": "🥤",
+          "en": "drink",
+          "te": "తాగు",
+          "teSay": "Taagu",
+          "hi": "पीना",
+          "hiSay": "Peenaa"
+        },
+        {
+          "emoji": "😴",
+          "en": "sleep",
+          "te": "నిద్రపో",
+          "teSay": "Nidrapō",
+          "hi": "सोना",
+          "hiSay": "Sonaa"
+        },
+        {
+          "emoji": "🏃",
+          "en": "run",
+          "te": "పరుగెత్తు",
+          "teSay": "Parugettu",
+          "hi": "दौड़ना",
+          "hiSay": "Daurnaa"
+        },
+        {
+          "emoji": "📖",
+          "en": "read",
+          "te": "చదువు",
+          "teSay": "Chaduvu",
+          "hi": "पढ़ना",
+          "hiSay": "Parhnaa"
+        },
+        {
+          "emoji": "✍️",
+          "en": "write",
+          "te": "రాయి",
+          "teSay": "Raayi",
+          "hi": "लिखना",
+          "hiSay": "Likhnaa"
+        },
+        {
+          "emoji": "⚽",
+          "en": "play",
+          "te": "ఆడు",
+          "teSay": "Aadu",
+          "hi": "खेलना",
+          "hiSay": "Khelnaa"
+        },
+        {
+          "emoji": "🎤",
+          "en": "sing",
+          "te": "పాడు",
+          "teSay": "Paadu",
+          "hi": "गाना",
+          "hiSay": "Gaanaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "😋",
+          "left": "తిను",
+          "right": "खाना"
+        },
+        {
+          "emoji": "🥤",
+          "left": "తాగు",
+          "right": "पीना"
+        },
+        {
+          "emoji": "😴",
+          "left": "నిద్రపో",
+          "right": "सोना"
+        },
+        {
+          "emoji": "🏃",
+          "left": "పరుగెత్తు",
+          "right": "दौड़ना"
+        },
+        {
+          "emoji": "📖",
+          "left": "చదువు",
+          "right": "पढ़ना"
+        },
+        {
+          "emoji": "✍️",
+          "left": "రాయి",
+          "right": "लिखना"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "😋 eat → ___ (Telugu)",
+          "options": [
+            "చదువు",
+            "నిద్రపో",
+            "తిను"
+          ],
+          "answer": "తిను"
+        },
+        {
+          "text": "🥤 drink → ___ (Hindi)",
+          "options": [
+            "लिखना",
+            "पीना",
+            "गाना"
+          ],
+          "answer": "पीना"
+        },
+        {
+          "text": "😴 sleep → ___ (Telugu)",
+          "options": [
+            "నిద్రపో",
+            "పరుగెత్తు",
+            "తిను"
+          ],
+          "answer": "నిద్రపో"
+        },
+        {
+          "text": "🏃 run → ___ (Hindi)",
+          "options": [
+            "खेलना",
+            "पढ़ना",
+            "दौड़ना"
+          ],
+          "answer": "दौड़ना"
+        },
+        {
+          "text": "📖 read → ___ (Telugu)",
+          "options": [
+            "పాడు",
+            "చదువు",
+            "తాగు"
+          ],
+          "answer": "చదువు"
+        },
+        {
+          "text": "✍️ write → ___ (Hindi)",
+          "options": [
+            "लिखना",
+            "पढ़ना",
+            "सोना"
+          ],
+          "answer": "लिखना"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four action words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "😋 What is \"eat\" in Telugu?",
+        "options": [
+          {
+            "label": "చదువు"
+          },
+          {
+            "label": "నిద్రపో"
+          },
+          {
+            "label": "తిను"
+          }
+        ],
+        "answer": "తిను",
+        "hintLadder": [
+          "Think of the picture card for eat.",
+          "The Telugu word begins with త.",
+          "Say it: Tinu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "😋 What is \"eat\" in Hindi?",
+        "options": [
+          {
+            "label": "लिखना"
+          },
+          {
+            "label": "खाना"
+          },
+          {
+            "label": "गाना"
+          }
+        ],
+        "answer": "खाना",
+        "hintLadder": [
+          "Think of the picture card for eat.",
+          "The Hindi word begins with ख.",
+          "Say it: Khaanaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🥤 What is \"drink\" in Telugu?",
+        "options": [
+          {
+            "label": "తాగు"
+          },
+          {
+            "label": "పరుగెత్తు"
+          },
+          {
+            "label": "తిను"
+          }
+        ],
+        "answer": "తాగు",
+        "hintLadder": [
+          "Think of the picture card for drink.",
+          "The Telugu word begins with త.",
+          "Say it: Taagu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నిద్రపో (Nidrapō) mean in English?",
+        "options": [
+          {
+            "label": "play"
+          },
+          {
+            "label": "read"
+          },
+          {
+            "label": "sleep"
+          }
+        ],
+        "answer": "sleep",
+        "hintLadder": [
+          "Say it aloud: Nidrapō.",
+          "In Hindi it is सोना.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does दौड़ना (Daurnaa) mean in English?",
+        "options": [
+          {
+            "label": "sing"
+          },
+          {
+            "label": "run"
+          },
+          {
+            "label": "drink"
+          }
+        ],
+        "answer": "run",
+        "hintLadder": [
+          "Say it aloud: Daurnaa.",
+          "In Telugu it is పరుగెత్తు.",
+          "It begins with \"r\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does పరుగెత్తు (Parugettu) mean in English?",
+        "options": [
+          {
+            "label": "run"
+          },
+          {
+            "label": "write"
+          },
+          {
+            "label": "sleep"
+          }
+        ],
+        "answer": "run",
+        "hintLadder": [
+          "Say it aloud: Parugettu.",
+          "In Hindi it is दौड़ना.",
+          "It begins with \"r\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu చదువు (Chaduvu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "खाना"
+          },
+          {
+            "label": "खेलना"
+          },
+          {
+            "label": "पढ़ना"
+          }
+        ],
+        "answer": "पढ़ना",
+        "hintLadder": [
+          "చదువు means \"read\".",
+          "Think of \"read\" in Hindi.",
+          "Say it: Parhnaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi लिखना (Likhnaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "తాగు"
+          },
+          {
+            "label": "రాయి"
+          },
+          {
+            "label": "పరుగెత్తు"
+          }
+        ],
+        "answer": "రాయి",
+        "hintLadder": [
+          "लिखना means \"write\".",
+          "Think of \"write\" in Telugu.",
+          "Say it: Raayi."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu రాయి (Raayi) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "लिखना"
+          },
+          {
+            "label": "गाना"
+          },
+          {
+            "label": "पढ़ना"
+          }
+        ],
+        "answer": "लिखना",
+        "hintLadder": [
+          "రాయి means \"write\".",
+          "Think of \"write\" in Hindi.",
+          "Say it: Likhnaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "✍️ What is \"write\" in Telugu?",
+        "options": [
+          {
+            "label": "నిద్రపో"
+          },
+          {
+            "label": "తిను"
+          },
+          {
+            "label": "రాయి"
+          }
+        ],
+        "answer": "రాయి",
+        "hintLadder": [
+          "Think of the picture card for write.",
+          "The Telugu word begins with ర.",
+          "Say it: Raayi."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does खेलना (Khelnaa) mean in English?",
+        "options": [
+          {
+            "label": "run"
+          },
+          {
+            "label": "play"
+          },
+          {
+            "label": "write"
+          }
+        ],
+        "answer": "play",
+        "hintLadder": [
+          "Say it aloud: Khelnaa.",
+          "In Telugu it is ఆడు.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu తాగు (Taagu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "पीना"
+          },
+          {
+            "label": "सोना"
+          },
+          {
+            "label": "गाना"
+          }
+        ],
+        "answer": "पीना",
+        "hintLadder": [
+          "తాగు means \"drink\".",
+          "Think of \"drink\" in Hindi.",
+          "Say it: Peenaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🎤 What is \"sing\" in Hindi?",
+        "options": [
+          {
+            "label": "पढ़ना"
+          },
+          {
+            "label": "सोना"
+          },
+          {
+            "label": "गाना"
+          }
+        ],
+        "answer": "गाना",
+        "hintLadder": [
+          "Think of the picture card for sing.",
+          "The Hindi word begins with ग.",
+          "Say it: Gaanaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi सोना (Sonaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "ఆడు"
+          },
+          {
+            "label": "నిద్రపో"
+          },
+          {
+            "label": "తిను"
+          }
+        ],
+        "answer": "నిద్రపో",
+        "hintLadder": [
+          "सोना means \"sleep\".",
+          "Think of \"sleep\" in Telugu.",
+          "Say it: Nidrapō."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four action words in all three languages.",
+  "revisionCard": {
+    "summary": "eat తిను खाना, drink తాగు पीना, read చదువు पढ़ना, write రాయి लिखना, play ఆడు खेलना.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 260
+}

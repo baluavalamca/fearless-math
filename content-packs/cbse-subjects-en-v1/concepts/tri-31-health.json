@@ -1,0 +1,656 @@
+{
+  "id": "tri-31-health",
+  "subject": "trilingual",
+  "name": "Health · ఆరోగ్యం · स्वास्थ्य",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Telling someone you are unwell, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "జ్వరం",
+          "lang": "te",
+          "say": "Jvaram",
+          "en": "fever",
+          "emoji": "🤒"
+        },
+        {
+          "text": "बुखार",
+          "lang": "hi",
+          "say": "Bukhaar",
+          "en": "fever"
+        },
+        {
+          "text": "దగ్గు",
+          "lang": "te",
+          "say": "Daggu",
+          "en": "cough"
+        },
+        {
+          "text": "खाँसी",
+          "lang": "hi",
+          "say": "Khaansee",
+          "en": "cough"
+        },
+        {
+          "text": "తలనొప్పి",
+          "lang": "te",
+          "say": "Talanoppi",
+          "en": "headache"
+        },
+        {
+          "text": "सिरदर्द",
+          "lang": "hi",
+          "say": "Sirdard",
+          "en": "headache"
+        },
+        {
+          "text": "కడుపునొప్పి",
+          "lang": "te",
+          "say": "Kadupunoppi",
+          "en": "stomach ache"
+        },
+        {
+          "text": "पेटदर्द",
+          "lang": "hi",
+          "say": "Petdard",
+          "en": "stomach ache"
+        },
+        {
+          "text": "వైద్యుడు",
+          "lang": "te",
+          "say": "Vaidyudu",
+          "en": "doctor",
+          "emoji": "🧑‍⚕️"
+        },
+        {
+          "text": "डॉक्टर",
+          "lang": "hi",
+          "say": "Daktar",
+          "en": "doctor"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Tell an elder when you are not well.",
+      "examples": [
+        {
+          "text": "I am not well.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నాకు ఒంట్లో బాగాలేదు.",
+          "lang": "te",
+          "say": "Naaku ontlō baagaalēdu.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मेरी तबीयत ठीक नहीं है।",
+          "lang": "hi",
+          "say": "Meree tabeeyat theek naheen hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "I have a fever.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నాకు జ్వరంగా ఉంది.",
+          "lang": "te",
+          "say": "Naaku jvarangaa undi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मुझे बुखार है।",
+          "lang": "hi",
+          "say": "Mujhe bukhaar hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🤒",
+          "en": "fever",
+          "te": "జ్వరం",
+          "teSay": "Jvaram",
+          "hi": "बुखार",
+          "hiSay": "Bukhaar"
+        },
+        {
+          "en": "cough",
+          "te": "దగ్గు",
+          "teSay": "Daggu",
+          "hi": "खाँसी",
+          "hiSay": "Khaansee"
+        },
+        {
+          "en": "headache",
+          "te": "తలనొప్పి",
+          "teSay": "Talanoppi",
+          "hi": "सिरदर्द",
+          "hiSay": "Sirdard"
+        },
+        {
+          "en": "stomach ache",
+          "te": "కడుపునొప్పి",
+          "teSay": "Kadupunoppi",
+          "hi": "पेटदर्द",
+          "hiSay": "Petdard"
+        },
+        {
+          "emoji": "🧑‍⚕️",
+          "en": "doctor",
+          "te": "వైద్యుడు",
+          "teSay": "Vaidyudu",
+          "hi": "डॉक्टर",
+          "hiSay": "Daktar"
+        },
+        {
+          "emoji": "💊",
+          "en": "medicine",
+          "te": "మందు",
+          "teSay": "Mandu",
+          "hi": "दवाई",
+          "hiSay": "Davaaee"
+        },
+        {
+          "emoji": "🛌",
+          "en": "rest",
+          "te": "విశ్రాంతి",
+          "teSay": "Vishraanti",
+          "hi": "आराम",
+          "hiSay": "Aaraam"
+        },
+        {
+          "emoji": "🏥",
+          "en": "hospital",
+          "te": "ఆసుపత్రి",
+          "teSay": "Aasupatri",
+          "hi": "अस्पताल",
+          "hiSay": "Aspataal"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🤒",
+          "left": "జ్వరం",
+          "right": "बुखार"
+        },
+        {
+          "left": "దగ్గు",
+          "right": "खाँसी"
+        },
+        {
+          "left": "తలనొప్పి",
+          "right": "सिरदर्द"
+        },
+        {
+          "left": "కడుపునొప్పి",
+          "right": "पेटदर्द"
+        },
+        {
+          "emoji": "🧑‍⚕️",
+          "left": "వైద్యుడు",
+          "right": "डॉक्टर"
+        },
+        {
+          "emoji": "💊",
+          "left": "మందు",
+          "right": "दवाई"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🤒 fever → ___ (Telugu)",
+          "options": [
+            "వైద్యుడు",
+            "తలనొప్పి",
+            "జ్వరం"
+          ],
+          "answer": "జ్వరం"
+        },
+        {
+          "text": "cough → ___ (Hindi)",
+          "options": [
+            "दवाई",
+            "खाँसी",
+            "अस्पताल"
+          ],
+          "answer": "खाँसी"
+        },
+        {
+          "text": "headache → ___ (Telugu)",
+          "options": [
+            "తలనొప్పి",
+            "కడుపునొప్పి",
+            "జ్వరం"
+          ],
+          "answer": "తలనొప్పి"
+        },
+        {
+          "text": "stomach ache → ___ (Hindi)",
+          "options": [
+            "आराम",
+            "डॉक्टर",
+            "पेटदर्द"
+          ],
+          "answer": "पेटदर्द"
+        },
+        {
+          "text": "🧑‍⚕️ doctor → ___ (Telugu)",
+          "options": [
+            "ఆసుపత్రి",
+            "వైద్యుడు",
+            "దగ్గు"
+          ],
+          "answer": "వైద్యుడు"
+        },
+        {
+          "text": "💊 medicine → ___ (Hindi)",
+          "options": [
+            "दवाई",
+            "डॉक्टर",
+            "सिरदर्द"
+          ],
+          "answer": "दवाई"
+        }
+      ]
+    },
+    {
+      "kind": "read",
+      "title": "Read: useful sentences",
+      "lang": "en",
+      "lines": [
+        {
+          "text": "Please call the doctor.",
+          "lang": "en"
+        },
+        {
+          "text": "దయచేసి వైద్యుడిని పిలవండి.",
+          "lang": "te",
+          "en": "Please call the doctor."
+        },
+        {
+          "text": "कृपया डॉक्टर को बुलाइए।",
+          "lang": "hi",
+          "en": "Please call the doctor."
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four health words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🤒 What is \"fever\" in Telugu?",
+        "options": [
+          {
+            "label": "వైద్యుడు"
+          },
+          {
+            "label": "తలనొప్పి"
+          },
+          {
+            "label": "జ్వరం"
+          }
+        ],
+        "answer": "జ్వరం",
+        "hintLadder": [
+          "Think of the picture card for fever.",
+          "The Telugu word begins with జ.",
+          "Say it: Jvaram."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🤒 What is \"fever\" in Hindi?",
+        "options": [
+          {
+            "label": "दवाई"
+          },
+          {
+            "label": "बुखार"
+          },
+          {
+            "label": "अस्पताल"
+          }
+        ],
+        "answer": "बुखार",
+        "hintLadder": [
+          "Think of the picture card for fever.",
+          "The Hindi word begins with ब.",
+          "Say it: Bukhaar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "What is \"cough\" in Telugu?",
+        "options": [
+          {
+            "label": "దగ్గు"
+          },
+          {
+            "label": "కడుపునొప్పి"
+          },
+          {
+            "label": "జ్వరం"
+          }
+        ],
+        "answer": "దగ్గు",
+        "hintLadder": [
+          "Think of the picture card for cough.",
+          "The Telugu word begins with ద.",
+          "Say it: Daggu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does తలనొప్పి (Talanoppi) mean in English?",
+        "options": [
+          {
+            "label": "rest"
+          },
+          {
+            "label": "doctor"
+          },
+          {
+            "label": "headache"
+          }
+        ],
+        "answer": "headache",
+        "hintLadder": [
+          "Say it aloud: Talanoppi.",
+          "In Hindi it is सिरदर्द.",
+          "It begins with \"h\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does पेटदर्द (Petdard) mean in English?",
+        "options": [
+          {
+            "label": "hospital"
+          },
+          {
+            "label": "stomach ache"
+          },
+          {
+            "label": "cough"
+          }
+        ],
+        "answer": "stomach ache",
+        "hintLadder": [
+          "Say it aloud: Petdard.",
+          "In Telugu it is కడుపునొప్పి.",
+          "It begins with \"s\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కడుపునొప్పి (Kadupunoppi) mean in English?",
+        "options": [
+          {
+            "label": "stomach ache"
+          },
+          {
+            "label": "medicine"
+          },
+          {
+            "label": "headache"
+          }
+        ],
+        "answer": "stomach ache",
+        "hintLadder": [
+          "Say it aloud: Kadupunoppi.",
+          "In Hindi it is पेटदर्द.",
+          "It begins with \"s\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu వైద్యుడు (Vaidyudu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बुखार"
+          },
+          {
+            "label": "आराम"
+          },
+          {
+            "label": "डॉक्टर"
+          }
+        ],
+        "answer": "डॉक्टर",
+        "hintLadder": [
+          "వైద్యుడు means \"doctor\".",
+          "Think of \"doctor\" in Hindi.",
+          "Say it: Daktar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi दवाई (Davaaee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "దగ్గు"
+          },
+          {
+            "label": "మందు"
+          },
+          {
+            "label": "కడుపునొప్పి"
+          }
+        ],
+        "answer": "మందు",
+        "hintLadder": [
+          "दवाई means \"medicine\".",
+          "Think of \"medicine\" in Telugu.",
+          "Say it: Mandu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu మందు (Mandu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दवाई"
+          },
+          {
+            "label": "अस्पताल"
+          },
+          {
+            "label": "डॉक्टर"
+          }
+        ],
+        "answer": "दवाई",
+        "hintLadder": [
+          "మందు means \"medicine\".",
+          "Think of \"medicine\" in Hindi.",
+          "Say it: Davaaee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "💊 What is \"medicine\" in Telugu?",
+        "options": [
+          {
+            "label": "తలనొప్పి"
+          },
+          {
+            "label": "జ్వరం"
+          },
+          {
+            "label": "మందు"
+          }
+        ],
+        "answer": "మందు",
+        "hintLadder": [
+          "Think of the picture card for medicine.",
+          "The Telugu word begins with మ.",
+          "Say it: Mandu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does आराम (Aaraam) mean in English?",
+        "options": [
+          {
+            "label": "stomach ache"
+          },
+          {
+            "label": "rest"
+          },
+          {
+            "label": "medicine"
+          }
+        ],
+        "answer": "rest",
+        "hintLadder": [
+          "Say it aloud: Aaraam.",
+          "In Telugu it is విశ్రాంతి.",
+          "It begins with \"r\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu దగ్గు (Daggu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "खाँसी"
+          },
+          {
+            "label": "सिरदर्द"
+          },
+          {
+            "label": "अस्पताल"
+          }
+        ],
+        "answer": "खाँसी",
+        "hintLadder": [
+          "దగ్గు means \"cough\".",
+          "Think of \"cough\" in Hindi.",
+          "Say it: Khaansee."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🏥 What is \"hospital\" in Hindi?",
+        "options": [
+          {
+            "label": "डॉक्टर"
+          },
+          {
+            "label": "सिरदर्द"
+          },
+          {
+            "label": "अस्पताल"
+          }
+        ],
+        "answer": "अस्पताल",
+        "hintLadder": [
+          "Think of the picture card for hospital.",
+          "The Hindi word begins with अ.",
+          "Say it: Aspataal."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi सिरदर्द (Sirdard) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "విశ్రాంతి"
+          },
+          {
+            "label": "తలనొప్పి"
+          },
+          {
+            "label": "జ్వరం"
+          }
+        ],
+        "answer": "తలనొప్పి",
+        "hintLadder": [
+          "सिरदर्द means \"headache\".",
+          "Think of \"headache\" in Telugu.",
+          "Say it: Talanoppi."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four health words in all three languages.",
+  "revisionCard": {
+    "summary": "fever జ్వరం बुखार, cough దగ్గు खाँसी, medicine మందు दवाई, doctor వైద్యుడు डॉक्टर.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 310
+}

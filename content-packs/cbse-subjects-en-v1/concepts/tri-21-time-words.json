@@ -1,0 +1,636 @@
+{
+  "id": "tri-21-time-words",
+  "subject": "trilingual",
+  "name": "Time Words · సమయం · समय",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Today, tomorrow, yesterday, morning, night and more, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "ఈ రోజు",
+          "lang": "te",
+          "say": "Ee rōju",
+          "en": "today"
+        },
+        {
+          "text": "आज",
+          "lang": "hi",
+          "say": "Aaj",
+          "en": "today"
+        },
+        {
+          "text": "రేపు",
+          "lang": "te",
+          "say": "Rēpu",
+          "en": "tomorrow"
+        },
+        {
+          "text": "कल (आने वाला)",
+          "lang": "hi",
+          "say": "Kal (aane vaalaa)",
+          "en": "tomorrow"
+        },
+        {
+          "text": "నిన్న",
+          "lang": "te",
+          "say": "Ninna",
+          "en": "yesterday"
+        },
+        {
+          "text": "कल (बीता हुआ)",
+          "lang": "hi",
+          "say": "Kal (beetaa huaa)",
+          "en": "yesterday"
+        },
+        {
+          "text": "ఉదయం",
+          "lang": "te",
+          "say": "Udayam",
+          "en": "morning",
+          "emoji": "🌄"
+        },
+        {
+          "text": "सुबह",
+          "lang": "hi",
+          "say": "Subah",
+          "en": "morning"
+        },
+        {
+          "text": "మధ్యాహ్నం",
+          "lang": "te",
+          "say": "Madhyaahnam",
+          "en": "afternoon",
+          "emoji": "☀️"
+        },
+        {
+          "text": "दोपहर",
+          "lang": "hi",
+          "say": "Dophar",
+          "en": "afternoon"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Hindi uses कल for both yesterday and tomorrow; the sentence tells you which.",
+      "examples": [
+        {
+          "text": "Today is Monday. Tomorrow is Tuesday.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఈ రోజు సోమవారం. రేపు మంగళవారం.",
+          "lang": "te",
+          "say": "Ee rōju sōmavaaram. rēpu mangalavaaram.",
+          "en": "Telugu"
+        },
+        {
+          "text": "आज सोमवार है। कल मंगलवार है।",
+          "lang": "hi",
+          "say": "Aaj somvaar hai. kal mangalvaar hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "Yesterday was Sunday.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నిన్న ఆదివారం.",
+          "lang": "te",
+          "say": "Ninna aadivaaram.",
+          "en": "Telugu"
+        },
+        {
+          "text": "कल रविवार था।",
+          "lang": "hi",
+          "say": "Kal ravivaar thaa.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "en": "today",
+          "te": "ఈ రోజు",
+          "teSay": "Ee rōju",
+          "hi": "आज",
+          "hiSay": "Aaj"
+        },
+        {
+          "en": "tomorrow",
+          "te": "రేపు",
+          "teSay": "Rēpu",
+          "hi": "कल (आने वाला)",
+          "hiSay": "Kal (aane vaalaa)",
+          "note": "Hindi कल means tomorrow when the sentence is about the future."
+        },
+        {
+          "en": "yesterday",
+          "te": "నిన్న",
+          "teSay": "Ninna",
+          "hi": "कल (बीता हुआ)",
+          "hiSay": "Kal (beetaa huaa)",
+          "note": "Hindi कल means yesterday when the sentence is about the past."
+        },
+        {
+          "emoji": "🌄",
+          "en": "morning",
+          "te": "ఉదయం",
+          "teSay": "Udayam",
+          "hi": "सुबह",
+          "hiSay": "Subah"
+        },
+        {
+          "emoji": "☀️",
+          "en": "afternoon",
+          "te": "మధ్యాహ్నం",
+          "teSay": "Madhyaahnam",
+          "hi": "दोपहर",
+          "hiSay": "Dophar"
+        },
+        {
+          "emoji": "🌆",
+          "en": "evening",
+          "te": "సాయంత్రం",
+          "teSay": "Saayantram",
+          "hi": "शाम",
+          "hiSay": "Shaam"
+        },
+        {
+          "emoji": "🌙",
+          "en": "night",
+          "te": "రాత్రి",
+          "teSay": "Raatri",
+          "hi": "रात",
+          "hiSay": "Raat"
+        },
+        {
+          "en": "now",
+          "te": "ఇప్పుడు",
+          "teSay": "Ippudu",
+          "hi": "अभी",
+          "hiSay": "Abhee"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "left": "ఈ రోజు",
+          "right": "आज"
+        },
+        {
+          "left": "రేపు",
+          "right": "कल (आने वाला)"
+        },
+        {
+          "left": "నిన్న",
+          "right": "कल (बीता हुआ)"
+        },
+        {
+          "emoji": "🌄",
+          "left": "ఉదయం",
+          "right": "सुबह"
+        },
+        {
+          "emoji": "☀️",
+          "left": "మధ్యాహ్నం",
+          "right": "दोपहर"
+        },
+        {
+          "emoji": "🌆",
+          "left": "సాయంత్రం",
+          "right": "शाम"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "today → ___ (Telugu)",
+          "options": [
+            "మధ్యాహ్నం",
+            "నిన్న",
+            "ఈ రోజు"
+          ],
+          "answer": "ఈ రోజు"
+        },
+        {
+          "text": "tomorrow → ___ (Hindi)",
+          "options": [
+            "शाम",
+            "कल (आने वाला)",
+            "अभी"
+          ],
+          "answer": "कल (आने वाला)"
+        },
+        {
+          "text": "yesterday → ___ (Telugu)",
+          "options": [
+            "నిన్న",
+            "ఉదయం",
+            "ఈ రోజు"
+          ],
+          "answer": "నిన్న"
+        },
+        {
+          "text": "🌄 morning → ___ (Hindi)",
+          "options": [
+            "रात",
+            "दोपहर",
+            "सुबह"
+          ],
+          "answer": "सुबह"
+        },
+        {
+          "text": "☀️ afternoon → ___ (Telugu)",
+          "options": [
+            "ఇప్పుడు",
+            "మధ్యాహ్నం",
+            "రేపు"
+          ],
+          "answer": "మధ్యాహ్నం"
+        },
+        {
+          "text": "🌆 evening → ___ (Hindi)",
+          "options": [
+            "शाम",
+            "दोपहर",
+            "कल (बीता हुआ)"
+          ],
+          "answer": "शाम"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four time words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "What is \"today\" in Telugu?",
+        "options": [
+          {
+            "label": "మధ్యాహ్నం"
+          },
+          {
+            "label": "నిన్న"
+          },
+          {
+            "label": "ఈ రోజు"
+          }
+        ],
+        "answer": "ఈ రోజు",
+        "hintLadder": [
+          "Think of the picture card for today.",
+          "The Telugu word begins with ఈ.",
+          "Say it: Ee rōju."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "What is \"today\" in Hindi?",
+        "options": [
+          {
+            "label": "शाम"
+          },
+          {
+            "label": "आज"
+          },
+          {
+            "label": "अभी"
+          }
+        ],
+        "answer": "आज",
+        "hintLadder": [
+          "Think of the picture card for today.",
+          "The Hindi word begins with आ.",
+          "Say it: Aaj."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "What is \"tomorrow\" in Telugu?",
+        "options": [
+          {
+            "label": "రేపు"
+          },
+          {
+            "label": "ఉదయం"
+          },
+          {
+            "label": "ఈ రోజు"
+          }
+        ],
+        "answer": "రేపు",
+        "hintLadder": [
+          "Think of the picture card for tomorrow.",
+          "The Telugu word begins with ర.",
+          "Say it: Rēpu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does నిన్న (Ninna) mean in English?",
+        "options": [
+          {
+            "label": "night"
+          },
+          {
+            "label": "afternoon"
+          },
+          {
+            "label": "yesterday"
+          }
+        ],
+        "answer": "yesterday",
+        "hintLadder": [
+          "Say it aloud: Ninna.",
+          "In Hindi it is कल (बीता हुआ).",
+          "It begins with \"y\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does सुबह (Subah) mean in English?",
+        "options": [
+          {
+            "label": "now"
+          },
+          {
+            "label": "morning"
+          },
+          {
+            "label": "tomorrow"
+          }
+        ],
+        "answer": "morning",
+        "hintLadder": [
+          "Say it aloud: Subah.",
+          "In Telugu it is ఉదయం.",
+          "It begins with \"m\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఉదయం (Udayam) mean in English?",
+        "options": [
+          {
+            "label": "morning"
+          },
+          {
+            "label": "evening"
+          },
+          {
+            "label": "yesterday"
+          }
+        ],
+        "answer": "morning",
+        "hintLadder": [
+          "Say it aloud: Udayam.",
+          "In Hindi it is सुबह.",
+          "It begins with \"m\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu మధ్యాహ్నం (Madhyaahnam) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "आज"
+          },
+          {
+            "label": "रात"
+          },
+          {
+            "label": "दोपहर"
+          }
+        ],
+        "answer": "दोपहर",
+        "hintLadder": [
+          "మధ్యాహ్నం means \"afternoon\".",
+          "Think of \"afternoon\" in Hindi.",
+          "Say it: Dophar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi शाम (Shaam) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "రేపు"
+          },
+          {
+            "label": "సాయంత్రం"
+          },
+          {
+            "label": "ఉదయం"
+          }
+        ],
+        "answer": "సాయంత్రం",
+        "hintLadder": [
+          "शाम means \"evening\".",
+          "Think of \"evening\" in Telugu.",
+          "Say it: Saayantram."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu సాయంత్రం (Saayantram) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "शाम"
+          },
+          {
+            "label": "अभी"
+          },
+          {
+            "label": "दोपहर"
+          }
+        ],
+        "answer": "शाम",
+        "hintLadder": [
+          "సాయంత్రం means \"evening\".",
+          "Think of \"evening\" in Hindi.",
+          "Say it: Shaam."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🌆 What is \"evening\" in Telugu?",
+        "options": [
+          {
+            "label": "నిన్న"
+          },
+          {
+            "label": "ఈ రోజు"
+          },
+          {
+            "label": "సాయంత్రం"
+          }
+        ],
+        "answer": "సాయంత్రం",
+        "hintLadder": [
+          "Think of the picture card for evening.",
+          "The Telugu word begins with స.",
+          "Say it: Saayantram."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does रात (Raat) mean in English?",
+        "options": [
+          {
+            "label": "morning"
+          },
+          {
+            "label": "night"
+          },
+          {
+            "label": "evening"
+          }
+        ],
+        "answer": "night",
+        "hintLadder": [
+          "Say it aloud: Raat.",
+          "In Telugu it is రాత్రి.",
+          "It begins with \"n\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu రేపు (Rēpu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "कल (आने वाला)"
+          },
+          {
+            "label": "कल (बीता हुआ)"
+          },
+          {
+            "label": "अभी"
+          }
+        ],
+        "answer": "कल (आने वाला)",
+        "hintLadder": [
+          "రేపు means \"tomorrow\".",
+          "Think of \"tomorrow\" in Hindi.",
+          "Say it: Kal (aane vaalaa)."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is \"now\" in Hindi?",
+        "options": [
+          {
+            "label": "दोपहर"
+          },
+          {
+            "label": "कल (बीता हुआ)"
+          },
+          {
+            "label": "अभी"
+          }
+        ],
+        "answer": "अभी",
+        "hintLadder": [
+          "Think of the picture card for now.",
+          "The Hindi word begins with अ.",
+          "Say it: Abhee."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi कल (बीता हुआ) (Kal (beetaa huaa)) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "రాత్రి"
+          },
+          {
+            "label": "నిన్న"
+          },
+          {
+            "label": "ఈ రోజు"
+          }
+        ],
+        "answer": "నిన్న",
+        "hintLadder": [
+          "कल (बीता हुआ) means \"yesterday\".",
+          "Think of \"yesterday\" in Telugu.",
+          "Say it: Ninna."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four time words in all three languages.",
+  "revisionCard": {
+    "summary": "today ఈ రోజు आज, tomorrow రేపు कल, yesterday నిన్న कल, morning ఉదయం सुबह, night రాత్రి रात.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 210
+}

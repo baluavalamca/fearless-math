@@ -4,6 +4,7 @@
  * The method switcher is the runtime face of the Methodology Engine.
  */
 import { Fragment, useEffect, useMemo, useState } from "react";
+import { StudyKitButtons } from "../components/StudyKit";
 import { ArrowLeft, ArrowRight, Check, ChevronDown } from "lucide-react";
 import { AiStatus, Concept, VeoClip, VideoLocalFile, VideoYoutubeEntry, aiUsable, api } from "../api";
 import { VisualRenderer, VisualSpec } from "../components/VisualRenderer";
@@ -420,6 +421,7 @@ export function LessonPlayer({
         )}
         <h1>{concept.name}</h1>
         {concept.gameMission && <span className="fm-mission">Mission: {concept.gameMission.title}</span>}
+        <StudyKitButtons concept={concept} />
         {mode !== "textbook" && (
           <button className="fm-textbook-btn" onClick={() => setMode("textbook")} title="Read this concept as a textbook chapter, with formulas, MCQs, fill-in-the-blanks and a glossary">
             📘 Textbook view

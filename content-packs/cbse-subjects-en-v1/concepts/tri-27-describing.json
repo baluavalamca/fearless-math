@@ -1,0 +1,622 @@
+{
+  "id": "tri-27-describing",
+  "subject": "trilingual",
+  "name": "Describing Words and Opposites · విశేషణాలు · विशेषण",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Big and small, hot and cold, new and old, good and bad, in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "పెద్ద",
+          "lang": "te",
+          "say": "Pedda",
+          "en": "big",
+          "emoji": "🐘"
+        },
+        {
+          "text": "बड़ा",
+          "lang": "hi",
+          "say": "Baraa",
+          "en": "big"
+        },
+        {
+          "text": "చిన్న",
+          "lang": "te",
+          "say": "Chinna",
+          "en": "small",
+          "emoji": "🐜"
+        },
+        {
+          "text": "छोटा",
+          "lang": "hi",
+          "say": "Chhotaa",
+          "en": "small"
+        },
+        {
+          "text": "వేడి",
+          "lang": "te",
+          "say": "Vēdi",
+          "en": "hot",
+          "emoji": "🔥"
+        },
+        {
+          "text": "गरम",
+          "lang": "hi",
+          "say": "Garam",
+          "en": "hot"
+        },
+        {
+          "text": "చల్లని",
+          "lang": "te",
+          "say": "Challani",
+          "en": "cold",
+          "emoji": "🧊"
+        },
+        {
+          "text": "ठंडा",
+          "lang": "hi",
+          "say": "Thandaa",
+          "en": "cold"
+        },
+        {
+          "text": "కొత్త",
+          "lang": "te",
+          "say": "Kotta",
+          "en": "new"
+        },
+        {
+          "text": "नया",
+          "lang": "hi",
+          "say": "Nayaa",
+          "en": "new"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Describing words come in pairs of opposites.",
+      "examples": [
+        {
+          "text": "The elephant is big. The ant is small.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఏనుగు పెద్దది. చీమ చిన్నది.",
+          "lang": "te",
+          "say": "Ēnugu peddadi. cheema chinnadi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "हाथी बड़ा है। चींटी छोटी है।",
+          "lang": "hi",
+          "say": "Haathee baraa hai. cheentee chhotee hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🐘",
+          "en": "big",
+          "te": "పెద్ద",
+          "teSay": "Pedda",
+          "hi": "बड़ा",
+          "hiSay": "Baraa"
+        },
+        {
+          "emoji": "🐜",
+          "en": "small",
+          "te": "చిన్న",
+          "teSay": "Chinna",
+          "hi": "छोटा",
+          "hiSay": "Chhotaa"
+        },
+        {
+          "emoji": "🔥",
+          "en": "hot",
+          "te": "వేడి",
+          "teSay": "Vēdi",
+          "hi": "गरम",
+          "hiSay": "Garam"
+        },
+        {
+          "emoji": "🧊",
+          "en": "cold",
+          "te": "చల్లని",
+          "teSay": "Challani",
+          "hi": "ठंडा",
+          "hiSay": "Thandaa"
+        },
+        {
+          "en": "new",
+          "te": "కొత్త",
+          "teSay": "Kotta",
+          "hi": "नया",
+          "hiSay": "Nayaa"
+        },
+        {
+          "en": "old",
+          "te": "పాత",
+          "teSay": "Paata",
+          "hi": "पुराना",
+          "hiSay": "Puraanaa"
+        },
+        {
+          "emoji": "👍",
+          "en": "good",
+          "te": "మంచి",
+          "teSay": "Manchi",
+          "hi": "अच्छा",
+          "hiSay": "Achchhaa"
+        },
+        {
+          "emoji": "👎",
+          "en": "bad",
+          "te": "చెడు",
+          "teSay": "Chedu",
+          "hi": "बुरा",
+          "hiSay": "Buraa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🐘",
+          "left": "పెద్ద",
+          "right": "बड़ा"
+        },
+        {
+          "emoji": "🐜",
+          "left": "చిన్న",
+          "right": "छोटा"
+        },
+        {
+          "emoji": "🔥",
+          "left": "వేడి",
+          "right": "गरम"
+        },
+        {
+          "emoji": "🧊",
+          "left": "చల్లని",
+          "right": "ठंडा"
+        },
+        {
+          "left": "కొత్త",
+          "right": "नया"
+        },
+        {
+          "left": "పాత",
+          "right": "पुराना"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🐘 big → ___ (Telugu)",
+          "options": [
+            "కొత్త",
+            "వేడి",
+            "పెద్ద"
+          ],
+          "answer": "పెద్ద"
+        },
+        {
+          "text": "🐜 small → ___ (Hindi)",
+          "options": [
+            "पुराना",
+            "छोटा",
+            "बुरा"
+          ],
+          "answer": "छोटा"
+        },
+        {
+          "text": "🔥 hot → ___ (Telugu)",
+          "options": [
+            "వేడి",
+            "చల్లని",
+            "పెద్ద"
+          ],
+          "answer": "వేడి"
+        },
+        {
+          "text": "🧊 cold → ___ (Hindi)",
+          "options": [
+            "अच्छा",
+            "नया",
+            "ठंडा"
+          ],
+          "answer": "ठंडा"
+        },
+        {
+          "text": "new → ___ (Telugu)",
+          "options": [
+            "చెడు",
+            "కొత్త",
+            "చిన్న"
+          ],
+          "answer": "కొత్త"
+        },
+        {
+          "text": "old → ___ (Hindi)",
+          "options": [
+            "पुराना",
+            "नया",
+            "गरम"
+          ],
+          "answer": "पुराना"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four describing words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐘 What is \"big\" in Telugu?",
+        "options": [
+          {
+            "label": "కొత్త"
+          },
+          {
+            "label": "వేడి"
+          },
+          {
+            "label": "పెద్ద"
+          }
+        ],
+        "answer": "పెద్ద",
+        "hintLadder": [
+          "Think of the picture card for big.",
+          "The Telugu word begins with ప.",
+          "Say it: Pedda."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐘 What is \"big\" in Hindi?",
+        "options": [
+          {
+            "label": "पुराना"
+          },
+          {
+            "label": "बड़ा"
+          },
+          {
+            "label": "बुरा"
+          }
+        ],
+        "answer": "बड़ा",
+        "hintLadder": [
+          "Think of the picture card for big.",
+          "The Hindi word begins with ब.",
+          "Say it: Baraa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐜 What is \"small\" in Telugu?",
+        "options": [
+          {
+            "label": "చిన్న"
+          },
+          {
+            "label": "చల్లని"
+          },
+          {
+            "label": "పెద్ద"
+          }
+        ],
+        "answer": "చిన్న",
+        "hintLadder": [
+          "Think of the picture card for small.",
+          "The Telugu word begins with చ.",
+          "Say it: Chinna."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does వేడి (Vēdi) mean in English?",
+        "options": [
+          {
+            "label": "good"
+          },
+          {
+            "label": "new"
+          },
+          {
+            "label": "hot"
+          }
+        ],
+        "answer": "hot",
+        "hintLadder": [
+          "Say it aloud: Vēdi.",
+          "In Hindi it is गरम.",
+          "It begins with \"h\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does ठंडा (Thandaa) mean in English?",
+        "options": [
+          {
+            "label": "bad"
+          },
+          {
+            "label": "cold"
+          },
+          {
+            "label": "small"
+          }
+        ],
+        "answer": "cold",
+        "hintLadder": [
+          "Say it aloud: Thandaa.",
+          "In Telugu it is చల్లని.",
+          "It begins with \"c\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does చల్లని (Challani) mean in English?",
+        "options": [
+          {
+            "label": "cold"
+          },
+          {
+            "label": "old"
+          },
+          {
+            "label": "hot"
+          }
+        ],
+        "answer": "cold",
+        "hintLadder": [
+          "Say it aloud: Challani.",
+          "In Hindi it is ठंडा.",
+          "It begins with \"c\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu కొత్త (Kotta) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बड़ा"
+          },
+          {
+            "label": "अच्छा"
+          },
+          {
+            "label": "नया"
+          }
+        ],
+        "answer": "नया",
+        "hintLadder": [
+          "కొత్త means \"new\".",
+          "Think of \"new\" in Hindi.",
+          "Say it: Nayaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi पुराना (Puraanaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "చిన్న"
+          },
+          {
+            "label": "పాత"
+          },
+          {
+            "label": "చల్లని"
+          }
+        ],
+        "answer": "పాత",
+        "hintLadder": [
+          "पुराना means \"old\".",
+          "Think of \"old\" in Telugu.",
+          "Say it: Paata."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu పాత (Paata) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "पुराना"
+          },
+          {
+            "label": "बुरा"
+          },
+          {
+            "label": "नया"
+          }
+        ],
+        "answer": "पुराना",
+        "hintLadder": [
+          "పాత means \"old\".",
+          "Think of \"old\" in Hindi.",
+          "Say it: Puraanaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is \"old\" in Telugu?",
+        "options": [
+          {
+            "label": "వేడి"
+          },
+          {
+            "label": "పెద్ద"
+          },
+          {
+            "label": "పాత"
+          }
+        ],
+        "answer": "పాత",
+        "hintLadder": [
+          "Think of the picture card for old.",
+          "The Telugu word begins with ప.",
+          "Say it: Paata."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does अच्छा (Achchhaa) mean in English?",
+        "options": [
+          {
+            "label": "cold"
+          },
+          {
+            "label": "good"
+          },
+          {
+            "label": "old"
+          }
+        ],
+        "answer": "good",
+        "hintLadder": [
+          "Say it aloud: Achchhaa.",
+          "In Telugu it is మంచి.",
+          "It begins with \"g\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu చిన్న (Chinna) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "छोटा"
+          },
+          {
+            "label": "गरम"
+          },
+          {
+            "label": "बुरा"
+          }
+        ],
+        "answer": "छोटा",
+        "hintLadder": [
+          "చిన్న means \"small\".",
+          "Think of \"small\" in Hindi.",
+          "Say it: Chhotaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "👎 What is \"bad\" in Hindi?",
+        "options": [
+          {
+            "label": "नया"
+          },
+          {
+            "label": "गरम"
+          },
+          {
+            "label": "बुरा"
+          }
+        ],
+        "answer": "बुरा",
+        "hintLadder": [
+          "Think of the picture card for bad.",
+          "The Hindi word begins with ब.",
+          "Say it: Buraa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi गरम (Garam) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "మంచి"
+          },
+          {
+            "label": "వేడి"
+          },
+          {
+            "label": "పెద్ద"
+          }
+        ],
+        "answer": "వేడి",
+        "hintLadder": [
+          "गरम means \"hot\".",
+          "Think of \"hot\" in Telugu.",
+          "Say it: Vēdi."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four describing words in all three languages.",
+  "revisionCard": {
+    "summary": "big పెద్ద बड़ा ↔ small చిన్న छोटा; hot వేడి गरम ↔ cold చల్లని ठंडा; new కొత్త नया ↔ old పాత पुराना.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 270
+}

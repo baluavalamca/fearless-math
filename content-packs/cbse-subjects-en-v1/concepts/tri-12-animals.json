@@ -1,0 +1,644 @@
+{
+  "id": "tri-12-animals",
+  "subject": "trilingual",
+  "name": "Animals · జంతువులు · जानवर",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Animals in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "ఆవు",
+          "lang": "te",
+          "say": "Aavu",
+          "en": "cow",
+          "emoji": "🐄"
+        },
+        {
+          "text": "गाय",
+          "lang": "hi",
+          "say": "Gaay",
+          "en": "cow"
+        },
+        {
+          "text": "కుక్క",
+          "lang": "te",
+          "say": "Kukka",
+          "en": "dog",
+          "emoji": "🐕"
+        },
+        {
+          "text": "कुत्ता",
+          "lang": "hi",
+          "say": "Kuttaa",
+          "en": "dog"
+        },
+        {
+          "text": "పిల్లి",
+          "lang": "te",
+          "say": "Pilli",
+          "en": "cat",
+          "emoji": "🐈"
+        },
+        {
+          "text": "बिल्ली",
+          "lang": "hi",
+          "say": "Billee",
+          "en": "cat"
+        },
+        {
+          "text": "మేక",
+          "lang": "te",
+          "say": "Mēka",
+          "en": "goat",
+          "emoji": "🐐"
+        },
+        {
+          "text": "बकरी",
+          "lang": "hi",
+          "say": "Bakree",
+          "en": "goat"
+        },
+        {
+          "text": "కోతి",
+          "lang": "te",
+          "say": "Kōti",
+          "en": "monkey",
+          "emoji": "🐒"
+        },
+        {
+          "text": "बंदर",
+          "lang": "hi",
+          "say": "Bandar",
+          "en": "monkey"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say what an animal gives or does.",
+      "examples": [
+        {
+          "text": "The cow gives milk.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఆవు పాలు ఇస్తుంది.",
+          "lang": "te",
+          "say": "Aavu paalu istundi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "गाय दूध देती है।",
+          "lang": "hi",
+          "say": "Gaay doodh detee hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "The monkey climbs trees.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "కోతి చెట్లు ఎక్కుతుంది.",
+          "lang": "te",
+          "say": "Kōti chetlu ekkutundi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "बंदर पेड़ पर चढ़ता है।",
+          "lang": "hi",
+          "say": "Bandar per par charhtaa hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🐄",
+          "en": "cow",
+          "te": "ఆవు",
+          "teSay": "Aavu",
+          "hi": "गाय",
+          "hiSay": "Gaay"
+        },
+        {
+          "emoji": "🐕",
+          "en": "dog",
+          "te": "కుక్క",
+          "teSay": "Kukka",
+          "hi": "कुत्ता",
+          "hiSay": "Kuttaa"
+        },
+        {
+          "emoji": "🐈",
+          "en": "cat",
+          "te": "పిల్లి",
+          "teSay": "Pilli",
+          "hi": "बिल्ली",
+          "hiSay": "Billee"
+        },
+        {
+          "emoji": "🐐",
+          "en": "goat",
+          "te": "మేక",
+          "teSay": "Mēka",
+          "hi": "बकरी",
+          "hiSay": "Bakree"
+        },
+        {
+          "emoji": "🐒",
+          "en": "monkey",
+          "te": "కోతి",
+          "teSay": "Kōti",
+          "hi": "बंदर",
+          "hiSay": "Bandar"
+        },
+        {
+          "emoji": "🐘",
+          "en": "elephant",
+          "te": "ఏనుగు",
+          "teSay": "Ēnugu",
+          "hi": "हाथी",
+          "hiSay": "Haathee"
+        },
+        {
+          "emoji": "🦁",
+          "en": "lion",
+          "te": "సింహం",
+          "teSay": "Sinham",
+          "hi": "शेर",
+          "hiSay": "Sher"
+        },
+        {
+          "emoji": "🐅",
+          "en": "tiger",
+          "te": "పులి",
+          "teSay": "Puli",
+          "hi": "बाघ",
+          "hiSay": "Baagh"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🐄",
+          "left": "ఆవు",
+          "right": "गाय"
+        },
+        {
+          "emoji": "🐕",
+          "left": "కుక్క",
+          "right": "कुत्ता"
+        },
+        {
+          "emoji": "🐈",
+          "left": "పిల్లి",
+          "right": "बिल्ली"
+        },
+        {
+          "emoji": "🐐",
+          "left": "మేక",
+          "right": "बकरी"
+        },
+        {
+          "emoji": "🐒",
+          "left": "కోతి",
+          "right": "बंदर"
+        },
+        {
+          "emoji": "🐘",
+          "left": "ఏనుగు",
+          "right": "हाथी"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🐄 cow → ___ (Telugu)",
+          "options": [
+            "కోతి",
+            "పిల్లి",
+            "ఆవు"
+          ],
+          "answer": "ఆవు"
+        },
+        {
+          "text": "🐕 dog → ___ (Hindi)",
+          "options": [
+            "हाथी",
+            "कुत्ता",
+            "बाघ"
+          ],
+          "answer": "कुत्ता"
+        },
+        {
+          "text": "🐈 cat → ___ (Telugu)",
+          "options": [
+            "పిల్లి",
+            "మేక",
+            "ఆవు"
+          ],
+          "answer": "పిల్లి"
+        },
+        {
+          "text": "🐐 goat → ___ (Hindi)",
+          "options": [
+            "शेर",
+            "बंदर",
+            "बकरी"
+          ],
+          "answer": "बकरी"
+        },
+        {
+          "text": "🐒 monkey → ___ (Telugu)",
+          "options": [
+            "పులి",
+            "కోతి",
+            "కుక్క"
+          ],
+          "answer": "కోతి"
+        },
+        {
+          "text": "🐘 elephant → ___ (Hindi)",
+          "options": [
+            "हाथी",
+            "बंदर",
+            "बिल्ली"
+          ],
+          "answer": "हाथी"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four animal words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🐄 What is \"cow\" in Telugu?",
+        "options": [
+          {
+            "label": "కోతి"
+          },
+          {
+            "label": "పిల్లి"
+          },
+          {
+            "label": "ఆవు"
+          }
+        ],
+        "answer": "ఆవు",
+        "hintLadder": [
+          "Think of the picture card for cow.",
+          "The Telugu word begins with ఆ.",
+          "Say it: Aavu."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🐄 What is \"cow\" in Hindi?",
+        "options": [
+          {
+            "label": "हाथी"
+          },
+          {
+            "label": "गाय"
+          },
+          {
+            "label": "बाघ"
+          }
+        ],
+        "answer": "गाय",
+        "hintLadder": [
+          "Think of the picture card for cow.",
+          "The Hindi word begins with ग.",
+          "Say it: Gaay."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🐕 What is \"dog\" in Telugu?",
+        "options": [
+          {
+            "label": "కుక్క"
+          },
+          {
+            "label": "మేక"
+          },
+          {
+            "label": "ఆవు"
+          }
+        ],
+        "answer": "కుక్క",
+        "hintLadder": [
+          "Think of the picture card for dog.",
+          "The Telugu word begins with క.",
+          "Say it: Kukka."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does పిల్లి (Pilli) mean in English?",
+        "options": [
+          {
+            "label": "lion"
+          },
+          {
+            "label": "monkey"
+          },
+          {
+            "label": "cat"
+          }
+        ],
+        "answer": "cat",
+        "hintLadder": [
+          "Say it aloud: Pilli.",
+          "In Hindi it is बिल्ली.",
+          "It begins with \"c\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बकरी (Bakree) mean in English?",
+        "options": [
+          {
+            "label": "tiger"
+          },
+          {
+            "label": "goat"
+          },
+          {
+            "label": "dog"
+          }
+        ],
+        "answer": "goat",
+        "hintLadder": [
+          "Say it aloud: Bakree.",
+          "In Telugu it is మేక.",
+          "It begins with \"g\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does మేక (Mēka) mean in English?",
+        "options": [
+          {
+            "label": "goat"
+          },
+          {
+            "label": "elephant"
+          },
+          {
+            "label": "cat"
+          }
+        ],
+        "answer": "goat",
+        "hintLadder": [
+          "Say it aloud: Mēka.",
+          "In Hindi it is बकरी.",
+          "It begins with \"g\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu కోతి (Kōti) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "गाय"
+          },
+          {
+            "label": "शेर"
+          },
+          {
+            "label": "बंदर"
+          }
+        ],
+        "answer": "बंदर",
+        "hintLadder": [
+          "కోతి means \"monkey\".",
+          "Think of \"monkey\" in Hindi.",
+          "Say it: Bandar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi हाथी (Haathee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "కుక్క"
+          },
+          {
+            "label": "ఏనుగు"
+          },
+          {
+            "label": "మేక"
+          }
+        ],
+        "answer": "ఏనుగు",
+        "hintLadder": [
+          "हाथी means \"elephant\".",
+          "Think of \"elephant\" in Telugu.",
+          "Say it: Ēnugu."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu ఏనుగు (Ēnugu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "हाथी"
+          },
+          {
+            "label": "बाघ"
+          },
+          {
+            "label": "बंदर"
+          }
+        ],
+        "answer": "हाथी",
+        "hintLadder": [
+          "ఏనుగు means \"elephant\".",
+          "Think of \"elephant\" in Hindi.",
+          "Say it: Haathee."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🐘 What is \"elephant\" in Telugu?",
+        "options": [
+          {
+            "label": "పిల్లి"
+          },
+          {
+            "label": "ఆవు"
+          },
+          {
+            "label": "ఏనుగు"
+          }
+        ],
+        "answer": "ఏనుగు",
+        "hintLadder": [
+          "Think of the picture card for elephant.",
+          "The Telugu word begins with ఏ.",
+          "Say it: Ēnugu."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does शेर (Sher) mean in English?",
+        "options": [
+          {
+            "label": "goat"
+          },
+          {
+            "label": "lion"
+          },
+          {
+            "label": "elephant"
+          }
+        ],
+        "answer": "lion",
+        "hintLadder": [
+          "Say it aloud: Sher.",
+          "In Telugu it is సింహం.",
+          "It begins with \"l\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu కుక్క (Kukka) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "कुत्ता"
+          },
+          {
+            "label": "बिल्ली"
+          },
+          {
+            "label": "बाघ"
+          }
+        ],
+        "answer": "कुत्ता",
+        "hintLadder": [
+          "కుక్క means \"dog\".",
+          "Think of \"dog\" in Hindi.",
+          "Say it: Kuttaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🐅 What is \"tiger\" in Hindi?",
+        "options": [
+          {
+            "label": "बंदर"
+          },
+          {
+            "label": "बिल्ली"
+          },
+          {
+            "label": "बाघ"
+          }
+        ],
+        "answer": "बाघ",
+        "hintLadder": [
+          "Think of the picture card for tiger.",
+          "The Hindi word begins with ब.",
+          "Say it: Baagh."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi बिल्ली (Billee) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "సింహం"
+          },
+          {
+            "label": "పిల్లి"
+          },
+          {
+            "label": "ఆవు"
+          }
+        ],
+        "answer": "పిల్లి",
+        "hintLadder": [
+          "बिल्ली means \"cat\".",
+          "Think of \"cat\" in Telugu.",
+          "Say it: Pilli."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four animal words in all three languages.",
+  "revisionCard": {
+    "summary": "cow ఆవు गाय, dog కుక్క कुत्ता, cat పిల్లి बिल्ली, elephant ఏనుగు हाथी.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 120
+}

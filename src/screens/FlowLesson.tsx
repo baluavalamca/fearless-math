@@ -15,6 +15,7 @@ import { Emoji3D } from "../components/ObjectIcon";
 import { stopHwVoice, ReadPageButton, sayMixed } from "../homework/voice";
 import { moreQuestions, practiceSize } from "../flow/morePractice";
 import { addXp, XP } from "../flow/xp";
+import { StudyKitButtons } from "../components/StudyKit";
 import * as T from "../flow/StepsTeach";
 import * as D from "../flow/StepsDo";
 import SUBJECTS from "../../schema/subjects.json";
@@ -132,6 +133,7 @@ export function FlowLesson({ concept, onExit, onDeepDive }: { concept: Concept; 
         <h1>{concept.name}</h1>
         {sub && FLOW_NAMES[sub.flow] && <span className="fm-mission">{FLOW_NAMES[sub.flow].name}</span>}
         <span className="fl-xp" title="XP earned in this lesson">⚡ {xp} XP{pop && <span key={pop.key} className="fl-xp-pop">+{pop.n}</span>}</span>
+        <StudyKitButtons concept={concept} />
         {onDeepDive && <button className="fm-deepdive-btn" onClick={onDeepDive}>🔬 Ask Robo</button>}
       </header>
       {/^AI tutor/.test(((concept as unknown as { meta?: { authoredBy?: string } }).meta?.authoredBy) || "") && (

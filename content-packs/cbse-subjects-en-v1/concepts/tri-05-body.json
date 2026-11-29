@@ -1,0 +1,638 @@
+{
+  "id": "tri-05-body",
+  "subject": "trilingual",
+  "name": "My Body and Face · నా శరీరం · मेरा शरीर",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Parts of the body and face in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "తల",
+          "lang": "te",
+          "say": "Tala",
+          "en": "head"
+        },
+        {
+          "text": "सिर",
+          "lang": "hi",
+          "say": "Sir",
+          "en": "head"
+        },
+        {
+          "text": "జుట్టు",
+          "lang": "te",
+          "say": "Juttu",
+          "en": "hair"
+        },
+        {
+          "text": "बाल",
+          "lang": "hi",
+          "say": "Baal",
+          "en": "hair"
+        },
+        {
+          "text": "కళ్ళు",
+          "lang": "te",
+          "say": "Kallu",
+          "en": "eyes",
+          "emoji": "👀"
+        },
+        {
+          "text": "आँखें",
+          "lang": "hi",
+          "say": "Aankhen",
+          "en": "eyes"
+        },
+        {
+          "text": "చెవులు",
+          "lang": "te",
+          "say": "Chevulu",
+          "en": "ears",
+          "emoji": "👂"
+        },
+        {
+          "text": "कान",
+          "lang": "hi",
+          "say": "Kaan",
+          "en": "ears"
+        },
+        {
+          "text": "ముక్కు",
+          "lang": "te",
+          "say": "Mukku",
+          "en": "nose",
+          "emoji": "👃"
+        },
+        {
+          "text": "नाक",
+          "lang": "hi",
+          "say": "Naak",
+          "en": "nose"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say what each part does.",
+      "examples": [
+        {
+          "text": "We see with our eyes.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మనం కళ్ళతో చూస్తాం.",
+          "lang": "te",
+          "say": "Manam kallatō choostaam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "हम आँखों से देखते हैं।",
+          "lang": "hi",
+          "say": "Ham aankhon se dekhte hain.",
+          "en": "Hindi"
+        },
+        {
+          "text": "We hear with our ears.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "మనం చెవులతో వింటాం.",
+          "lang": "te",
+          "say": "Manam chevulatō vintaam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "हम कानों से सुनते हैं।",
+          "lang": "hi",
+          "say": "Ham kaanon se sunte hain.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "en": "head",
+          "te": "తల",
+          "teSay": "Tala",
+          "hi": "सिर",
+          "hiSay": "Sir"
+        },
+        {
+          "en": "hair",
+          "te": "జుట్టు",
+          "teSay": "Juttu",
+          "hi": "बाल",
+          "hiSay": "Baal"
+        },
+        {
+          "emoji": "👀",
+          "en": "eyes",
+          "te": "కళ్ళు",
+          "teSay": "Kallu",
+          "hi": "आँखें",
+          "hiSay": "Aankhen"
+        },
+        {
+          "emoji": "👂",
+          "en": "ears",
+          "te": "చెవులు",
+          "teSay": "Chevulu",
+          "hi": "कान",
+          "hiSay": "Kaan"
+        },
+        {
+          "emoji": "👃",
+          "en": "nose",
+          "te": "ముక్కు",
+          "teSay": "Mukku",
+          "hi": "नाक",
+          "hiSay": "Naak"
+        },
+        {
+          "emoji": "👄",
+          "en": "mouth",
+          "te": "నోరు",
+          "teSay": "Nōru",
+          "hi": "मुँह",
+          "hiSay": "Munh"
+        },
+        {
+          "emoji": "🤲",
+          "en": "hands",
+          "te": "చేతులు",
+          "teSay": "Chētulu",
+          "hi": "हाथ",
+          "hiSay": "Haath"
+        },
+        {
+          "emoji": "🦵",
+          "en": "legs",
+          "te": "కాళ్ళు",
+          "teSay": "Kaallu",
+          "hi": "पैर",
+          "hiSay": "Pair"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "left": "తల",
+          "right": "सिर"
+        },
+        {
+          "left": "జుట్టు",
+          "right": "बाल"
+        },
+        {
+          "emoji": "👀",
+          "left": "కళ్ళు",
+          "right": "आँखें"
+        },
+        {
+          "emoji": "👂",
+          "left": "చెవులు",
+          "right": "कान"
+        },
+        {
+          "emoji": "👃",
+          "left": "ముక్కు",
+          "right": "नाक"
+        },
+        {
+          "emoji": "👄",
+          "left": "నోరు",
+          "right": "मुँह"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "head → ___ (Telugu)",
+          "options": [
+            "ముక్కు",
+            "కళ్ళు",
+            "తల"
+          ],
+          "answer": "తల"
+        },
+        {
+          "text": "hair → ___ (Hindi)",
+          "options": [
+            "मुँह",
+            "बाल",
+            "पैर"
+          ],
+          "answer": "बाल"
+        },
+        {
+          "text": "👀 eyes → ___ (Telugu)",
+          "options": [
+            "కళ్ళు",
+            "చెవులు",
+            "తల"
+          ],
+          "answer": "కళ్ళు"
+        },
+        {
+          "text": "👂 ears → ___ (Hindi)",
+          "options": [
+            "हाथ",
+            "नाक",
+            "कान"
+          ],
+          "answer": "कान"
+        },
+        {
+          "text": "👃 nose → ___ (Telugu)",
+          "options": [
+            "కాళ్ళు",
+            "ముక్కు",
+            "జుట్టు"
+          ],
+          "answer": "ముక్కు"
+        },
+        {
+          "text": "👄 mouth → ___ (Hindi)",
+          "options": [
+            "मुँह",
+            "नाक",
+            "आँखें"
+          ],
+          "answer": "मुँह"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four body words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "What is \"head\" in Telugu?",
+        "options": [
+          {
+            "label": "ముక్కు"
+          },
+          {
+            "label": "కళ్ళు"
+          },
+          {
+            "label": "తల"
+          }
+        ],
+        "answer": "తల",
+        "hintLadder": [
+          "Think of the picture card for head.",
+          "The Telugu word begins with త.",
+          "Say it: Tala."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "What is \"head\" in Hindi?",
+        "options": [
+          {
+            "label": "मुँह"
+          },
+          {
+            "label": "सिर"
+          },
+          {
+            "label": "पैर"
+          }
+        ],
+        "answer": "सिर",
+        "hintLadder": [
+          "Think of the picture card for head.",
+          "The Hindi word begins with स.",
+          "Say it: Sir."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "What is \"hair\" in Telugu?",
+        "options": [
+          {
+            "label": "జుట్టు"
+          },
+          {
+            "label": "చెవులు"
+          },
+          {
+            "label": "తల"
+          }
+        ],
+        "answer": "జుట్టు",
+        "hintLadder": [
+          "Think of the picture card for hair.",
+          "The Telugu word begins with జ.",
+          "Say it: Juttu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does కళ్ళు (Kallu) mean in English?",
+        "options": [
+          {
+            "label": "hands"
+          },
+          {
+            "label": "nose"
+          },
+          {
+            "label": "eyes"
+          }
+        ],
+        "answer": "eyes",
+        "hintLadder": [
+          "Say it aloud: Kallu.",
+          "In Hindi it is आँखें.",
+          "It begins with \"e\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does कान (Kaan) mean in English?",
+        "options": [
+          {
+            "label": "legs"
+          },
+          {
+            "label": "ears"
+          },
+          {
+            "label": "hair"
+          }
+        ],
+        "answer": "ears",
+        "hintLadder": [
+          "Say it aloud: Kaan.",
+          "In Telugu it is చెవులు.",
+          "It begins with \"e\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does చెవులు (Chevulu) mean in English?",
+        "options": [
+          {
+            "label": "ears"
+          },
+          {
+            "label": "mouth"
+          },
+          {
+            "label": "eyes"
+          }
+        ],
+        "answer": "ears",
+        "hintLadder": [
+          "Say it aloud: Chevulu.",
+          "In Hindi it is कान.",
+          "It begins with \"e\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu ముక్కు (Mukku) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "सिर"
+          },
+          {
+            "label": "हाथ"
+          },
+          {
+            "label": "नाक"
+          }
+        ],
+        "answer": "नाक",
+        "hintLadder": [
+          "ముక్కు means \"nose\".",
+          "Think of \"nose\" in Hindi.",
+          "Say it: Naak."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi मुँह (Munh) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "జుట్టు"
+          },
+          {
+            "label": "నోరు"
+          },
+          {
+            "label": "చెవులు"
+          }
+        ],
+        "answer": "నోరు",
+        "hintLadder": [
+          "मुँह means \"mouth\".",
+          "Think of \"mouth\" in Telugu.",
+          "Say it: Nōru."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu నోరు (Nōru) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "मुँह"
+          },
+          {
+            "label": "पैर"
+          },
+          {
+            "label": "नाक"
+          }
+        ],
+        "answer": "मुँह",
+        "hintLadder": [
+          "నోరు means \"mouth\".",
+          "Think of \"mouth\" in Hindi.",
+          "Say it: Munh."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "👄 What is \"mouth\" in Telugu?",
+        "options": [
+          {
+            "label": "కళ్ళు"
+          },
+          {
+            "label": "తల"
+          },
+          {
+            "label": "నోరు"
+          }
+        ],
+        "answer": "నోరు",
+        "hintLadder": [
+          "Think of the picture card for mouth.",
+          "The Telugu word begins with న.",
+          "Say it: Nōru."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does हाथ (Haath) mean in English?",
+        "options": [
+          {
+            "label": "ears"
+          },
+          {
+            "label": "hands"
+          },
+          {
+            "label": "mouth"
+          }
+        ],
+        "answer": "hands",
+        "hintLadder": [
+          "Say it aloud: Haath.",
+          "In Telugu it is చేతులు.",
+          "It begins with \"h\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu జుట్టు (Juttu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बाल"
+          },
+          {
+            "label": "आँखें"
+          },
+          {
+            "label": "पैर"
+          }
+        ],
+        "answer": "बाल",
+        "hintLadder": [
+          "జుట్టు means \"hair\".",
+          "Think of \"hair\" in Hindi.",
+          "Say it: Baal."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🦵 What is \"legs\" in Hindi?",
+        "options": [
+          {
+            "label": "नाक"
+          },
+          {
+            "label": "आँखें"
+          },
+          {
+            "label": "पैर"
+          }
+        ],
+        "answer": "पैर",
+        "hintLadder": [
+          "Think of the picture card for legs.",
+          "The Hindi word begins with प.",
+          "Say it: Pair."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi आँखें (Aankhen) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "చేతులు"
+          },
+          {
+            "label": "కళ్ళు"
+          },
+          {
+            "label": "తల"
+          }
+        ],
+        "answer": "కళ్ళు",
+        "hintLadder": [
+          "आँखें means \"eyes\".",
+          "Think of \"eyes\" in Telugu.",
+          "Say it: Kallu."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four body words in all three languages.",
+  "revisionCard": {
+    "summary": "eyes కళ్ళు आँखें, ears చెవులు कान, nose ముక్కు नाक, hands చేతులు हाथ.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 50
+}

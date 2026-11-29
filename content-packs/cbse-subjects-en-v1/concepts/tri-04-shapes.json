@@ -1,0 +1,622 @@
+{
+  "id": "tri-04-shapes",
+  "subject": "trilingual",
+  "name": "Shapes · ఆకారాలు · आकार",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Circle, square, triangle and more shapes in three languages.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "వృత్తం",
+          "lang": "te",
+          "say": "Vrittam",
+          "en": "circle",
+          "emoji": "🔵"
+        },
+        {
+          "text": "वृत्त",
+          "lang": "hi",
+          "say": "Vritt",
+          "en": "circle"
+        },
+        {
+          "text": "చతురస్రం",
+          "lang": "te",
+          "say": "Chaturasram",
+          "en": "square",
+          "emoji": "🟩"
+        },
+        {
+          "text": "वर्ग",
+          "lang": "hi",
+          "say": "Varg",
+          "en": "square"
+        },
+        {
+          "text": "త్రిభుజం",
+          "lang": "te",
+          "say": "Tribhujam",
+          "en": "triangle",
+          "emoji": "🔺"
+        },
+        {
+          "text": "त्रिभुज",
+          "lang": "hi",
+          "say": "Tribhuj",
+          "en": "triangle"
+        },
+        {
+          "text": "దీర్ఘచతురస్రం",
+          "lang": "te",
+          "say": "Deerghachaturasram",
+          "en": "rectangle"
+        },
+        {
+          "text": "आयत",
+          "lang": "hi",
+          "say": "Aayat",
+          "en": "rectangle"
+        },
+        {
+          "text": "నక్షత్రం",
+          "lang": "te",
+          "say": "Nakshatram",
+          "en": "star",
+          "emoji": "⭐"
+        },
+        {
+          "text": "तारा",
+          "lang": "hi",
+          "say": "Taaraa",
+          "en": "star"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Look around: everything has a shape.",
+      "examples": [
+        {
+          "text": "The ball is round like a circle.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "బంతి వృత్తంలా గుండ్రంగా ఉంటుంది.",
+          "lang": "te",
+          "say": "Banti vrittanlaa gundrangaa untundi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "गेंद वृत्त की तरह गोल होती है।",
+          "lang": "hi",
+          "say": "Gend vritt kee tarah gol hotee hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🔵",
+          "en": "circle",
+          "te": "వృత్తం",
+          "teSay": "Vrittam",
+          "hi": "वृत्त",
+          "hiSay": "Vritt"
+        },
+        {
+          "emoji": "🟩",
+          "en": "square",
+          "te": "చతురస్రం",
+          "teSay": "Chaturasram",
+          "hi": "वर्ग",
+          "hiSay": "Varg"
+        },
+        {
+          "emoji": "🔺",
+          "en": "triangle",
+          "te": "త్రిభుజం",
+          "teSay": "Tribhujam",
+          "hi": "त्रिभुज",
+          "hiSay": "Tribhuj"
+        },
+        {
+          "en": "rectangle",
+          "te": "దీర్ఘచతురస్రం",
+          "teSay": "Deerghachaturasram",
+          "hi": "आयत",
+          "hiSay": "Aayat"
+        },
+        {
+          "emoji": "⭐",
+          "en": "star",
+          "te": "నక్షత్రం",
+          "teSay": "Nakshatram",
+          "hi": "तारा",
+          "hiSay": "Taaraa"
+        },
+        {
+          "emoji": "❤️",
+          "en": "heart",
+          "te": "హృదయం",
+          "teSay": "Hridayam",
+          "hi": "दिल",
+          "hiSay": "Dil"
+        },
+        {
+          "en": "line",
+          "te": "గీత",
+          "teSay": "Geeta",
+          "hi": "रेखा",
+          "hiSay": "Rekhaa"
+        },
+        {
+          "en": "dot",
+          "te": "చుక్క",
+          "teSay": "Chukka",
+          "hi": "बिंदु",
+          "hiSay": "Bindu"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🔵",
+          "left": "వృత్తం",
+          "right": "वृत्त"
+        },
+        {
+          "emoji": "🟩",
+          "left": "చతురస్రం",
+          "right": "वर्ग"
+        },
+        {
+          "emoji": "🔺",
+          "left": "త్రిభుజం",
+          "right": "त्रिभुज"
+        },
+        {
+          "left": "దీర్ఘచతురస్రం",
+          "right": "आयत"
+        },
+        {
+          "emoji": "⭐",
+          "left": "నక్షత్రం",
+          "right": "तारा"
+        },
+        {
+          "emoji": "❤️",
+          "left": "హృదయం",
+          "right": "दिल"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🔵 circle → ___ (Telugu)",
+          "options": [
+            "నక్షత్రం",
+            "త్రిభుజం",
+            "వృత్తం"
+          ],
+          "answer": "వృత్తం"
+        },
+        {
+          "text": "🟩 square → ___ (Hindi)",
+          "options": [
+            "दिल",
+            "वर्ग",
+            "बिंदु"
+          ],
+          "answer": "वर्ग"
+        },
+        {
+          "text": "🔺 triangle → ___ (Telugu)",
+          "options": [
+            "త్రిభుజం",
+            "దీర్ఘచతురస్రం",
+            "వృత్తం"
+          ],
+          "answer": "త్రిభుజం"
+        },
+        {
+          "text": "rectangle → ___ (Hindi)",
+          "options": [
+            "रेखा",
+            "तारा",
+            "आयत"
+          ],
+          "answer": "आयत"
+        },
+        {
+          "text": "⭐ star → ___ (Telugu)",
+          "options": [
+            "చుక్క",
+            "నక్షత్రం",
+            "చతురస్రం"
+          ],
+          "answer": "నక్షత్రం"
+        },
+        {
+          "text": "❤️ heart → ___ (Hindi)",
+          "options": [
+            "दिल",
+            "तारा",
+            "त्रिभुज"
+          ],
+          "answer": "दिल"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four shape words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🔵 What is \"circle\" in Telugu?",
+        "options": [
+          {
+            "label": "నక్షత్రం"
+          },
+          {
+            "label": "త్రిభుజం"
+          },
+          {
+            "label": "వృత్తం"
+          }
+        ],
+        "answer": "వృత్తం",
+        "hintLadder": [
+          "Think of the picture card for circle.",
+          "The Telugu word begins with వ.",
+          "Say it: Vrittam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🔵 What is \"circle\" in Hindi?",
+        "options": [
+          {
+            "label": "दिल"
+          },
+          {
+            "label": "वृत्त"
+          },
+          {
+            "label": "बिंदु"
+          }
+        ],
+        "answer": "वृत्त",
+        "hintLadder": [
+          "Think of the picture card for circle.",
+          "The Hindi word begins with व.",
+          "Say it: Vritt."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🟩 What is \"square\" in Telugu?",
+        "options": [
+          {
+            "label": "చతురస్రం"
+          },
+          {
+            "label": "దీర్ఘచతురస్రం"
+          },
+          {
+            "label": "వృత్తం"
+          }
+        ],
+        "answer": "చతురస్రం",
+        "hintLadder": [
+          "Think of the picture card for square.",
+          "The Telugu word begins with చ.",
+          "Say it: Chaturasram."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does త్రిభుజం (Tribhujam) mean in English?",
+        "options": [
+          {
+            "label": "line"
+          },
+          {
+            "label": "star"
+          },
+          {
+            "label": "triangle"
+          }
+        ],
+        "answer": "triangle",
+        "hintLadder": [
+          "Say it aloud: Tribhujam.",
+          "In Hindi it is त्रिभुज.",
+          "It begins with \"t\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does आयत (Aayat) mean in English?",
+        "options": [
+          {
+            "label": "dot"
+          },
+          {
+            "label": "rectangle"
+          },
+          {
+            "label": "square"
+          }
+        ],
+        "answer": "rectangle",
+        "hintLadder": [
+          "Say it aloud: Aayat.",
+          "In Telugu it is దీర్ఘచతురస్రం.",
+          "It begins with \"r\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does దీర్ఘచతురస్రం (Deerghachaturasram) mean in English?",
+        "options": [
+          {
+            "label": "rectangle"
+          },
+          {
+            "label": "heart"
+          },
+          {
+            "label": "triangle"
+          }
+        ],
+        "answer": "rectangle",
+        "hintLadder": [
+          "Say it aloud: Deerghachaturasram.",
+          "In Hindi it is आयत.",
+          "It begins with \"r\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu నక్షత్రం (Nakshatram) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "वृत्त"
+          },
+          {
+            "label": "रेखा"
+          },
+          {
+            "label": "तारा"
+          }
+        ],
+        "answer": "तारा",
+        "hintLadder": [
+          "నక్షత్రం means \"star\".",
+          "Think of \"star\" in Hindi.",
+          "Say it: Taaraa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi दिल (Dil) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "చతురస్రం"
+          },
+          {
+            "label": "హృదయం"
+          },
+          {
+            "label": "దీర్ఘచతురస్రం"
+          }
+        ],
+        "answer": "హృదయం",
+        "hintLadder": [
+          "दिल means \"heart\".",
+          "Think of \"heart\" in Telugu.",
+          "Say it: Hridayam."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu హృదయం (Hridayam) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दिल"
+          },
+          {
+            "label": "बिंदु"
+          },
+          {
+            "label": "तारा"
+          }
+        ],
+        "answer": "दिल",
+        "hintLadder": [
+          "హృదయం means \"heart\".",
+          "Think of \"heart\" in Hindi.",
+          "Say it: Dil."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "❤️ What is \"heart\" in Telugu?",
+        "options": [
+          {
+            "label": "త్రిభుజం"
+          },
+          {
+            "label": "వృత్తం"
+          },
+          {
+            "label": "హృదయం"
+          }
+        ],
+        "answer": "హృదయం",
+        "hintLadder": [
+          "Think of the picture card for heart.",
+          "The Telugu word begins with హ.",
+          "Say it: Hridayam."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does रेखा (Rekhaa) mean in English?",
+        "options": [
+          {
+            "label": "rectangle"
+          },
+          {
+            "label": "line"
+          },
+          {
+            "label": "heart"
+          }
+        ],
+        "answer": "line",
+        "hintLadder": [
+          "Say it aloud: Rekhaa.",
+          "In Telugu it is గీత.",
+          "It begins with \"l\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu చతురస్రం (Chaturasram) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "वर्ग"
+          },
+          {
+            "label": "त्रिभुज"
+          },
+          {
+            "label": "बिंदु"
+          }
+        ],
+        "answer": "वर्ग",
+        "hintLadder": [
+          "చతురస్రం means \"square\".",
+          "Think of \"square\" in Hindi.",
+          "Say it: Varg."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is \"dot\" in Hindi?",
+        "options": [
+          {
+            "label": "तारा"
+          },
+          {
+            "label": "त्रिभुज"
+          },
+          {
+            "label": "बिंदु"
+          }
+        ],
+        "answer": "बिंदु",
+        "hintLadder": [
+          "Think of the picture card for dot.",
+          "The Hindi word begins with ब.",
+          "Say it: Bindu."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi त्रिभुज (Tribhuj) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "గీత"
+          },
+          {
+            "label": "త్రిభుజం"
+          },
+          {
+            "label": "వృత్తం"
+          }
+        ],
+        "answer": "త్రిభుజం",
+        "hintLadder": [
+          "त्रिभुज means \"triangle\".",
+          "Think of \"triangle\" in Telugu.",
+          "Say it: Tribhujam."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four shape words in all three languages.",
+  "revisionCard": {
+    "summary": "circle వృత్తం वृत्त, square చతురస్రం वर्ग, triangle త్రిభుజం त्रिभुज, rectangle దీర్ఘచతురస్రం आयत.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 40
+}

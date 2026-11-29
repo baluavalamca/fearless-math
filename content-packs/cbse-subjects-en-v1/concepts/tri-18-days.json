@@ -1,0 +1,601 @@
+{
+  "id": "tri-18-days",
+  "subject": "trilingual",
+  "name": "Days of the Week · వారాలు · दिन",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "The seven days of the week in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "ఆదివారం",
+          "lang": "te",
+          "say": "Aadivaaram",
+          "en": "Sunday"
+        },
+        {
+          "text": "रविवार",
+          "lang": "hi",
+          "say": "Ravivaar",
+          "en": "Sunday"
+        },
+        {
+          "text": "సోమవారం",
+          "lang": "te",
+          "say": "Sōmavaaram",
+          "en": "Monday"
+        },
+        {
+          "text": "सोमवार",
+          "lang": "hi",
+          "say": "Somvaar",
+          "en": "Monday"
+        },
+        {
+          "text": "మంగళవారం",
+          "lang": "te",
+          "say": "Mangalavaaram",
+          "en": "Tuesday"
+        },
+        {
+          "text": "मंगलवार",
+          "lang": "hi",
+          "say": "Mangalvaar",
+          "en": "Tuesday"
+        },
+        {
+          "text": "బుధవారం",
+          "lang": "te",
+          "say": "Budhavaaram",
+          "en": "Wednesday"
+        },
+        {
+          "text": "बुधवार",
+          "lang": "hi",
+          "say": "Budhvaar",
+          "en": "Wednesday"
+        },
+        {
+          "text": "గురువారం",
+          "lang": "te",
+          "say": "Guruvaaram",
+          "en": "Thursday"
+        },
+        {
+          "text": "गुरुवार",
+          "lang": "hi",
+          "say": "Guruvaar",
+          "en": "Thursday"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say today's day every morning.",
+      "examples": [
+        {
+          "text": "Today is Monday.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఈ రోజు సోమవారం.",
+          "lang": "te",
+          "say": "Ee rōju sōmavaaram.",
+          "en": "Telugu"
+        },
+        {
+          "text": "आज सोमवार है।",
+          "lang": "hi",
+          "say": "Aaj somvaar hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "en": "Sunday",
+          "te": "ఆదివారం",
+          "teSay": "Aadivaaram",
+          "hi": "रविवार",
+          "hiSay": "Ravivaar"
+        },
+        {
+          "en": "Monday",
+          "te": "సోమవారం",
+          "teSay": "Sōmavaaram",
+          "hi": "सोमवार",
+          "hiSay": "Somvaar"
+        },
+        {
+          "en": "Tuesday",
+          "te": "మంగళవారం",
+          "teSay": "Mangalavaaram",
+          "hi": "मंगलवार",
+          "hiSay": "Mangalvaar"
+        },
+        {
+          "en": "Wednesday",
+          "te": "బుధవారం",
+          "teSay": "Budhavaaram",
+          "hi": "बुधवार",
+          "hiSay": "Budhvaar"
+        },
+        {
+          "en": "Thursday",
+          "te": "గురువారం",
+          "teSay": "Guruvaaram",
+          "hi": "गुरुवार",
+          "hiSay": "Guruvaar"
+        },
+        {
+          "en": "Friday",
+          "te": "శుక్రవారం",
+          "teSay": "Shukravaaram",
+          "hi": "शुक्रवार",
+          "hiSay": "Shukravaar"
+        },
+        {
+          "en": "Saturday",
+          "te": "శనివారం",
+          "teSay": "Shanivaaram",
+          "hi": "शनिवार",
+          "hiSay": "Shanivaar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "left": "ఆదివారం",
+          "right": "रविवार"
+        },
+        {
+          "left": "సోమవారం",
+          "right": "सोमवार"
+        },
+        {
+          "left": "మంగళవారం",
+          "right": "मंगलवार"
+        },
+        {
+          "left": "బుధవారం",
+          "right": "बुधवार"
+        },
+        {
+          "left": "గురువారం",
+          "right": "गुरुवार"
+        },
+        {
+          "left": "శుక్రవారం",
+          "right": "शुक्रवार"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "Sunday → ___ (Telugu)",
+          "options": [
+            "గురువారం",
+            "బుధవారం",
+            "ఆదివారం"
+          ],
+          "answer": "ఆదివారం"
+        },
+        {
+          "text": "Monday → ___ (Hindi)",
+          "options": [
+            "शनिवार",
+            "सोमवार",
+            "रविवार"
+          ],
+          "answer": "सोमवार"
+        },
+        {
+          "text": "Tuesday → ___ (Telugu)",
+          "options": [
+            "మంగళవారం",
+            "గురువారం",
+            "బుధవారం"
+          ],
+          "answer": "మంగళవారం"
+        },
+        {
+          "text": "Wednesday → ___ (Hindi)",
+          "options": [
+            "रविवार",
+            "शनिवार",
+            "बुधवार"
+          ],
+          "answer": "बुधवार"
+        },
+        {
+          "text": "Thursday → ___ (Telugu)",
+          "options": [
+            "మంగళవారం",
+            "గురువారం",
+            "బుధవారం"
+          ],
+          "answer": "గురువారం"
+        },
+        {
+          "text": "Friday → ___ (Hindi)",
+          "options": [
+            "शुक्रवार",
+            "रविवार",
+            "शनिवार"
+          ],
+          "answer": "शुक्रवार"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four day words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "What is \"Sunday\" in Telugu?",
+        "options": [
+          {
+            "label": "గురువారం"
+          },
+          {
+            "label": "బుధవారం"
+          },
+          {
+            "label": "ఆదివారం"
+          }
+        ],
+        "answer": "ఆదివారం",
+        "hintLadder": [
+          "Think of the picture card for Sunday.",
+          "The Telugu word begins with ఆ.",
+          "Say it: Aadivaaram."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "What is \"Sunday\" in Hindi?",
+        "options": [
+          {
+            "label": "शनिवार"
+          },
+          {
+            "label": "रविवार"
+          },
+          {
+            "label": "सोमवार"
+          }
+        ],
+        "answer": "रविवार",
+        "hintLadder": [
+          "Think of the picture card for Sunday.",
+          "The Hindi word begins with र.",
+          "Say it: Ravivaar."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "What is \"Monday\" in Telugu?",
+        "options": [
+          {
+            "label": "సోమవారం"
+          },
+          {
+            "label": "గురువారం"
+          },
+          {
+            "label": "బుధవారం"
+          }
+        ],
+        "answer": "సోమవారం",
+        "hintLadder": [
+          "Think of the picture card for Monday.",
+          "The Telugu word begins with స.",
+          "Say it: Sōmavaaram."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does మంగళవారం (Mangalavaaram) mean in English?",
+        "options": [
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          },
+          {
+            "label": "Tuesday"
+          }
+        ],
+        "answer": "Tuesday",
+        "hintLadder": [
+          "Say it aloud: Mangalavaaram.",
+          "In Hindi it is मंगलवार.",
+          "It begins with \"T\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does बुधवार (Budhvaar) mean in English?",
+        "options": [
+          {
+            "label": "Tuesday"
+          },
+          {
+            "label": "Wednesday"
+          },
+          {
+            "label": "Thursday"
+          }
+        ],
+        "answer": "Wednesday",
+        "hintLadder": [
+          "Say it aloud: Budhvaar.",
+          "In Telugu it is బుధవారం.",
+          "It begins with \"W\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does బుధవారం (Budhavaaram) mean in English?",
+        "options": [
+          {
+            "label": "Wednesday"
+          },
+          {
+            "label": "Sunday"
+          },
+          {
+            "label": "Saturday"
+          }
+        ],
+        "answer": "Wednesday",
+        "hintLadder": [
+          "Say it aloud: Budhavaaram.",
+          "In Hindi it is बुधवार.",
+          "It begins with \"W\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu గురువారం (Guruvaaram) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बुधवार"
+          },
+          {
+            "label": "मंगलवार"
+          },
+          {
+            "label": "गुरुवार"
+          }
+        ],
+        "answer": "गुरुवार",
+        "hintLadder": [
+          "గురువారం means \"Thursday\".",
+          "Think of \"Thursday\" in Hindi.",
+          "Say it: Guruvaar."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi शुक्रवार (Shukravaar) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "శనివారం"
+          },
+          {
+            "label": "శుక్రవారం"
+          },
+          {
+            "label": "ఆదివారం"
+          }
+        ],
+        "answer": "శుక్రవారం",
+        "hintLadder": [
+          "शुक्रवार means \"Friday\".",
+          "Think of \"Friday\" in Telugu.",
+          "Say it: Shukravaaram."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu శుక్రవారం (Shukravaaram) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "शुक्रवार"
+          },
+          {
+            "label": "बुधवार"
+          },
+          {
+            "label": "मंगलवार"
+          }
+        ],
+        "answer": "शुक्रवार",
+        "hintLadder": [
+          "శుక్రవారం means \"Friday\".",
+          "Think of \"Friday\" in Hindi.",
+          "Say it: Shukravaar."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is \"Friday\" in Telugu?",
+        "options": [
+          {
+            "label": "ఆదివారం"
+          },
+          {
+            "label": "శనివారం"
+          },
+          {
+            "label": "శుక్రవారం"
+          }
+        ],
+        "answer": "శుక్రవారం",
+        "hintLadder": [
+          "Think of the picture card for Friday.",
+          "The Telugu word begins with శ.",
+          "Say it: Shukravaaram."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does शनिवार (Shanivaar) mean in English?",
+        "options": [
+          {
+            "label": "Tuesday"
+          },
+          {
+            "label": "Saturday"
+          },
+          {
+            "label": "Wednesday"
+          }
+        ],
+        "answer": "Saturday",
+        "hintLadder": [
+          "Say it aloud: Shanivaar.",
+          "In Telugu it is శనివారం.",
+          "It begins with \"S\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu సోమవారం (Sōmavaaram) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "सोमवार"
+          },
+          {
+            "label": "रविवार"
+          },
+          {
+            "label": "शनिवार"
+          }
+        ],
+        "answer": "सोमवार",
+        "hintLadder": [
+          "సోమవారం means \"Monday\".",
+          "Think of \"Monday\" in Hindi.",
+          "Say it: Somvaar."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "Hindi मंगलवार (Mangalvaar) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "గురువారం"
+          },
+          {
+            "label": "బుధవారం"
+          },
+          {
+            "label": "మంగళవారం"
+          }
+        ],
+        "answer": "మంగళవారం",
+        "hintLadder": [
+          "मंगलवार means \"Tuesday\".",
+          "Think of \"Tuesday\" in Telugu.",
+          "Say it: Mangalavaaram."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "What is \"Saturday\" in Telugu?",
+        "options": [
+          {
+            "label": "శుక్రవారం"
+          },
+          {
+            "label": "శనివారం"
+          },
+          {
+            "label": "ఆదివారం"
+          }
+        ],
+        "answer": "శనివారం",
+        "hintLadder": [
+          "Think of the picture card for Saturday.",
+          "The Telugu word begins with శ.",
+          "Say it: Shanivaaram."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four day words in all three languages.",
+  "revisionCard": {
+    "summary": "Sunday ఆదివారం रविवार, Monday సోమవారం सोमवार … Saturday శనివారం शनिवार.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 180
+}

@@ -3,6 +3,13 @@
 export type ConceptStatus = "locked" | "available" | "learning" | "practicing" | "mastered";
 
 export interface Profile { id: number; name: string; role: string; grade: number; age: number | null; avatar: string; hasPin?: boolean }
+/** Study kit: a hard word with meanings in three languages and similar / opposite words. */
+export interface KitWord { word: string; pronunciation: string; meaning: string; localMeaning?: string; similar: { word: string; say: string }[]; opposite: { word: string; say: string }[]; emoji?: string; meanings?: { en?: string; te?: string; hi?: string } }
+export interface KitQuestion { id: string; type: HwType; q: string; options?: string[]; answer: string; marks: number }
+export interface KitPaper { questions: KitQuestion[]; at: string; source: "robo" | "lesson" }
+export interface KitResult { id: string; score: number | null; feedback?: string; auto?: boolean; byRobo?: boolean }
+export interface KitAttempt { at: string; source: string; score: number; total: number }
+
 /** Where a chapter sits in the NCERT syllabus (schema/syllabus.json). */
 export interface ChapterInfo { cls: string; subject: string; code: string; book: string; unit: string; n: number; title: string }
 
@@ -276,6 +283,16 @@ interface FmBridge {
   sarvamSpeak(p: { text: string; speaker?: string; style?: string; pace?: number; temperature?: number }): Promise<TtsResult>;
   hw: HwBridge;
   savePdf(p: { html: string; fileName: string }): Promise<{ ok: boolean; reason?: string; path?: string }>;
+  /** Print a document with the system print dialog. */
+  printPdf(p: { html: string }): Promise<{ ok: boolean }>;
+  /** Study kit for a lesson: hard words and a test paper. */
+  kit: {
+    get(p: { conceptId: string }): Promise<{ hardWords: { words: KitWord[]; at: string } | null; paper: KitPaper | null; attempts: KitAttempt[]; aiOn: boolean }>;
+    hardWords(p: { conceptId: string }): Promise<{ ok: boolean; reason?: string; words?: KitWord[] }>;
+    paper(p: { conceptId: string; counts?: Partial<Record<HwType, number>> }): Promise<{ ok: boolean; reason?: string; paper?: KitPaper }>;
+    mark(p: { conceptId: string; questions: KitQuestion[]; answers: Record<string, string> }): Promise<{ ok: boolean; results: KitResult[] }>;
+    saveAttempt(p: { conceptId: string; attempt: Omit<KitAttempt, "at"> }): Promise<{ ok: boolean }>;
+  };
   openPdf(path: string): Promise<{ ok: boolean }>;
   mediaClearCache(what?: "all" | "images" | "tts"): Promise<{ ok: boolean; removed: number }>;
   sarvamTranscribe(p: { audioBase64: string; mime?: string; language?: string }): Promise<SttResult>;

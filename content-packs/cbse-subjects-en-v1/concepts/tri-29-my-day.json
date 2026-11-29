@@ -1,0 +1,644 @@
+{
+  "id": "tri-29-my-day",
+  "subject": "trilingual",
+  "name": "My Day · నా దినచర్య · मेरी दिनचर्या",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "Words for a day's routine: waking up, brushing, bathing, school, homework, dinner and sleep.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "నిద్ర లేవడం",
+          "lang": "te",
+          "say": "Nidra lēvadam",
+          "en": "to wake up",
+          "emoji": "⏰"
+        },
+        {
+          "text": "उठना",
+          "lang": "hi",
+          "say": "Uthnaa",
+          "en": "to wake up"
+        },
+        {
+          "text": "పళ్ళు తోముకోవడం",
+          "lang": "te",
+          "say": "Pallu tōmukōvadam",
+          "en": "to brush teeth",
+          "emoji": "🪥"
+        },
+        {
+          "text": "दाँत साफ़ करना",
+          "lang": "hi",
+          "say": "Daant saaf karnaa",
+          "en": "to brush teeth"
+        },
+        {
+          "text": "స్నానం",
+          "lang": "te",
+          "say": "Snaanam",
+          "en": "bath",
+          "emoji": "🛁"
+        },
+        {
+          "text": "स्नान",
+          "lang": "hi",
+          "say": "Snaan",
+          "en": "bath"
+        },
+        {
+          "text": "అల్పాహారం",
+          "lang": "te",
+          "say": "Alpaahaaram",
+          "en": "breakfast",
+          "emoji": "🥣"
+        },
+        {
+          "text": "नाश्ता",
+          "lang": "hi",
+          "say": "Naashtaa",
+          "en": "breakfast"
+        },
+        {
+          "text": "బడికి వెళ్ళడం",
+          "lang": "te",
+          "say": "Badiki velladam",
+          "en": "to go to school",
+          "emoji": "🎒"
+        },
+        {
+          "text": "स्कूल जाना",
+          "lang": "hi",
+          "say": "Skool jaanaa",
+          "en": "to go to school"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Talk about a good routine.",
+      "examples": [
+        {
+          "text": "It is good to wake up early.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "త్వరగా నిద్ర లేవడం మంచిది.",
+          "lang": "te",
+          "say": "Tvaragaa nidra lēvadam manchidi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "जल्दी उठना अच्छा है।",
+          "lang": "hi",
+          "say": "Jaldee uthnaa achchhaa hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "First brush your teeth, then take a bath.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ముందు పళ్ళు తోముకో, తర్వాత స్నానం చెయ్యి.",
+          "lang": "te",
+          "say": "Mundu pallu tōmukō, tarvaata snaanam cheyyi.",
+          "en": "Telugu"
+        },
+        {
+          "text": "पहले दाँत साफ़ करो, फिर नहाओ।",
+          "lang": "hi",
+          "say": "Pahle daant saaf karo, phir nahaao.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "⏰",
+          "en": "to wake up",
+          "te": "నిద్ర లేవడం",
+          "teSay": "Nidra lēvadam",
+          "hi": "उठना",
+          "hiSay": "Uthnaa"
+        },
+        {
+          "emoji": "🪥",
+          "en": "to brush teeth",
+          "te": "పళ్ళు తోముకోవడం",
+          "teSay": "Pallu tōmukōvadam",
+          "hi": "दाँत साफ़ करना",
+          "hiSay": "Daant saaf karnaa"
+        },
+        {
+          "emoji": "🛁",
+          "en": "bath",
+          "te": "స్నానం",
+          "teSay": "Snaanam",
+          "hi": "स्नान",
+          "hiSay": "Snaan"
+        },
+        {
+          "emoji": "🥣",
+          "en": "breakfast",
+          "te": "అల్పాహారం",
+          "teSay": "Alpaahaaram",
+          "hi": "नाश्ता",
+          "hiSay": "Naashtaa"
+        },
+        {
+          "emoji": "🎒",
+          "en": "to go to school",
+          "te": "బడికి వెళ్ళడం",
+          "teSay": "Badiki velladam",
+          "hi": "स्कूल जाना",
+          "hiSay": "Skool jaanaa"
+        },
+        {
+          "emoji": "📝",
+          "en": "homework",
+          "te": "ఇంటిపని",
+          "teSay": "Intipani",
+          "hi": "गृहकार्य",
+          "hiSay": "Grihkaary"
+        },
+        {
+          "emoji": "🍛",
+          "en": "dinner",
+          "te": "రాత్రి భోజనం",
+          "teSay": "Raatri bhōjanam",
+          "hi": "रात का खाना",
+          "hiSay": "Raat kaa khaanaa"
+        },
+        {
+          "emoji": "🛌",
+          "en": "to sleep",
+          "te": "నిద్రపోవడం",
+          "teSay": "Nidrapōvadam",
+          "hi": "सोना",
+          "hiSay": "Sonaa"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "⏰",
+          "left": "నిద్ర లేవడం",
+          "right": "उठना"
+        },
+        {
+          "emoji": "🪥",
+          "left": "పళ్ళు తోముకోవడం",
+          "right": "दाँत साफ़ करना"
+        },
+        {
+          "emoji": "🛁",
+          "left": "స్నానం",
+          "right": "स्नान"
+        },
+        {
+          "emoji": "🥣",
+          "left": "అల్పాహారం",
+          "right": "नाश्ता"
+        },
+        {
+          "emoji": "🎒",
+          "left": "బడికి వెళ్ళడం",
+          "right": "स्कूल जाना"
+        },
+        {
+          "emoji": "📝",
+          "left": "ఇంటిపని",
+          "right": "गृहकार्य"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "⏰ to wake up → ___ (Telugu)",
+          "options": [
+            "బడికి వెళ్ళడం",
+            "స్నానం",
+            "నిద్ర లేవడం"
+          ],
+          "answer": "నిద్ర లేవడం"
+        },
+        {
+          "text": "🪥 to brush teeth → ___ (Hindi)",
+          "options": [
+            "गृहकार्य",
+            "दाँत साफ़ करना",
+            "सोना"
+          ],
+          "answer": "दाँत साफ़ करना"
+        },
+        {
+          "text": "🛁 bath → ___ (Telugu)",
+          "options": [
+            "స్నానం",
+            "అల్పాహారం",
+            "నిద్ర లేవడం"
+          ],
+          "answer": "స్నానం"
+        },
+        {
+          "text": "🥣 breakfast → ___ (Hindi)",
+          "options": [
+            "रात का खाना",
+            "स्कूल जाना",
+            "नाश्ता"
+          ],
+          "answer": "नाश्ता"
+        },
+        {
+          "text": "🎒 to go to school → ___ (Telugu)",
+          "options": [
+            "నిద్రపోవడం",
+            "బడికి వెళ్ళడం",
+            "పళ్ళు తోముకోవడం"
+          ],
+          "answer": "బడికి వెళ్ళడం"
+        },
+        {
+          "text": "📝 homework → ___ (Hindi)",
+          "options": [
+            "गृहकार्य",
+            "स्कूल जाना",
+            "स्नान"
+          ],
+          "answer": "गृहकार्य"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four daily routine words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "⏰ What is \"to wake up\" in Telugu?",
+        "options": [
+          {
+            "label": "బడికి వెళ్ళడం"
+          },
+          {
+            "label": "స్నానం"
+          },
+          {
+            "label": "నిద్ర లేవడం"
+          }
+        ],
+        "answer": "నిద్ర లేవడం",
+        "hintLadder": [
+          "Think of the picture card for to wake up.",
+          "The Telugu word begins with న.",
+          "Say it: Nidra lēvadam."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "⏰ What is \"to wake up\" in Hindi?",
+        "options": [
+          {
+            "label": "गृहकार्य"
+          },
+          {
+            "label": "उठना"
+          },
+          {
+            "label": "सोना"
+          }
+        ],
+        "answer": "उठना",
+        "hintLadder": [
+          "Think of the picture card for to wake up.",
+          "The Hindi word begins with उ.",
+          "Say it: Uthnaa."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🪥 What is \"to brush teeth\" in Telugu?",
+        "options": [
+          {
+            "label": "పళ్ళు తోముకోవడం"
+          },
+          {
+            "label": "అల్పాహారం"
+          },
+          {
+            "label": "నిద్ర లేవడం"
+          }
+        ],
+        "answer": "పళ్ళు తోముకోవడం",
+        "hintLadder": [
+          "Think of the picture card for to brush teeth.",
+          "The Telugu word begins with ప.",
+          "Say it: Pallu tōmukōvadam."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does స్నానం (Snaanam) mean in English?",
+        "options": [
+          {
+            "label": "dinner"
+          },
+          {
+            "label": "to go to school"
+          },
+          {
+            "label": "bath"
+          }
+        ],
+        "answer": "bath",
+        "hintLadder": [
+          "Say it aloud: Snaanam.",
+          "In Hindi it is स्नान.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does नाश्ता (Naashtaa) mean in English?",
+        "options": [
+          {
+            "label": "to sleep"
+          },
+          {
+            "label": "breakfast"
+          },
+          {
+            "label": "to brush teeth"
+          }
+        ],
+        "answer": "breakfast",
+        "hintLadder": [
+          "Say it aloud: Naashtaa.",
+          "In Telugu it is అల్పాహారం.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does అల్పాహారం (Alpaahaaram) mean in English?",
+        "options": [
+          {
+            "label": "breakfast"
+          },
+          {
+            "label": "homework"
+          },
+          {
+            "label": "bath"
+          }
+        ],
+        "answer": "breakfast",
+        "hintLadder": [
+          "Say it aloud: Alpaahaaram.",
+          "In Hindi it is नाश्ता.",
+          "It begins with \"b\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu బడికి వెళ్ళడం (Badiki velladam) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "उठना"
+          },
+          {
+            "label": "रात का खाना"
+          },
+          {
+            "label": "स्कूल जाना"
+          }
+        ],
+        "answer": "स्कूल जाना",
+        "hintLadder": [
+          "బడికి వెళ్ళడం means \"to go to school\".",
+          "Think of \"to go to school\" in Hindi.",
+          "Say it: Skool jaanaa."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi गृहकार्य (Grihkaary) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "పళ్ళు తోముకోవడం"
+          },
+          {
+            "label": "ఇంటిపని"
+          },
+          {
+            "label": "అల్పాహారం"
+          }
+        ],
+        "answer": "ఇంటిపని",
+        "hintLadder": [
+          "गृहकार्य means \"homework\".",
+          "Think of \"homework\" in Telugu.",
+          "Say it: Intipani."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu ఇంటిపని (Intipani) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "गृहकार्य"
+          },
+          {
+            "label": "सोना"
+          },
+          {
+            "label": "स्कूल जाना"
+          }
+        ],
+        "answer": "गृहकार्य",
+        "hintLadder": [
+          "ఇంటిపని means \"homework\".",
+          "Think of \"homework\" in Hindi.",
+          "Say it: Grihkaary."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "📝 What is \"homework\" in Telugu?",
+        "options": [
+          {
+            "label": "స్నానం"
+          },
+          {
+            "label": "నిద్ర లేవడం"
+          },
+          {
+            "label": "ఇంటిపని"
+          }
+        ],
+        "answer": "ఇంటిపని",
+        "hintLadder": [
+          "Think of the picture card for homework.",
+          "The Telugu word begins with ఇ.",
+          "Say it: Intipani."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does रात का खाना (Raat kaa khaanaa) mean in English?",
+        "options": [
+          {
+            "label": "breakfast"
+          },
+          {
+            "label": "dinner"
+          },
+          {
+            "label": "homework"
+          }
+        ],
+        "answer": "dinner",
+        "hintLadder": [
+          "Say it aloud: Raat kaa khaanaa.",
+          "In Telugu it is రాత్రి భోజనం.",
+          "It begins with \"d\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu పళ్ళు తోముకోవడం (Pallu tōmukōvadam) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दाँत साफ़ करना"
+          },
+          {
+            "label": "स्नान"
+          },
+          {
+            "label": "सोना"
+          }
+        ],
+        "answer": "दाँत साफ़ करना",
+        "hintLadder": [
+          "పళ్ళు తోముకోవడం means \"to brush teeth\".",
+          "Think of \"to brush teeth\" in Hindi.",
+          "Say it: Daant saaf karnaa."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🛌 What is \"to sleep\" in Hindi?",
+        "options": [
+          {
+            "label": "स्कूल जाना"
+          },
+          {
+            "label": "स्नान"
+          },
+          {
+            "label": "सोना"
+          }
+        ],
+        "answer": "सोना",
+        "hintLadder": [
+          "Think of the picture card for to sleep.",
+          "The Hindi word begins with स.",
+          "Say it: Sonaa."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi स्नान (Snaan) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "రాత్రి భోజనం"
+          },
+          {
+            "label": "స్నానం"
+          },
+          {
+            "label": "నిద్ర లేవడం"
+          }
+        ],
+        "answer": "స్నానం",
+        "hintLadder": [
+          "स्नान means \"bath\".",
+          "Think of \"bath\" in Telugu.",
+          "Say it: Snaanam."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four daily routine words in all three languages.",
+  "revisionCard": {
+    "summary": "wake up నిద్ర లేవడం उठना, bath స్నానం स्नान, breakfast అల్పాహారం नाश्ता, homework ఇంటిపని गृहकार्य.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 290
+}

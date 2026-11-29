@@ -1,0 +1,636 @@
+{
+  "id": "tri-20-months",
+  "subject": "trilingual",
+  "name": "Months of the Year · నెలలు · महीने",
+  "grade": 3,
+  "strand": "talk",
+  "prerequisites": [],
+  "whatIsIt": "January to December in English, Telugu and Hindi. Telugu and Hindi use the same month names, written in their own scripts.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "జనవరి",
+          "lang": "te",
+          "say": "Janavari",
+          "en": "January"
+        },
+        {
+          "text": "जनवरी",
+          "lang": "hi",
+          "say": "Janavree",
+          "en": "January"
+        },
+        {
+          "text": "ఫిబ్రవరి",
+          "lang": "te",
+          "say": "Phibravari",
+          "en": "February"
+        },
+        {
+          "text": "फ़रवरी",
+          "lang": "hi",
+          "say": "Faravree",
+          "en": "February"
+        },
+        {
+          "text": "మార్చి",
+          "lang": "te",
+          "say": "Maarchi",
+          "en": "March"
+        },
+        {
+          "text": "मार्च",
+          "lang": "hi",
+          "say": "Maarch",
+          "en": "March"
+        },
+        {
+          "text": "ఏప్రిల్",
+          "lang": "te",
+          "say": "Ēpril",
+          "en": "April"
+        },
+        {
+          "text": "अप्रैल",
+          "lang": "hi",
+          "say": "Aprail",
+          "en": "April"
+        },
+        {
+          "text": "మే",
+          "lang": "te",
+          "say": "Mē",
+          "en": "May"
+        },
+        {
+          "text": "मई",
+          "lang": "hi",
+          "say": "Maee",
+          "en": "May"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say when your birthday is.",
+      "examples": [
+        {
+          "text": "My birthday is in May.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "నా పుట్టినరోజు మేలో.",
+          "lang": "te",
+          "say": "Naa puttinarōju mēlō.",
+          "en": "Telugu"
+        },
+        {
+          "text": "मेरा जन्मदिन मई में है।",
+          "lang": "hi",
+          "say": "Meraa janmadin maee men hai.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "en": "January",
+          "te": "జనవరి",
+          "teSay": "Janavari",
+          "hi": "जनवरी",
+          "hiSay": "Janavree"
+        },
+        {
+          "en": "February",
+          "te": "ఫిబ్రవరి",
+          "teSay": "Phibravari",
+          "hi": "फ़रवरी",
+          "hiSay": "Faravree"
+        },
+        {
+          "en": "March",
+          "te": "మార్చి",
+          "teSay": "Maarchi",
+          "hi": "मार्च",
+          "hiSay": "Maarch"
+        },
+        {
+          "en": "April",
+          "te": "ఏప్రిల్",
+          "teSay": "Ēpril",
+          "hi": "अप्रैल",
+          "hiSay": "Aprail"
+        },
+        {
+          "en": "May",
+          "te": "మే",
+          "teSay": "Mē",
+          "hi": "मई",
+          "hiSay": "Maee"
+        },
+        {
+          "en": "June",
+          "te": "జూన్",
+          "teSay": "Joon",
+          "hi": "जून",
+          "hiSay": "Joon"
+        },
+        {
+          "en": "July",
+          "te": "జూలై",
+          "teSay": "Joolai",
+          "hi": "जुलाई",
+          "hiSay": "Julaaee"
+        },
+        {
+          "en": "August",
+          "te": "ఆగస్టు",
+          "teSay": "Aagastu",
+          "hi": "अगस्त",
+          "hiSay": "Agast"
+        },
+        {
+          "en": "September",
+          "te": "సెప్టెంబరు",
+          "teSay": "Septembaru",
+          "hi": "सितंबर",
+          "hiSay": "Sitambar"
+        },
+        {
+          "en": "October",
+          "te": "అక్టోబరు",
+          "teSay": "Aktōbaru",
+          "hi": "अक्टूबर",
+          "hiSay": "Aktoobar"
+        },
+        {
+          "en": "November",
+          "te": "నవంబరు",
+          "teSay": "Navambaru",
+          "hi": "नवंबर",
+          "hiSay": "Navambar"
+        },
+        {
+          "en": "December",
+          "te": "డిసెంబరు",
+          "teSay": "Disembaru",
+          "hi": "दिसंबर",
+          "hiSay": "Disambar"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "left": "జనవరి",
+          "right": "जनवरी"
+        },
+        {
+          "left": "ఫిబ్రవరి",
+          "right": "फ़रवरी"
+        },
+        {
+          "left": "మార్చి",
+          "right": "मार्च"
+        },
+        {
+          "left": "ఏప్రిల్",
+          "right": "अप्रैल"
+        },
+        {
+          "left": "మే",
+          "right": "मई"
+        },
+        {
+          "left": "జూన్",
+          "right": "जून"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "January → ___ (Telugu)",
+          "options": [
+            "మే",
+            "అక్టోబరు",
+            "జనవరి"
+          ],
+          "answer": "జనవరి"
+        },
+        {
+          "text": "February → ___ (Hindi)",
+          "options": [
+            "जनवरी",
+            "फ़रवरी",
+            "अगस्त"
+          ],
+          "answer": "फ़रवरी"
+        },
+        {
+          "text": "March → ___ (Telugu)",
+          "options": [
+            "మార్చి",
+            "నవంబరు",
+            "మే"
+          ],
+          "answer": "మార్చి"
+        },
+        {
+          "text": "April → ___ (Hindi)",
+          "options": [
+            "फ़रवरी",
+            "अगस्त",
+            "अप्रैल"
+          ],
+          "answer": "अप्रैल"
+        },
+        {
+          "text": "May → ___ (Telugu)",
+          "options": [
+            "నవంబరు",
+            "మే",
+            "జూన్"
+          ],
+          "answer": "మే"
+        },
+        {
+          "text": "June → ___ (Hindi)",
+          "options": [
+            "जून",
+            "सितंबर",
+            "फ़रवरी"
+          ],
+          "answer": "जून"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four month words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "What is \"January\" in Telugu?",
+        "options": [
+          {
+            "label": "మే"
+          },
+          {
+            "label": "అక్టోబరు"
+          },
+          {
+            "label": "జనవరి"
+          }
+        ],
+        "answer": "జనవరి",
+        "hintLadder": [
+          "Think of the picture card for January.",
+          "The Telugu word begins with జ.",
+          "Say it: Janavari."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "What is \"January\" in Hindi?",
+        "options": [
+          {
+            "label": "फ़रवरी"
+          },
+          {
+            "label": "जनवरी"
+          },
+          {
+            "label": "अगस्त"
+          }
+        ],
+        "answer": "जनवरी",
+        "hintLadder": [
+          "Think of the picture card for January.",
+          "The Hindi word begins with ज.",
+          "Say it: Janavree."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "What is \"February\" in Telugu?",
+        "options": [
+          {
+            "label": "ఫిబ్రవరి"
+          },
+          {
+            "label": "నవంబరు"
+          },
+          {
+            "label": "మే"
+          }
+        ],
+        "answer": "ఫిబ్రవరి",
+        "hintLadder": [
+          "Think of the picture card for February.",
+          "The Telugu word begins with ఫ.",
+          "Say it: Phibravari."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does మార్చి (Maarchi) mean in English?",
+        "options": [
+          {
+            "label": "February"
+          },
+          {
+            "label": "August"
+          },
+          {
+            "label": "March"
+          }
+        ],
+        "answer": "March",
+        "hintLadder": [
+          "Say it aloud: Maarchi.",
+          "In Hindi it is मार्च.",
+          "It begins with \"M\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does अप्रैल (Aprail) mean in English?",
+        "options": [
+          {
+            "label": "November"
+          },
+          {
+            "label": "April"
+          },
+          {
+            "label": "June"
+          }
+        ],
+        "answer": "April",
+        "hintLadder": [
+          "Say it aloud: Aprail.",
+          "In Telugu it is ఏప్రిల్.",
+          "It begins with \"A\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does ఏప్రిల్ (Ēpril) mean in English?",
+        "options": [
+          {
+            "label": "April"
+          },
+          {
+            "label": "September"
+          },
+          {
+            "label": "February"
+          }
+        ],
+        "answer": "April",
+        "hintLadder": [
+          "Say it aloud: Ēpril.",
+          "In Hindi it is अप्रैल.",
+          "It begins with \"A\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu మే (Mē) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "दिसंबर"
+          },
+          {
+            "label": "जून"
+          },
+          {
+            "label": "मई"
+          }
+        ],
+        "answer": "मई",
+        "hintLadder": [
+          "మే means \"May\".",
+          "Think of \"May\" in Hindi.",
+          "Say it: Maee."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi जून (Joon) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "సెప్టెంబరు"
+          },
+          {
+            "label": "జూన్"
+          },
+          {
+            "label": "మార్చి"
+          }
+        ],
+        "answer": "జూన్",
+        "hintLadder": [
+          "जून means \"June\".",
+          "Think of \"June\" in Telugu.",
+          "Say it: Joon."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu జూన్ (Joon) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "जून"
+          },
+          {
+            "label": "जुलाई"
+          },
+          {
+            "label": "दिसंबर"
+          }
+        ],
+        "answer": "जून",
+        "hintLadder": [
+          "జూన్ means \"June\".",
+          "Think of \"June\" in Hindi.",
+          "Say it: Joon."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "What is \"June\" in Telugu?",
+        "options": [
+          {
+            "label": "అక్టోబరు"
+          },
+          {
+            "label": "మార్చి"
+          },
+          {
+            "label": "జూన్"
+          }
+        ],
+        "answer": "జూన్",
+        "hintLadder": [
+          "Think of the picture card for June.",
+          "The Telugu word begins with జ.",
+          "Say it: Joon."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does जुलाई (Julaaee) mean in English?",
+        "options": [
+          {
+            "label": "June"
+          },
+          {
+            "label": "July"
+          },
+          {
+            "label": "January"
+          }
+        ],
+        "answer": "July",
+        "hintLadder": [
+          "Say it aloud: Julaaee.",
+          "In Telugu it is జూలై.",
+          "It begins with \"J\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu ఫిబ్రవరి (Phibravari) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "फ़रवरी"
+          },
+          {
+            "label": "मई"
+          },
+          {
+            "label": "अक्टूबर"
+          }
+        ],
+        "answer": "फ़रवरी",
+        "hintLadder": [
+          "ఫిబ్రవరి means \"February\".",
+          "Think of \"February\" in Hindi.",
+          "Say it: Faravree."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "What is \"August\" in Hindi?",
+        "options": [
+          {
+            "label": "जुलाई"
+          },
+          {
+            "label": "जनवरी"
+          },
+          {
+            "label": "अगस्त"
+          }
+        ],
+        "answer": "अगस्त",
+        "hintLadder": [
+          "Think of the picture card for August.",
+          "The Hindi word begins with अ.",
+          "Say it: Agast."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi मार्च (Maarch) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "మే"
+          },
+          {
+            "label": "మార్చి"
+          },
+          {
+            "label": "నవంబరు"
+          }
+        ],
+        "answer": "మార్చి",
+        "hintLadder": [
+          "मार्च means \"March\".",
+          "Think of \"March\" in Telugu.",
+          "Say it: Maarchi."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four month words in all three languages.",
+  "revisionCard": {
+    "summary": "January జనవరి जनवरी … December డిసెంబరు दिसंबर.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 3 · Three languages · Level 2 (talking)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 200
+}

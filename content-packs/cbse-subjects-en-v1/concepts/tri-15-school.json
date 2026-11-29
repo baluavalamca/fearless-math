@@ -1,0 +1,645 @@
+{
+  "id": "tri-15-school",
+  "subject": "trilingual",
+  "name": "At School · బడిలో · स्कूल में",
+  "grade": 1,
+  "strand": "words",
+  "prerequisites": [],
+  "whatIsIt": "Things and people at school in English, Telugu and Hindi.",
+  "steps": [
+    {
+      "kind": "listen",
+      "title": "Listen & say",
+      "text": "Hear each word in Telugu and in Hindi, and say it after the voice.",
+      "items": [
+        {
+          "text": "బడి",
+          "lang": "te",
+          "say": "Badi",
+          "en": "school",
+          "emoji": "🏫"
+        },
+        {
+          "text": "स्कूल",
+          "lang": "hi",
+          "say": "Skool",
+          "en": "school"
+        },
+        {
+          "text": "ఉపాధ్యాయుడు",
+          "lang": "te",
+          "say": "Upaadhyaayudu",
+          "en": "teacher",
+          "emoji": "🧑‍🏫"
+        },
+        {
+          "text": "शिक्षक",
+          "lang": "hi",
+          "say": "Shikshak",
+          "en": "teacher"
+        },
+        {
+          "text": "పుస్తకం",
+          "lang": "te",
+          "say": "Pustakam",
+          "en": "book",
+          "emoji": "📖"
+        },
+        {
+          "text": "किताब",
+          "lang": "hi",
+          "say": "Kitaab",
+          "en": "book"
+        },
+        {
+          "text": "కలం",
+          "lang": "te",
+          "say": "Kalam",
+          "en": "pen",
+          "emoji": "🖊️"
+        },
+        {
+          "text": "कलम",
+          "lang": "hi",
+          "say": "Kalam",
+          "en": "pen"
+        },
+        {
+          "text": "పెన్సిల్",
+          "lang": "te",
+          "say": "Pensil",
+          "en": "pencil",
+          "emoji": "✏️"
+        },
+        {
+          "text": "पेंसिल",
+          "lang": "hi",
+          "say": "Pensil",
+          "en": "pencil"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "title": "Say it in three languages",
+      "lang": "en",
+      "rule": "Say what is yours.",
+      "examples": [
+        {
+          "text": "This is my book.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఇది నా పుస్తకం.",
+          "lang": "te",
+          "say": "Idi naa pustakam.",
+          "en": "Telugu"
+        },
+        {
+          "text": "यह मेरी किताब है।",
+          "lang": "hi",
+          "say": "Yah meree kitaab hai.",
+          "en": "Hindi"
+        },
+        {
+          "text": "She is my teacher.",
+          "lang": "en",
+          "en": "English"
+        },
+        {
+          "text": "ఆమె మా టీచర్.",
+          "lang": "te",
+          "say": "Aame maa teechar.",
+          "en": "Telugu"
+        },
+        {
+          "text": "वे मेरी शिक्षिका हैं।",
+          "lang": "hi",
+          "say": "Ve meree shikshikaa hain.",
+          "en": "Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cards",
+      "title": "Picture words · English · తెలుగు · हिंदी",
+      "text": "Tap 🔊 to hear each word in all three languages.",
+      "items": [
+        {
+          "emoji": "🏫",
+          "en": "school",
+          "te": "బడి",
+          "teSay": "Badi",
+          "hi": "स्कूल",
+          "hiSay": "Skool"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "en": "teacher",
+          "te": "ఉపాధ్యాయుడు",
+          "teSay": "Upaadhyaayudu",
+          "hi": "शिक्षक",
+          "hiSay": "Shikshak",
+          "note": "A woman teacher: ఉపాధ్యాయిని · शिक्षिका."
+        },
+        {
+          "emoji": "📖",
+          "en": "book",
+          "te": "పుస్తకం",
+          "teSay": "Pustakam",
+          "hi": "किताब",
+          "hiSay": "Kitaab"
+        },
+        {
+          "emoji": "🖊️",
+          "en": "pen",
+          "te": "కలం",
+          "teSay": "Kalam",
+          "hi": "कलम",
+          "hiSay": "Kalam"
+        },
+        {
+          "emoji": "✏️",
+          "en": "pencil",
+          "te": "పెన్సిల్",
+          "teSay": "Pensil",
+          "hi": "पेंसिल",
+          "hiSay": "Pensil"
+        },
+        {
+          "emoji": "🎒",
+          "en": "bag",
+          "te": "సంచి",
+          "teSay": "Sanchi",
+          "hi": "बस्ता",
+          "hiSay": "Bastaa"
+        },
+        {
+          "emoji": "⚽",
+          "en": "ball",
+          "te": "బంతి",
+          "teSay": "Banti",
+          "hi": "गेंद",
+          "hiSay": "Gend"
+        },
+        {
+          "emoji": "🤝",
+          "en": "friend",
+          "te": "స్నేహితుడు",
+          "teSay": "Snēhitudu",
+          "hi": "दोस्त",
+          "hiSay": "Dost"
+        }
+      ]
+    },
+    {
+      "kind": "match",
+      "title": "Telugu and Hindi",
+      "prompt": "Tap a Telugu word, then the Hindi word that means the same.",
+      "pairs": [
+        {
+          "emoji": "🏫",
+          "left": "బడి",
+          "right": "स्कूल"
+        },
+        {
+          "emoji": "🧑‍🏫",
+          "left": "ఉపాధ్యాయుడు",
+          "right": "शिक्षक"
+        },
+        {
+          "emoji": "📖",
+          "left": "పుస్తకం",
+          "right": "किताब"
+        },
+        {
+          "emoji": "🖊️",
+          "left": "కలం",
+          "right": "कलम"
+        },
+        {
+          "emoji": "✏️",
+          "left": "పెన్సిల్",
+          "right": "पेंसिल"
+        },
+        {
+          "emoji": "🎒",
+          "left": "సంచి",
+          "right": "बस्ता"
+        }
+      ]
+    },
+    {
+      "kind": "use",
+      "title": "Use it",
+      "lang": "en",
+      "prompt": "Choose the right word.",
+      "items": [
+        {
+          "text": "🏫 school → ___ (Telugu)",
+          "options": [
+            "పెన్సిల్",
+            "పుస్తకం",
+            "బడి"
+          ],
+          "answer": "బడి"
+        },
+        {
+          "text": "🧑‍🏫 teacher → ___ (Hindi)",
+          "options": [
+            "बस्ता",
+            "शिक्षक",
+            "दोस्त"
+          ],
+          "answer": "शिक्षक"
+        },
+        {
+          "text": "📖 book → ___ (Telugu)",
+          "options": [
+            "పుస్తకం",
+            "కలం",
+            "బడి"
+          ],
+          "answer": "పుస్తకం"
+        },
+        {
+          "text": "🖊️ pen → ___ (Hindi)",
+          "options": [
+            "गेंद",
+            "पेंसिल",
+            "कलम"
+          ],
+          "answer": "कलम"
+        },
+        {
+          "text": "✏️ pencil → ___ (Telugu)",
+          "options": [
+            "స్నేహితుడు",
+            "పెన్సిల్",
+            "ఉపాధ్యాయుడు"
+          ],
+          "answer": "పెన్సిల్"
+        },
+        {
+          "text": "🎒 bag → ___ (Hindi)",
+          "options": [
+            "बस्ता",
+            "पेंसिल",
+            "किताब"
+          ],
+          "answer": "बस्ता"
+        }
+      ]
+    },
+    {
+      "kind": "write",
+      "title": "Write",
+      "prompt": "Write four school words in English, తెలుగు and हिंदी, one row each."
+    }
+  ],
+  "practice": {
+    "easy": [
+      {
+        "id": "e1",
+        "type": "mcq",
+        "q": "🏫 What is \"school\" in Telugu?",
+        "options": [
+          {
+            "label": "పెన్సిల్"
+          },
+          {
+            "label": "పుస్తకం"
+          },
+          {
+            "label": "బడి"
+          }
+        ],
+        "answer": "బడి",
+        "hintLadder": [
+          "Think of the picture card for school.",
+          "The Telugu word begins with బ.",
+          "Say it: Badi."
+        ]
+      },
+      {
+        "id": "e2",
+        "type": "mcq",
+        "q": "🏫 What is \"school\" in Hindi?",
+        "options": [
+          {
+            "label": "बस्ता"
+          },
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "दोस्त"
+          }
+        ],
+        "answer": "स्कूल",
+        "hintLadder": [
+          "Think of the picture card for school.",
+          "The Hindi word begins with स.",
+          "Say it: Skool."
+        ]
+      },
+      {
+        "id": "e3",
+        "type": "mcq",
+        "q": "🧑‍🏫 What is \"teacher\" in Telugu?",
+        "options": [
+          {
+            "label": "ఉపాధ్యాయుడు"
+          },
+          {
+            "label": "కలం"
+          },
+          {
+            "label": "బడి"
+          }
+        ],
+        "answer": "ఉపాధ్యాయుడు",
+        "hintLadder": [
+          "Think of the picture card for teacher.",
+          "The Telugu word begins with ఉ.",
+          "Say it: Upaadhyaayudu."
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "m1",
+        "type": "mcq",
+        "q": "What does పుస్తకం (Pustakam) mean in English?",
+        "options": [
+          {
+            "label": "ball"
+          },
+          {
+            "label": "pencil"
+          },
+          {
+            "label": "book"
+          }
+        ],
+        "answer": "book",
+        "hintLadder": [
+          "Say it aloud: Pustakam.",
+          "In Hindi it is किताब.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "m2",
+        "type": "mcq",
+        "q": "What does कलम (Kalam) mean in English?",
+        "options": [
+          {
+            "label": "friend"
+          },
+          {
+            "label": "pen"
+          },
+          {
+            "label": "teacher"
+          }
+        ],
+        "answer": "pen",
+        "hintLadder": [
+          "Say it aloud: Kalam.",
+          "In Telugu it is కలం.",
+          "It begins with \"p\"."
+        ]
+      },
+      {
+        "id": "m3",
+        "type": "mcq",
+        "q": "What does కలం (Kalam) mean in English?",
+        "options": [
+          {
+            "label": "pen"
+          },
+          {
+            "label": "bag"
+          },
+          {
+            "label": "book"
+          }
+        ],
+        "answer": "pen",
+        "hintLadder": [
+          "Say it aloud: Kalam.",
+          "In Hindi it is कलम.",
+          "It begins with \"p\"."
+        ]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "c1",
+        "type": "mcq",
+        "q": "Telugu పెన్సిల్ (Pensil) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "स्कूल"
+          },
+          {
+            "label": "गेंद"
+          },
+          {
+            "label": "पेंसिल"
+          }
+        ],
+        "answer": "पेंसिल",
+        "hintLadder": [
+          "పెన్సిల్ means \"pencil\".",
+          "Think of \"pencil\" in Hindi.",
+          "Say it: Pensil."
+        ]
+      },
+      {
+        "id": "c2",
+        "type": "mcq",
+        "q": "Hindi बस्ता (Bastaa) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "ఉపాధ్యాయుడు"
+          },
+          {
+            "label": "సంచి"
+          },
+          {
+            "label": "కలం"
+          }
+        ],
+        "answer": "సంచి",
+        "hintLadder": [
+          "बस्ता means \"bag\".",
+          "Think of \"bag\" in Telugu.",
+          "Say it: Sanchi."
+        ]
+      },
+      {
+        "id": "c3",
+        "type": "mcq",
+        "q": "Telugu సంచి (Sanchi) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "बस्ता"
+          },
+          {
+            "label": "दोस्त"
+          },
+          {
+            "label": "पेंसिल"
+          }
+        ],
+        "answer": "बस्ता",
+        "hintLadder": [
+          "సంచి means \"bag\".",
+          "Think of \"bag\" in Hindi.",
+          "Say it: Bastaa."
+        ]
+      }
+    ]
+  },
+  "masteryCheck": {
+    "questions": [
+      {
+        "id": "x1",
+        "type": "mcq",
+        "q": "🎒 What is \"bag\" in Telugu?",
+        "options": [
+          {
+            "label": "పుస్తకం"
+          },
+          {
+            "label": "బడి"
+          },
+          {
+            "label": "సంచి"
+          }
+        ],
+        "answer": "సంచి",
+        "hintLadder": [
+          "Think of the picture card for bag.",
+          "The Telugu word begins with స.",
+          "Say it: Sanchi."
+        ]
+      },
+      {
+        "id": "x2",
+        "type": "mcq",
+        "q": "What does गेंद (Gend) mean in English?",
+        "options": [
+          {
+            "label": "pen"
+          },
+          {
+            "label": "ball"
+          },
+          {
+            "label": "bag"
+          }
+        ],
+        "answer": "ball",
+        "hintLadder": [
+          "Say it aloud: Gend.",
+          "In Telugu it is బంతి.",
+          "It begins with \"b\"."
+        ]
+      },
+      {
+        "id": "x3",
+        "type": "mcq",
+        "q": "Telugu ఉపాధ్యాయుడు (Upaadhyaayudu) — which Hindi word means the same?",
+        "options": [
+          {
+            "label": "शिक्षक"
+          },
+          {
+            "label": "किताब"
+          },
+          {
+            "label": "दोस्त"
+          }
+        ],
+        "answer": "शिक्षक",
+        "hintLadder": [
+          "ఉపాధ్యాయుడు means \"teacher\".",
+          "Think of \"teacher\" in Hindi.",
+          "Say it: Shikshak."
+        ]
+      },
+      {
+        "id": "x4",
+        "type": "mcq",
+        "q": "🤝 What is \"friend\" in Hindi?",
+        "options": [
+          {
+            "label": "पेंसिल"
+          },
+          {
+            "label": "किताब"
+          },
+          {
+            "label": "दोस्त"
+          }
+        ],
+        "answer": "दोस्त",
+        "hintLadder": [
+          "Think of the picture card for friend.",
+          "The Hindi word begins with द.",
+          "Say it: Dost."
+        ]
+      },
+      {
+        "id": "x5",
+        "type": "mcq",
+        "q": "Hindi किताब (Kitaab) — which Telugu word means the same?",
+        "options": [
+          {
+            "label": "బంతి"
+          },
+          {
+            "label": "పుస్తకం"
+          },
+          {
+            "label": "బడి"
+          }
+        ],
+        "answer": "పుస్తకం",
+        "hintLadder": [
+          "किताब means \"book\".",
+          "Think of \"book\" in Telugu.",
+          "Say it: Pustakam."
+        ]
+      }
+    ],
+    "passThreshold": 0.75,
+    "requireTeachBack": true
+  },
+  "teachBackPrompt": "Teach someone at home four school words in all three languages.",
+  "revisionCard": {
+    "summary": "school బడి स्कूल, teacher ఉపాధ్యాయుడు शिक्षक, book పుస్తకం किताब, friend స్నేహితుడు दोस्त.",
+    "reviewAfterDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  "meta": {
+    "version": "1.0.0",
+    "curriculum": "NCF Foundational Stage 2022 · Class 1 · Three languages · Level 1 (words)",
+    "language": "en",
+    "authoredBy": "FearlessMath team",
+    "reviewStatus": "in_review",
+    "sources": [
+      "Cambridge English Young Learners (Pre A1 Starters, A1 Movers, A2 Flyers) thematic word lists",
+      "Pearson / Mondly A1–A2 beginner themes; CEFR A1 can-do goals",
+      "NCF-SE 2023: multilingual learning (R1, R2, R3) from the Foundational stage"
+    ]
+  },
+  "order": 150
+}

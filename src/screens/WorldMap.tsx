@@ -14,7 +14,7 @@ import { ConceptCard, Profile } from "../api";
 import SUBJECTS from "../../schema/subjects.json";
 import { Emoji3D } from "../components/ObjectIcon";
 import { GameHud } from "../components/GameHud";
-import { NcertBooks, hasBooks, chapterCount } from "../components/NcertBooks";
+import { NcertBooks, hasBooks, chapterCount, isChapterLesson } from "../components/NcertBooks";
 import { bonusXp } from "../flow/xp";
 import "../flow/flow.css";
 import { LangKey } from "../data/mathFacts";
@@ -148,10 +148,12 @@ export function WorldMap({
   const subj = subjectsHere.includes(subject) ? subject : "maths";
   useEffect(() => { localStorage.setItem("fm_subject", subj); }, [subj]);
   const pool = concepts.filter((c) => (c.subject || "maths") === subj);
+  // Maths tools float over the map only for maths; other subjects get the space back.
+  useEffect(() => { document.documentElement.dataset.subject = subj; return () => { delete document.documentElement.dataset.subject; }; }, [subj]);
   // Chips show the subjects of the learner's own class first; the rest sit behind "More subjects".
   const myStage = bandOf(profile.grade);
   const myGrades = STAGES.find((x) => x.id === myStage)?.grades ?? [];
-  const mySubjects = subjectsHere.filter((k) => k === "maths" || hasBooks(classesOf(myStage), k) || concepts.some((c) => (c.subject || "maths") === k && myGrades.includes(c.grade)));
+  const mySubjects = subjectsHere.filter((k) => k === "maths" || k === "trilingual" || hasBooks(classesOf(myStage), k) || concepts.some((c) => (c.subject || "maths") === k && myGrades.includes(c.grade)));
   const [allSubjects, setAllSubjects] = useState(false);
   const chips = allSubjects ? subjectsHere : subjectsHere.filter((k) => mySubjects.includes(k) || k === subj);
   const [streak, setStreak] = useState(1);
@@ -197,7 +199,9 @@ export function WorldMap({
     : [];
 
   const stageDef = STAGES.find((s) => s.id === stage) ?? STAGES[0];
-  const inStage = ordered.filter((c) => stageDef.grades.includes(c.grade) && (c.subject || "maths") === subj);
+  const inStageAll = ordered.filter((c) => stageDef.grades.includes(c.grade) && (c.subject || "maths") === subj);
+  const booksHere = subj !== "maths" && hasBooks(classesOf(stageDef.id), subj);
+  const inStage = booksHere ? inStageAll.filter((c) => !isChapterLesson(c.id)) : inStageAll;
   const worldsHere = strandOrderOf(subj).filter((s) => inStage.some((c) => c.strand === s));
   const currentId = inStage.find((c) => ACTIVE.includes(c.status))?.id;
   const shownWorlds = strand === "all" ? worldsHere : [strand];
@@ -224,7 +228,7 @@ export function WorldMap({
           <span className="fm-node-dot">{dot}</span>
           <span className="fm-node-body">
             <span className="fm-node-name">{c.cls && <span className={`fl-pp-badge ${c.cls.toLowerCase()}`}>{c.cls}</span>}{c.name}</span>
-            <span className="fm-node-status">{isCur ? "You're here — let's go!" : statusText(c.status)}</span>
+            {(isCur || c.status !== "available") && <span className="fm-node-status">{isCur ? "You're here — let's go!" : statusText(c.status)}</span>}
           </span>
           {/* A clear action on every stop, so a topic never looks like plain text. */}
           <span className={`fm-node-start${isCur ? "" : " quiet"}${locked ? " locked" : ""}`}>
@@ -255,7 +259,7 @@ export function WorldMap({
       <div className="fm-hero">
         <span className="fm-hero-fox"><Emoji3D char="🦊" size={38} /></span>
         <div className="fm-hero-text">
-          <div className="fm-hero-hi">Hi {profile.name}! Ready for some maths?</div>
+          <div className="fm-hero-hi">Hi {profile.name}! {subj === "maths" ? "Ready for some maths?" : `Ready to learn ${SUBJECT_DEFS[subj]?.name.split(" · ")[0] || "something new"}?`}</div>
           <div className="fm-hero-sub">Mistakes are welcome here — let's keep going.</div>
         </div>
         <div className="fm-hero-right">
@@ -360,11 +364,18 @@ export function WorldMap({
               <span className={`fm-class-badge${/^\d+$/.test(stageDef.badge) ? "" : " emoji"}`}>{stageDef.badge}</span>
               <span><b>{stageDef.label}</b> · {subj === "maths" ? stageDef.sub : SUBJECT_DEFS[subj]?.name}</span>
             </div>
-            <div className="fm-view-toggle" role="tablist" aria-label="View">
-              <button className={mode === "path" ? "on" : ""} onClick={() => setMode("path")}>🗺️ Path</button>
-              <button className={mode === "mind" ? "on" : ""} onClick={() => setMode("mind")}>🧠 Mind map</button>
-            </div>
+            {inStage.length > 0 &&             <div className="fm-view-toggle" role="tablist" aria-label="View">
+                <button className={mode === "path" ? "on" : ""} onClick={() => setMode("path")}>🗺️ Path</button>
+                <button className={mode === "mind" ? "on" : ""} onClick={() => setMode("mind")}>🧠 Mind map</button>
+              </div>}
           </div>
+
+          {/* Subjects with NCERT books: the book, chapter by chapter, comes first. */}
+          {booksHere && (
+            <NcertBooks classes={classesOf(stageDef.id)} subject={subj} subjectName={SUBJECT_DEFS[subj]?.name.split(" · ")[0] || subj}
+              byId={byId} onOpen={onOpen} onAsk={onDeepDive} onMade={onLessonMade} />
+          )}
+          {booksHere && inStage.length > 0 && <h2 className="fl-ncert-title fl-more-lessons">🌱 More lessons for {stageDef.label}</h2>}
 
           {inStage.length > 0 && <>
           <p className="fm-world-menu-label">Jump to a topic in {stageDef.label}:</p>
@@ -381,7 +392,7 @@ export function WorldMap({
           </nav>
           </>}
 
-          {inStage.length === 0 && <p className="fm-empty">{hasBooks(classesOf(stageDef.id), subj) ? "Your NCERT books are below. Tap ✨ Make this lesson on any chapter and Robo writes the lesson for you to learn and practise." : "No stops in this class yet."}</p>}
+          {inStage.length === 0 && !booksHere && <p className="fm-empty">No stops in this class yet.</p>}
 
           {mode === "path" ? (
             /* Guided roadmap — UNCHANGED behaviour */
@@ -422,7 +433,7 @@ export function WorldMap({
             </div>
           )}
 
-          {(
+          {!booksHere && (
             <NcertBooks classes={classesOf(stageDef.id)} subject={subj} subjectName={SUBJECT_DEFS[subj]?.name.split(" · ")[0] || subj}
               byId={byId} onOpen={onOpen} onAsk={onDeepDive} onMade={onLessonMade} />
           )}
